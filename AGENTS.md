@@ -28,4 +28,69 @@ Open [localhost:8093](http://localhost:8093/). The server supplies the cross-ori
 
 For a gameplay change, use the scripted GM05 interaction in [README.md](README.md) with `tools/run-headless.mjs` to trace input, file reads and audio. For browser performance or long-session memory changes, use `tools/measure.mjs` and the scenarios in [docs/validation.md](docs/validation.md). Check both peak heap headroom and whether live allocations settle after repeated activity visits. The browser checks use Playwright. Set `PLAYWRIGHT_DIR` to its `node_modules` directory if the adjacent A2 Racer 4 installation is unavailable.
 
+## How an original file reaches the browser
+
+1. **Disc → extracted tree**: `SUPRMRKT.bin` (kept local in `original/`, not in git) is extracted
+   to `original-game-decompiled/original/disc/`. The game folder is `RCKSETUP/` (`LOCAL/` = what
+   setup installs to `C:\Program Files\Davilex\RCK1`, `DATA/` = speech/effects read from the CD).
+2. **Native code → Wasm**: `tools/recomp/build.py` reads `RCKSETUP/LOCAL/RCK1.exe` and
+   `XTRAS/001-003.x32` plus Ghidra's function lists in
+   `original-game-decompiled/decompiled/<module>/functions.csv` and writes `public/game/rck1.wasm`,
+   `rck1.meta.json` (layout, imported-API thunks), `rck1.codemap.bin` (x86 address → Wasm function).
+3. **Site**: `tools/build.mjs` copies the page (`public/`), host and page scripts (`source/` →
+   `dist/src/`), the module (`dist/game/`), the disc's `RCKSETUP/` (`dist/disc/RCKSETUP/`), and
+   writes `dist/game/files.json`: every file as `D:\RCKSETUP\…` and the `LOCAL` files also as
+   `C:\Program Files\Davilex\RCK1\…`, both pointing to the same URL.
+4. **Run**: `index.html` → `source/web/main.js` starts `source/web/worker.js` (game thread,
+   needs cross-origin isolation). The worker instantiates `rck1.wasm` with `source/host/runtime.js`.
+   When the projector calls `CreateFileA`/`mmioOpenA`, `source/host/vfs.js` resolves the path
+   case-insensitively in the manifest and the worker fetches the file in 256 KB byte ranges
+   (synchronous XHR, cached up to 24 MB). The projector opens `MAIN.DXR`, its Lingo plays
+   WAVs through the DSOUNDX Xtra → `source/host/dsound.js` → page `source/web/dsound-sink.js`
+   (Web Audio); pictures go through GDI (`source/host/gdi32.js`) into a shared 8-bit frame the
+   page converts and scales; the logo film goes through MCI (`source/host/mci.js`) →
+   `source/web/video.js` + `third_party/indeo4.js`.
+
+## Focused checks and debugging
+
+Run only what a change touches.
+
+```bash
+node tools/run-headless.mjs --seconds 130 --clicks "110000,175,120" --shots 125
+```
+Boot → logo film → intro → menu → GM05 (menu at ~97 s, click at 110 s); screenshots in `tools/out/`.
+
+```bash
+node tools/run-headless.mjs --seconds 320 --clicks "110000,175,120" --gm05-answer --quiet --trace files,ds
+```
+GM05 wrong-then-right answers to the end; prints `gm05:` lines, files opened and sounds played.
+
+```bash
+node tools/run-headless.mjs --seconds 420 --clicks "112000,175,120;152000,45,45;172000,297,119;212000,45,45" --stats 5 --quiet --trace files
+```
+Menu ↔ activity cycles with memory stats (`--stats`). Shelf positions: GM05 175,120; GM01 297,119; GM04 440,119; GM02 234,222; GM03 416,256; back arrow 45,45.
+
+```bash
+node tools/measure.mjs --url http://localhost:8093/ --cycles 2 --seconds 10
+```
+Browser: phone profile, FPS, memory, resize tap (needs `npm run serve` or another server).
+
+Debugging the Lingo VM needs a traced build: `python tools/recomp/build.py --out <dir> --trace "<addresses>"`,
+then `run-headless.mjs --game <dir>` with `--lingo-errors`, `--lingo-calls a,b`, `--watch-fn addr`
+or `--profile a,b`. VM addresses: interpreter `0x004813f8`, PC `0x535d6a`, context `0x535d6e`,
+handler index `0x535d72` (0-based in the script's `.ls` handler list), state `0x535d86`
+(8 = stopped), error `0x535d8a`.
+
+## Things that bite
+
+- `VirtualQuery` on a stack address must report `AllocationBase = STACK_LOW`, or Director's Lingo
+  stack check (`0x004ad7a8`) silently stops every nested handler.
+- The C runtime heap relies on real reserve/commit semantics in `VirtualAlloc`.
+- 287 RedCat word WAVs of GM05 are missing on the disc; the game plays them silently with cue
+  timing from `voice.cpd`. Do not substitute other recordings.
+- The retail game stores nothing; only display/sound preferences live in `localStorage`
+  (`rck1.ui`).
+- GitLab pushes over HTTPS sometimes stall without output: run with `--progress`, retry.
+
+
 Keep this guide current when entry points, commands or file roles change so the next contributor can work from the repository alone.

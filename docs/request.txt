@@ -60,4 +60,6 @@ Heap growth over time. In one continuous session, repeat menu → activity → m
 
 6. Deliver the port
 
+Create and maintain AGENTS.md at the project root for an AI assistant arriving without this chat. Explain the game's purpose and architecture, trace how an original game file reaches a running browser, and map each main directory and important file to its role. Identify editable sources and generated outputs. Give working build, run and focused validation commands, with prerequisites, and point to the decompilation guide for file-level evidence. Update AGENTS.md whenever a change makes its instructions or file map stale.
+
 Document how to rebuild, run and host the game, including how assets came from this exact disc. Follow the existing games.nostalgiarealm.com hosting procedure and use /redcatsupermarkt/ as the proposed path. Keep deployment scoped to this game, and keep the raw disc and analysis databases in the local project. At release, open the public URL in a fresh session and exercise the same activity to confirm the published Wasm, input and Dutch audio load. Report the URL, decompilation path, build command, translated native modules, upstream components actually reused, focused gameplay results, measured FPS, heap findings and remaining gaps.
