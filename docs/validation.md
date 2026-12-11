@@ -165,6 +165,17 @@ reservation, so each menu↔GM05 cycle took 0.25 MB more of the page area. They 
 the one next to the page area is handed back: flat after the first cycle. The Wasm memory was
 lowered from 192 MB to 80 MB after these numbers.
 
+## Live site (2026-12-11)
+
+- `tools/site-check.mjs --url https://games.nostalgiarealm.com/redcatsupermarkt/`: 2,566 checks
+  passed (isolation headers, 26 build files byte for byte, 2,531 disc file sizes, byte ranges,
+  404). `rck1.wasm` is sent as `application/wasm`, gzip.
+- `tools/measure.mjs --url https://games.nostalgiarealm.com/redcatsupermarkt/` in a fresh headless
+  Chromium (same phone profile and 8× throttle): logo and intro skipped by taps, menu line skipped,
+  GM05 opened (Max, ZAK); film 60.2 FPS (draw p95 7.7 ms), GM05 60 FPS (draw p95 1.9 ms); the tap
+  after resizing to 1180×820 was answered; back to the menu with the same memory figures as
+  locally (heap in use 2.25 MB, 4 sound buffers).
+
 ## Not checked
 
 - A real phone or tablet, Firefox, Safari. The FPS numbers are from headless Chromium with
