@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 119,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 1947347969,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 9,
+    "scriptSrcText": "",
+    "name": "FileIO_Handlers"
+  },
+  "member": {
+    "scriptType": 3
+  }
+}

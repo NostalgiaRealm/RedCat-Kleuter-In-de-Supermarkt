@@ -1,0 +1,31 @@
+property pFS
+
+on beginSprite me
+  [  0] pushsymb 16 ............................. <#FS_QUIT>
+  [  2] setprop 17 .............................. set pFS to #FS_QUIT
+  [  4] ret
+end
+
+on exitFrame me
+  [  0] getprop 17 .............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [  9] ............................ if not pFS then / else
+  [  6] jmp [ 17]
+  [  9] getprop 17 .............................. <pFS>
+  [ 11] getparam 0 .............................. <me>
+  [ 13] pusharglistnoret 2 ...................... <pFS, me>
+  [ 15] extcall 19 .............................. call(pFS, me)
+  [ 17] pusharglist 0 ........................... <>
+  [ 19] thebuiltin 20 ........................... <the frame>
+  [ 21] pusharglistnoret 1 ...................... <the frame>
+  [ 23] extcall 21 .............................. go(the frame)
+  [ 25] ret
+end
+
+on FS_QUIT me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 17 .............................. set pFS to 0
+  [  3] pusharglistnoret 0 ...................... <>
+  [  5] extcall 22 .............................. quit()
+  [  7] ret
+end

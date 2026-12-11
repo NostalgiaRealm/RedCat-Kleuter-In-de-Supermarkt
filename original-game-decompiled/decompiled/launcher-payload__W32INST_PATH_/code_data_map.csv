@@ -1,0 +1,21 @@
+section,start,end,size,kind,function
+.text,0x10001000,0x10001005,6,function,entry
+.text,0x10001006,0x100018a3,2206,function,ShellLink
+.text,0x100018a4,0x10001976,211,function,FUN_100018a4
+.text,0x10001977,0x10001c9c,806,function,DoService
+.text,0x10001c9d,0x10001cbb,31,function,IsAdmin
+.text,0x10001cbc,0x10001de1,294,function,g
+.text,0x10001de2,0x10001e09,40,function,FUN_10001de2
+.text,0x10001e0a,0x10001e46,61,function,FUN_10001e0a
+.text,0x10001e47,0x10001ec2,124,function,FUN_10001e47
+.text,0x10001ec3,0x10001f4e,140,function,FUN_10001ec3
+.text,0x10001f4f,0x10001f65,23,function,FUN_10001f4f
+.text,0x10001f66,0x10001f88,35,function,FUN_10001f66
+.text,0x10001f89,0x10001f89,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10001f8a,0x10001f8f,6,function,VerQueryValueA
+.text,0x10001f90,0x10001f95,6,function,GetFileVersionInfoA
+.text,0x10001f96,0x10001f9b,6,function,GetFileVersionInfoSizeA
+.text,0x10001f9c,0x10001fff,100,non-function (tail),
+.rdata,0x10002000,0x10002bff,3072,data section,
+.data,0x10003000,0x100033ff,1024,data section (writable),
+.reloc,0x10004000,0x100041ff,512,data section,

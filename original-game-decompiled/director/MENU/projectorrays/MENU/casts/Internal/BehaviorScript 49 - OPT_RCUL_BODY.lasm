@@ -1,0 +1,127 @@
+property pSprite, pMem, pMond_Channel, pOog_Channel, pArm1_Channel, pArm2_Channel
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 93 ........................... <the spriteNum of me>
+  [  4] setprop 47 .............................. set pSprite to the spriteNum of me
+  [  6] pushcons 0 .............................. <"MIDX_RCUL">
+  [  8] pusharglist 1 ........................... <"MIDX_RCUL">
+  [ 10] extcall 338 ............................. <member "MIDX_RCUL">
+  [ 13] getobjprop 339 .......................... <the memberNum of member "MIDX_RCUL">
+  [ 16] setprop 48 .............................. set pMem to the memberNum of member "MIDX_RCUL"
+  [ 18] getprop 47 .............................. <pSprite>
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] add ..................................... <pSprite + 1>
+  [ 23] setprop 341 ............................. set pMond_Channel to pSprite + 1
+  [ 26] getprop 47 .............................. <pSprite>
+  [ 28] pushint8 2 .............................. <2>
+  [ 30] add ..................................... <pSprite + 2>
+  [ 31] setprop 342 ............................. set pOog_Channel to pSprite + 2
+  [ 34] getprop 47 .............................. <pSprite>
+  [ 36] pushint8 3 .............................. <3>
+  [ 38] add ..................................... <pSprite + 3>
+  [ 39] setprop 343 ............................. set pArm1_Channel to pSprite + 3
+  [ 42] getprop 47 .............................. <pSprite>
+  [ 44] pushint8 4 .............................. <4>
+  [ 46] add ..................................... <pSprite + 4>
+  [ 47] setprop 344 ............................. set pArm2_Channel to pSprite + 4
+  [ 50] pushzero ................................ <0>
+  [ 51] pushsymb 96 ............................. <#addChannel>
+  [ 53] pushsymb 193 ............................ <#RCUL>
+  [ 55] getprop 47 .............................. <pSprite>
+  [ 57] pusharglistnoret 4 ...................... <0, #addChannel, #RCUL, pSprite>
+  [ 59] extcall 49 .............................. sendSprite(0, #addChannel, #RCUL, pSprite)
+  [ 61] ret
+end
+
+on init me
+  [  0] getprop 342 ............................. <pOog_Channel>
+  [  3] pushsymb 350 ............................ <#Start>
+  [  6] pusharglistnoret 2 ...................... <pOog_Channel, #Start>
+  [  8] extcall 49 .............................. sendSprite(pOog_Channel, #Start)
+  [ 10] ret
+end
+
+on default me
+  [  0] getprop 341 ............................. <pMond_Channel>
+  [  3] pushsymb 351 ............................ <#stop>
+  [  6] pusharglistnoret 2 ...................... <pMond_Channel, #stop>
+  [  8] extcall 49 .............................. sendSprite(pMond_Channel, #stop)
+  [ 10] getprop 343 ............................. <pArm1_Channel>
+  [ 13] getprop 48 .............................. <pMem>
+  [ 15] pushint8 13 ............................. <13>
+  [ 17] add ..................................... <pMem + 13>
+  [ 18] pushint8 35 ............................. <35>
+  [ 20] set 6 ................................... set the memberNum of sprite pArm1_Channel to pMem + 13
+  [ 22] getprop 344 ............................. <pArm2_Channel>
+  [ 25] getprop 48 .............................. <pMem>
+  [ 27] pushint8 18 ............................. <18>
+  [ 29] add ..................................... <pMem + 18>
+  [ 30] pushint8 35 ............................. <35>
+  [ 32] set 6 ................................... set the memberNum of sprite pArm2_Channel to pMem + 18
+  [ 34] ret
+end
+
+on AX me
+  [  0] getprop 343 ............................. <pArm1_Channel>
+  [  3] getprop 48 .............................. <pMem>
+  [  5] pushint8 13 ............................. <13>
+  [  7] add ..................................... <pMem + 13>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pArm1_Channel to pMem + 13
+  [ 12] ret
+end
+
+on A1 me
+  [  0] getprop 343 ............................. <pArm1_Channel>
+  [  3] getprop 48 .............................. <pMem>
+  [  5] pushint8 14 ............................. <14>
+  [  7] add ..................................... <pMem + 14>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pArm1_Channel to pMem + 14
+  [ 12] ret
+end
+
+on A2 me
+  [  0] getprop 343 ............................. <pArm1_Channel>
+  [  3] getprop 48 .............................. <pMem>
+  [  5] pushint8 15 ............................. <15>
+  [  7] add ..................................... <pMem + 15>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pArm1_Channel to pMem + 15
+  [ 12] ret
+end
+
+on A3 me
+  [  0] getprop 343 ............................. <pArm1_Channel>
+  [  3] getprop 48 .............................. <pMem>
+  [  5] pushint8 16 ............................. <16>
+  [  7] add ..................................... <pMem + 16>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pArm1_Channel to pMem + 16
+  [ 12] ret
+end
+
+on MX me
+  [  0] getprop 341 ............................. <pMond_Channel>
+  [  3] pushsymb 351 ............................ <#stop>
+  [  6] pusharglistnoret 2 ...................... <pMond_Channel, #stop>
+  [  8] extcall 49 .............................. sendSprite(pMond_Channel, #stop)
+  [ 10] ret
+end
+
+on M1 me
+  [  0] getprop 341 ............................. <pMond_Channel>
+  [  3] pushsymb 352 ............................ <#open>
+  [  6] pusharglistnoret 2 ...................... <pMond_Channel, #open>
+  [  8] extcall 49 .............................. sendSprite(pMond_Channel, #open)
+  [ 10] ret
+end
+
+on M2 me
+  [  0] getprop 341 ............................. <pMond_Channel>
+  [  3] pushsymb 353 ............................ <#Talk>
+  [  6] pusharglistnoret 2 ...................... <pMond_Channel, #Talk>
+  [  8] extcall 49 .............................. sendSprite(pMond_Channel, #Talk)
+  [ 10] ret
+end

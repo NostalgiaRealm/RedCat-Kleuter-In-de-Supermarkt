@@ -1,0 +1,47 @@
+global gAppSettings, gChannel_MUSIC, gChannel_VOICE, gChannel_SNDFX
+
+on play
+  [  0] getglobal 4 ............................. <gAppSettings>
+  [  2] pushsymb 8 .............................. <#INTRO_PATH_VOICE>
+  [  4] pusharglist 2 ........................... <gAppSettings, #INTRO_PATH_VOICE>
+  [  6] extcall 16 .............................. <getaProp(gAppSettings, #INTRO_PATH_VOICE)>
+  [  8] setlocal 0 .............................. set myP_VOICE to getaProp(gAppSettings, #INTRO_PATH_VOICE)
+  [ 10] getglobal 4 ............................. <gAppSettings>
+  [ 12] pushsymb 9 .............................. <#INTRO_PATH_SNDFX>
+  [ 14] pusharglist 2 ........................... <gAppSettings, #INTRO_PATH_SNDFX>
+  [ 16] extcall 16 .............................. <getaProp(gAppSettings, #INTRO_PATH_SNDFX)>
+  [ 18] setlocal 8 .............................. set myP_SNDFX to getaProp(gAppSettings, #INTRO_PATH_SNDFX)
+  [ 20] getglobal 4 ............................. <gAppSettings>
+  [ 22] pushsymb 11 ............................. <#INTRO_VOLUME_VOICE>
+  [ 24] pusharglist 2 ........................... <gAppSettings, #INTRO_VOLUME_VOICE>
+  [ 26] extcall 16 .............................. <getaProp(gAppSettings, #INTRO_VOLUME_VOICE)>
+  [ 28] setlocal 16 ............................. set myV_VOICE to getaProp(gAppSettings, #INTRO_VOLUME_VOICE)
+  [ 30] getglobal 4 ............................. <gAppSettings>
+  [ 32] pushsymb 12 ............................. <#INTRO_VOLUME_SNDFX>
+  [ 34] pusharglist 2 ........................... <gAppSettings, #INTRO_VOLUME_SNDFX>
+  [ 36] extcall 16 .............................. <getaProp(gAppSettings, #INTRO_VOLUME_SNDFX)>
+  [ 38] setlocal 24 ............................. set myV_SNDFX to getaProp(gAppSettings, #INTRO_VOLUME_SNDFX)
+  [ 40] getglobal 22 ............................ <gChannel_VOICE>
+  [ 42] pusharglist 1 ........................... <gChannel_VOICE>
+  [ 44] extcall 3 ............................... <voidp(gChannel_VOICE)>
+  [ 46] not ..................................... <not voidp(gChannel_VOICE)>
+  [ 47] jmpifz [ 56] ............................ if not voidp(gChannel_VOICE) then
+  [ 50] getglobal 22 ............................ <gChannel_VOICE>
+  [ 52] pusharglistnoret 1 ...................... <gChannel_VOICE>
+  [ 54] extcall 58 .............................. dsDelSound(gChannel_VOICE)
+  [ 56] getlocal 0 .............................. <myP_VOICE>
+  [ 58] pushcons 0 .............................. <"Mintr_04.wav">
+  [ 60] joinstr ................................. <myP_VOICE & "Mintr_04.wav">
+  [ 61] pushzero ................................ <0>
+  [ 62] pusharglist 2 ........................... <myP_VOICE & "Mintr_04.wav", 0>
+  [ 64] extcall 15 .............................. <dsNewSound(myP_VOICE & "Mintr_04.wav", 0)>
+  [ 66] setglobal 22 ............................ set gChannel_VOICE to dsNewSound(myP_VOICE & "Mintr_04.wav", 0)
+  [ 68] getglobal 22 ............................ <gChannel_VOICE>
+  [ 70] getlocal 16 ............................. <myV_VOICE>
+  [ 72] pusharglistnoret 2 ...................... <gChannel_VOICE, myV_VOICE>
+  [ 74] extcall 17 .............................. dsSetVolume(gChannel_VOICE, myV_VOICE)
+  [ 76] getglobal 22 ............................ <gChannel_VOICE>
+  [ 78] pusharglistnoret 1 ...................... <gChannel_VOICE>
+  [ 80] extcall 19 .............................. dsPlay(gChannel_VOICE)
+  [ 82] ret
+end

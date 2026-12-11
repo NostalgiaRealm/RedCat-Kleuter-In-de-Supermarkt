@@ -1,0 +1,645 @@
+property pSprite, pSND_1, pSND_2, pFS, pFrame, pFrameCount, pSND_Letter, pFrameHold, pMaxLetters, pNofLetters, pAlfabetList, pWordSize, pWolkMem, pBakChannel, pFlesChannel, pLetterChannel, pFlesMem, pLetterMem, pString, pBakMemList, pBakPosList, pFlesPosList, pSND_LBNW, pLetterPosList, pLetterList, pLetterCount, pPlaceList, pHiLite_Index, pHiLite_Flag
+global gAppSettings
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 323 .......................... <the spriteNum of me>
+  [  5] setprop 318 ............................. set pSprite to the spriteNum of me
+  [  8] pushint8 11 ............................. <11>
+  [ 10] setprop 367 ............................. set pMaxLetters to 11
+  [ 13] pushcons 0 .............................. <"LetterBakWolk">
+  [ 15] pusharglist 1 ........................... <"LetterBakWolk">
+  [ 17] extcall 206 ............................. <member "LetterBakWolk">
+  [ 19] getobjprop 207 .......................... <the memberNum of member "LetterBakWolk">
+  [ 21] setprop 345 ............................. set pWolkMem to the memberNum of member "LetterBakWolk"
+  [ 24] getprop 318 ............................. <pSprite>
+  [ 27] setprop 368 ............................. set pBakChannel to pSprite
+  [ 30] getprop 318 ............................. <pSprite>
+  [ 33] getprop 367 ............................. <pMaxLetters>
+  [ 36] add ..................................... <pSprite + pMaxLetters>
+  [ 37] setprop 369 ............................. set pFlesChannel to pSprite + pMaxLetters
+  [ 40] getprop 369 ............................. <pFlesChannel>
+  [ 43] getprop 367 ............................. <pMaxLetters>
+  [ 46] add ..................................... <pFlesChannel + pMaxLetters>
+  [ 47] setprop 370 ............................. set pLetterChannel to pFlesChannel + pMaxLetters
+  [ 50] getprop 369 ............................. <pFlesChannel>
+  [ 53] pushint8 35 ............................. <35>
+  [ 55] get 6 ................................... <the memberNum of sprite pFlesChannel>
+  [ 57] setprop 371 ............................. set pFlesMem to the memberNum of sprite pFlesChannel
+  [ 60] getprop 370 ............................. <pLetterChannel>
+  [ 63] pushint8 35 ............................. <35>
+  [ 65] get 6 ................................... <the memberNum of sprite pLetterChannel>
+  [ 67] setprop 356 ............................. set pLetterMem to the memberNum of sprite pLetterChannel
+  [ 70] pusharglist 0 ........................... <[]>
+  [ 72] pushlist ................................ <[]>
+  [ 73] setprop 372 ............................. set pBakMemList to []
+  [ 76] pusharglist 0 ........................... <[]>
+  [ 78] pushlist ................................ <[]>
+  [ 79] setprop 373 ............................. set pBakPosList to []
+  [ 82] getprop 368 ............................. <pBakChannel>
+  [ 85] getprop 367 ............................. <pMaxLetters>
+  [ 88] add ..................................... <pBakChannel + pMaxLetters>
+  [ 89] pushint8 1 .............................. <1>
+  [ 91] sub ..................................... <pBakChannel + pMaxLetters - 1>
+  [ 92] setlocal 0 .............................. set myC to pBakChannel + pMaxLetters - 1
+  [ 94] getprop 368 ............................. <pBakChannel>
+  [ 97] setlocal 8
+  [ 99] getlocal 8
+  [101] getlocal 0 .............................. <myC>
+  [103] lteq
+  [104] jmpifz [151] ............................ repeat with myChannel = pBakChannel to myC
+  [107] getprop 372 ............................. <pBakMemList>
+  [110] getlocal 8 .............................. <myChannel>
+  [112] pushint8 35 ............................. <35>
+  [114] get 6 ................................... <the memberNum of sprite myChannel>
+  [116] pusharglistnoret 2 ...................... <pBakMemList, the memberNum of sprite myChannel>
+  [118] extcall 119 ............................. add(pBakMemList, the memberNum of sprite myChannel)
+  [120] getprop 373 ............................. <pBakPosList>
+  [123] getlocal 8 .............................. <myChannel>
+  [125] pushint8 33 ............................. <33>
+  [127] get 6 ................................... <the loc of sprite myChannel>
+  [129] pusharglistnoret 2 ...................... <pBakPosList, the loc of sprite myChannel>
+  [131] extcall 119 ............................. add(pBakPosList, the loc of sprite myChannel)
+  [133] getlocal 8 .............................. <myChannel>
+  [135] pushint8 100 ............................ <100>
+  [137] inv ..................................... <-100>
+  [138] pushint8 13 ............................. <13>
+  [140] set 6 ................................... set the locH of sprite myChannel to -100
+  [142] pushint8 1
+  [144] getlocal 8
+  [146] add
+  [147] setlocal 8
+  [149] endrepeat [ 99]
+  [151] pusharglist 0 ........................... <[]>
+  [153] pushlist ................................ <[]>
+  [154] setprop 374 ............................. set pFlesPosList to []
+  [157] getprop 369 ............................. <pFlesChannel>
+  [160] getprop 367 ............................. <pMaxLetters>
+  [163] add ..................................... <pFlesChannel + pMaxLetters>
+  [164] pushint8 1 .............................. <1>
+  [166] sub ..................................... <pFlesChannel + pMaxLetters - 1>
+  [167] setlocal 0 .............................. set myC to pFlesChannel + pMaxLetters - 1
+  [169] getprop 369 ............................. <pFlesChannel>
+  [172] setlocal 8
+  [174] getlocal 8
+  [176] getlocal 0 .............................. <myC>
+  [178] lteq
+  [179] jmpifz [213] ............................ repeat with myChannel = pFlesChannel to myC
+  [182] getprop 374 ............................. <pFlesPosList>
+  [185] getlocal 8 .............................. <myChannel>
+  [187] pushint8 33 ............................. <33>
+  [189] get 6 ................................... <the loc of sprite myChannel>
+  [191] pusharglistnoret 2 ...................... <pFlesPosList, the loc of sprite myChannel>
+  [193] extcall 119 ............................. add(pFlesPosList, the loc of sprite myChannel)
+  [195] getlocal 8 .............................. <myChannel>
+  [197] pushint8 100 ............................ <100>
+  [199] inv ..................................... <-100>
+  [200] pushint8 13 ............................. <13>
+  [202] set 6 ................................... set the locH of sprite myChannel to -100
+  [204] pushint8 1
+  [206] getlocal 8
+  [208] add
+  [209] setlocal 8
+  [211] endrepeat [174]
+  [213] pusharglist 0 ........................... <[]>
+  [215] pushlist ................................ <[]>
+  [216] setprop 375 ............................. set pLetterPosList to []
+  [219] getprop 370 ............................. <pLetterChannel>
+  [222] getprop 367 ............................. <pMaxLetters>
+  [225] add ..................................... <pLetterChannel + pMaxLetters>
+  [226] pushint8 1 .............................. <1>
+  [228] sub ..................................... <pLetterChannel + pMaxLetters - 1>
+  [229] setlocal 0 .............................. set myC to pLetterChannel + pMaxLetters - 1
+  [231] getprop 370 ............................. <pLetterChannel>
+  [234] setlocal 8
+  [236] getlocal 8
+  [238] getlocal 0 .............................. <myC>
+  [240] lteq
+  [241] jmpifz [275] ............................ repeat with myChannel = pLetterChannel to myC
+  [244] getprop 375 ............................. <pLetterPosList>
+  [247] getlocal 8 .............................. <myChannel>
+  [249] pushint8 33 ............................. <33>
+  [251] get 6 ................................... <the loc of sprite myChannel>
+  [253] pusharglistnoret 2 ...................... <pLetterPosList, the loc of sprite myChannel>
+  [255] extcall 119 ............................. add(pLetterPosList, the loc of sprite myChannel)
+  [257] getlocal 8 .............................. <myChannel>
+  [259] pushint8 100 ............................ <100>
+  [261] inv ..................................... <-100>
+  [262] pushint8 13 ............................. <13>
+  [264] set 6 ................................... set the locH of sprite myChannel to -100
+  [266] pushint8 1
+  [268] getlocal 8
+  [270] add
+  [271] setlocal 8
+  [273] endrepeat [236]
+  [275] pushzero ................................ <0>
+  [276] setprop 153 ............................. set pFS to 0
+  [278] getglobal 66 ............................ <gAppSettings>
+  [280] pushsymb 79 ............................. <#FE02_PATH_SNDFX>
+  [282] pusharglist 2 ........................... <gAppSettings, #FE02_PATH_SNDFX>
+  [284] extcall 65 .............................. <getaProp(gAppSettings, #FE02_PATH_SNDFX)>
+  [286] setlocal 16 ............................. set myPath to getaProp(gAppSettings, #FE02_PATH_SNDFX)
+  [288] getglobal 66 ............................ <gAppSettings>
+  [290] pushsymb 85 ............................. <#VOLUME_SNDFX>
+  [292] pusharglist 2 ........................... <gAppSettings, #VOLUME_SNDFX>
+  [294] extcall 65 .............................. <getaProp(gAppSettings, #VOLUME_SNDFX)>
+  [296] setlocal 24 ............................. set myVolume to getaProp(gAppSettings, #VOLUME_SNDFX)
+  [298] getlocal 16 ............................. <myPath>
+  [300] pushcons 8 .............................. <"LBNW.wav">
+  [302] joinstr ................................. <myPath & "LBNW.wav">
+  [303] pushzero ................................ <0>
+  [304] pusharglist 2 ........................... <myPath & "LBNW.wav", 0>
+  [306] extcall 111 ............................. <dsNewSound(myPath & "LBNW.wav", 0)>
+  [308] setprop 115 ............................. set pSND_LBNW to dsNewSound(myPath & "LBNW.wav", 0)
+  [310] getprop 115 ............................. <pSND_LBNW>
+  [312] getlocal 24 ............................. <myVolume>
+  [314] pusharglistnoret 2 ...................... <pSND_LBNW, myVolume>
+  [316] extcall 112 ............................. dsSetVolume(pSND_LBNW, myVolume)
+  [318] getparam 0 .............................. <me>
+  [320] pusharglistnoret 1 ...................... <me>
+  [322] localcall 6 ............................. hide(me)
+  [324] pushzero ................................ <0>
+  [325] pushsymb 60 ............................. <#addChannel>
+  [327] pushsymb 269 ............................ <#LB>
+  [330] getprop 318 ............................. <pSprite>
+  [333] pusharglistnoret 4 ...................... <0, #addChannel, #LB, pSprite>
+  [335] extcall 187 ............................. sendSprite(0, #addChannel, #LB, pSprite)
+  [337] ret
+end
+
+on exitFrame me
+  [  0] getprop 153 ............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [ 10] ............................ if not pFS then / else
+  [  6] ret ..................................... exit
+  [  7] jmp [428]
+  [ 10] getprop 153 ............................. <pFS>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] eq ...................................... <pFS = 1>
+  [ 15] jmpifz [198] ............................ if pFS = 1 then / else
+  [ 18] getprop 115 ............................. <pSND_LBNW>
+  [ 20] pusharglistnoret 1 ...................... <pSND_LBNW>
+  [ 22] extcall 114 ............................. dsPlay(pSND_LBNW)
+  [ 24] pushint8 1 .............................. <1>
+  [ 26] setlocal 0
+  [ 28] getlocal 0
+  [ 30] getprop 376 ............................. <pLetterCount>
+  [ 33] lteq
+  [ 34] jmpifz [184] ............................ repeat with i = 1 to pLetterCount
+  [ 37] getprop 368 ............................. <pBakChannel>
+  [ 40] getlocal 0 .............................. <i>
+  [ 42] add ..................................... <pBakChannel + i>
+  [ 43] pushint8 1 .............................. <1>
+  [ 45] sub ..................................... <pBakChannel + i - 1>
+  [ 46] getprop 372 ............................. <pBakMemList>
+  [ 49] getlocal 0 .............................. <i>
+  [ 51] pusharglist 2 ........................... <pBakMemList, i>
+  [ 53] extcall 103 ............................. <getAt(pBakMemList, i)>
+  [ 55] pushint8 35 ............................. <35>
+  [ 57] set 6 ................................... set the memberNum of sprite (pBakChannel + i - 1) to getAt(pBakMemList, i)
+  [ 59] getprop 368 ............................. <pBakChannel>
+  [ 62] getlocal 0 .............................. <i>
+  [ 64] add ..................................... <pBakChannel + i>
+  [ 65] pushint8 1 .............................. <1>
+  [ 67] sub ..................................... <pBakChannel + i - 1>
+  [ 68] getprop 373 ............................. <pBakPosList>
+  [ 71] getlocal 0 .............................. <i>
+  [ 73] pusharglist 2 ........................... <pBakPosList, i>
+  [ 75] extcall 103 ............................. <getAt(pBakPosList, i)>
+  [ 77] pushint8 33 ............................. <33>
+  [ 79] set 6 ................................... set the loc of sprite (pBakChannel + i - 1) to getAt(pBakPosList, i)
+  [ 81] getprop 369 ............................. <pFlesChannel>
+  [ 84] getlocal 0 .............................. <i>
+  [ 86] add ..................................... <pFlesChannel + i>
+  [ 87] pushint8 1 .............................. <1>
+  [ 89] sub ..................................... <pFlesChannel + i - 1>
+  [ 90] getprop 374 ............................. <pFlesPosList>
+  [ 93] getlocal 0 .............................. <i>
+  [ 95] pusharglist 2 ........................... <pFlesPosList, i>
+  [ 97] extcall 103 ............................. <getAt(pFlesPosList, i)>
+  [ 99] pushint8 33 ............................. <33>
+  [101] set 6 ................................... set the loc of sprite (pFlesChannel + i - 1) to getAt(pFlesPosList, i)
+  [103] getprop 369 ............................. <pFlesChannel>
+  [106] getlocal 0 .............................. <i>
+  [108] add ..................................... <pFlesChannel + i>
+  [109] pushint8 1 .............................. <1>
+  [111] sub ..................................... <pFlesChannel + i - 1>
+  [112] getprop 371 ............................. <pFlesMem>
+  [115] pushint8 35 ............................. <35>
+  [117] set 6 ................................... set the memberNum of sprite (pFlesChannel + i - 1) to pFlesMem
+  [119] getprop 370 ............................. <pLetterChannel>
+  [122] getlocal 0 .............................. <i>
+  [124] add ..................................... <pLetterChannel + i>
+  [125] pushint8 1 .............................. <1>
+  [127] sub ..................................... <pLetterChannel + i - 1>
+  [128] getprop 375 ............................. <pLetterPosList>
+  [131] getlocal 0 .............................. <i>
+  [133] pusharglist 2 ........................... <pLetterPosList, i>
+  [135] extcall 103 ............................. <getAt(pLetterPosList, i)>
+  [137] pushint8 33 ............................. <33>
+  [139] set 6 ................................... set the loc of sprite (pLetterChannel + i - 1) to getAt(pLetterPosList, i)
+  [141] getprop 370 ............................. <pLetterChannel>
+  [144] getlocal 0 .............................. <i>
+  [146] add ..................................... <pLetterChannel + i>
+  [147] pushint8 1 .............................. <1>
+  [149] sub ..................................... <pLetterChannel + i - 1>
+  [150] getprop 356 ............................. <pLetterMem>
+  [153] getprop 377 ............................. <pLetterList>
+  [156] getlocal 0 .............................. <i>
+  [158] pusharglist 2 ........................... <pLetterList, i>
+  [160] extcall 103 ............................. <getAt(pLetterList, i)>
+  [162] pusharglist 1 ........................... <getAt(pLetterList, i)>
+  [164] extcall 357 ............................. <charToNum(getAt(pLetterList, i))>
+  [167] pushint8 65 ............................. <65>
+  [169] sub ..................................... <charToNum(getAt(pLetterList, i)) - 65>
+  [170] add ..................................... <pLetterMem + (charToNum(getAt(pLetterList, i)) - 65)>
+  [171] pushint8 35 ............................. <35>
+  [173] set 6 ................................... set the memberNum of sprite (pLetterChannel + i - 1) to pLetterMem + (charToNum(getAt(pLetterList, i)) - 65)
+  [175] pushint8 1
+  [177] getlocal 0
+  [179] add
+  [180] setlocal 0
+  [182] endrepeat [ 28]
+  [184] pushzero ................................ <0>
+  [185] setprop 153 ............................. set pFS to 0
+  [187] pushzero ................................ <0>
+  [188] pushsymb 13 ............................. <#EventDone>
+  [190] pusharglistnoret 2 ...................... <0, #EventDone>
+  [192] extcall 187 ............................. sendSprite(0, #EventDone)
+  [194] ret ..................................... exit
+  [195] jmp [428]
+  [198] getprop 153 ............................. <pFS>
+  [200] pushint8 2 .............................. <2>
+  [202] eq ...................................... <pFS = 2>
+  [203] jmpifz [428] ............................ if pFS = 2 then
+  [206] getprop 343 ............................. <pFrame>
+  [209] pushint8 1 .............................. <1>
+  [211] eq ...................................... <pFrame = 1>
+  [212] jmpifz [298] ............................ if pFrame = 1 then / else
+  [215] pushint8 1 .............................. <1>
+  [217] setlocal 0
+  [219] getlocal 0
+  [221] getprop 376 ............................. <pLetterCount>
+  [224] lteq
+  [225] jmpifz [295] ............................ repeat with i = 1 to pLetterCount
+  [228] getprop 368 ............................. <pBakChannel>
+  [231] getlocal 0 .............................. <i>
+  [233] add ..................................... <pBakChannel + i>
+  [234] pushint8 1 .............................. <1>
+  [236] sub ..................................... <pBakChannel + i - 1>
+  [237] getprop 345 ............................. <pWolkMem>
+  [240] pushint8 5 .............................. <5>
+  [242] pusharglist 1 ........................... <5>
+  [244] extcall 219 ............................. <random(5)>
+  [246] add ..................................... <pWolkMem + random(5)>
+  [247] pushint8 1 .............................. <1>
+  [249] sub ..................................... <pWolkMem + random(5) - 1>
+  [250] pushint8 35 ............................. <35>
+  [252] set 6 ................................... set the memberNum of sprite (pBakChannel + i - 1) to pWolkMem + random(5) - 1
+  [254] getprop 369 ............................. <pFlesChannel>
+  [257] getlocal 0 .............................. <i>
+  [259] add ..................................... <pFlesChannel + i>
+  [260] pushint8 1 .............................. <1>
+  [262] sub ..................................... <pFlesChannel + i - 1>
+  [263] pushint8 100 ............................ <100>
+  [265] inv ..................................... <-100>
+  [266] pushint8 13 ............................. <13>
+  [268] set 6 ................................... set the locH of sprite (pFlesChannel + i - 1) to -100
+  [270] getprop 370 ............................. <pLetterChannel>
+  [273] getlocal 0 .............................. <i>
+  [275] add ..................................... <pLetterChannel + i>
+  [276] pushint8 1 .............................. <1>
+  [278] sub ..................................... <pLetterChannel + i - 1>
+  [279] pushint8 100 ............................ <100>
+  [281] inv ..................................... <-100>
+  [282] pushint8 13 ............................. <13>
+  [284] set 6 ................................... set the locH of sprite (pLetterChannel + i - 1) to -100
+  [286] pushint8 1
+  [288] getlocal 0
+  [290] add
+  [291] setlocal 0
+  [293] endrepeat [219]
+  [295] jmp [419]
+  [298] getprop 343 ............................. <pFrame>
+  [301] pushint8 2 .............................. <2>
+  [303] eq ...................................... <pFrame = 2>
+  [304] jmpifz [361] ............................ if pFrame = 2 then / else
+  [307] pushint8 1 .............................. <1>
+  [309] setlocal 0
+  [311] getlocal 0
+  [313] getprop 376 ............................. <pLetterCount>
+  [316] lteq
+  [317] jmpifz [358] ............................ repeat with i = 1 to pLetterCount
+  [320] getprop 368 ............................. <pBakChannel>
+  [323] getlocal 0 .............................. <i>
+  [325] add ..................................... <pBakChannel + i>
+  [326] pushint8 1 .............................. <1>
+  [328] sub ..................................... <pBakChannel + i - 1>
+  [329] getprop 368 ............................. <pBakChannel>
+  [332] getlocal 0 .............................. <i>
+  [334] add ..................................... <pBakChannel + i>
+  [335] pushint8 1 .............................. <1>
+  [337] sub ..................................... <pBakChannel + i - 1>
+  [338] pushint8 35 ............................. <35>
+  [340] get 6 ................................... <the memberNum of sprite (pBakChannel + i - 1)>
+  [342] pushint8 5 .............................. <5>
+  [344] add ..................................... <the memberNum of sprite (pBakChannel + i - 1) + 5>
+  [345] pushint8 35 ............................. <35>
+  [347] set 6 ................................... set the memberNum of sprite (pBakChannel + i - 1) to the memberNum of sprite (pBakChannel + i - 1) + 5
+  [349] pushint8 1
+  [351] getlocal 0
+  [353] add
+  [354] setlocal 0
+  [356] endrepeat [311]
+  [358] jmp [419]
+  [361] getprop 343 ............................. <pFrame>
+  [364] pushint8 3 .............................. <3>
+  [366] eq ...................................... <pFrame = 3>
+  [367] jmpifz [419] ............................ if pFrame = 3 then
+  [370] pushint8 1 .............................. <1>
+  [372] setlocal 0
+  [374] getlocal 0
+  [376] getprop 376 ............................. <pLetterCount>
+  [379] lteq
+  [380] jmpifz [408] ............................ repeat with i = 1 to pLetterCount
+  [383] getprop 368 ............................. <pBakChannel>
+  [386] getlocal 0 .............................. <i>
+  [388] add ..................................... <pBakChannel + i>
+  [389] pushint8 1 .............................. <1>
+  [391] sub ..................................... <pBakChannel + i - 1>
+  [392] pushint8 100 ............................ <100>
+  [394] inv ..................................... <-100>
+  [395] pushint8 13 ............................. <13>
+  [397] set 6 ................................... set the locH of sprite (pBakChannel + i - 1) to -100
+  [399] pushint8 1
+  [401] getlocal 0
+  [403] add
+  [404] setlocal 0
+  [406] endrepeat [374]
+  [408] pushzero ................................ <0>
+  [409] setprop 153 ............................. set pFS to 0
+  [411] pushzero ................................ <0>
+  [412] pushsymb 13 ............................. <#EventDone>
+  [414] pusharglistnoret 2 ...................... <0, #EventDone>
+  [416] extcall 187 ............................. sendSprite(0, #EventDone)
+  [418] ret ..................................... exit
+  [419] getprop 343 ............................. <pFrame>
+  [422] pushint8 1 .............................. <1>
+  [424] add ..................................... <pFrame + 1>
+  [425] setprop 343 ............................. set pFrame to pFrame + 1
+  [428] ret
+end
+
+on display me
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 343 ............................. set pFrame to 1
+  [  5] pushint8 1 .............................. <1>
+  [  7] setprop 153 ............................. set pFS to 1
+  [  9] ret
+end
+
+on setWord me, wList
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 378 ............................. set pHiLite_Index to 1
+  [  5] pushint8 1 .............................. <1>
+  [  7] setprop 379 ............................. set pHiLite_Flag to 1
+  [ 10] getparam 8 .............................. <wList>
+  [ 12] setprop 377 ............................. set pLetterList to wList
+  [ 15] getprop 377 ............................. <pLetterList>
+  [ 18] pusharglist 1 ........................... <pLetterList>
+  [ 20] extcall 89 .............................. <count(pLetterList)>
+  [ 22] setprop 376 ............................. set pLetterCount to count(pLetterList)
+  [ 25] getprop 376 ............................. <pLetterCount>
+  [ 28] setprop 344 ............................. set pFrameCount to pLetterCount
+  [ 31] pusharglist 0 ........................... <[]>
+  [ 33] pushlist ................................ <[]>
+  [ 34] setprop 380 ............................. set pPlaceList to []
+  [ 37] pushint8 1 .............................. <1>
+  [ 39] setlocal 0
+  [ 41] getlocal 0
+  [ 43] getprop 376 ............................. <pLetterCount>
+  [ 46] lteq
+  [ 47] jmpifz [ 67] ............................ repeat with i = 1 to pLetterCount
+  [ 50] getprop 380 ............................. <pPlaceList>
+  [ 53] pushzero ................................ <0>
+  [ 54] pusharglistnoret 2 ...................... <pPlaceList, 0>
+  [ 56] extcall 119 ............................. add(pPlaceList, 0)
+  [ 58] pushint8 1
+  [ 60] getlocal 0
+  [ 62] add
+  [ 63] setlocal 0
+  [ 65] endrepeat [ 41]
+  [ 67] pusharglist 0 ........................... <[]>
+  [ 69] pushlist ................................ <[]>
+  [ 70] setlocal 8 .............................. set pOffsetList to []
+  [ 72] ret
+end
+
+on halt me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 153 ............................. set pFS to 0
+  [  3] ret
+end
+
+on remove me
+  [  0] pushint8 2 .............................. <2>
+  [  2] setprop 153 ............................. set pFS to 2
+  [  4] pushint8 1 .............................. <1>
+  [  6] setprop 343 ............................. set pFrame to 1
+  [  9] ret
+end
+
+on hide me
+  [  0] getprop 367 ............................. <pMaxLetters>
+  [  3] pushint8 1 .............................. <1>
+  [  5] sub ..................................... <pMaxLetters - 1>
+  [  6] setlocal 0 .............................. set c to pMaxLetters - 1
+  [  8] pushzero ................................ <0>
+  [  9] setlocal 8
+  [ 11] getlocal 8
+  [ 13] getlocal 0 .............................. <c>
+  [ 15] lteq
+  [ 16] jmpifz [ 67] ............................ repeat with i = 0 to c
+  [ 19] getprop 368 ............................. <pBakChannel>
+  [ 22] getlocal 8 .............................. <i>
+  [ 24] add ..................................... <pBakChannel + i>
+  [ 25] pushint8 100 ............................ <100>
+  [ 27] inv ..................................... <-100>
+  [ 28] pushint8 13 ............................. <13>
+  [ 30] set 6 ................................... set the locH of sprite (pBakChannel + i) to -100
+  [ 32] getprop 369 ............................. <pFlesChannel>
+  [ 35] getlocal 8 .............................. <i>
+  [ 37] add ..................................... <pFlesChannel + i>
+  [ 38] pushint8 100 ............................ <100>
+  [ 40] inv ..................................... <-100>
+  [ 41] pushint8 13 ............................. <13>
+  [ 43] set 6 ................................... set the locH of sprite (pFlesChannel + i) to -100
+  [ 45] getprop 370 ............................. <pLetterChannel>
+  [ 48] getlocal 8 .............................. <i>
+  [ 50] add ..................................... <pLetterChannel + i>
+  [ 51] pushint8 100 ............................ <100>
+  [ 53] inv ..................................... <-100>
+  [ 54] pushint8 13 ............................. <13>
+  [ 56] set 6 ................................... set the locH of sprite (pLetterChannel + i) to -100
+  [ 58] pushint8 1
+  [ 60] getlocal 8
+  [ 62] add
+  [ 63] setlocal 8
+  [ 65] endrepeat [ 11]
+  [ 67] ret
+end
+
+on placeFles me, wLetter
+  [  0] getprop 377 ............................. <pLetterList>
+  [  3] getparam 8 .............................. <wLetter>
+  [  5] pusharglist 2 ........................... <pLetterList, wLetter>
+  [  7] extcall 91 .............................. <getPos(pLetterList, wLetter)>
+  [  9] pushzero ................................ <0>
+  [ 10] gt ...................................... <getPos(pLetterList, wLetter) > 0>
+  [ 11] jmpifz [122] ............................ if getPos(pLetterList, wLetter) > 0 then
+  [ 14] pushzero ................................ <0>
+  [ 15] setlocal 0 .............................. set myIndex to 0
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] setlocal 8
+  [ 21] getlocal 8
+  [ 23] getprop 376 ............................. <pLetterCount>
+  [ 26] lteq
+  [ 27] jmpifz [ 94] ............................ repeat with i = 1 to pLetterCount
+  [ 30] getprop 377 ............................. <pLetterList>
+  [ 33] getlocal 8 .............................. <i>
+  [ 35] pusharglist 2 ........................... <pLetterList, i>
+  [ 37] extcall 103 ............................. <getAt(pLetterList, i)>
+  [ 39] getparam 8 .............................. <wLetter>
+  [ 41] nteq .................................... <getAt(pLetterList, i) <> wLetter>
+  [ 42] jmpifz [ 48] ............................ if getAt(pLetterList, i) <> wLetter then
+  [ 45] jmp [ 85] ............................... next repeat
+  [ 48] getprop 380 ............................. <pPlaceList>
+  [ 51] getlocal 8 .............................. <i>
+  [ 53] pusharglist 2 ........................... <pPlaceList, i>
+  [ 55] extcall 103 ............................. <getAt(pPlaceList, i)>
+  [ 57] pushint8 1 .............................. <1>
+  [ 59] eq ...................................... <getAt(pPlaceList, i) = 1>
+  [ 60] jmpifz [ 66] ............................ if getAt(pPlaceList, i) = 1 then
+  [ 63] jmp [ 85] ............................... next repeat
+  [ 66] getlocal 8 .............................. <i>
+  [ 68] setlocal 0 .............................. set myIndex to i
+  [ 70] getprop 380 ............................. <pPlaceList>
+  [ 73] getlocal 0 .............................. <myIndex>
+  [ 75] pushint8 1 .............................. <1>
+  [ 77] pusharglistnoret 3 ...................... <pPlaceList, myIndex, 1>
+  [ 79] extcall 264 ............................. setAt(pPlaceList, myIndex, 1)
+  [ 82] jmp [ 94] ............................... exit repeat
+  [ 85] pushint8 1
+  [ 87] getlocal 8
+  [ 89] add
+  [ 90] setlocal 8
+  [ 92] endrepeat [ 21]
+  [ 94] getlocal 0 .............................. <myIndex>
+  [ 96] not ..................................... <not myIndex>
+  [ 97] jmpifz [103] ............................ if not myIndex then / else
+  [100] jmp [122]
+  [103] getprop 369 ............................. <pFlesChannel>
+  [106] getlocal 0 .............................. <myIndex>
+  [108] add ..................................... <pFlesChannel + myIndex>
+  [109] pushint8 1 .............................. <1>
+  [111] sub ..................................... <pFlesChannel + myIndex - 1>
+  [112] getprop 371 ............................. <pFlesMem>
+  [115] pushint8 1 .............................. <1>
+  [117] add ..................................... <pFlesMem + 1>
+  [118] pushint8 35 ............................. <35>
+  [120] set 6 ................................... set the memberNum of sprite (pFlesChannel + myIndex - 1) to pFlesMem + 1
+  [122] ret
+end
+
+on hilite me
+  [  0] getprop 379 ............................. <pHiLite_Flag>
+  [  3] pushint8 1 .............................. <1>
+  [  5] eq ...................................... <pHiLite_Flag = 1>
+  [  6] jmpifz [100] ............................ if pHiLite_Flag = 1 then / else
+  [  9] pushint8 2 .............................. <2>
+  [ 11] setprop 379 ............................. set pHiLite_Flag to 2
+  [ 14] getprop 378 ............................. <pHiLite_Index>
+  [ 17] getprop 376 ............................. <pLetterCount>
+  [ 20] gt ...................................... <pHiLite_Index > pLetterCount>
+  [ 21] jmpifz [ 68] ............................ if pHiLite_Index > pLetterCount then / else
+  [ 24] pushint8 1 .............................. <1>
+  [ 26] setlocal 0
+  [ 28] getlocal 0
+  [ 30] getprop 376 ............................. <pLetterCount>
+  [ 33] lteq
+  [ 34] jmpifz [ 65] ............................ repeat with i = 1 to pLetterCount
+  [ 37] getprop 369 ............................. <pFlesChannel>
+  [ 40] getlocal 0 .............................. <i>
+  [ 42] add ..................................... <pFlesChannel + i>
+  [ 43] pushint8 1 .............................. <1>
+  [ 45] sub ..................................... <pFlesChannel + i - 1>
+  [ 46] getprop 371 ............................. <pFlesMem>
+  [ 49] pushint8 2 .............................. <2>
+  [ 51] add ..................................... <pFlesMem + 2>
+  [ 52] pushint8 35 ............................. <35>
+  [ 54] set 6 ................................... set the memberNum of sprite (pFlesChannel + i - 1) to pFlesMem + 2
+  [ 56] pushint8 1
+  [ 58] getlocal 0
+  [ 60] add
+  [ 61] setlocal 0
+  [ 63] endrepeat [ 28]
+  [ 65] jmp [ 97]
+  [ 68] getprop 369 ............................. <pFlesChannel>
+  [ 71] getprop 378 ............................. <pHiLite_Index>
+  [ 74] add ..................................... <pFlesChannel + pHiLite_Index>
+  [ 75] pushint8 1 .............................. <1>
+  [ 77] sub ..................................... <pFlesChannel + pHiLite_Index - 1>
+  [ 78] getprop 371 ............................. <pFlesMem>
+  [ 81] pushint8 2 .............................. <2>
+  [ 83] add ..................................... <pFlesMem + 2>
+  [ 84] pushint8 35 ............................. <35>
+  [ 86] set 6 ................................... set the memberNum of sprite (pFlesChannel + pHiLite_Index - 1) to pFlesMem + 2
+  [ 88] getprop 378 ............................. <pHiLite_Index>
+  [ 91] pushint8 1 .............................. <1>
+  [ 93] add ..................................... <pHiLite_Index + 1>
+  [ 94] setprop 378 ............................. set pHiLite_Index to pHiLite_Index + 1
+  [ 97] jmp [188]
+  [100] getprop 379 ............................. <pHiLite_Flag>
+  [103] pushint8 2 .............................. <2>
+  [105] eq ...................................... <pHiLite_Flag = 2>
+  [106] jmpifz [188] ............................ if pHiLite_Flag = 2 then
+  [109] getprop 378 ............................. <pHiLite_Index>
+  [112] getprop 376 ............................. <pLetterCount>
+  [115] gt ...................................... <pHiLite_Index > pLetterCount>
+  [116] jmpifz [163] ............................ if pHiLite_Index > pLetterCount then / else
+  [119] pushint8 1 .............................. <1>
+  [121] setlocal 0
+  [123] getlocal 0
+  [125] getprop 376 ............................. <pLetterCount>
+  [128] lteq
+  [129] jmpifz [160] ............................ repeat with i = 1 to pLetterCount
+  [132] getprop 369 ............................. <pFlesChannel>
+  [135] getlocal 0 .............................. <i>
+  [137] add ..................................... <pFlesChannel + i>
+  [138] pushint8 1 .............................. <1>
+  [140] sub ..................................... <pFlesChannel + i - 1>
+  [141] getprop 371 ............................. <pFlesMem>
+  [144] pushint8 1 .............................. <1>
+  [146] add ..................................... <pFlesMem + 1>
+  [147] pushint8 35 ............................. <35>
+  [149] set 6 ................................... set the memberNum of sprite (pFlesChannel + i - 1) to pFlesMem + 1
+  [151] pushint8 1
+  [153] getlocal 0
+  [155] add
+  [156] setlocal 0
+  [158] endrepeat [123]
+  [160] jmp [183]
+  [163] getprop 369 ............................. <pFlesChannel>
+  [166] getprop 378 ............................. <pHiLite_Index>
+  [169] add ..................................... <pFlesChannel + pHiLite_Index>
+  [170] pushint8 2 .............................. <2>
+  [172] sub ..................................... <pFlesChannel + pHiLite_Index - 2>
+  [173] getprop 371 ............................. <pFlesMem>
+  [176] pushint8 1 .............................. <1>
+  [178] add ..................................... <pFlesMem + 1>
+  [179] pushint8 35 ............................. <35>
+  [181] set 6 ................................... set the memberNum of sprite (pFlesChannel + pHiLite_Index - 2) to pFlesMem + 1
+  [183] pushint8 1 .............................. <1>
+  [185] setprop 379 ............................. set pHiLite_Flag to 1
+  [188] ret
+end

@@ -1,0 +1,104 @@
+property pFS, pDown_Flag, pVideo_Channel, pVideo_Mem, pVideo_Present, pVideo_Duration
+
+on beginSprite me
+  [  0] pushcons 0 .............................. <"Video">
+  [  2] pusharglist 1 ........................... <"Video">
+  [  4] extcall 174 ............................. <member "Video">
+  [  6] setprop 173 ............................. set pVideo_Mem to member "Video"
+  [  8] pusharglist 0 ........................... <>
+  [ 10] thebuiltin 176 .......................... <the videoForWindowsPresent>
+  [ 12] setprop 175 ............................. set pVideo_Present to the videoForWindowsPresent
+  [ 14] pushint8 120 ............................ <120>
+  [ 16] setprop 177 ............................. set pVideo_Channel to 120
+  [ 18] pushzero ................................ <0>
+  [ 19] setprop 169 ............................. set pDown_Flag to 0
+  [ 21] pushsymb 171 ............................ <#FS_Init>
+  [ 23] setprop 27 .............................. set pFS to #FS_Init
+  [ 25] ret
+end
+
+on exitFrame me
+  [  0] getprop 27 .............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [  9] ............................ if not pFS then / else
+  [  6] jmp [ 17]
+  [  9] getprop 27 .............................. <pFS>
+  [ 11] getparam 0 .............................. <me>
+  [ 13] pusharglistnoret 2 ...................... <pFS, me>
+  [ 15] extcall 30 .............................. call(pFS, me)
+  [ 17] pusharglist 0 ........................... <>
+  [ 19] thebuiltin 31 ........................... <the frame>
+  [ 21] pusharglistnoret 1 ...................... <the frame>
+  [ 23] extcall 32 .............................. go(the frame)
+  [ 25] ret
+end
+
+on idle
+  [  0] getprop 169 ............................. <pDown_Flag>
+  [  2] not ..................................... <not pDown_Flag>
+  [  3] jmpifz [ 28] ............................ if not pDown_Flag then
+  [  6] pusharglist 0 ........................... <>
+  [  8] thebuiltin 58 ........................... <the mouseDown>
+  [ 10] jmpifz [ 28] ............................ if the mouseDown then
+  [ 13] pushint8 1 .............................. <1>
+  [ 15] setprop 169 ............................. set pDown_Flag to 1
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] pushcons 8 .............................. <"INTRO">
+  [ 21] pusharglistnoret 2 ...................... <1, "INTRO">
+  [ 23] extcall 32 .............................. go(1, "INTRO")
+  [ 25] pushzero ................................ <0>
+  [ 26] setprop 27 .............................. set pFS to 0
+  [ 28] ret
+end
+
+on FS_Init me
+  [  0] getprop 175 ............................. <pVideo_Present>
+  [  2] jmpifz [ 56] ............................ if pVideo_Present then / else
+  [  5] getprop 173 ............................. <pVideo_Mem>
+  [  7] pusharglist 1 ........................... <pVideo_Mem>
+  [  9] extcall 174 ............................. <member pVideo_Mem>
+  [ 11] pusharglistnoret 1 ...................... <member pVideo_Mem>
+  [ 13] extcall 178 ............................. preLoad(member pVideo_Mem)
+  [ 15] getprop 173 ............................. <pVideo_Mem>
+  [ 17] pusharglist 1 ........................... <pVideo_Mem>
+  [ 19] extcall 174 ............................. <member pVideo_Mem>
+  [ 21] getobjprop 180 .......................... <the duration of member pVideo_Mem>
+  [ 23] setprop 179 ............................. set pVideo_Duration to the duration of member pVideo_Mem
+  [ 25] getprop 177 ............................. <pVideo_Channel>
+  [ 27] pushint8 320 ............................ <320>
+  [ 30] pushint8 240 ............................ <240>
+  [ 33] pusharglist 2 ........................... <320, 240>
+  [ 35] extcall 181 ............................. <point(320, 240)>
+  [ 37] pushint8 33 ............................. <33>
+  [ 39] set 6 ................................... set the loc of sprite pVideo_Channel to point(320, 240)
+  [ 41] getprop 177 ............................. <pVideo_Channel>
+  [ 43] getprop 173 ............................. <pVideo_Mem>
+  [ 45] pushint8 37 ............................. <37>
+  [ 47] set 6 ................................... set the member of sprite pVideo_Channel to pVideo_Mem
+  [ 49] pushsymb 172 ............................ <#FS_PlayVideo>
+  [ 51] setprop 27 .............................. set pFS to #FS_PlayVideo
+  [ 53] jmp [ 67]
+  [ 56] pushint8 1 .............................. <1>
+  [ 58] pushcons 16 ............................. <"INTRO">
+  [ 60] pusharglistnoret 2 ...................... <1, "INTRO">
+  [ 62] extcall 32 .............................. go(1, "INTRO")
+  [ 64] pushzero ................................ <0>
+  [ 65] setprop 27 .............................. set pFS to 0
+  [ 67] ret
+end
+
+on FS_PlayVideo me
+  [  0] getprop 177 ............................. <pVideo_Channel>
+  [  2] pushint8 16 ............................. <16>
+  [  4] get 6 ................................... <the movieTime of sprite pVideo_Channel>
+  [  6] getprop 179 ............................. <pVideo_Duration>
+  [  8] eq ...................................... <the movieTime of sprite pVideo_Channel = pVideo_Duration>
+  [  9] jmpifz [ 23] ............................ if the movieTime of sprite pVideo_Channel = pVideo_Duration then
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] pushcons 24 ............................. <"INTRO">
+  [ 16] pusharglistnoret 2 ...................... <1, "INTRO">
+  [ 18] extcall 32 .............................. go(1, "INTRO")
+  [ 20] pushzero ................................ <0>
+  [ 21] setprop 27 .............................. set pFS to 0
+  [ 23] ret
+end

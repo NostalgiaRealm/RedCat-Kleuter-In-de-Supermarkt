@@ -1,0 +1,23 @@
+script,member,memberName,scriptType,lscrSection,lscrFileOffset,length,handlers,properties,globals
+1,2,Movie,movie,12,0x21250,268,2,,gCursor
+2,11,BTN_BACK,score,13,0x21364,800,8,pLabel pFS pFR pSprite pMem pLoc pMemList pEnable pPlace_Flag,
+3,12,Class_Cursor,parent,14,0x2168c,336,4,pSprite pMem,
+4,13,Init,score,19,0x217e4,146,1,,
+5,14,circulerFunctions,movie,22,0x2187e,786,2,,
+6,15,,movie,26,0x21b98,196,1,,
+7,16,FileIO_Handlers,movie,28,0x21c64,224,1,,
+8,17,List_Handlers,movie,31,0x21d4c,382,1,,
+9,18,RandomIndexUnit,parent,32,0x21ed2,734,4,pLabel_List pIndex_List pSize_List pData_List,
+10,42,FE03_FRAME,score,38,0x221b8,6212,41,pHelpText pEC_Channel pFS pNextFS pFH pFR pPlayerLevel pAudioCueList pAudioCueChannel pBTN_Stop_Channel pRCUL_Channel pKAS_Channel pBTN_Channels pClick pClickResult pLBD_Channel pLBD_MemList pLBD_ValList pLBD_IndexList pLBD_Index pLBD_Count pVlek_Channels pKasKey_Channels pLBD_Num pBLN_Free_Channels pBLN_Busy_Channels pGridBLN_List pGridBLN_Index pRIU pDSound pTalkFile pTalkFile_Flag pSND_LBNW pPath_Audio_Voice pPath_Audio_Music pPath_Audio_SndFx pLevel_Audio_Voice pLevel_Audio_Music pLevel_Audio_SndFx pCP_Name_List pCP_Time_List pCP_Count pCP_Index pCP_Frame pCP_Flag pCP_NextName pCP_NextTime pCPD_NameList pCPD_FileList pCPD_CPNamesList pCPD_CPTimesList pSND_Zoom pSCLT_Channels pSCLT_Index pSND_WIN pSND_LOOSE pSND_KSKNB pSND_BTN_BACK pBLN_Index pVScale_Music pVScale_Count pVScale_Index pCRS_L pCRS_T pCRS_R pCRS_B,gAppSettings
+11,43,FE03_KASSA,score,39,0x23a04,920,5,pFS pFrame pLocH pMemList pChannels pBTN_Channels pBTN_UP_MemList pBTN_DN_MemList pBTN_Count pBTN_Index,
+12,44,FE03_KASSA_BTN,score,40,0x23da4,614,7,pSprite pMem pEnable,
+13,45,FE03_RCUL_BODY,score,44,0x24012,2440,23,pSprite pFS pFrame pMem pHold pLocH pFH pChannels pKAS_Channel pPL_Channel pSND_WalkIn pSND_WalkOut1 pSND_WalkOut2 pBTN_Channels pBTN_Channel pBody_Channel pMond_Channel pOog_Channel pHand_Channel,gAppSettings
+14,46,FE03_RCUL_MOND,score,46,0x249a2,644,5,pSprite pFS pFrame pMem pHold pSequenceList pSequenceCount pSequence pFrameCount,
+15,47,FE03_RCUL_OOG,score,48,0x24c2e,612,4,pSprite pFS pFrame pMem pHold pSequenceList pSequenceCount pSequence pFrameCount,
+16,48,FE03_VLEK,score,49,0x24e9a,426,4,pFS pSprite,
+17,49,FE03_LBD,score,50,0x2504c,1030,7,pFS pFH pFrame pSprite pMem pLocH pWolkMem pSND_Display pSND_Plof pEnableKassaButtonsFlag pAudioFlag,gAppSettings
+18,50,FE03_BLN_GRID,score,51,0x2545a,174,1,,
+19,51,FE03_SCORE,score,52,0x25510,574,6,pFS pFR pSprite pMem,
+20,52,FE03_BLN,score,53,0x25756,1466,7,pSprite pFS pFH pMemList pFR pMem pGetalMem pLocV pLocH pEnable pGridLoc pFlowStep pAccelerate pBLN_MRF pGTL_MRF pBLN_NUM pSND_BLOB pSND_BLKN,gAppSettings
+21,53,FE03_EC_BODY,score,54,0x25d18,1394,6,pSprite pFS pFR pMem pFH pLocH pChannels pSND_WalkOut1 pSND_WalkOut2 pSND_WalkIn pMemList pA1_Channel pBTN_Channels pBTN_Channel,gAppSettings
+22,54,FE03_EC_OOG,score,56,0x26292,606,4,pSprite pFS pFrame pMem pFH pSequenceList pSequenceCount pSequence pFrameCount,

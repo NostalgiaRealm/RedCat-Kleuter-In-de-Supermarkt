@@ -1,0 +1,52 @@
+{
+  "totalLength": 228,
+  "totalLength2": 228,
+  "headerLength": 92,
+  "scriptNumber": 8,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 2,
+  "unk42": 0,
+  "castID": 65551,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 0,
+  "handlerVectorsOffset": 0,
+  "handlerVectorsSize": 0,
+  "propertiesCount": 0,
+  "propertiesOffset": 166,
+  "globalsCount": 0,
+  "globalsOffset": 166,
+  "handlersCount": 1,
+  "handlersOffset": 166,
+  "literalsCount": 1,
+  "literalsOffset": 208,
+  "literalsDataCount": 12,
+  "literalsDataOffset": 216,
+  "propertyNameIDs": [],
+  "globalNameIDs": [],
+  "handlers": [
+    {
+      "nameID": 101,
+      "vectorPos": 65535,
+      "compiledLen": 54,
+      "compiledOffset": 92,
+      "argumentCount": 1,
+      "argumentOffset": 146,
+      "localsCount": 2,
+      "localsOffset": 148,
+      "globalsCount": 0,
+      "globalsOffset": 166,
+      "unknown1": 287,
+      "unknown2": 5,
+      "lineCount": 13,
+      "lineOffset": 152
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "FILEIO"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+1	Printing in progress. To cancel press <Esc> or <Ctrl>-.
+2	Exporting files to disk. To cancel press <Esc> or <Ctrl>-.

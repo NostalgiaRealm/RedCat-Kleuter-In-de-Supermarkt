@@ -1,0 +1,87 @@
+global gAppSettings, gChannel_MUSIC, gChannel_VOICE, gChannel_SNDFX
+
+on prepareMovie
+  [  0] pushint8 200 ............................ <200>
+  [  3] pusharglistnoret 1 ...................... <200>
+  [  5] extcall 2 ............................... cursor(200)
+  [  7] getglobal 4 ............................. <gAppSettings>
+  [  9] pusharglist 1 ........................... <gAppSettings>
+  [ 11] extcall 3 ............................... <voidp(gAppSettings)>
+  [ 13] jmpifz [ 96] ............................ if voidp(gAppSettings) then
+  [ 16] pusharglist 0 ........................... <[:]>
+  [ 18] pushproplist ............................ <[:]>
+  [ 19] setglobal 4 ............................. set gAppSettings to [:]
+  [ 21] getglobal 4 ............................. <gAppSettings>
+  [ 23] pushsymb 6 .............................. <#INTRO_PATH_MUSIC>
+  [ 25] pusharglist 0 ........................... <>
+  [ 27] thebuiltin 7 ............................ <the pathName>
+  [ 29] pushcons 0 .............................. <"DATA2\\">
+  [ 31] joinstr ................................. <the pathName & "DATA2\\">
+  [ 32] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_PATH_MUSIC, the pathName & "DATA2\\">
+  [ 34] extcall 5 ............................... setaProp(gAppSettings, #INTRO_PATH_MUSIC, the pathName & "DATA2\\")
+  [ 36] getglobal 4 ............................. <gAppSettings>
+  [ 38] pushsymb 8 .............................. <#INTRO_PATH_VOICE>
+  [ 40] pusharglist 0 ........................... <>
+  [ 42] thebuiltin 7 ............................ <the pathName>
+  [ 44] pushcons 8 .............................. <"DATA2\\">
+  [ 46] joinstr ................................. <the pathName & "DATA2\\">
+  [ 47] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_PATH_VOICE, the pathName & "DATA2\\">
+  [ 49] extcall 5 ............................... setaProp(gAppSettings, #INTRO_PATH_VOICE, the pathName & "DATA2\\")
+  [ 51] getglobal 4 ............................. <gAppSettings>
+  [ 53] pushsymb 9 .............................. <#INTRO_PATH_SNDFX>
+  [ 55] pusharglist 0 ........................... <>
+  [ 57] thebuiltin 7 ............................ <the pathName>
+  [ 59] pushcons 16 ............................. <"DATA2\\">
+  [ 61] joinstr ................................. <the pathName & "DATA2\\">
+  [ 62] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_PATH_SNDFX, the pathName & "DATA2\\">
+  [ 64] extcall 5 ............................... setaProp(gAppSettings, #INTRO_PATH_SNDFX, the pathName & "DATA2\\")
+  [ 66] getglobal 4 ............................. <gAppSettings>
+  [ 68] pushsymb 10 ............................. <#INTRO_VOLUME_MUSIC>
+  [ 70] pushint8 450 ............................ <450>
+  [ 73] inv ..................................... <-450>
+  [ 74] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_VOLUME_MUSIC, -450>
+  [ 76] extcall 5 ............................... setaProp(gAppSettings, #INTRO_VOLUME_MUSIC, -450)
+  [ 78] getglobal 4 ............................. <gAppSettings>
+  [ 80] pushsymb 11 ............................. <#INTRO_VOLUME_VOICE>
+  [ 82] pushzero ................................ <0>
+  [ 83] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_VOLUME_VOICE, 0>
+  [ 85] extcall 5 ............................... setaProp(gAppSettings, #INTRO_VOLUME_VOICE, 0)
+  [ 87] getglobal 4 ............................. <gAppSettings>
+  [ 89] pushsymb 12 ............................. <#INTRO_VOLUME_SNDFX>
+  [ 91] pushzero ................................ <0>
+  [ 92] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_VOLUME_SNDFX, 0>
+  [ 94] extcall 5 ............................... setaProp(gAppSettings, #INTRO_VOLUME_SNDFX, 0)
+  [ 96] pusharglistnoret 0 ...................... <>
+  [ 98] extcall 13 .............................. dsOpen()
+  [100] getglobal 4 ............................. <gAppSettings>
+  [102] pushsymb 6 .............................. <#INTRO_PATH_MUSIC>
+  [104] pusharglist 2 ........................... <gAppSettings, #INTRO_PATH_MUSIC>
+  [106] extcall 16 .............................. <getaProp(gAppSettings, #INTRO_PATH_MUSIC)>
+  [108] pushcons 24 ............................. <"MUSIC_IN.wav">
+  [110] joinstr ................................. <getaProp(gAppSettings, #INTRO_PATH_MUSIC) & "MUSIC_IN.wav">
+  [111] pushzero ................................ <0>
+  [112] pusharglist 2 ........................... <getaProp(gAppSettings, #INTRO_PATH_MUSIC) & "MUSIC_IN.wav", 0>
+  [114] extcall 15 .............................. <dsNewSound(getaProp(gAppSettings, #INTRO_PATH_MUSIC) & "MUSIC_IN.wav", 0)>
+  [116] setglobal 14 ............................ set gChannel_MUSIC to dsNewSound(getaProp(gAppSettings, #INTRO_PATH_MUSIC) & "MUSIC_IN.wav", 0)
+  [118] getglobal 14 ............................ <gChannel_MUSIC>
+  [120] getglobal 4 ............................. <gAppSettings>
+  [122] pushsymb 10 ............................. <#INTRO_VOLUME_MUSIC>
+  [124] pusharglist 2 ........................... <gAppSettings, #INTRO_VOLUME_MUSIC>
+  [126] extcall 16 .............................. <getaProp(gAppSettings, #INTRO_VOLUME_MUSIC)>
+  [128] pusharglistnoret 2 ...................... <gChannel_MUSIC, getaProp(gAppSettings, #INTRO_VOLUME_MUSIC)>
+  [130] extcall 17 .............................. dsSetVolume(gChannel_MUSIC, getaProp(gAppSettings, #INTRO_VOLUME_MUSIC))
+  [132] getglobal 14 ............................ <gChannel_MUSIC>
+  [134] pushint8 1 .............................. <1>
+  [136] pusharglistnoret 2 ...................... <gChannel_MUSIC, 1>
+  [138] extcall 18 .............................. dsSetLoop(gChannel_MUSIC, 1)
+  [140] getglobal 14 ............................ <gChannel_MUSIC>
+  [142] pusharglistnoret 1 ...................... <gChannel_MUSIC>
+  [144] extcall 19 .............................. dsPlay(gChannel_MUSIC)
+  [146] ret
+end
+
+on stopMovie
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 20 .............................. dsClose()
+  [  4] ret
+end

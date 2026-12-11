@@ -1,0 +1,15 @@
+{
+  "type": 1,
+  "infoLen": 77,
+  "specificDataLen": 28,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 0,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 0,
+    "scriptSrcText": "",
+    "name": "[#oranje, #Rond, #Groeneruit]"
+  },
+  "member": {}
+}

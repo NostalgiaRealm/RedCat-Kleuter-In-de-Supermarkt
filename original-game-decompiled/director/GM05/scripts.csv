@@ -1,0 +1,22 @@
+script,member,memberName,scriptType,lscrSection,lscrFileOffset,length,handlers,properties,globals
+1,12,Movie,movie,45,0x1fdea,268,2,,gCursor
+2,13,Handlers,movie,48,0x1fefe,648,3,,
+3,14,RandomIndexUnit,parent,49,0x2018e,734,4,pLabel_List pIndex_List pSize_List pData_List,
+4,15,List_Handlers,movie,53,0x20474,382,1,,
+5,16,FileIO_Handlers,movie,56,0x205fa,224,1,,
+6,17,Init,score,57,0x206e2,146,1,,
+7,18,Class_Cursor,parent,61,0x2077c,336,4,pSprite pMem,
+8,19,BTN_BACK,score,67,0x208d4,800,8,pLabel pFS pFR pSprite pMem pLoc pMemList pEnable pPlace_Flag,
+9,22,FE05_FRAME,score,68,0x20bfc,8252,49,pHelpText pFS pNextFS pFH pFR pFC pFQ_Flag pTSeqList pTSeqMList pBC_LG pPlayerLevel pAudioCueList pAudioCueChannel pEC_Channel pLB_Channel pBC_Channel pBC_Type pRCUL_Channel pWordDataList pWordCount pWordIndex pWordIndexList pLettersInWordList pLettersNotInWordList pLettersInGameList pBC_SREF pBC_GREF pWord pSpelCount pSpelIndex pSCLT_Channels pSCLT_Index pAudioCode pCP_Name_List pCP_Time_List pCP_Count pCP_Index pCP_Frame pCP_Flag pCP_NextName pCP_NextTime pRIU pDSound pTalkFile pTalkFile_Flag pSND_LBNW pPath_Audio_Voice pPath_Audio_Music pPath_Audio_SndFx pLevel_Audio_Voice pLevel_Audio_Music pLevel_Audio_SndFx pCPD_NameList pCPD_FileList pCPD_CPNamesList pCPD_CPTimesList pFixed_WLST pFixed_BC_Type pTS_Channels pLB_Channels pClickResult pGameWord_String pGameWord_Length pGameWord_LetterIndex pGameWord_Letter pSND_BTN_BACK pSND_LB_OUT pSND_LB_NEW pSND_WIN pSND_LOOSE pBTN_BACK_Channel pGM5_WL_IDX pVScale_Music pVScale_Count pVScale_Index pCRS_L pCRS_T pCRS_R pCRS_B,gAppSettings
+10,23,FE05_WL,movie,69,0x22c40,6228,1,,
+11,24,FE05_RCUL_BODY,score,74,0x2449c,2706,22,pSprite pFS pFR pMem pFH pLocH pChannels pSND_WalkOut1 pSND_WalkOut2 pSND_WalkIn pMemList pA1_Channel pBTN_Channel,gAppSettings
+12,25,FE05_RCUL_MOND,score,75,0x24f36,640,5,pSprite pFS pFrame pMem pFH pSequenceList pSequenceCount pSequence pFrameCount,
+13,26,FE05_RCUL_OOG,score,83,0x251be,606,4,pSprite pFS pFrame pMem pFH pSequenceList pSequenceCount pSequence pFrameCount,
+14,27,FE05_BC_BODY,score,93,0x25424,2030,11,pFS pFR pFH pChannels pSprite pMem pLocH pLocV pC_Mem pSND_WalkOut1 pSND_WalkOut2 pSND_WalkIn pSND_Path pSND_Volume,gAppSettings
+15,28,FE05_BC_MOND,score,94,0x25c1a,676,6,pFS pFR pFH pSprite pMem pSequenceList pSequenceCount pSequence pFrameCount,
+16,29,FE05_BC_OOG,score,95,0x25ec6,582,4,pFS pFR pFH pSprite pMem pSequenceList pSequenceCount pSequence pFrameCount,
+17,30,FE05_LB,score,97,0x26114,1214,8,pFS pFR pSprite pMem pLocH pLetterMIDX pPlofMIDX pPlofMem pCallBackFlag pEnable pSND_LB,gAppSettings
+18,31,FE05_TS,score,98,0x265da,1326,10,pFS pFR pWolk_MemList pEnable pSprite pLocH pTS_RefMem pLT_RefMem pWLK_RefMem pLT_Mem pTS_Mem pSND_1 pSND_2,gAppSettings
+19,32,FE05_EC_BODY,score,104,0x26b10,1396,6,pSprite pFS pFR pMem pFH pLocH pChannels pSND_WalkOut1 pSND_WalkOut2 pSND_WalkIn pMemList pA1_Channel pBTN_Channels pBTN_Channel,gAppSettings
+20,33,FE05_EC_OOG,score,110,0x2708c,606,4,pSprite pFS pFrame pMem pFH pSequenceList pSequenceCount pSequence pFrameCount,
+21,34,FE05_SCORE,score,116,0x272f2,574,6,pFS pFR pSprite pMem,

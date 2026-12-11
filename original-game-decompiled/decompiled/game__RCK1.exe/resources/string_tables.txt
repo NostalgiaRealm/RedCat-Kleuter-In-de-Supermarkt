@@ -1,0 +1,88 @@
+id	lang	text
+11	1033	Invalid projector file: %s
+12	1033	Must have either Full Screen or Show Caption set to show user menus.
+13	1033	Unable to copy the driver file %s to your Windows directory.\n\nYour disk may be full.
+15	1033	This program requires at least %dMB of free virtual memory to run.
+16	1033	Could not load the player, check free system resources.
+120	1033	January
+121	1033	February
+122	1033	March
+123	1033	April
+124	1033	May
+125	1033	June
+126	1033	July
+127	1033	August
+128	1033	September
+129	1033	October
+130	1033	November
+131	1033	December
+132	1033	Janvier
+133	1033	Februar
+134	1033	März
+135	1033	April
+136	1033	Mai
+137	1033	Juni
+138	1033	Juli
+139	1033	August
+140	1033	September
+141	1033	Oktober
+142	1033	November
+143	1033	Dezember
+144	1033	Janvier
+145	1033	Février
+146	1033	Mars
+147	1033	Avril
+148	1033	Mai
+149	1033	Juin
+150	1033	Juillet
+151	1033	Août
+152	1033	Septembre
+153	1033	Octobre
+154	1033	Novembre
+155	1033	Décembre
+160	1033	Sunday
+161	1033	Monday
+162	1033	Tuesday
+163	1033	Wednesday
+164	1033	Thursday
+165	1033	Friday
+166	1033	Saturday
+167	1033	Sonntag
+168	1033	Montag
+169	1033	Dienstag
+170	1033	Mittwoch
+171	1033	Donnerstag
+172	1033	Freitag
+173	1033	Samstag
+174	1033	dimanche
+175	1033	lundi
+176	1033	mardi
+177	1033	mercredi
+178	1033	jeudi
+179	1033	vendredi
+180	1033	samedi
+1024	1033	Alert
+1025	1033		Ctrl+%s
+1026	1033	Print File
+1027	1033	Unable to start print job
+1028	1033	All Files
+1029	1033	Debug Str
+1030	1033	 Could not find or open ASIPORT.RSR
+1031	1033		Shift+Ctrl+%s
+1280	1033	R
+1281	1033	P&rint Setup...
+1282	1033	X
+1283	1033	E&xit
+2048	1033	Initialization Error
+2049	1033	Windows version must be 3.1 or higher.
+2050	1033	CPU must be Intel 386 or higher.
+2051	1033	Windows must be in enhanced and protected mode.
+2054	1033	Not enough free memory to run Director.
+2056	1033	Problem during initialization. Director cannot be run.
+2176	1033	Director Player 6.0
+2177	1033	DIRECTOR.HLP
+2200	1033	More...
+3100	1033	Macromedia ziplib compressor
+3101	1033	Macromedia ziplib decompressor
+3102	1033	Missing decompression extra. To view this item, you need the following decompressor:  %s
+3103	1033	Macromedia ziplib compression, contact Macromedia, Inc., San Francisco, CA

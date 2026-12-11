@@ -1,0 +1,212 @@
+address,length,type,value,referenced_from_functions
+1000667f,9,string,FIsTNT,
+10006688,13,string,kernel32.dll,10003180
+10006698,16,string,runtime error ,
+100066ac,16,string,"TLOSS error
+",
+100066bc,16,string,"SING error
+",
+100066cc,16,string,"DOMAIN error
+",
+100066dc,40,string,"R6028
+- unable to initialize heap
+",
+10006704,56,string,"R6027
+- not enough space for lowio initialization
+",
+1000673c,56,string,"R6026
+- not enough space for stdio initialization
+",
+10006774,40,string,"R6025
+- pure virtual function call
+",
+1000679c,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+100067d4,44,string,"R6019
+- unable to open console device
+",
+10006800,36,string,"R6018
+- unexpected heap error
+",
+10006824,48,string,"R6017
+- unexpected multithread lock error
+",
+10006854,44,string,"R6016
+- not enough space for thread data
+",
+10006880,36,string,"
+abnormal program termination
+",
+100068a4,44,string,"R6009
+- not enough space for environment
+",100045d0;10007934
+100068d0,44,string,"R6008
+- not enough space for arguments
+",
+100068fc,40,string,"R6002
+- floating point not loaded
+",
+10006924,37,string,Microsoft Visual C++ Runtime Library,100045d0
+10006950,28,string,"Runtime Error!
+
+Program: ",100045d0
+10006970,24,string,<program name unknown>,100045d0
+10006988,19,string,GetLastActivePopup,10005060
+1000699c,16,string,GetActiveWindow,10005060
+100069ac,12,string,MessageBoxA,10005060
+100069b8,11,string,user32.dll,10005060
+10006a2a,13,TerminatedCString,DirectOS.x32,100069dc
+10006a37,16,TerminatedCString,DllCanUnloadNow,10006a0c
+10006a47,16,TerminatedCString,DllGetClassForm,10006a10
+10006a57,16,TerminatedCString,DllGetClassInfo,10006a14
+10006a67,18,TerminatedCString,DllGetClassObject,10006a18
+10006a79,16,TerminatedCString,DllGetInterface,10006a1c
+10007030,1656,string,"xtra DirectOS
+new object me
+--
+-- DirectOS Xtra(TM) version 1.2.2
+--
+-- Programmed by Tomer Berda, DirectXtras LLC.
+-- Copyright 1997-1998.
+--
+* SetWallpaper string fileName
+* SetPattern string Pattern
+* GetScreenSaverActive
+* SetScreenSaverActive integer Activity
+* GetScreenSaverTimeOut
+* SetScreenSaverTimeOut integer timeOut
+* ReadReg string key, string subKey, string valueName
+* WriteReg string key, string subKey, string valueName, any value
+* SetCursorFromFile string fileName
+* SetCursorPos integer xPos, integer yPos
+* ClipCursor any Rect
+* MouseClick integer Type
+* KeysBlock
+* KeysUnBlock
+* GetKeyState integer keyCode
+* InstallFont string fontFile
+* UnInstallFont string fontFile
+* MessageBox Text, Caption, Buttons, Icon
+* ShowWindow integer How
+* SetWindowName string windowName
+* ExitWindows integer Type
+---------------------
+-- File & Directory Operations --
+---------------------
+* CopyFile string existingFileName, string newFileName
+* MoveFile string existingFileName, string newFileName
+* DeleteFile string fileName
+* CreateDirectory string pathName
+* DeleteDirectory string pathName
+* GetFileAttribute string fileName, integer Attribute
+* SetFileAttribute string fileName, integer Attribute
+* OpenFile string fileName
+* PrintFile string fileName
+* CreateLink string fileName, string linkFileName, string Args, string workingDirectory, string iconLocation
+* FindApp string fileName
+* ReadINI string fileName, string sectionName, string keyName
+* WriteINI string fileName, string sectionName, string keyName, string Data
+* GetDriveType string rootPathName
+* GetWindowsDirectory
+* SetCurrentDirectory string pathName
+* GetCommandLine
+",10001170
+100076a8,9,string,msgTable,10001170
+100076b4,6,string,print,10001310
+100076c4,20,string,SeShutdownPrivilege,10001310
+100076d8,11,string,c:\DOS.fot,10001310
+100076e4,12,string,HKEY_USERS,10001310
+100076f0,20,string,HKEY_LOCAL_MACHINE,10001310
+10007704,20,string,HKEY_CLASSES_ROOT,10001310
+10007718,20,string,HKEY_CURRENT_USER,10001310
+1000c35e,16,TerminatedCString,GetCommandLineA,
+1000c370,21,TerminatedCString,SetCurrentDirectoryA,
+1000c388,21,TerminatedCString,GetWindowsDirectoryA,
+1000c3a0,14,TerminatedCString,GetDriveTypeA,
+1000c3b0,27,TerminatedCString,WritePrivateProfileStringA,
+1000c3ce,25,TerminatedCString,GetPrivateProfileStringA,
+1000c3ea,20,TerminatedCString,MultiByteToWideChar,
+1000c400,19,TerminatedCString,SetFileAttributesA,
+1000c416,13,TerminatedCString,SetLastError,
+1000c426,13,TerminatedCString,GetLastError,
+1000c436,19,TerminatedCString,GetFileAttributesA,
+1000c44c,17,TerminatedCString,RemoveDirectoryA,
+1000c460,17,TerminatedCString,CreateDirectoryA,
+1000c474,10,TerminatedCString,MoveFileA,
+1000c480,10,TerminatedCString,CopyFileA,
+1000c48c,18,TerminatedCString,GetCurrentProcess,
+1000c4a0,12,TerminatedCString,DeleteFileA,
+1000c4ac,13,TerminatedCString,KERNEL32.dll,
+1000c4bc,14,TerminatedCString,ExitWindowsEx,
+1000c4cc,15,TerminatedCString,SetWindowTextA,
+1000c4de,11,TerminatedCString,ShowWindow,
+1000c4ec,12,TerminatedCString,MessageBoxA,
+1000c4fa,13,TerminatedCString,SendMessageA,
+1000c50a,12,TerminatedCString,GetKeyState,
+1000c518,12,TerminatedCString,mouse_event,
+1000c526,11,TerminatedCString,ClipCursor,
+1000c534,13,TerminatedCString,SetCursorPos,
+1000c544,14,TerminatedCString,DestroyCursor,
+1000c554,10,TerminatedCString,SetCursor,
+1000c560,10,TerminatedCString,GetCursor,
+1000c56c,20,TerminatedCString,LoadCursorFromFileA,
+1000c582,22,TerminatedCString,SystemParametersInfoA,
+1000c598,11,TerminatedCString,USER32.dll,
+1000c5a6,20,TerminatedCString,RemoveFontResourceA,
+1000c5bc,17,TerminatedCString,AddFontResourceA,
+1000c5d0,28,TerminatedCString,CreateScalableFontResourceA,
+1000c5ec,10,TerminatedCString,GDI32.dll,
+1000c5f8,22,TerminatedCString,AdjustTokenPrivileges,
+1000c610,22,TerminatedCString,LookupPrivilegeValueA,
+1000c628,17,TerminatedCString,OpenProcessToken,
+1000c63c,15,TerminatedCString,RegSetValueExA,
+1000c64e,16,TerminatedCString,RegCreateKeyExA,
+1000c660,12,TerminatedCString,RegCloseKey,
+1000c66e,17,TerminatedCString,RegQueryValueExA,
+1000c682,14,TerminatedCString,RegOpenKeyExA,
+1000c690,13,TerminatedCString,ADVAPI32.dll,
+1000c6a0,16,TerminatedCString,FindExecutableA,
+1000c6b2,14,TerminatedCString,ShellExecuteA,
+1000c6c0,12,TerminatedCString,SHELL32.dll,
+1000c6ce,17,TerminatedCString,CoCreateInstance,
+1000c6e0,10,TerminatedCString,ole32.dll,
+1000c6ec,15,TerminatedCString,GetProcAddress,
+1000c6fe,17,TerminatedCString,GetModuleHandleA,
+1000c712,11,TerminatedCString,GetVersion,
+1000c720,9,TerminatedCString,HeapFree,
+1000c72c,10,TerminatedCString,HeapAlloc,
+1000c738,26,TerminatedCString,InitializeCriticalSection,
+1000c754,22,TerminatedCString,DeleteCriticalSection,
+1000c76c,21,TerminatedCString,EnterCriticalSection,
+1000c784,21,TerminatedCString,LeaveCriticalSection,
+1000c79c,12,TerminatedCString,ExitProcess,
+1000c7aa,17,TerminatedCString,TerminateProcess,
+1000c7be,19,TerminatedCString,GetCurrentThreadId,
+1000c7d4,12,TerminatedCString,TlsSetValue,
+1000c7e2,9,TerminatedCString,TlsAlloc,
+1000c7ee,8,TerminatedCString,TlsFree,
+1000c7f8,12,TerminatedCString,TlsGetValue,
+1000c806,15,TerminatedCString,SetHandleCount,
+1000c818,13,TerminatedCString,GetStdHandle,
+1000c828,12,TerminatedCString,GetFileType,
+1000c836,16,TerminatedCString,GetStartupInfoA,
+1000c848,19,TerminatedCString,GetModuleFileNameA,
+1000c85e,10,TerminatedCString,GetCPInfo,
+1000c86a,7,TerminatedCString,GetACP,
+1000c874,9,TerminatedCString,GetOEMCP,
+1000c880,24,TerminatedCString,FreeEnvironmentStringsA,
+1000c89a,24,TerminatedCString,FreeEnvironmentStringsW,
+1000c8b4,22,TerminatedCString,GetEnvironmentStrings,
+1000c8cc,23,TerminatedCString,GetEnvironmentStringsW,
+1000c8e6,20,TerminatedCString,WideCharToMultiByte,
+1000c8fc,12,TerminatedCString,HeapDestroy,
+1000c90a,11,TerminatedCString,HeapCreate,
+1000c918,12,TerminatedCString,VirtualFree,
+1000c926,10,TerminatedCString,WriteFile,
+1000c932,13,TerminatedCString,VirtualAlloc,
+1000c942,13,TerminatedCString,LoadLibraryA,
+1000c952,17,TerminatedCString,FlushFileBuffers,
+1000c966,12,TerminatedCString,CloseHandle,
+1000c974,13,TerminatedCString,SetStdHandle,
+1000c984,15,TerminatedCString,SetFilePointer,

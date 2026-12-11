@@ -1,0 +1,14 @@
+1	A duplicate Xtra has been encountered in your Xtras folder(s).  Please quit and remove the duplicate to avoid a possible conflict.
+2	A duplicate Xtra has been encountered in your Xtras folder(s) (^0).  Please quit and remove the duplicate to avoid a possible conflict.
+3	This application requires an Xtra (^1) that either does not exist or failed to initialize properly.  Please make sure the appropriate Xtras are in the Xtras folder(s).
+4	No type symbol specified for an Xtra asset type.  Xtra registration failed.
+5	Invalid type symbol specified for an Xtra asset type (^0).  Xtra registration failed.
+6	No actor type specified for an Xtra asset type (^0).  Xtra registration failed.
+7	Invalid actor type specified for an Xtra asset type (^0).  Xtra registration failed.
+8	Xtra registration failed due to a memory error.
+9	An internal error occurred while registering Xtras.
+10	This application requires an xtra to play a particular sound format that either does not exist or failed to initialize properly.  Some sounds may not play.  Please make sure the appropriate Xtras are in the Xtras folder(s).
+11	An Xtra has specified a type name which is already in use (^0).  Please quit and remove the Xtra to avoid a possible conflict.
+12	Cast member ^0 requires an Xtra (^1) that either does not exist or failed to initialize properly.
+13	Invalid display name specified for an Xtra asset type (^0).  Using asset type symbol instead.
+14	This movie requires an xtra to play a particular sound format that either does not exist or failed to initialize properly.  Some sounds may not play.

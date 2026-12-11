@@ -1,0 +1,62 @@
+{
+ "movie": "MAIN",
+ "file": "MAIN.dxr",
+ "codec": "MV93",
+ "config": {
+  "length": 84,
+  "fileVersion": 5692,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 1,
+  "maxMember": 94,
+  "stageColor": 255,
+  "bitDepth": 24,
+  "directorVersion": 1223,
+  "frameRate": 15,
+  "platform": 2,
+  "protection": 20332,
+  "checksum": 2831267270
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 9,
+  "CAS*": 1,
+  "CASt": 25,
+  "CLUT": 1,
+  "Cinf": 1,
+  "DRCF": 1,
+  "FXmp": 1,
+  "Fmap": 1,
+  "KEY*": 1,
+  "Lctx": 1,
+  "Lnam": 1,
+  "Lscr": 10,
+  "MCsL": 1,
+  "RIFX": 1,
+  "RTE0": 4,
+  "RTE1": 4,
+  "RTE2": 4,
+  "Sord": 1,
+  "VWFI": 1,
+  "VWLB": 1,
+  "VWSC": 1,
+  "imap": 1,
+  "mmap": 1
+ },
+ "members": 25,
+ "scripts": 10,
+ "handlers": 46
+}

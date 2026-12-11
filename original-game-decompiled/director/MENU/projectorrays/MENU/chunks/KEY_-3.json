@@ -1,0 +1,1693 @@
+{
+  "entrySize": 12,
+  "entrySize2": 12,
+  "entryCount": 337,
+  "usedCount": 150,
+  "entries": [
+    {
+      "sectionID": 24,
+      "castID": 6,
+      "fourCC": "CLUT"
+    },
+    {
+      "sectionID": 21,
+      "castID": 12,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 35,
+      "castID": 17,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 27,
+      "castID": 20,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 108,
+      "castID": 25,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 32,
+      "castID": 28,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 232,
+      "castID": 34,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 41,
+      "castID": 39,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 217,
+      "castID": 40,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 43,
+      "castID": 42,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 202,
+      "castID": 45,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 91,
+      "castID": 46,
+      "fourCC": "RTE0"
+    },
+    {
+      "sectionID": 122,
+      "castID": 46,
+      "fourCC": "RTE1"
+    },
+    {
+      "sectionID": 114,
+      "castID": 46,
+      "fourCC": "RTE2"
+    },
+    {
+      "sectionID": 52,
+      "castID": 50,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 190,
+      "castID": 55,
+      "fourCC": "RTE0"
+    },
+    {
+      "sectionID": 195,
+      "castID": 55,
+      "fourCC": "RTE1"
+    },
+    {
+      "sectionID": 194,
+      "castID": 55,
+      "fourCC": "RTE2"
+    },
+    {
+      "sectionID": 58,
+      "castID": 56,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 61,
+      "castID": 60,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 98,
+      "castID": 63,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 80,
+      "castID": 64,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 67,
+      "castID": 65,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 13,
+      "castID": 66,
+      "fourCC": "RTE0"
+    },
+    {
+      "sectionID": 59,
+      "castID": 66,
+      "fourCC": "RTE1"
+    },
+    {
+      "sectionID": 144,
+      "castID": 66,
+      "fourCC": "RTE2"
+    },
+    {
+      "sectionID": 205,
+      "castID": 68,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 72,
+      "castID": 69,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 71,
+      "castID": 70,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 74,
+      "castID": 73,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 78,
+      "castID": 77,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 171,
+      "castID": 79,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 166,
+      "castID": 83,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 87,
+      "castID": 84,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 89,
+      "castID": 85,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 86,
+      "castID": 90,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 233,
+      "castID": 92,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 96,
+      "castID": 93,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 97,
+      "castID": 94,
+      "fourCC": "RTE0"
+    },
+    {
+      "sectionID": 100,
+      "castID": 94,
+      "fourCC": "RTE1"
+    },
+    {
+      "sectionID": 101,
+      "castID": 94,
+      "fourCC": "RTE2"
+    },
+    {
+      "sectionID": 234,
+      "castID": 95,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 235,
+      "castID": 102,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 112,
+      "castID": 103,
+      "fourCC": "RTE0"
+    },
+    {
+      "sectionID": 123,
+      "castID": 103,
+      "fourCC": "RTE1"
+    },
+    {
+      "sectionID": 126,
+      "castID": 103,
+      "fourCC": "RTE2"
+    },
+    {
+      "sectionID": 177,
+      "castID": 104,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 106,
+      "castID": 105,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 236,
+      "castID": 109,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 115,
+      "castID": 110,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 237,
+      "castID": 113,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 238,
+      "castID": 116,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 120,
+      "castID": 118,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 57,
+      "castID": 121,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 127,
+      "castID": 125,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 229,
+      "castID": 128,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 277,
+      "castID": 133,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 239,
+      "castID": 148,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 158,
+      "castID": 149,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 31,
+      "castID": 155,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 168,
+      "castID": 159,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 162,
+      "castID": 161,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 176,
+      "castID": 164,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 167,
+      "castID": 165,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 181,
+      "castID": 170,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 117,
+      "castID": 172,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 185,
+      "castID": 179,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 22,
+      "castID": 180,
+      "fourCC": "RTE0"
+    },
+    {
+      "sectionID": 16,
+      "castID": 180,
+      "fourCC": "RTE1"
+    },
+    {
+      "sectionID": 191,
+      "castID": 180,
+      "fourCC": "RTE2"
+    },
+    {
+      "sectionID": 183,
+      "castID": 182,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 186,
+      "castID": 184,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 192,
+      "castID": 188,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 178,
+      "castID": 189,
+      "fourCC": "RTE0"
+    },
+    {
+      "sectionID": 99,
+      "castID": 189,
+      "fourCC": "RTE1"
+    },
+    {
+      "sectionID": 138,
+      "castID": 189,
+      "fourCC": "RTE2"
+    },
+    {
+      "sectionID": 193,
+      "castID": 203,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 215,
+      "castID": 214,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 220,
+      "castID": 218,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 76,
+      "castID": 222,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 227,
+      "castID": 226,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 82,
+      "castID": 230,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 241,
+      "castID": 231,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 249,
+      "castID": 248,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 252,
+      "castID": 251,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 256,
+      "castID": 255,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 264,
+      "castID": 263,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 267,
+      "castID": 266,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 272,
+      "castID": 270,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 273,
+      "castID": 271,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 282,
+      "castID": 281,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 284,
+      "castID": 283,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 287,
+      "castID": 286,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 292,
+      "castID": 291,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 308,
+      "castID": 307,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 314,
+      "castID": 312,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 316,
+      "castID": 315,
+      "fourCC": "RTE0"
+    },
+    {
+      "sectionID": 318,
+      "castID": 315,
+      "fourCC": "RTE1"
+    },
+    {
+      "sectionID": 321,
+      "castID": 315,
+      "fourCC": "RTE2"
+    },
+    {
+      "sectionID": 329,
+      "castID": 328,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 332,
+      "castID": 331,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 364,
+      "castID": 362,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 367,
+      "castID": 366,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 371,
+      "castID": 370,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 377,
+      "castID": 376,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 380,
+      "castID": 379,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 383,
+      "castID": 382,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 387,
+      "castID": 386,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 391,
+      "castID": 390,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 394,
+      "castID": 393,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 397,
+      "castID": 396,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 402,
+      "castID": 401,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 405,
+      "castID": 404,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 423,
+      "castID": 422,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 426,
+      "castID": 425,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 444,
+      "castID": 431,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 447,
+      "castID": 446,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 451,
+      "castID": 450,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 455,
+      "castID": 454,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 457,
+      "castID": 456,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 461,
+      "castID": 460,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 464,
+      "castID": 463,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 474,
+      "castID": 465,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 497,
+      "castID": 496,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 500,
+      "castID": 499,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 519,
+      "castID": 518,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 522,
+      "castID": 521,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 525,
+      "castID": 524,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 528,
+      "castID": 527,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 531,
+      "castID": 530,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 534,
+      "castID": 533,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 537,
+      "castID": 536,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 540,
+      "castID": 539,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 543,
+      "castID": 542,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 546,
+      "castID": 545,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 550,
+      "castID": 549,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 554,
+      "castID": 553,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 557,
+      "castID": 556,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 560,
+      "castID": 559,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 15,
+      "castID": 1024,
+      "fourCC": "CAS*"
+    },
+    {
+      "sectionID": 18,
+      "castID": 1024,
+      "fourCC": "Cinf"
+    },
+    {
+      "sectionID": 4,
+      "castID": 1024,
+      "fourCC": "DRCF"
+    },
+    {
+      "sectionID": 5,
+      "castID": 1024,
+      "fourCC": "FXmp"
+    },
+    {
+      "sectionID": 124,
+      "castID": 1024,
+      "fourCC": "Fmap"
+    },
+    {
+      "sectionID": 151,
+      "castID": 1024,
+      "fourCC": "Lctx"
+    },
+    {
+      "sectionID": 7,
+      "castID": 1024,
+      "fourCC": "MCsL"
+    },
+    {
+      "sectionID": 8,
+      "castID": 1024,
+      "fourCC": "Sord"
+    },
+    {
+      "sectionID": 9,
+      "castID": 1024,
+      "fourCC": "VWFI"
+    },
+    {
+      "sectionID": 213,
+      "castID": 1024,
+      "fourCC": "VWLB"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 152,
+      "castID": 1024,
+      "fourCC": "VWTL"
+    },
+    {
+      "sectionID": 765,
+      "castID": 1024,
+      "fourCC": "VWtc"
+    },
+    {
+      "sectionID": 201,
+      "castID": 1024,
+      "fourCC": "ccl "
+    },
+    {
+      "sectionID": 201,
+      "castID": 1024,
+      "fourCC": "ccl "
+    },
+    {
+      "sectionID": 159,
+      "castID": 1042,
+      "fourCC": "\bK\x00\x12"
+    },
+    {
+      "sectionID": 1259012245,
+      "castID": 771854352,
+      "fourCC": "K~\x00\x93"
+    },
+    {
+      "sectionID": 234919183,
+      "castID": 273414986,
+      "fourCC": "3W\x02B"
+    },
+    {
+      "sectionID": 264717576,
+      "castID": 1258946709,
+      "fourCC": "\x93\xBDP\x10"
+    },
+    {
+      "sectionID": -1794154427,
+      "castID": -28701184,
+      "fourCC": "\x02B\x10K"
+    },
+    {
+      "sectionID": -2063054008,
+      "castID": -1794166783,
+      "fourCC": "\x10K\v\x00"
+    },
+    {
+      "sectionID": 139147008,
+      "castID": 254869893,
+      "fourCC": "K\v\x00\x95"
+    },
+    {
+      "sectionID": 1260781715,
+      "castID": 838960392,
+      "fourCC": "\x0F\x00\x95\x0F"
+    },
+    {
+      "sectionID": 1459765776,
+      "castID": 285250355,
+      "fourCC": "\x01\x85\bK"
+    },
+    {
+      "sectionID": -1877980408,
+      "castID": 1140927489,
+      "fourCC": "D\xD8D\xD0"
+    },
+    {
+      "sectionID": -263919548,
+      "castID": 25491524,
+      "fourCC": "\b\x01\x84\x00"
+    },
+    {
+      "sectionID": 54730246,
+      "castID": 1140345374,
+      "fourCC": "\x8ABW\x02"
+    },
+    {
+      "sectionID": 273826391,
+      "castID": 1344602506,
+      "fourCC": "\x18\x01\x84\x9A"
+    },
+    {
+      "sectionID": 1275731969,
+      "castID": 408029712,
+      "fourCC": "\x18L\x00K"
+    },
+    {
+      "sectionID": 1158762499,
+      "castID": 27021534,
+      "fourCC": "\x05\x01A\b"
+    },
+    {
+      "sectionID": 6617930,
+      "castID": 1230438723,
+      "fourCC": "\x00d\x01A"
+    },
+    {
+      "sectionID": 40114944,
+      "castID": 37945700,
+      "fourCC": "\x18RBW"
+    },
+    {
+      "sectionID": 1459765783,
+      "castID": 83968305,
+      "fourCC": "\x03e\x1ET"
+    },
+    {
+      "sectionID": 1244878593,
+      "castID": 1106658678,
+      "fourCC": "W\x03B\x04"
+    },
+    {
+      "sectionID": 60510211,
+      "castID": 21077072,
+      "fourCC": "\bI\xF7P"
+    },
+    {
+      "sectionID": -128972969,
+      "castID": -96139191,
+      "fourCC": "\x07W\x02C"
+    },
+    {
+      "sectionID": 1140543518,
+      "castID": -61858304,
+      "fourCC": "P\x1E\x00C"
+    },
+    {
+      "sectionID": 1342438992,
+      "castID": 503333887,
+      "fourCC": "C\x00\x01\x90"
+    },
+    {
+      "sectionID": 1096106241,
+      "castID": 1096630620,
+      "fourCC": "\x1E\x04C^"
+    },
+    {
+      "sectionID": 50434133,
+      "castID": 26236481,
+      "fourCC": "\x90^A\x04"
+    },
+    {
+      "sectionID": 1124467088,
+      "castID": 26222080,
+      "fourCC": "R\x01A\x07"
+    },
+    {
+      "sectionID": 9768198,
+      "castID": 117541409,
+      "fourCC": "\x01\xA6\x00C"
+    },
+    {
+      "sectionID": 1141510220,
+      "castID": 37882416,
+      "fourCC": "\x01A3W"
+    },
+    {
+      "sectionID": 1126454288,
+      "castID": 26222080,
+      "fourCC": "\x90\x01A\t"
+    },
+    {
+      "sectionID": -2008709307,
+      "castID": -1991931835,
+      "fourCC": "\x8AE\x89E"
+    },
+    {
+      "sectionID": -1941599419,
+      "castID": -1924821947,
+      "fourCC": "\x8EE\x8DE"
+    },
+    {
+      "sectionID": -1874489531,
+      "castID": -1857712059,
+      "fourCC": "\x92E\x91E"
+    },
+    {
+      "sectionID": -1807379643,
+      "castID": -1790602171,
+      "fourCC": "\x96E\x95E"
+    },
+    {
+      "sectionID": 574854981,
+      "castID": 1099321375,
+      "fourCC": "C\x9AP("
+    },
+    {
+      "sectionID": 68353,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    }
+  ]
+}

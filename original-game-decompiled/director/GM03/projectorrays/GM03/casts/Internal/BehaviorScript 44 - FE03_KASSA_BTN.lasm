@@ -1,0 +1,101 @@
+property pSprite, pMem, pEnable
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 16 ........................... <the spriteNum of me>
+  [  4] setprop 15 .............................. set pSprite to the spriteNum of me
+  [  6] pushzero ................................ <0>
+  [  7] setprop 19 .............................. set pEnable to 0
+  [  9] pushzero ................................ <0>
+  [ 10] pushsymb 21 ............................. <#addChannel>
+  [ 12] pushsymb 283 ............................ <#KasKey>
+  [ 15] getprop 15 .............................. <pSprite>
+  [ 17] pusharglistnoret 4 ...................... <0, #addChannel, #KasKey, pSprite>
+  [ 19] extcall 20 .............................. sendSprite(0, #addChannel, #KasKey, pSprite)
+  [ 21] ret
+end
+
+on mouseEnter me
+  [  0] getprop 19 .............................. <pEnable>
+  [  2] not ..................................... <not pEnable>
+  [  3] jmpifz [  7] ............................ if not pEnable then
+  [  6] ret ..................................... exit
+  [  7] pushsymb 3 .............................. <#gCursor>
+  [  9] pusharglistnoret 1 ...................... <gCursor>
+  [ 11] pushvarref 29 ........................... <setState_Active>
+  [ 13] objcallv4 1 ............................. setState_Active(gCursor)
+  [ 15] ret
+end
+
+on mouseLeave me
+  [  0] getprop 19 .............................. <pEnable>
+  [  2] not ..................................... <not pEnable>
+  [  3] jmpifz [  7] ............................ if not pEnable then
+  [  6] ret ..................................... exit
+  [  7] pushsymb 3 .............................. <#gCursor>
+  [  9] pusharglistnoret 1 ...................... <gCursor>
+  [ 11] pushvarref 30 ........................... <setState_Default>
+  [ 13] objcallv4 1 ............................. setState_Default(gCursor)
+  [ 15] ret
+end
+
+on mouseDown me
+  [  0] getprop 19 .............................. <pEnable>
+  [  2] not ..................................... <not pEnable>
+  [  3] jmpifz [  7] ............................ if not pEnable then
+  [  6] ret ..................................... exit
+  [  7] pushzero ................................ <0>
+  [  8] setprop 19 .............................. set pEnable to 0
+  [ 10] getprop 15 .............................. <pSprite>
+  [ 12] getprop 17 .............................. <pMem>
+  [ 14] pushint8 1 .............................. <1>
+  [ 16] add ..................................... <pMem + 1>
+  [ 17] pushint8 35 ............................. <35>
+  [ 19] set 6 ................................... set the memberNum of sprite pSprite to pMem + 1
+  [ 21] pushzero ................................ <0>
+  [ 22] pushsymb 130 ............................ <#KasKey_Select>
+  [ 24] getprop 15 .............................. <pSprite>
+  [ 26] pusharglistnoret 3 ...................... <0, #KasKey_Select, pSprite>
+  [ 28] extcall 20 .............................. sendSprite(0, #KasKey_Select, pSprite)
+  [ 30] ret
+end
+
+on reset me
+  [  0] getprop 15 .............................. <pSprite>
+  [  2] getprop 17 .............................. <pMem>
+  [  4] pushint8 35 ............................. <35>
+  [  6] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [  8] ret
+end
+
+on enable me
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 19 .............................. set pEnable to 1
+  [  4] getprop 15 .............................. <pSprite>
+  [  6] pushint8 35 ............................. <35>
+  [  8] get 6 ................................... <the memberNum of sprite pSprite>
+  [ 10] setprop 17 .............................. set pMem to the memberNum of sprite pSprite
+  [ 12] getprop 15 .............................. <pSprite>
+  [ 14] pusharglist 1 ........................... <pSprite>
+  [ 16] extcall 303 ............................. <rollOver(pSprite)>
+  [ 19] jmpifz [ 30] ............................ if rollOver(pSprite) then
+  [ 22] pushsymb 3 .............................. <#gCursor>
+  [ 24] pusharglistnoret 1 ...................... <gCursor>
+  [ 26] pushvarref 29 ........................... <setState_Active>
+  [ 28] objcallv4 1 ............................. setState_Active(gCursor)
+  [ 30] ret
+end
+
+on Disable me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 19 .............................. set pEnable to 0
+  [  3] getprop 15 .............................. <pSprite>
+  [  5] pusharglist 1 ........................... <pSprite>
+  [  7] extcall 303 ............................. <rollOver(pSprite)>
+  [ 10] jmpifz [ 21] ............................ if rollOver(pSprite) then
+  [ 13] pushsymb 3 .............................. <#gCursor>
+  [ 15] pusharglistnoret 1 ...................... <gCursor>
+  [ 17] pushvarref 30 ........................... <setState_Default>
+  [ 19] objcallv4 1 ............................. setState_Default(gCursor)
+  [ 21] ret
+end

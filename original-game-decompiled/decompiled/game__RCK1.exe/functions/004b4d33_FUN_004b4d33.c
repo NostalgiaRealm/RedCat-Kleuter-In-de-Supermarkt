@@ -1,0 +1,62 @@
+
+/* ==== FUN_004b4d33 @ 004b4d33 ==== 
+ * signature: undefined * __stdcall FUN_004b4d33(void)
+ * body: 004b4d33-004b4f04
+ */
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined * FUN_004b4d33(void)
+
+{
+  if (DAT_0052b1c8 == '\0') {
+    DAT_0052b1c8 = '\x01';
+    _DAT_00536038 = FUN_004b4c78;
+    _DAT_0053603c = FUN_004b4c8f;
+    _DAT_00536040 = FUN_004b4ca8;
+    _DAT_00536044 = FUN_004b4f0d;
+    _DAT_00536048 = FUN_004b4f8e;
+    _DAT_0053604c = FUN_004b50cb;
+    _DAT_00536050 = FUN_004b5139;
+    _DAT_00536054 = FUN_004b5157;
+    _DAT_00536058 = FUN_004b51a5;
+    _DAT_0053605c = FUN_004b520e;
+    _DAT_00536060 = FUN_004b5216;
+    _DAT_00536064 = FUN_004b521e;
+    _DAT_00536068 = FUN_004b5226;
+    _DAT_0053606c = FUN_004b522e;
+    _DAT_00536070 = FUN_004b5236;
+    _DAT_00536074 = FUN_004b523e;
+    _DAT_00536078 = FUN_004b5246;
+    _DAT_0053607c = FUN_004b524e;
+    _DAT_00536080 = FUN_004b5256;
+    _DAT_00536084 = FUN_004b52ac;
+    _DAT_00536088 = FUN_004b5302;
+    _DAT_0053608c = FUN_004b534f;
+    _DAT_00536090 = FUN_004b53a6;
+    _DAT_00536094 = FUN_004b53f0;
+    _DAT_00536098 = FUN_004b5444;
+    _DAT_0053609c = FUN_004b544c;
+    _DAT_005360a0 = FUN_004b5454;
+    _DAT_005360a4 = FUN_004b545c;
+    _DAT_005360a8 = FUN_004b5464;
+    _DAT_005360ac = FUN_004b546c;
+    _DAT_005360b0 = FUN_004b5474;
+    _DAT_005360b4 = FUN_004b555b;
+    _DAT_005360b8 = FUN_004b5573;
+    _DAT_005360bc = FUN_004b55a0;
+    _DAT_005360c0 = FUN_004b55e3;
+    _DAT_005360c4 = FUN_004b5629;
+    _DAT_005360c8 = FUN_004b5661;
+    _DAT_005360cc = FUN_004b5681;
+    _DAT_005360d0 = FUN_004b547c;
+    _DAT_005360d4 = FUN_004b54c7;
+    _DAT_005360d8 = FUN_004b550d;
+    _DAT_005360dc = FUN_004b5515;
+    _DAT_005360e0 = FUN_004b56a6;
+    _DAT_005360e4 = FUN_004b56ae;
+  }
+  return &DAT_00536038;
+}
+
+

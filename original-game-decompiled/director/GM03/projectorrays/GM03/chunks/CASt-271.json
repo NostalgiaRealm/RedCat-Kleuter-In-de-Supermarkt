@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 112,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 2282892289,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 17,
+    "scriptSrcText": "",
+    "name": "FE03_LBD"
+  },
+  "member": {
+    "scriptType": 1
+  }
+}

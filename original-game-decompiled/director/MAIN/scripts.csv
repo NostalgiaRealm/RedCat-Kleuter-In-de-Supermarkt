@@ -1,0 +1,11 @@
+script,member,memberName,scriptType,lscrSection,lscrFileOffset,length,handlers,properties,globals
+1,3,,movie,48,0x4632,234,1,,gCursor gAppSettings
+2,4,CheckScript,score,50,0x4724,1530,8,pFS pFH pProject_Path pProject_File pCdromDrives_List pDRF_INI_File pDRF_INI_Section pDRF_INI_Key pDRF_INI_Code,gAppSettings
+3,5,Button,score,51,0x4d26,770,8,pCB_Class pCB_Method pCB_Arg pSprite pMem pLoc pEventFlag pEnable,
+4,6,,score,54,0x5030,876,7,pFS pFH pBTN_Channels pCRS_L pCRS_T pCRS_R pCRS_B,gAppSettings
+5,7,,score,57,0x53a4,348,3,pFS pFH,
+6,8,BTN,score,58,0x5508,564,6,pLabel pFS pFR pSprite pMem pLoc pMemList pEnable pPlace_Flag,
+7,14,APPSETTINGS,movie,165,0x5744,1874,1,,gAppSettings
+8,43,Class_Cursor,parent,129,0x5e9e,336,4,pSprite pMem,
+9,52,ZZZ,score,84,0x5ff6,300,3,pDown_Flag,
+10,74,Video Frame,score,85,0x612a,644,5,pFS pDown_Flag pVideo_Channel pVideo_Mem pVideo_Present pVideo_Duration,

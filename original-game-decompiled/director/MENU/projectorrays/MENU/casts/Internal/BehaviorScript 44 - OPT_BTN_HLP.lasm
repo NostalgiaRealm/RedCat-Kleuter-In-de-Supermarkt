@@ -1,0 +1,137 @@
+property pSprite, pMemList, pSwitch, pMem1, pMem2
+global gAppSettings
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 93 ........................... <the spriteNum of me>
+  [  4] setprop 47 .............................. set pSprite to the spriteNum of me
+  [  6] getprop 47 .............................. <pSprite>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] get 6 ................................... <the memberNum of sprite pSprite>
+  [ 12] setlocal 0 .............................. set myMem to the memberNum of sprite pSprite
+  [ 14] getlocal 0 .............................. <myMem>
+  [ 16] getlocal 0 .............................. <myMem>
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] add ..................................... <myMem + 1>
+  [ 21] pusharglist 2 ........................... <[myMem, myMem + 1]>
+  [ 23] pushlist ................................ <[myMem, myMem + 1]>
+  [ 24] getlocal 0 .............................. <myMem>
+  [ 26] pushint8 2 .............................. <2>
+  [ 28] add ..................................... <myMem + 2>
+  [ 29] getlocal 0 .............................. <myMem>
+  [ 31] pushint8 3 .............................. <3>
+  [ 33] add ..................................... <myMem + 3>
+  [ 34] pusharglist 2 ........................... <[myMem + 2, myMem + 3]>
+  [ 36] pushlist ................................ <[myMem + 2, myMem + 3]>
+  [ 37] pusharglist 2 ........................... <[[myMem, myMem + 1], [myMem + 2, myMem + 3]]>
+  [ 39] pushlist ................................ <[[myMem, myMem + 1], [myMem + 2, myMem + 3]]>
+  [ 40] setprop 94 .............................. set pMemList to [[myMem, myMem + 1], [myMem + 2, myMem + 3]]
+  [ 42] getglobal 8 ............................. <gAppSettings>
+  [ 44] pushsymb 245 ............................ <#HELP>
+  [ 46] pusharglist 2 ........................... <gAppSettings, #HELP>
+  [ 48] extcall 7 ............................... <getaProp(gAppSettings, #HELP)>
+  [ 50] pushint8 1 .............................. <1>
+  [ 52] add ..................................... <getaProp(gAppSettings, #HELP) + 1>
+  [ 53] setprop 382 ............................. set pSwitch to getaProp(gAppSettings, #HELP) + 1
+  [ 56] getprop 94 .............................. <pMemList>
+  [ 58] getprop 382 ............................. <pSwitch>
+  [ 61] pusharglist 2 ........................... <pMemList, pSwitch>
+  [ 63] extcall 66 .............................. <getAt(pMemList, pSwitch)>
+  [ 65] setlocal 8 .............................. set myMemList to getAt(pMemList, pSwitch)
+  [ 67] getlocal 8 .............................. <myMemList>
+  [ 69] pushint8 1 .............................. <1>
+  [ 71] pusharglist 2 ........................... <myMemList, 1>
+  [ 73] extcall 66 .............................. <getAt(myMemList, 1)>
+  [ 75] setprop 383 ............................. set pMem1 to getAt(myMemList, 1)
+  [ 78] getlocal 8 .............................. <myMemList>
+  [ 80] pushint8 2 .............................. <2>
+  [ 82] pusharglist 2 ........................... <myMemList, 2>
+  [ 84] extcall 66 .............................. <getAt(myMemList, 2)>
+  [ 86] setprop 384 ............................. set pMem2 to getAt(myMemList, 2)
+  [ 89] getprop 47 .............................. <pSprite>
+  [ 91] getprop 383 ............................. <pMem1>
+  [ 94] pushint8 35 ............................. <35>
+  [ 96] set 6 ................................... set the memberNum of sprite pSprite to pMem1
+  [ 98] pushzero ................................ <0>
+  [ 99] pushsymb 96 ............................. <#addChannel>
+  [101] pushsymb 375 ............................ <#BTN_HLP>
+  [104] getprop 47 .............................. <pSprite>
+  [106] pusharglistnoret 4 ...................... <0, #addChannel, #BTN_HLP, pSprite>
+  [108] extcall 49 .............................. sendSprite(0, #addChannel, #BTN_HLP, pSprite)
+  [110] ret
+end
+
+on switch me
+  [  0] getprop 382 ............................. <pSwitch>
+  [  3] pushint8 1 .............................. <1>
+  [  5] eq ...................................... <pSwitch = 1>
+  [  6] jmpifz [ 17] ............................ if pSwitch = 1 then / else
+  [  9] pushint8 2 .............................. <2>
+  [ 11] setprop 382 ............................. set pSwitch to 2
+  [ 14] jmp [ 22]
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] setprop 382 ............................. set pSwitch to 1
+  [ 22] getglobal 8 ............................. <gAppSettings>
+  [ 24] pushsymb 245 ............................ <#HELP>
+  [ 26] getprop 382 ............................. <pSwitch>
+  [ 29] pushint8 1 .............................. <1>
+  [ 31] sub ..................................... <pSwitch - 1>
+  [ 32] pusharglistnoret 3 ...................... <gAppSettings, #HELP, pSwitch - 1>
+  [ 34] extcall 183 ............................. setaProp(gAppSettings, #HELP, pSwitch - 1)
+  [ 36] getprop 94 .............................. <pMemList>
+  [ 38] getprop 382 ............................. <pSwitch>
+  [ 41] pusharglist 2 ........................... <pMemList, pSwitch>
+  [ 43] extcall 66 .............................. <getAt(pMemList, pSwitch)>
+  [ 45] setlocal 0 .............................. set myMemList to getAt(pMemList, pSwitch)
+  [ 47] getlocal 0 .............................. <myMemList>
+  [ 49] pushint8 1 .............................. <1>
+  [ 51] pusharglist 2 ........................... <myMemList, 1>
+  [ 53] extcall 66 .............................. <getAt(myMemList, 1)>
+  [ 55] setprop 383 ............................. set pMem1 to getAt(myMemList, 1)
+  [ 58] getlocal 0 .............................. <myMemList>
+  [ 60] pushint8 2 .............................. <2>
+  [ 62] pusharglist 2 ........................... <myMemList, 2>
+  [ 64] extcall 66 .............................. <getAt(myMemList, 2)>
+  [ 66] setprop 384 ............................. set pMem2 to getAt(myMemList, 2)
+  [ 69] getprop 47 .............................. <pSprite>
+  [ 71] getprop 383 ............................. <pMem1>
+  [ 74] pushint8 35 ............................. <35>
+  [ 76] set 6 ................................... set the memberNum of sprite pSprite to pMem1
+  [ 78] ret
+end
+
+on mouseEnter me
+  [  0] getprop 47 .............................. <pSprite>
+  [  2] getprop 384 ............................. <pMem2>
+  [  5] pushint8 35 ............................. <35>
+  [  7] set 6 ................................... set the memberNum of sprite pSprite to pMem2
+  [  9] pushsymb 3 .............................. <#gCursor>
+  [ 11] pusharglistnoret 1 ...................... <gCursor>
+  [ 13] pushvarref 45 ........................... <setState_Active>
+  [ 15] objcallv4 1 ............................. setState_Active(gCursor)
+  [ 17] ret
+end
+
+on mouseLeave me
+  [  0] getprop 47 .............................. <pSprite>
+  [  2] getprop 383 ............................. <pMem1>
+  [  5] pushint8 35 ............................. <35>
+  [  7] set 6 ................................... set the memberNum of sprite pSprite to pMem1
+  [  9] pushsymb 3 .............................. <#gCursor>
+  [ 11] pusharglistnoret 1 ...................... <gCursor>
+  [ 13] pushvarref 44 ........................... <setState_Default>
+  [ 15] objcallv4 1 ............................. setState_Default(gCursor)
+  [ 17] ret
+end
+
+on mouseDown me
+  [  0] pushzero ................................ <0>
+  [  1] pushsymb 225 ............................ <#BTN_Help>
+  [  3] getprop 382 ............................. <pSwitch>
+  [  6] pusharglistnoret 3 ...................... <0, #BTN_Help, pSwitch>
+  [  8] extcall 49 .............................. sendSprite(0, #BTN_Help, pSwitch)
+  [ 10] getparam 0 .............................. <me>
+  [ 12] pusharglistnoret 1 ...................... <me>
+  [ 14] localcall 1 ............................. switch(me)
+  [ 16] ret
+end

@@ -1,0 +1,161 @@
+script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,12,Movie,movie,prepareMovie,,,92,0x1fe4e,20
+1,12,Movie,movie,stopMovie,,,118,0x1fe68,7
+2,13,Handlers,movie,getLetterList,wString,myLST myC i,92,0x1ff62,59
+2,13,Handlers,movie,getLetterListNotInWord,wList,myLST i,170,0x1ffb0,88
+2,13,Handlers,movie,ShuffleList,wList,myFirstVal myLST1 myLST2 myC myIndex,274,0x20018,204
+3,14,RandomIndexUnit,parent,new,me,,92,0x201f2,27
+3,14,RandomIndexUnit,parent,add,me wLabel wCount,myLST1 i,130,0x20218,93
+3,14,RandomIndexUnit,parent,get,me wLabel,myPos myIndex mySize myData,246,0x2028c,135
+3,14,RandomIndexUnit,parent,shuffle,me wList,myLST1 myLST2 myC myIndex,412,0x20332,115
+4,15,List_Handlers,movie,ShuffleList,wList,myFirstVal myLST1 myLST2 myC myIndex,92,0x204d8,204
+5,16,FileIO_Handlers,movie,readTextFile,wFile,myFileIO myFileString,92,0x2065e,49
+6,17,Init,score,beginSprite,me,,92,0x20746,8
+7,18,Class_Cursor,parent,new,me,,92,0x207e0,19
+7,18,Class_Cursor,parent,setState_Default,me,,118,0x207fa,9
+7,18,Class_Cursor,parent,setState_Active,me,,132,0x20808,12
+7,18,Class_Cursor,parent,setState_Select,me,,148,0x20818,12
+8,19,BTN_BACK,score,beginSprite,me,,92,0x20938,45
+8,19,BTN_BACK,score,exitFrame,me,,148,0x20970,92
+8,19,BTN_BACK,score,startflash,me,,260,0x209e0,9
+8,19,BTN_BACK,score,stopFlash,me,,276,0x209f0,12
+8,19,BTN_BACK,score,enable,me,,294,0x20a02,5
+8,19,BTN_BACK,score,mouseEnter,me,,306,0x20a0e,27
+8,19,BTN_BACK,score,mouseLeave,me,,342,0x20a32,24
+8,19,BTN_BACK,score,mouseDown,me,,374,0x20a52,31
+9,22,FE05_FRAME,score,endSprite,me,,92,0x20c60,11
+9,22,FE05_FRAME,score,beginSprite,me,myData myFile i,108,0x20c70,817
+9,22,FE05_FRAME,score,idle,me,myMH myMV myRH myRV,1062,0x2102a,101
+9,22,FE05_FRAME,score,CP_Init,me wFile,myPos,1184,0x210a4,143
+9,22,FE05_FRAME,score,CP_Passed,me wName,myCPList myProp,1360,0x21154,71
+9,22,FE05_FRAME,score,exitFrame,me,,1452,0x211b0,148
+9,22,FE05_FRAME,score,EventDone,me,,1636,0x21268,8
+9,22,FE05_FRAME,score,InitFrame,me,i myChannel,1650,0x21276,86
+9,22,FE05_FRAME,score,RenderNewWord,me,myIndex myWordData myTempIDX,1760,0x212e4,200
+9,22,FE05_FRAME,score,DisplayNewWord,me,myDist myWord_LocH letterIndex myLocH,1996,0x213d0,110
+9,22,FE05_FRAME,score,PlayAgain,me,i myChannel,2130,0x21456,74
+9,22,FE05_FRAME,score,RCUL_WalkIn,me,,2226,0x214b6,17
+9,22,FE05_FRAME,score,RCUL_WalkIn_Done,me,,2254,0x214d2,51
+9,22,FE05_FRAME,score,RCUL_OFF,me,myFile,2318,0x21512,24
+9,22,FE05_FRAME,score,RCUL_ON,me,myFile,2356,0x21538,54
+9,22,FE05_FRAME,score,RCUL_WalkOut,me,,2426,0x2157e,17
+9,22,FE05_FRAME,score,RCUL_WalkOutDone,me,,2452,0x21598,5
+9,22,FE05_FRAME,score,StartGame,me,,2464,0x215a4,5
+9,22,FE05_FRAME,score,BC_GoIn,me,myIDX,2476,0x215b0,107
+9,22,FE05_FRAME,score,BC_SZ_Init,me,myNum,2608,0x21634,153
+9,22,FE05_FRAME,score,BC_SZ1,me,myFile,2782,0x216e2,45
+9,22,FE05_FRAME,score,BC_SZ2,me,,2842,0x2171e,31
+9,22,FE05_FRAME,score,BC_SZ3,me,,2882,0x21746,19
+9,22,FE05_FRAME,score,BC_Q_INIT,me,,2910,0x21762,418
+9,22,FE05_FRAME,score,BC_Q1,me,myFile,3368,0x2192c,45
+9,22,FE05_FRAME,score,BC_Q2,me,,3428,0x21968,31
+9,22,FE05_FRAME,score,BC_Q3,me,,3470,0x21992,19
+9,22,FE05_FRAME,score,BC_Q_DONE,me,myChannel,3500,0x219b0,47
+9,22,FE05_FRAME,score,select,me wChannel,myChannel myIDX,3560,0x219ec,97
+9,22,FE05_FRAME,score,BC_AW1,me,myIDX myFile,3682,0x21a66,52
+9,22,FE05_FRAME,score,BC_AW2,me,,3750,0x21aaa,9
+9,22,FE05_FRAME,score,BC_AR1,me,,3766,0x21aba,28
+9,22,FE05_FRAME,score,BC_AR1B,me,,3804,0x21ae0,29
+9,22,FE05_FRAME,score,BC_AR2,me,myIDX myFile,3844,0x21b08,52
+9,22,FE05_FRAME,score,BC_AR3,me,myFile,3912,0x21b4c,39
+9,22,FE05_FRAME,score,BC_AR4,me,,3964,0x21b80,43
+9,22,FE05_FRAME,score,BC_AR5,me,,4018,0x21bb6,19
+9,22,FE05_FRAME,score,BC_A_Done,me,,4046,0x21bd2,28
+9,22,FE05_FRAME,score,BC_GoOut,me,,4084,0x21bf8,14
+9,22,FE05_FRAME,score,LB_Remove,me,myChannel,4106,0x21c0e,59
+9,22,FE05_FRAME,score,endGame,me,,4180,0x21c58,47
+9,22,FE05_FRAME,score,HOERA_INIT,me,,4242,0x21c96,21
+9,22,FE05_FRAME,score,HOERA_2,me,myFile,4274,0x21cb6,26
+9,22,FE05_FRAME,score,HOERA_3,me,,4312,0x21cdc,18
+9,22,FE05_FRAME,score,HOERA_4,me,,4338,0x21cf6,5
+9,22,FE05_FRAME,score,BTN_BACK,me,myChannel,4350,0x21d02,163
+9,22,FE05_FRAME,score,GO_MENU,me,,4542,0x21dc2,89
+9,22,FE05_FRAME,score,fadeOut,me,myVolume,4644,0x21e28,61
+9,22,FE05_FRAME,score,addChannel,me wLabel wChannel,,4724,0x21e78,124
+10,23,FE05_WL,movie,getWordDataList,wNiveau,myList,92,0x22ca4,3495
+11,24,FE05_RCUL_BODY,score,beginSprite,me,myPath myVolume myChannel,92,0x24500,281
+11,24,FE05_RCUL_BODY,score,endSprite,me,,426,0x2464e,22
+11,24,FE05_RCUL_BODY,score,exitFrame,me,,456,0x2466c,560
+11,24,FE05_RCUL_BODY,score,default,me,,1092,0x248e8,155
+11,24,FE05_RCUL_BODY,score,WalkIn,me,,1270,0x2499a,9
+11,24,FE05_RCUL_BODY,score,WalkOut,me,,1286,0x249aa,24
+11,24,FE05_RCUL_BODY,score,halt,me,,1318,0x249ca,37
+11,24,FE05_RCUL_BODY,score,AX,me,,1362,0x249f6,13
+11,24,FE05_RCUL_BODY,score,A1,me,,1380,0x24a08,13
+11,24,FE05_RCUL_BODY,score,A2,me,,1398,0x24a1a,13
+11,24,FE05_RCUL_BODY,score,A3,me,,1416,0x24a2c,13
+11,24,FE05_RCUL_BODY,score,A4,me,,1434,0x24a3e,13
+11,24,FE05_RCUL_BODY,score,A5,me,,1452,0x24a50,13
+11,24,FE05_RCUL_BODY,score,A6,me,,1470,0x24a62,13
+11,24,FE05_RCUL_BODY,score,S1,me,,1488,0x24a74,10
+11,24,FE05_RCUL_BODY,score,SX,me,,1502,0x24a82,10
+11,24,FE05_RCUL_BODY,score,B1,me,,1516,0x24a90,12
+11,24,FE05_RCUL_BODY,score,BX,me,,1534,0x24aa2,18
+11,24,FE05_RCUL_BODY,score,MX,me,,1556,0x24ab8,13
+11,24,FE05_RCUL_BODY,score,M1,me,,1574,0x24aca,13
+11,24,FE05_RCUL_BODY,score,M2,me,,1592,0x24adc,13
+11,24,FE05_RCUL_BODY,score,setBTN_Channel,me wChannel,,1610,0x24aee,6
+12,25,FE05_RCUL_MOND,score,beginSprite,me,,92,0x24f9a,51
+12,25,FE05_RCUL_MOND,score,exitFrame,me,,154,0x24fd8,114
+12,25,FE05_RCUL_MOND,score,stop,me,,294,0x25064,12
+12,25,FE05_RCUL_MOND,score,open,me,,310,0x25074,19
+12,25,FE05_RCUL_MOND,score,Talk,me,,334,0x2508c,37
+13,26,FE05_RCUL_OOG,score,beginSprite,me,,92,0x25222,77
+13,26,FE05_RCUL_OOG,score,exitFrame,me,,180,0x2527a,111
+13,26,FE05_RCUL_OOG,score,stop,me,,314,0x25300,12
+13,26,FE05_RCUL_OOG,score,Start,me,,332,0x25312,45
+14,27,FE05_BC_BODY,score,beginSprite,me,,92,0x25488,57
+14,27,FE05_BC_BODY,score,exitFrame,me,myChannel,162,0x254ce,643
+14,27,FE05_BC_BODY,score,WalkIn,me,,894,0x257aa,12
+14,27,FE05_BC_BODY,score,WalkOut,me,,912,0x257bc,26
+14,27,FE05_BC_BODY,score,setData,me wCharacter wMem,myChannel,944,0x257dc,235
+14,27,FE05_BC_BODY,score,halt,me,,1218,0x258ee,34
+14,27,FE05_BC_BODY,score,setBordMem,me wMem,,1258,0x25916,12
+14,27,FE05_BC_BODY,score,c,me,,1276,0x25928,10
+14,27,FE05_BC_BODY,score,MX,me,,1290,0x25936,17
+14,27,FE05_BC_BODY,score,M1,me,,1312,0x2594c,17
+14,27,FE05_BC_BODY,score,M2,me,,1334,0x25962,17
+15,28,FE05_BC_MOND,score,beginSprite,me,,92,0x25c7e,43
+15,28,FE05_BC_MOND,score,exitFrame,me,,144,0x25cb2,109
+15,28,FE05_BC_MOND,score,setMem,me,,278,0x25d38,9
+15,28,FE05_BC_MOND,score,stop,me,,292,0x25d46,12
+15,28,FE05_BC_MOND,score,open,me,,308,0x25d56,19
+15,28,FE05_BC_MOND,score,Talk,me,,332,0x25d6e,36
+16,29,FE05_BC_OOG,score,beginSprite,me,,92,0x25f2a,59
+16,29,FE05_BC_OOG,score,exitFrame,me,,160,0x25f6e,106
+16,29,FE05_BC_OOG,score,stop,me,,288,0x25fee,12
+16,29,FE05_BC_OOG,score,Start,me,,304,0x25ffe,52
+17,30,FE05_LB,score,beginSprite,me,myPath myVolume,92,0x26178,134
+17,30,FE05_LB,score,exitFrame,me,,256,0x2621c,238
+17,30,FE05_LB,score,halt,me,,532,0x26330,4
+17,30,FE05_LB,score,setCallBack,me,,542,0x2633a,6
+17,30,FE05_LB,score,reset,me wLetter wLocH,,554,0x26346,66
+17,30,FE05_LB,score,hideLetter,me,,638,0x2639a,25
+17,30,FE05_LB,score,showLetter,me,,670,0x263ba,9
+17,30,FE05_LB,score,Plof,me,,686,0x263ca,45
+18,31,FE05_TS,score,beginSprite,me,myRef myMem myPath myVolume,92,0x2663e,170
+18,31,FE05_TS,score,exitFrame,me,,298,0x2670c,118
+18,31,FE05_TS,score,Plof,me,,442,0x2679c,9
+18,31,FE05_TS,score,init,me wIndex,,458,0x267ac,65
+18,31,FE05_TS,score,resetPos,me,,538,0x267fc,31
+18,31,FE05_TS,score,enable,me,,578,0x26824,23
+18,31,FE05_TS,score,Disable,me,,608,0x26842,22
+18,31,FE05_TS,score,mouseEnter,me,,636,0x2685e,16
+18,31,FE05_TS,score,mouseLeave,me,,656,0x26872,16
+18,31,FE05_TS,score,mouseDown,me,,676,0x26886,36
+19,32,FE05_EC_BODY,score,beginSprite,me,myPath myVolume,92,0x26b74,124
+19,32,FE05_EC_BODY,score,endSprite,me,,242,0x26c0a,22
+19,32,FE05_EC_BODY,score,exitFrame,me,,272,0x26c28,520
+19,32,FE05_EC_BODY,score,WalkIn,me,,856,0x26e70,12
+19,32,FE05_EC_BODY,score,WalkOut,me,,874,0x26e82,48
+19,32,FE05_EC_BODY,score,halt,me,,934,0x26ebe,40
+20,33,FE05_EC_OOG,score,beginSprite,me,,92,0x270f0,77
+20,33,FE05_EC_OOG,score,exitFrame,me,,180,0x27148,111
+20,33,FE05_EC_OOG,score,stop,me,,314,0x271ce,12
+20,33,FE05_EC_OOG,score,Start,me,,332,0x271e0,45
+21,34,FE05_SCORE,score,beginSprite,me,,92,0x27356,30
+21,34,FE05_SCORE,score,exitFrame,me,,134,0x27380,67
+21,34,FE05_SCORE,score,startflash,me,,218,0x273d4,9
+21,34,FE05_SCORE,score,stopFlash,me,,234,0x273e4,15
+21,34,FE05_SCORE,score,setOFF,me,,256,0x273fa,9
+21,34,FE05_SCORE,score,halt,me,,272,0x2740a,4

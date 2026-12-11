@@ -1,0 +1,26 @@
+script,member,memberName,scriptType,lscrSection,lscrFileOffset,length,handlers,properties,globals
+1,2,M_Movie,movie,19,0xbd34,430,3,,gCursor gAppSettings gSND_MenuMusic
+2,4,FRAME_QUIT,score,23,0xbeea,308,3,pFS,
+3,6,SND_MODULE,parent,26,0xc026,340,2,pPath_Audio_Music pPath_Audio_Voice pPath_Audio_SndFx pLevel_Audio_Music pLevel_Audio_Voice pLevel_Audio_SndFx pMusic,
+4,22,Class_Cursor,parent,29,0xc182,336,4,pSprite pMem,
+5,23,Init,score,30,0xc2da,146,1,,
+6,24,RandomIndexUnit,parent,36,0xc374,734,4,pLabel_List pIndex_List pSize_List pData_List,
+7,25,FileIO_Handlers,movie,44,0xc65a,224,1,,
+8,28,BTN,score,48,0xc742,564,6,pLabel pFS pFR pSprite pMem pLoc pMemList pEnable pPlace_Flag,
+9,32,MNU_FRAME,score,49,0xc97e,3722,21,pFS pFH pNextFS pFR pBTN_NAV_Channels pRollSndID pSND_BTN_1 pSND_BTN_2 pRCUL_Channel pPath_Audio_Music pPath_Audio_Voice pPath_Audio_SndFx pLevel_Audio_Music pLevel_Audio_Voice pLevel_Audio_SndFx pSelected_GameID pRIU pAudioCueList pAudioCueChannel pTalkFile_Flag pTalkFile pCP_Flag pCP_Frame pCP_Index pCP_Count pCP_NextTime pCP_NextName pCP_Time_List pCP_Name_List pCPD_NameList pCPD_FileList pCPD_CPNamesList pCPD_CPTimesList pVScale_Music pVScale_Count pVScale_Index pCRS_L pCRS_T pCRS_R pCRS_B,gCursor gAppSettings gSND_MenuMusic gSND_MenuBTN
+10,33,FE01_FRAME,score,51,0xd810,6106,40,pFS pNextFS pFH pHelpText pEC_Channel pEF_Status pPlayerLevel pKaasPlayChannels pKaasChannels pHotSpotChannels pHotSpotFocusList pHotSpotPlayList pKaasCount pPairList pPickList pLastChannel pSelectChannel1 pSelectChannel2 pSelectIndex1 pSelectIndex2 pSelectionNum pFrameCounter pHoldCount pSelectionResult pSND_KaasShow pCuePointList pEF_NextStatus pTestFlag pBChar_Channels pBChar_Channel1 pBMond_Channel pBOog_Channel pBCONT_Channel pBCont_SoundList pBTN_Stop_Channel pAudioCueList pAudioCueChannel pRCUL_Channel pBTN_Channels pRIU pBC_Channel pBC_Cont_Channel pBC_Type pDSound pCPD_NameList pCPD_FileList pCPD_CPNamesList pCPD_CPTimesList pCP_Name_List pCP_Time_List pCP_Count pCP_Index pCP_Frame pCP_Flag pCP_NextName pCP_NextTime pTalkFile pTalkFile_Flag pFixed_B_Type pFixed_PairPos pPath_Audio_Voice pPath_Audio_Music pPath_Audio_SndFx pLevel_Audio_Voice pLevel_Audio_Music pLevel_Audio_SndFx pSCLT_Channels pSCLT_Index pSND_WIN pSND_LOOSE pSND_BTN_BACK,gCursor gAppSettings
+11,34,MNU_BTN_NAV,score,53,0xeff2,788,7,pSprite pMem pEnable pMouseEnter_Flag pFeedback_Delay pFeedBack_Flag pFR,gAppSettings
+12,35,MNU_RCUL_BODY,score,54,0xf30e,2514,23,pFS pFR pFH pSprite pMem pLocH pSND_WalkOut1 pSND_WalkOut2 pSND_WalkIn pMond_Channel pOog_Channel pArm1_Channel pArm2_Channel,gAppSettings
+13,36,MNU_RCUL_MOND,score,62,0xfce8,640,5,pSprite pFS pFrame pMem pFH pSequenceList pSequenceCount pSequence pFrameCount,
+14,37,MNU_RCUL_OOG,score,75,0xff70,606,4,pSprite pFS pFrame pMem pFH pSequenceList pSequenceCount pSequence pFrameCount,
+15,42,OPT_FRAME,score,81,0x101d6,2470,16,pFS pFH pNextFS pBTN_HLP_Channel pPLV_BTN_Channels pLastPLV_Channel pBTN_SLD_Channels pSND_ID_Voice pSND_ID_SndFx pSND_ID_Music pIdleThreadList pPath_Audio_Music pPath_Audio_Voice pPath_Audio_SndFx pLevel_Audio_Music pLevel_Audio_Voice pLevel_Audio_SndFx pSND_BTN_1 pSND_BTN_2 pRCUL_Channel pAudioCueList pAudioCueChannel pTalkFile_Flag pTalkFile pCP_Flag pCP_Frame pCP_Index pCP_Count pCP_NextTime pCP_NextName pCP_Time_List pCP_Name_List pCPD_NameList pCPD_FileList pCPD_CPNamesList pCPD_CPTimesList pCRS_L pCRS_T pCRS_R pCRS_B,gCursor gAppSettings gSND_MenuBTN
+16,43,OPT_BTN_PLV,score,88,0x10b84,572,6,pSprite pMem pEnable,
+17,44,OPT_BTN_HLP,score,107,0x10dc8,634,5,pSprite pMemList pSwitch pMem1 pMem2,gAppSettings
+18,45,OPT_SLD_MUSIC,score,111,0x1104a,962,7,pSprite pMem pLoc pWidth pVolume pSlider_Min pSlider_Max pSlider_Range pSlider_Step pClickFlag pSND_ID pVTabel_List pVTabel_Count,gAppSettings gSND_MenuMusic
+19,46,OPT_SLD_VOICE,score,129,0x11414,1064,7,pSprite pMem pLoc pWidth pVolume pSlider_Min pSlider_Max pSlider_Range pSlider_Step pClickFlag pSND_ID pVTabel_List pVTabel_Count,gAppSettings
+20,47,OPT_SLD_SNDFX,score,131,0x11844,1060,7,pSprite pMem pLoc pWidth pVolume pSlider_Min pSlider_Max pSlider_Range pSlider_Step pClickFlag pSND_ID pVTabel_List pVTabel_Count,gAppSettings
+21,48,OPT_BTN_NAV,score,132,0x11c70,490,5,pSprite pMem pEnable,
+22,49,OPT_RCUL_BODY,score,134,0x11e62,806,10,pSprite pMem pMond_Channel pOog_Channel pArm1_Channel pArm2_Channel,
+23,50,OPT_RCUL_MOND,score,135,0x12190,640,5,pSprite pFS pFrame pMem pFH pSequenceList pSequenceCount pSequence pFrameCount,
+24,51,OPT_RCUL_OOG,score,136,0x12418,606,4,pSprite pFS pFrame pMem pFH pSequenceList pSequenceCount pSequence pFrameCount,
+25,62,FRAME_END,score,204,0x1267e,1382,9,pFS pFH pBTN_Channels pPath_Audio_Music pPath_Audio_Voice pPath_Audio_SndFx pLevel_Audio_Music pLevel_Audio_Voice pLevel_Audio_SndFx pCRS_L pCRS_T pCRS_R pCRS_B,gSND_MenuMusic gSND_MenuBTN

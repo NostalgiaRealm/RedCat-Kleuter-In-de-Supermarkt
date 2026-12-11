@@ -1,0 +1,15 @@
+address,in,kind,function,function_name,next_call,index_in_table
+0x100011ca,FindActiveBrowser,push,0x10001570,FUN_10001570,esi,0
+0x10001206,FindActiveBrowser,push,0x100015f0,FUN_100015f0,USER32.dll!EnumChildWindows,0
+0x100013d0,FUN_100013b0,push,0x100013f0,FUN_100013f0,USER32.dll!EnumWindows,0
+0x1000143f,FUN_100013f0,push,0x10001470,FUN_10001470,USER32.dll!EnumChildWindows,0
+0x10001fc7,BrowserNameFromUser,push,0x10002000,FUN_10002000,USER32.dll!DialogBoxParamA,0
+0x100093c8,.data,data,0x1000405a,FUN_1000405a,,0
+0x1000a978,.data,data,0x10005358,FUN_10005358,,0
+0x1000a97c,.data,data,0x10005358,FUN_10005358,,1
+0x1000a980,.data,data,0x10005358,FUN_10005358,,2
+0x1000a984,.data,data,0x10005358,FUN_10005358,,3
+0x1000a988,.data,data,0x10005358,FUN_10005358,,4
+0x1000a98c,.data,data,0x10005358,FUN_10005358,,5
+0x1000abe0,.data,data,0x10004bda,FUN_10004bda,,0
+0x1000abec,.data,data,0x10005344,FUN_10005344,,0

@@ -1,0 +1,23 @@
+script,member,memberName,scriptType,lscrSection,lscrFileOffset,length,handlers,properties,globals
+1,121,MOVIE,movie,460,0xb714,478,2,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+2,122,,score,462,0xb8fa,684,3,pMouseDown_Flag pCueList,
+3,123,,score,468,0xbbae,298,2,pFR pStopFlag,
+4,131,Bintr_001,score,469,0xbce0,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+5,132,Bintr_002,score,470,0xbdfe,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+6,133,Bintr_003,score,473,0xbf1c,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+7,134,Mintr_01,score,474,0xc03a,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+8,135,Mintr_02,score,475,0xc158,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+9,136,Mintr_03,score,478,0xc276,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+10,137,Mintr_04,score,592,0xc394,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+11,138,Rintr_01,score,646,0xc4b2,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+12,139,Rintr_02,score,648,0xc5d0,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+13,140,Rintr_03,score,649,0xc6ee,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+14,141,Rintr_04,score,650,0xc80c,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+15,142,Rintr_05,score,651,0xc92a,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+16,143,Rintr_06,score,652,0xca48,278,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+17,144,BRZF_01,score,653,0xcb66,276,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+18,145,BRZF_02,score,654,0xcc82,276,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+19,146,BRZF_03,score,655,0xcd9e,276,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+20,147,MXZF_01,score,656,0xceba,276,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+21,148,RCZF_02,score,657,0xcfd6,276,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX
+22,149,RCZF_03,score,658,0xd0f2,276,1,,gAppSettings gChannel_MUSIC gChannel_VOICE gChannel_SNDFX

@@ -1,0 +1,17 @@
+[
+ {
+  "type": "script",
+  "typeId": 11,
+  "name": "",
+  "scriptId": 1,
+  "flags": 0,
+  "scriptType": "score",
+  "specHex": "0001",
+  "castLib": 1,
+  "castLibId": 1024,
+  "number": 1,
+  "section": 21,
+  "castOffset": 8194,
+  "children": []
+ }
+]

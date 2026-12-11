@@ -1,0 +1,6 @@
+1	Error loading Director file "^0"
+2	out of memory.
+3	file is already open.
+4	wrong file type.
+5	file is too old.
+6	file is corrupt.

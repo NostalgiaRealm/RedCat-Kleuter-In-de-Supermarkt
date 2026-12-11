@@ -1,0 +1,665 @@
+address,length,type,value,referenced_from_functions
+1001e4d8,23,string,__GLOBAL_HEAP_SELECTED,10019744
+1001e4f0,21,string,__MSVCRT_HEAP_SELECT,10019744
+1001e538,16,string,runtime error ,
+1001e548,16,string,"TLOSS error
+",
+1001e558,16,string,"SING error
+",
+1001e568,16,string,"DOMAIN error
+",
+1001e578,40,string,"R6028
+- unable to initialize heap
+",
+1001e5a0,56,string,"R6027
+- not enough space for lowio initialization
+",
+1001e5d8,56,string,"R6026
+- not enough space for stdio initialization
+",
+1001e610,40,string,"R6025
+- pure virtual function call
+",
+1001e638,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+1001e670,44,string,"R6019
+- unable to open console device
+",
+1001e69c,36,string,"R6018
+- unexpected heap error
+",
+1001e6c0,48,string,"R6017
+- unexpected multithread lock error
+",
+1001e6f0,44,string,"R6016
+- not enough space for thread data
+",
+1001e71c,36,string,"
+abnormal program termination
+",
+1001e740,44,string,"R6009
+- not enough space for environment
+",1001bb0b;10024744
+1001e76c,44,string,"R6008
+- not enough space for arguments
+",
+1001e798,40,string,"R6002
+- floating point not loaded
+",
+1001e7c0,37,string,Microsoft Visual C++ Runtime Library,1001bb0b
+1001e7ec,26,string,"Runtime Error!
+
+Program: ",1001bb0b
+1001e808,23,string,<program name unknown>,1001bb0b
+1001e850,24,string,SunMonTueWedThuFriSat,
+1001e868,40,string,JanFebMarAprMayJunJulAugSepOctNovDec,
+1001e894,19,string,GetLastActivePopup,1001cf69
+1001e8a8,16,string,GetActiveWindow,1001cf69
+1001e8b8,12,string,MessageBoxA,1001cf69
+1001e8c4,11,string,user32.dll,1001cf69
+1001e8e8,8,string,H:mm:ss,10024b10
+1001e8f0,20,string,"dddd, MMMM dd, yyyy",10024b0c
+1001e904,7,string,M/d/yy,10024b08
+1001e914,9,string,December,10024afc
+1001e920,9,string,November,10024af8
+1001e92c,8,string,October,10024af4
+1001e934,10,string,September,10024af0
+1001e940,7,string,August,10024aec
+1001e958,6,string,April,10024adc
+1001e960,6,string,March,10024ad8
+1001e968,9,string,February,10024ad4
+1001e974,8,string,January,10024ad0
+1001e9ac,9,string,Saturday,10024a9c
+1001e9b8,7,string,Friday,10024a98
+1001e9c0,9,string,Thursday,10024a94
+1001e9cc,10,string,Wednesday,10024a90
+1001e9d8,8,string,Tuesday,10024a8c
+1001e9e0,7,string,Monday,10024a88
+1001e9e8,7,string,Sunday,10024a84
+1001ef7e,14,TerminatedCString,DestroyCursor,
+1001ef8e,17,TerminatedCString,DispatchMessageA,
+1001efa2,17,TerminatedCString,TranslateMessage,
+1001efb6,12,TerminatedCString,GetMessageA,
+1001efc4,16,TerminatedCString,DdeUninitialize,
+1001efd6,9,TerminatedCString,WinHelpA,
+1001efe2,20,TerminatedCString,DdeFreeStringHandle,
+1001eff8,13,TerminatedCString,PostMessageA,
+1001f008,20,TerminatedCString,SendMessageTimeoutA,
+1001f01e,10,TerminatedCString,wsprintfA,
+1001f02a,15,TerminatedCString,DdeNameService,
+1001f03c,23,TerminatedCString,DdeCreateStringHandleA,
+1001f056,15,TerminatedCString,DdeInitializeA,
+1001f068,13,TerminatedCString,EnableWindow,
+1001f078,11,TerminatedCString,GetDlgItem,
+1001f086,16,TerminatedCString,DialogBoxParamA,
+1001f098,11,TerminatedCString,ShowWindow,
+1001f0a6,14,TerminatedCString,DestroyWindow,
+1001f0b6,12,TerminatedCString,LoadCursorA,
+1001f0c4,12,TerminatedCString,GetSysColor,
+1001f0d2,12,TerminatedCString,LoadBitmapA,
+1001f0e0,15,TerminatedCString,RegisterClassA,
+1001f0f2,10,TerminatedCString,LoadIconA,
+1001f0fe,16,TerminatedCString,IsWindowVisible,
+1001f110,9,TerminatedCString,EndPaint,
+1001f11c,9,TerminatedCString,DrawEdge,
+1001f128,11,TerminatedCString,BeginPaint,
+1001f136,15,TerminatedCString,ScreenToClient,
+1001f148,14,TerminatedCString,GetWindowRect,
+1001f158,15,TerminatedCString,SetWindowTextA,
+1001f16a,16,TerminatedCString,SetDlgItemTextA,
+1001f17c,10,TerminatedCString,EndDialog,
+1001f188,16,TerminatedCString,GetDlgItemTextA,
+1001f19a,15,TerminatedCString,EnableMenuItem,
+1001f1ac,14,TerminatedCString,GetMenuItemID,
+1001f1bc,17,TerminatedCString,GetMenuItemCount,
+1001f1d0,13,TerminatedCString,RedrawWindow,
+1001f1e0,8,TerminatedCString,SetRect,
+1001f1ea,9,TerminatedCString,SetFocus,
+1001f1f6,15,TerminatedCString,DefWindowProcA,
+1001f208,20,TerminatedCString,SendDlgItemMessageA,
+1001f21e,11,TerminatedCString,DdeGetData,
+1001f22c,20,TerminatedCString,DdeCreateDataHandle,
+1001f242,16,TerminatedCString,DdeQueryStringA,
+1001f254,13,TerminatedCString,UpdateWindow,
+1001f264,13,TerminatedCString,SendMessageA,
+1001f274,13,TerminatedCString,SetWindowPos,
+1001f284,14,TerminatedCString,DdeDisconnect,
+1001f294,11,TerminatedCString,DdeConnect,
+1001f2a2,21,TerminatedCString,DdeClientTransaction,
+1001f2ba,14,TerminatedCString,InvalidateRgn,
+1001f2ca,19,TerminatedCString,CreateDialogParamA,
+1001f2e0,24,TerminatedCString,DialogBoxIndirectParamA,
+1001f2fa,17,TerminatedCString,IsDialogMessageA,
+1001f30e,27,TerminatedCString,CreateDialogIndirectParamA,
+1001f32c,16,TerminatedCString,CreateWindowExA,
+1001f33e,10,TerminatedCString,CharNextA,
+1001f34a,10,TerminatedCString,SetCursor,
+1001f356,16,TerminatedCString,IsWindowEnabled,
+1001f368,9,TerminatedCString,PtInRect,
+1001f374,15,TerminatedCString,ClientToScreen,
+1001f386,11,TerminatedCString,MoveWindow,
+1001f394,17,TerminatedCString,GetSystemMetrics,
+1001f3a8,15,TerminatedCString,GetWindowTextA,
+1001f3ba,20,TerminatedCString,SetForegroundWindow,
+1001f3d0,15,TerminatedCString,SetWindowLongA,
+1001f3e2,15,TerminatedCString,GetWindowLongA,
+1001f3f4,9,TerminatedCString,FillRect,
+1001f400,14,TerminatedCString,GetClientRect,
+1001f410,15,TerminatedCString,InvalidateRect,
+1001f422,10,TerminatedCString,GetCursor,
+1001f42e,10,TerminatedCString,ReleaseDC,
+1001f43a,6,TerminatedCString,GetDC,
+1001f442,16,TerminatedCString,CallWindowProcA,
+1001f454,10,TerminatedCString,GetParent,
+1001f460,14,TerminatedCString,MapDialogRect,
+1001f470,17,TerminatedCString,CheckRadioButton,
+1001f484,12,TerminatedCString,MessageBoxA,
+1001f492,10,TerminatedCString,KillTimer,
+1001f49e,9,TerminatedCString,SetTimer,
+1001f4aa,12,TerminatedCString,MessageBeep,
+1001f4b8,11,TerminatedCString,CharUpperA,
+1001f4c6,11,TerminatedCString,CharLowerA,
+1001f4d4,12,TerminatedCString,DestroyIcon,
+1001f4e2,9,TerminatedCString,DrawIcon,
+1001f4ee,15,TerminatedCString,GetScrollRange,
+1001f500,14,TerminatedCString,DrawFocusRect,
+1001f510,11,TerminatedCString,OemToCharA,
+1001f51e,14,TerminatedCString,GetSystemMenu,
+1001f52e,10,TerminatedCString,DrawTextA,
+1001f53a,13,TerminatedCString,PeekMessageA,
+1001f54a,17,TerminatedCString,EnumChildWindows,
+1001f55e,19,TerminatedCString,GetDialogBaseUnits,
+1001f572,11,TerminatedCString,USER32.dll,
+1001f580,13,TerminatedCString,DeleteObject,
+1001f590,20,TerminatedCString,CreateBrushIndirect,
+1001f5a6,9,TerminatedCString,DeleteDC,
+1001f5b2,19,TerminatedCString,CreatePatternBrush,
+1001f5c8,13,TerminatedCString,CreateBitmap,
+1001f5d8,14,TerminatedCString,StretchDIBits,
+1001f5e8,13,TerminatedCString,PlayMetaFile,
+1001f5f8,17,TerminatedCString,SetViewportOrgEx,
+1001f60c,17,TerminatedCString,SetViewportExtEx,
+1001f620,17,TerminatedCString,GetViewportExtEx,
+1001f634,11,TerminatedCString,SetMapMode,
+1001f642,7,TerminatedCString,BitBlt,
+1001f64c,13,TerminatedCString,SelectObject,
+1001f65c,23,TerminatedCString,CreateCompatibleBitmap,
+1001f676,18,TerminatedCString,SetStretchBltMode,
+1001f68a,19,TerminatedCString,CreateCompatibleDC,
+1001f6a0,14,TerminatedCString,GetDeviceCaps,
+1001f6b0,15,TerminatedCString,GetStockObject,
+1001f6c2,12,TerminatedCString,ExtTextOutA,
+1001f6d0,13,TerminatedCString,SetTextColor,
+1001f6e0,11,TerminatedCString,SetBkColor,
+1001f6ee,20,TerminatedCString,GetTextExtentPointA,
+1001f704,18,TerminatedCString,SetMetaFileBitsEx,
+1001f718,20,TerminatedCString,CreateFontIndirectA,
+1001f72e,10,TerminatedCString,SetBkMode,
+1001f73a,15,TerminatedCString,DeleteMetaFile,
+1001f74c,10,TerminatedCString,RestoreDC,
+1001f758,17,TerminatedCString,CreateSolidBrush,
+1001f76c,16,TerminatedCString,ExcludeClipRect,
+1001f77e,12,TerminatedCString,RectVisible,
+1001f78c,7,TerminatedCString,SaveDC,
+1001f796,11,TerminatedCString,GetObjectA,
+1001f7a4,16,TerminatedCString,GetTextMetricsA,
+1001f7b6,7,TerminatedCString,LineTo,
+1001f7c0,9,TerminatedCString,MoveToEx,
+1001f7cc,10,TerminatedCString,CreatePen,
+1001f7d8,17,TerminatedCString,AddFontResourceA,
+1001f7ec,28,TerminatedCString,CreateScalableFontResourceA,
+1001f80a,13,TerminatedCString,SetTextAlign,
+1001f81a,11,TerminatedCString,GetBkColor,
+1001f828,15,TerminatedCString,RealizePalette,
+1001f83a,14,TerminatedCString,SelectPalette,
+1001f84a,14,TerminatedCString,CreatePalette,
+1001f858,10,TerminatedCString,GDI32.dll,
+1001f864,14,TerminatedCString,RegDeleteKeyA,
+1001f874,12,TerminatedCString,RegCloseKey,
+1001f882,14,TerminatedCString,RegEnumKeyExA,
+1001f892,14,TerminatedCString,RegOpenKeyExA,
+1001f8a2,15,TerminatedCString,RegSetValueExA,
+1001f8b4,16,TerminatedCString,RegCreateKeyExA,
+1001f8c6,15,TerminatedCString,RegQueryValueA,
+1001f8d8,17,TerminatedCString,RegQueryValueExA,
+1001f8ec,13,TerminatedCString,RevertToSelf,
+1001f8fc,12,TerminatedCString,AccessCheck,
+1001f90a,16,TerminatedCString,OpenThreadToken,
+1001f91c,16,TerminatedCString,ImpersonateSelf,
+1001f92e,17,TerminatedCString,GetFileSecurityA,
+1001f942,14,TerminatedCString,StartServiceA,
+1001f952,15,TerminatedCString,ControlService,
+1001f964,19,TerminatedCString,CloseServiceHandle,
+1001f97a,13,TerminatedCString,OpenServiceA,
+1001f98a,15,TerminatedCString,OpenSCManagerA,
+1001f99c,13,TerminatedCString,RegSetValueA,
+1001f9ac,16,TerminatedCString,RegDeleteValueA,
+1001f9bc,13,TerminatedCString,ADVAPI32.dll,
+1001f9cc,17,TerminatedCString,GetSaveFileNameA,
+1001f9e0,17,TerminatedCString,GetOpenFileNameA,
+1001f9f2,13,TerminatedCString,comdlg32.dll,
+1001fa02,13,TerminatedCString,VerFindFileA,
+1001fa12,16,TerminatedCString,VerInstallFileA,
+1001fa24,15,TerminatedCString,VerQueryValueA,
+1001fa36,20,TerminatedCString,GetFileVersionInfoA,
+1001fa4c,24,TerminatedCString,GetFileVersionInfoSizeA,
+1001fa64,12,TerminatedCString,VERSION.dll,
+1001fa72,19,TerminatedCString,WNetGetConnectionA,
+1001fa86,8,TerminatedCString,MPR.dll,
+1001fa90,14,TerminatedCString,sndPlaySoundA,
+1001faa0,18,TerminatedCString,midiOutGetNumDevs,
+1001fab4,18,TerminatedCString,waveOutGetNumDevs,
+1001fac6,10,TerminatedCString,WINMM.dll,
+1001fad2,16,TerminatedCString,ShellExecuteExA,
+1001fae4,18,TerminatedCString,Shell_NotifyIconA,
+1001faf6,12,TerminatedCString,SHELL32.dll,
+1001fb04,21,TerminatedCString,GetWindowsDirectoryA,
+1001fb1c,12,TerminatedCString,DeleteFileA,
+1001fb2a,8,TerminatedCString,_lclose,
+1001fb34,9,TerminatedCString,lstrlenA,
+1001fb40,12,TerminatedCString,FreeLibrary,
+1001fb4e,9,TerminatedCString,lstrcatA,
+1001fb5a,12,TerminatedCString,CloseHandle,
+1001fb68,11,TerminatedCString,GlobalFree,
+1001fb76,13,TerminatedCString,GlobalUnlock,
+1001fb86,8,TerminatedCString,_llseek,
+1001fb90,9,TerminatedCString,lstrcpyA,
+1001fb9c,13,TerminatedCString,SetErrorMode,
+1001fbac,15,TerminatedCString,GetProcAddress,
+1001fbbe,13,TerminatedCString,LoadLibraryA,
+1001fbce,19,TerminatedCString,GetModuleFileNameA,
+1001fbe4,10,TerminatedCString,lstrcmpiA,
+1001fbf0,17,TerminatedCString,GetTempFileNameA,
+1001fc04,13,TerminatedCString,GetTempPathA,
+1001fc14,10,TerminatedCString,MoveFileA,
+1001fc20,17,TerminatedCString,RemoveDirectoryA,
+1001fc34,27,TerminatedCString,WritePrivateProfileStringA,
+1001fc52,25,TerminatedCString,GetPrivateProfileStringA,
+1001fc6e,15,TerminatedCString,LoadLibraryExA,
+1001fc80,19,TerminatedCString,GlobalMemoryStatus,
+1001fc96,14,TerminatedCString,GetVersionExA,
+1001fca6,11,TerminatedCString,GetVersion,
+1001fcb4,19,TerminatedCString,SetFileAttributesA,
+1001fcca,20,TerminatedCString,GetSystemDirectoryA,
+1001fce0,7,TerminatedCString,_lread,
+1001fcea,7,TerminatedCString,_lopen,
+1001fcf4,17,TerminatedCString,GetCurrentThread,
+1001fd08,19,TerminatedCString,GetExitCodeProcess,
+1001fd1e,20,TerminatedCString,MultiByteToWideChar,
+1001fd34,15,TerminatedCString,CreateProcessA,
+1001fd46,11,TerminatedCString,GlobalLock,
+1001fd54,12,TerminatedCString,GlobalAlloc,
+1001fd62,17,TerminatedCString,CreateDirectoryA,
+1001fd76,21,TerminatedCString,GetCurrentDirectoryA,
+1001fd8e,9,TerminatedCString,lstrcmpA,
+1001fd9a,18,TerminatedCString,GetProfileStringA,
+1001fdae,20,TerminatedCString,WaitForSingleObject,
+1001fdc4,22,TerminatedCString,GetVolumeInformationA,
+1001fddc,16,TerminatedCString,DeviceIoControl,
+1001fdee,12,TerminatedCString,CreateFileA,
+1001fdfc,14,TerminatedCString,GetDriveTypeA,
+1001fe0c,20,TerminatedCString,WriteProfileStringA,
+1001fe22,10,TerminatedCString,lstrcpynA,
+1001fe2e,6,TerminatedCString,Sleep,
+1001fe36,13,TerminatedCString,GetLastError,
+1001fe46,21,TerminatedCString,SetCurrentDirectoryA,
+1001fe5e,15,TerminatedCString,FindFirstFileA,
+1001fe70,14,TerminatedCString,FindNextFileA,
+1001fe80,10,TerminatedCString,FindClose,
+1001fe8c,8,TerminatedCString,_lcreat,
+1001fe96,9,TerminatedCString,ReadFile,
+1001fea2,10,TerminatedCString,WriteFile,
+1001feae,15,TerminatedCString,SetFilePointer,
+1001fec0,12,TerminatedCString,SetFileTime,
+1001fece,24,TerminatedCString,LocalFileTimeToFileTime,
+1001fee8,22,TerminatedCString,DosDateTimeToFileTime,
+1001ff00,22,TerminatedCString,FileTimeToDosDateTime,
+1001ff18,24,TerminatedCString,FileTimeToLocalFileTime,
+1001ff32,12,TerminatedCString,GetFileTime,
+1001ff40,19,TerminatedCString,GetFileAttributesA,
+1001ff56,7,TerminatedCString,MulDiv,
+1001ff60,18,TerminatedCString,GetDiskFreeSpaceA,
+1001ff74,12,TerminatedCString,MoveFileExA,
+1001ff82,13,TerminatedCString,GetLocalTime,
+1001ff92,12,TerminatedCString,OpenProcess,
+1001ffa0,13,TerminatedCString,GlobalHandle,
+1001ffb0,10,TerminatedCString,LocalFree,
+1001ffbc,15,TerminatedCString,FormatMessageA,
+1001ffce,9,TerminatedCString,HeapFree,
+1001ffda,21,TerminatedCString,InterlockedDecrement,
+1001fff2,21,TerminatedCString,InterlockedIncrement,
+1002000a,10,TerminatedCString,HeapAlloc,
+10020016,24,TerminatedCString,SetEnvironmentVariableA,
+10020030,17,TerminatedCString,GetFullPathNameA,
+10020044,23,TerminatedCString,GetTimeZoneInformation,
+1002005e,14,TerminatedCString,GetSystemTime,
+1002006e,16,TerminatedCString,GetCommandLineA,
+10020080,26,TerminatedCString,InitializeCriticalSection,
+1002009c,22,TerminatedCString,DeleteCriticalSection,
+100200b4,21,TerminatedCString,EnterCriticalSection,
+100200cc,21,TerminatedCString,LeaveCriticalSection,
+100200e4,12,TerminatedCString,ExitProcess,
+100200f2,20,TerminatedCString,WideCharToMultiByte,
+10020108,17,TerminatedCString,TerminateProcess,
+1002011c,18,TerminatedCString,GetCurrentProcess,
+10020130,17,TerminatedCString,GetModuleHandleA,
+10020144,24,TerminatedCString,GetEnvironmentVariableA,
+1002015e,12,TerminatedCString,HeapDestroy,
+1002016c,11,TerminatedCString,HeapCreate,
+1002017a,12,TerminatedCString,VirtualFree,
+10020188,13,TerminatedCString,VirtualAlloc,
+10020198,12,TerminatedCString,HeapReAlloc,
+100201a6,10,TerminatedCString,RtlUnwind,
+100201b2,15,TerminatedCString,GetStringTypeA,
+100201c4,15,TerminatedCString,GetStringTypeW,
+100201d6,13,TerminatedCString,LCMapStringA,
+100201e6,13,TerminatedCString,LCMapStringW,
+100201f6,19,TerminatedCString,GetCurrentThreadId,
+1002020c,12,TerminatedCString,TlsSetValue,
+1002021a,9,TerminatedCString,TlsAlloc,
+10020226,8,TerminatedCString,TlsFree,
+10020230,13,TerminatedCString,SetLastError,
+10020240,12,TerminatedCString,TlsGetValue,
+1002024e,15,TerminatedCString,SetHandleCount,
+10020260,13,TerminatedCString,GetStdHandle,
+10020270,12,TerminatedCString,GetFileType,
+1002027e,16,TerminatedCString,GetStartupInfoA,
+10020290,24,TerminatedCString,FreeEnvironmentStringsA,
+100202aa,24,TerminatedCString,FreeEnvironmentStringsW,
+100202c4,22,TerminatedCString,GetEnvironmentStrings,
+100202dc,23,TerminatedCString,GetEnvironmentStringsW,
+100202f6,10,TerminatedCString,GetCPInfo,
+10020302,15,TerminatedCString,CompareStringA,
+10020314,15,TerminatedCString,CompareStringW,
+10020326,7,TerminatedCString,GetACP,
+10020330,9,TerminatedCString,GetOEMCP,
+1002033a,13,TerminatedCString,KERNEL32.dll,
+10020544,13,TerminatedCString,WISE0132.dll,1002035c
+10020551,14,TerminatedCString,_BannerDlg@16,1002046c
+1002055f,8,TerminatedCString,CopyDlg,10020430
+10020567,10,TerminatedCString,CustomDlg,10020434
+10020571,3,TerminatedCString,DD,10020438
+10020574,12,TerminatedCString,DDECallback,1002043c
+10020580,11,TerminatedCString,DiskPrompt,10020440
+1002058b,16,TerminatedCString,DisplayGraphics,10020444
+1002059b,10,TerminatedCString,FileWrite,10020448
+100205a5,10,TerminatedCString,HandleFtp,1002044c
+100205af,12,TerminatedCString,LanguageDlg,10020450
+100205bb,24,TerminatedCString,_ListboxSubclassProc@16,10020470
+100205d3,14,TerminatedCString,MessageBoxDlg,10020454
+100205e1,12,TerminatedCString,PathNameDlg,10020458
+100205ed,10,TerminatedCString,SearchDlg,1002045c
+100205f7,13,TerminatedCString,UpdateScreen,10020460
+10020604,9,TerminatedCString,WiseMain,10020464
+1002060d,10,TerminatedCString,WizardDlg,10020468
+10020617,3,TerminatedCString,f0,10020474
+1002061a,4,TerminatedCString,f10,1002047c
+1002061e,4,TerminatedCString,f11,10020480
+10020622,4,TerminatedCString,f12,10020484
+10020626,4,TerminatedCString,f13,10020488
+1002062a,4,TerminatedCString,f15,1002048c
+1002062e,4,TerminatedCString,f16,10020490
+10020632,4,TerminatedCString,f17,10020494
+10020636,4,TerminatedCString,f19,10020498
+1002063a,3,TerminatedCString,f1,10020478
+1002063d,4,TerminatedCString,f20,100204a0
+10020641,4,TerminatedCString,f21,100204a4
+10020645,4,TerminatedCString,f22,100204a8
+10020649,4,TerminatedCString,f23,100204ac
+1002064d,4,TerminatedCString,f25,100204b0
+10020651,4,TerminatedCString,f27,100204b4
+10020655,4,TerminatedCString,f28,100204b8
+10020659,4,TerminatedCString,f29,100204bc
+1002065d,3,TerminatedCString,f2,1002049c
+10020660,4,TerminatedCString,f30,100204c4
+10020664,4,TerminatedCString,f31,100204c8
+10020668,4,TerminatedCString,f33,100204cc
+1002066c,4,TerminatedCString,f34,100204d0
+10020670,4,TerminatedCString,f35,100204d4
+10020674,4,TerminatedCString,f36,100204d8
+10020678,4,TerminatedCString,f38,100204dc
+1002067c,3,TerminatedCString,f3,100204c0
+1002067f,3,TerminatedCString,f8,100204e0
+10020682,3,TerminatedCString,f9,100204e4
+10021058,6,string,%WIN%,1000b1de
+10021060,6,string,%SYS%,1000b1de
+10021080,8,string,Windows,1000b1de
+10021089,7,string,System,
+10021092,9,string,System32,
+100210a4,8,string,Source,
+10021184,32,string,Software\Wise Solutions\WAMUser,1000100f;10015c21;10021054
+100211a4,53,string,Software\Microsoft\Windows\CurrentVersion\SharedDLLs,1000751f;10021050
+100211dc,22,string,Installation Aborted!,1000bf2c;1002104c
+100211f4,15,string,Internal Error,1000100f;100075e4;1001483b;10015830;10021048
+10021204,12,string,GLBSInstall,
+10021210,12,string,GLBSINST.%$,1000b1de;1000fa44;10021040
+1002121c,15,string,INSTALL_RESULT,10003dc1;10004fac;10005d45;1001554f;10017150;1002103c
+1002122c,20,string,%TEMP%\IDAPINST.DLL,1000100f
+10021240,16,string,BDEINS32PATH_,1000100f
+10021250,9,string,HELPFILE,1000100f;10007a2c
+10021260,8,string,COMSPEC,1000100f;10011ce1
+1002126c,24,string,/C %WIN%\_MSRSTRT.EXE,1000100f
+10021284,12,string,%RESTART%,1000100f
+10021290,16,string,SHChangeNotify,1000100f
+100212a0,12,string,SHELL32.DLL,1000100f
+100212ac,12,string,Environment,1000100f
+100212b8,16,string,WISE_ERROR_RTN,1000100f
+100212c8,8,string,Prompt,1000100f
+100212d0,8,string,Version,1000100f
+100212e0,8,string,Local,1000100f
+100212e8,8,string,Display,1000100f
+100212f0,6,string,%s\%s,1000100f;10005d45;1000e557;100146db
+100212f8,16,string,RICHED32.DLL,1000100f
+10021308,12,string,WiseInst,1000100f
+10021318,20,string,SRSetRestorePoint,1000100f
+1002132c,8,string,SFC.DLL,1000100f
+10021334,16,string,All files (*.*),1000100f
+10021350,12,string,%CMDLINE%,1000100f
+1002135c,20,string,Ctl3dSubclassDlgEx,1000100f
+10021370,20,string,Ctl3dDlgFramePaint,1000100f
+10021384,20,string,Ctl3dAutoSubclass,1000100f
+10021398,16,string,Ctl3dUnregister,1000100f
+100213a8,16,string,Ctl3dRegister,1000100f
+100213b8,8,string,Update,1000100f
+100213c4,11,string,GLBSWizard,1000100f;1000779c
+100213d4,6,string,%3d%%,100031a9
+100213dc,35,string,%s	%02d/%02d/%02d	   %02d:%02d	%ld,10003795
+10021400,7,string,CANCEL,10003a9e
+10021408,6,string,%c%ld,10003a9e
+10021414,14,string,MCIWndCreateA,10003dc1
+10021424,12,string,MSVFW32.DLL,10003dc1
+10021440,8,string,PROGMAN,10003dc1;1000e1ab
+1002144c,23,string,"INI New: Created INI
+",10003dc1
+10021464,7,string,%WIN%\,10003dc1
+10021470,6,string,",%d)]",10003dc1
+10021478,17,string,SQLInstallDriver,10004e2e
+1002148c,24,string,SQLInstallDriverManager,10004e2e
+100214a4,13,string,ODBCINST.DLL,10004e2e;10004fac
+100214b4,13,string,ODBCCP32.DLL,10004e2e;10004fac
+100214c4,9,string,%s (%lu),10004fac
+100214d0,18,string,SQLInstallerError,10004fac
+100214e4,20,string,SQLConfigDataSource,10004fac
+10021500,8,string,%c:\*.*,10005412;1000eb45;10011ed8;10012780
+10021508,10,string,%04x-%04x,10005412
+1002151c,23,string,RegisteredOrganization,10005412
+10021534,16,string,RegisteredOwner,10005412
+10021544,44,string,SOFTWARE\Microsoft\Windows%s\CurrentVersion,10005412
+10021574,12,string,%d.%d.%d.%d,10005412
+10021580,28,string,%02d/%02d/%02d %d:%02d:%02d,10005412;10015772
+1002159c,28,string,%02d/%02d/%04d %d:%02d:%02d,10005412;10015772
+100215bc,6,string,%d.%d,10005412
+100215c4,12,string,%ld.%ld.%ld,10005412
+100215d8,38,string,"Version: Following file not copied.
+",10005d45
+1002160c,9,string,%s%c%c%c,10005d45
+10021618,12,string,INSTALL.LOG,10005d45
+10021630,8,string,http://,10005d45
+10021638,7,string,ftp://,10005d45
+10021640,15,string,WISECURFILEBAR,10005d45
+10021650,15,string,VER_CHECK_TYPE,10005d45
+10021660,20,string,"Self-Register: %s
+",1000717f
+10021674,30,string,"Could not Self-Register: %s
+",1000717f
+10021694,16,string,OleUninitialize,1000717f
+100216a4,18,string,DllRegisterServer,1000717f
+100216b8,9,string,OC25.DLL,1000717f
+100216c4,14,string,OleInitialize,1000717f
+100216d4,9,string,OLE2.DLL,1000717f
+100216e0,8,string,"""%s"" %s",1000717f
+100216e8,14,string,LoadTypeLibEx,1000717f
+100216f8,13,string,OLEAUT32.DLL,1000717f
+1002170c,14,string,%s /REGSERVER,1000717f
+10021720,28,string,Shared DLL counter ignored:,1000751f
+1002173c,15,string,DLG_EVENT_TYPE,10007a2c;10016217
+1002174c,7,string,VERIFY,10007a2c
+1002175c,7,string,UPDATE,10007a2c
+1002177c,6,string,%ld k,100096fe;1000a424
+1002178c,6,string,%WIN%,100096fe
+10021798,6,string,%c:%s,1000a6f7
+100217a4,16,string,BANNER_INSTAN_,1000b1de
+100217b4,16,string,BANNER_DLGRES_,1000b1de
+100217c4,16,string,BANNER_DLGPRC_,1000b1de
+100217d4,16,string,INSTALL_SDTVAL,1000b1de
+100217ec,12,string,DISK_NUMBER,1000b1de;1000ccd7
+100217fc,8,string,FONTS,1000b1de
+10021804,8,string,\Fonts,1000b1de
+1002180c,8,string,\Fonts\,1000b1de
+10021814,48,string,SOFTWARE\Microsoft\Windows\CurrentVersion\Setup,1000b1de
+10021844,12,string,SharedDir,1000b1de
+10021858,28,string,Control Panel\International,1000b1de
+1002187c,12,string,sLanguage,1000b1de
+10021888,7,string,%LANG%,1000b1de
+10021890,68,string,Demo installations only run on the computer they were created on.,1000b1de
+100218d4,8,string,Install,1000b1de
+100218dc,16,string,Backup Copy: %s,1000b991
+100218ec,13,string, | %ld | %lx,1000b991
+100218fc,13,string, %d.%d.%d.%d,1000b991
+1002190c,7,string, | | |,1000b991
+10021914,37,string, | %02d-%02d-%04d | %02d:%02d:%02d |,1000b991
+1002193c,12,string,File %s: %s,1000b991
+10021950,10,string,Overwrite,1000b991
+1002195c,22,string,In Use: %s Not Copied,1000b991
+10021974,15,string,Icon Group: %s,1000b991
+10021984,28,string,"Icon Name: %s
+Icon Cmd: %s",1000b991
+100219a0,12,string,"
+INI Old: ",1000b991
+100219ac,54,string,"INI File: %s
+INI Sect: %s
+INI Item: %s
+INI Val: %s",1000b991
+100219e4,14,string,RegDB Old: %s,1000b991
+100219f8,15,string,"
+RegDB Root: ",1000b991
+10021a08,15,string,"
+RegDB Type: ",1000b991
+10021a18,15,string,"
+RegDB Name: ",1000b991
+10021a28,16,string,"
+RegDB Val: %s",1000b991
+10021a38,14,string,RegDB Key: %s,1000b991
+10021a48,15,string,Remove Key: %s,1000b991
+10021a58,26,string,"System Restore: Enabled
+",1000bfe6
+10021a74,18,string,"Per-User ID: %s
+",1000bfe6
+10021a88,90,string,"Uninstall MIF: %s
+Manufacturer: %s
+Product: %s
+Version Number: %s
+Serial Number: %s
+",1000bfe6
+10021ae4,41,string, | %02d-%02d-%04d | %02d:%02d:%02d | %ld,1000bfe6
+10021b10,57,string,"***  Installation Started %s  ***
+Title: %s
+Source: %s",1000bfe6
+10021b4c,15,string,"Made Dir: %s
+",1000c37c
+10021b5c,6,string,.%03d,1000c3d1
+10021b64,12,string,%BACKUPDIR%,1000c874
+10021b70,17,string," File Copy: %s
+",1000c980
+10021b84,40,string,"Date/Time: Following file not copied.
+",1000c980
+10021bac,8,string,\\.\%c:,1000ccd7
+10021bbc,6,string,W%02d,1000ccd7
+10021bc4,8,string,RESTART,1000d156;1000d71b;1000dcec;1000fc9f;10010b1f;10014ba6
+10021bd8,13,string,~GLBS383.TMP,1000d156
+10021be8,21,string,SET PATH=%s;%%PATH%%,1000d71b
+10021c10,13,string,AUTOEXEC.BAT,1000d71b;1000dcc0
+10021c2c,61,string,System\CurrentControlSet\Control\Session Manager\Environment,1000d71b
+10021c6c,11,string,CONFIG.SYS,1000dcd6;1000fc9f
+10021c7c,13,string,Add Device: ,1000dcec
+10021c8c,8,string,device=,1000dcec
+10021c94,9,string,[386Enh],1000dcec
+10021ca0,13,string,~GLBS382.TMP,1000dcec;10011ce1
+10021cb0,11,string,SYSTEM.INI,1000dcec
+10021cbc,7,string,GROUPS,1000e1ab
+10021cc4,65,string,Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders,1000e1ab;1000e3ef
+10021d08,9,string,Programs,1000e1ab
+10021d14,16,string,Common Programs,1000e1ab
+10021d28,23,string,%TEMP%\%W32INST_PATH_%,1000e3ef;1000eadd
+10021d40,6,string,Fonts,1000e557
+10021d48,22,string,\CurrentVersion\Fonts,1000e557
+10021d60,27,string,Software\Microsoft\Windows,1000e557
+10021d7c,12,string,%s\Fonts\%s,1000e557
+10021d98,8,string,IsAdmin,1000eadd
+10021da0,7,string,%s\*.*,1000eb45;100129c4
+10021da8,15,string,WISEPROGMAXBAR,1000ee60
+10021db8,21,string,%TEMP%\%PSAPI_PATH_%,1000fa44
+10021dd0,12,string,"Buffers=%d
+",1000fc9f
+10021ddc,10,string,"Files=%d
+",1000fc9f
+10021de8,8,string,buffers,1000fc9f
+10021df0,6,string,files,1000fc9f
+10021dfc,38,string,"DirectX: Could not install, error %d.",10010b1f
+10021e24,14,string,DirectXSetupA,10010b1f
+10021e34,13,string,DirectXSetup,10010b1f
+10021e50,16,string,C:\~GLHTTP1.TMP,1001175c
+10021e64,33,string,"File Edit: %s
+Backup Copy: %s
+",100124c7
+10021eac,20,string,GetDiskFreeSpaceExA,100135ec
+10021ec0,13,string,KERNEL32.DLL,100135ec;100174c7
+10021ed4,9,string,PASSWORD,10013b47
+10021ee4,19,string,%WIN%\_MSSETUP.BAT,10014ba6
+10021ef8,23,string,"del %s
+rename %s %s
+",10014ba6
+10021f10,7,string,rename,10014ba6
+10021f18,12,string,WININIT.INI,10014ba6
+10021f24,25,string,\VarFileInfo\Translation,10014e54
+10021f40,13,string,~GLH%04x.TMP,10015002
+10021f50,21,string,"User Rights: Admin
+",1001508f
+10021f68,18,string,MNETSETNEXTTARGET,1001515d
+10021f7c,16,string,MNETNETWORKENUM,1001515d
+10021f8c,12,string,WNETGETCAPS,1001515d
+10021f98,12,string,WNETGETUSER,1001515d
+10021fa4,9,string,USER.EXE,1001515d
+10021fb0,13,string,WNetGetUserA,1001515d
+10021fc0,8,string,MPR.DLL,1001515d
+10021fc8,33,string, File not completely downloaded.,1001554f
+10021ff8,17,string,InstallStatusMIF,10015922
+1002200c,12,string,ismif32.dll,10015922
+10022018,36,string,Installation terminated abnormally.,10015922
+1002203c,7,string,Failed,10015922
+1002204c,8,string,Success,10015922
+10022070,18,string,%s\%s\Registry\%s,10015c21
+10022098,8,string,%s (%s),1001684a
+100220a8,19,string,GetModuleBaseNameA,100174c7
+100220bc,19,string,EnumProcessModules,100174c7
+100220d0,14,string,EnumProcesses,100174c7
+100220e0,13,string,Module32Next,100174c7
+100220f0,14,string,Module32First,100174c7
+10022100,14,string,Process32Next,100174c7
+10022110,15,string,Process32First,100174c7
+10022120,25,string,CreateToolhelp32Snapshot,100174c7
+10022148,8,string, - %d%%,10017951
+10022150,14,string,MS Sans Serif,10017ca3
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

@@ -1,0 +1,1567 @@
+property pHelpText, pEC_Channel, pFS, pNextFS, pFH, pFR, pPlayerLevel, pAudioCueList, pAudioCueChannel, pBTN_Stop_Channel, pRCUL_Channel, pKAS_Channel, pBTN_Channels, pClick, pClickResult, pLBD_Channel, pLBD_MemList, pLBD_ValList, pLBD_IndexList, pLBD_Index, pLBD_Count, pVlek_Channels, pKasKey_Channels, pLBD_Num, pBLN_Free_Channels, pBLN_Busy_Channels, pGridBLN_List, pGridBLN_Index, pRIU, pDSound, pTalkFile, pTalkFile_Flag, pSND_LBNW, pPath_Audio_Voice, pPath_Audio_Music, pPath_Audio_SndFx, pLevel_Audio_Voice, pLevel_Audio_Music, pLevel_Audio_SndFx, pCP_Name_List, pCP_Time_List, pCP_Count, pCP_Index, pCP_Frame, pCP_Flag, pCP_NextName, pCP_NextTime, pCPD_NameList, pCPD_FileList, pCPD_CPNamesList, pCPD_CPTimesList, pSND_Zoom, pSCLT_Channels, pSCLT_Index, pSND_WIN, pSND_LOOSE, pSND_KSKNB, pSND_BTN_BACK, pBLN_Index, pVScale_Music, pVScale_Count, pVScale_Index, pCRS_L, pCRS_T, pCRS_R, pCRS_B
+global gAppSettings
+
+on endSprite me
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 6 ............................... <VOID>
+  [  4] setprop 147 ............................. set pRIU to VOID
+  [  6] pusharglistnoret 0 ...................... <>
+  [  8] extcall 148 ............................. dsClose()
+  [ 10] ret
+end
+
+on beginSprite me
+  [  0] getglobal 151 ........................... <gAppSettings>
+  [  2] pushsymb 152 ............................ <#PLAYER_LEVEL>
+  [  4] pusharglist 2 ........................... <gAppSettings, #PLAYER_LEVEL>
+  [  6] extcall 150 ............................. <getaProp(gAppSettings, #PLAYER_LEVEL)>
+  [  8] setprop 149 ............................. set pPlayerLevel to getaProp(gAppSettings, #PLAYER_LEVEL)
+  [ 10] getglobal 151 ........................... <gAppSettings>
+  [ 12] pushsymb 154 ............................ <#HELP>
+  [ 14] pusharglist 2 ........................... <gAppSettings, #HELP>
+  [ 16] extcall 150 ............................. <getaProp(gAppSettings, #HELP)>
+  [ 18] setprop 153 ............................. set pHelpText to getaProp(gAppSettings, #HELP)
+  [ 20] getglobal 151 ........................... <gAppSettings>
+  [ 22] pushsymb 156 ............................ <#FE03_PATH_MUSIC>
+  [ 24] pusharglist 2 ........................... <gAppSettings, #FE03_PATH_MUSIC>
+  [ 26] extcall 150 ............................. <getaProp(gAppSettings, #FE03_PATH_MUSIC)>
+  [ 28] setprop 155 ............................. set pPath_Audio_Music to getaProp(gAppSettings, #FE03_PATH_MUSIC)
+  [ 30] getglobal 151 ........................... <gAppSettings>
+  [ 32] pushsymb 158 ............................ <#FE03_PATH_VOICE>
+  [ 34] pusharglist 2 ........................... <gAppSettings, #FE03_PATH_VOICE>
+  [ 36] extcall 150 ............................. <getaProp(gAppSettings, #FE03_PATH_VOICE)>
+  [ 38] setprop 157 ............................. set pPath_Audio_Voice to getaProp(gAppSettings, #FE03_PATH_VOICE)
+  [ 40] getglobal 151 ........................... <gAppSettings>
+  [ 42] pushsymb 160 ............................ <#FE03_PATH_SNDFX>
+  [ 44] pusharglist 2 ........................... <gAppSettings, #FE03_PATH_SNDFX>
+  [ 46] extcall 150 ............................. <getaProp(gAppSettings, #FE03_PATH_SNDFX)>
+  [ 48] setprop 159 ............................. set pPath_Audio_SndFx to getaProp(gAppSettings, #FE03_PATH_SNDFX)
+  [ 50] getglobal 151 ........................... <gAppSettings>
+  [ 52] pushsymb 162 ............................ <#VOLUME_MUSIC>
+  [ 54] pusharglist 2 ........................... <gAppSettings, #VOLUME_MUSIC>
+  [ 56] extcall 150 ............................. <getaProp(gAppSettings, #VOLUME_MUSIC)>
+  [ 58] setprop 161 ............................. set pLevel_Audio_Music to getaProp(gAppSettings, #VOLUME_MUSIC)
+  [ 60] getglobal 151 ........................... <gAppSettings>
+  [ 62] pushsymb 164 ............................ <#VOLUME_VOICE>
+  [ 64] pusharglist 2 ........................... <gAppSettings, #VOLUME_VOICE>
+  [ 66] extcall 150 ............................. <getaProp(gAppSettings, #VOLUME_VOICE)>
+  [ 68] setprop 163 ............................. set pLevel_Audio_Voice to getaProp(gAppSettings, #VOLUME_VOICE)
+  [ 70] getglobal 151 ........................... <gAppSettings>
+  [ 72] pushsymb 166 ............................ <#VOLUME_SNDFX>
+  [ 74] pusharglist 2 ........................... <gAppSettings, #VOLUME_SNDFX>
+  [ 76] extcall 150 ............................. <getaProp(gAppSettings, #VOLUME_SNDFX)>
+  [ 78] setprop 165 ............................. set pLevel_Audio_SndFx to getaProp(gAppSettings, #VOLUME_SNDFX)
+  [ 80] getglobal 151 ........................... <gAppSettings>
+  [ 82] pushsymb 168 ............................ <#VSCALE_MUSIC>
+  [ 84] pusharglist 2 ........................... <gAppSettings, #VSCALE_MUSIC>
+  [ 86] extcall 150 ............................. <getaProp(gAppSettings, #VSCALE_MUSIC)>
+  [ 88] setprop 167 ............................. set pVScale_Music to getaProp(gAppSettings, #VSCALE_MUSIC)
+  [ 90] getprop 167 ............................. <pVScale_Music>
+  [ 92] pusharglist 1 ........................... <pVScale_Music>
+  [ 94] extcall 41 .............................. <count(pVScale_Music)>
+  [ 96] setprop 169 ............................. set pVScale_Count to count(pVScale_Music)
+  [ 98] getprop 167 ............................. <pVScale_Music>
+  [100] getprop 161 ............................. <pLevel_Audio_Music>
+  [102] pusharglist 2 ........................... <pVScale_Music, pLevel_Audio_Music>
+  [104] extcall 105 ............................. <getPos(pVScale_Music, pLevel_Audio_Music)>
+  [106] setprop 170 ............................. set pVScale_Index to getPos(pVScale_Music, pLevel_Audio_Music)
+  [108] getglobal 151 ........................... <gAppSettings>
+  [110] pushsymb 172 ............................ <#CURSOR_LEFT>
+  [112] pusharglist 2 ........................... <gAppSettings, #CURSOR_LEFT>
+  [114] extcall 150 ............................. <getaProp(gAppSettings, #CURSOR_LEFT)>
+  [116] setprop 171 ............................. set pCRS_L to getaProp(gAppSettings, #CURSOR_LEFT)
+  [118] getglobal 151 ........................... <gAppSettings>
+  [120] pushsymb 174 ............................ <#CURSOR_TOP>
+  [122] pusharglist 2 ........................... <gAppSettings, #CURSOR_TOP>
+  [124] extcall 150 ............................. <getaProp(gAppSettings, #CURSOR_TOP)>
+  [126] setprop 173 ............................. set pCRS_T to getaProp(gAppSettings, #CURSOR_TOP)
+  [128] getglobal 151 ........................... <gAppSettings>
+  [130] pushsymb 176 ............................ <#CURSOR_RIGHT>
+  [132] pusharglist 2 ........................... <gAppSettings, #CURSOR_RIGHT>
+  [134] extcall 150 ............................. <getaProp(gAppSettings, #CURSOR_RIGHT)>
+  [136] setprop 175 ............................. set pCRS_R to getaProp(gAppSettings, #CURSOR_RIGHT)
+  [138] getglobal 151 ........................... <gAppSettings>
+  [140] pushsymb 178 ............................ <#CURSOR_BOTTOM>
+  [142] pusharglist 2 ........................... <gAppSettings, #CURSOR_BOTTOM>
+  [144] extcall 150 ............................. <getaProp(gAppSettings, #CURSOR_BOTTOM)>
+  [146] setprop 177 ............................. set pCRS_B to getaProp(gAppSettings, #CURSOR_BOTTOM)
+  [148] getprop 157 ............................. <pPath_Audio_Voice>
+  [150] pushcons 0 .............................. <"voice.cpd">
+  [152] joinstr ................................. <pPath_Audio_Voice & "voice.cpd">
+  [153] pusharglist 1 ........................... <pPath_Audio_Voice & "voice.cpd">
+  [155] extcall 85 .............................. <readTextFile(pPath_Audio_Voice & "voice.cpd")>
+  [157] pusharglist 1 ........................... <readTextFile(pPath_Audio_Voice & "voice.cpd")>
+  [159] extcall 179 ............................. <value(readTextFile(pPath_Audio_Voice & "voice.cpd"))>
+  [161] setlocal 0 .............................. set myData to value(readTextFile(pPath_Audio_Voice & "voice.cpd"))
+  [163] getlocal 0 .............................. <myData>
+  [165] pushint8 1 .............................. <1>
+  [167] pusharglist 2 ........................... <myData, 1>
+  [169] extcall 28 .............................. <getAt(myData, 1)>
+  [171] setprop 180 ............................. set pCPD_NameList to getAt(myData, 1)
+  [173] getlocal 0 .............................. <myData>
+  [175] pushint8 2 .............................. <2>
+  [177] pusharglist 2 ........................... <myData, 2>
+  [179] extcall 28 .............................. <getAt(myData, 2)>
+  [181] setprop 181 ............................. set pCPD_FileList to getAt(myData, 2)
+  [183] getlocal 0 .............................. <myData>
+  [185] pushint8 3 .............................. <3>
+  [187] pusharglist 2 ........................... <myData, 3>
+  [189] extcall 28 .............................. <getAt(myData, 3)>
+  [191] setprop 182 ............................. set pCPD_CPNamesList to getAt(myData, 3)
+  [193] getlocal 0 .............................. <myData>
+  [195] pushint8 4 .............................. <4>
+  [197] pusharglist 2 ........................... <myData, 4>
+  [199] extcall 28 .............................. <getAt(myData, 4)>
+  [201] setprop 183 ............................. set pCPD_CPTimesList to getAt(myData, 4)
+  [203] pusharglistnoret 0 ...................... <>
+  [205] extcall 184 ............................. dsOpen()
+  [207] getglobal 151 ........................... <gAppSettings>
+  [209] pushsymb 185 ............................ <#FE03_FILE_MUSIC>
+  [211] pusharglist 2 ........................... <gAppSettings, #FE03_FILE_MUSIC>
+  [213] extcall 150 ............................. <getaProp(gAppSettings, #FE03_FILE_MUSIC)>
+  [215] setlocal 8 .............................. set myFile to getaProp(gAppSettings, #FE03_FILE_MUSIC)
+  [217] getprop 155 ............................. <pPath_Audio_Music>
+  [219] getlocal 8 .............................. <myFile>
+  [221] joinstr ................................. <pPath_Audio_Music & myFile>
+  [222] pushzero ................................ <0>
+  [223] pusharglist 2 ........................... <pPath_Audio_Music & myFile, 0>
+  [225] extcall 187 ............................. <dsNewSound(pPath_Audio_Music & myFile, 0)>
+  [227] setprop 186 ............................. set pDSound to dsNewSound(pPath_Audio_Music & myFile, 0)
+  [229] getprop 186 ............................. <pDSound>
+  [231] getprop 161 ............................. <pLevel_Audio_Music>
+  [233] pusharglistnoret 2 ...................... <pDSound, pLevel_Audio_Music>
+  [235] extcall 188 ............................. dsSetVolume(pDSound, pLevel_Audio_Music)
+  [237] getprop 186 ............................. <pDSound>
+  [239] pushint8 1 .............................. <1>
+  [241] pusharglistnoret 2 ...................... <pDSound, 1>
+  [243] extcall 189 ............................. dsSetLoop(pDSound, 1)
+  [245] getprop 186 ............................. <pDSound>
+  [247] pusharglistnoret 1 ...................... <pDSound>
+  [249] extcall 190 ............................. dsPlay(pDSound)
+  [251] getprop 159 ............................. <pPath_Audio_SndFx>
+  [253] pushcons 8 .............................. <"WIN.wav">
+  [255] joinstr ................................. <pPath_Audio_SndFx & "WIN.wav">
+  [256] pushzero ................................ <0>
+  [257] pusharglist 2 ........................... <pPath_Audio_SndFx & "WIN.wav", 0>
+  [259] extcall 187 ............................. <dsNewSound(pPath_Audio_SndFx & "WIN.wav", 0)>
+  [261] setprop 191 ............................. set pSND_WIN to dsNewSound(pPath_Audio_SndFx & "WIN.wav", 0)
+  [263] getprop 191 ............................. <pSND_WIN>
+  [265] getprop 165 ............................. <pLevel_Audio_SndFx>
+  [267] pusharglistnoret 2 ...................... <pSND_WIN, pLevel_Audio_SndFx>
+  [269] extcall 188 ............................. dsSetVolume(pSND_WIN, pLevel_Audio_SndFx)
+  [271] getprop 159 ............................. <pPath_Audio_SndFx>
+  [273] pushcons 16 ............................. <"LOOSE.wav">
+  [275] joinstr ................................. <pPath_Audio_SndFx & "LOOSE.wav">
+  [276] pushzero ................................ <0>
+  [277] pusharglist 2 ........................... <pPath_Audio_SndFx & "LOOSE.wav", 0>
+  [279] extcall 187 ............................. <dsNewSound(pPath_Audio_SndFx & "LOOSE.wav", 0)>
+  [281] setprop 192 ............................. set pSND_LOOSE to dsNewSound(pPath_Audio_SndFx & "LOOSE.wav", 0)
+  [283] getprop 192 ............................. <pSND_LOOSE>
+  [285] getprop 165 ............................. <pLevel_Audio_SndFx>
+  [287] pusharglistnoret 2 ...................... <pSND_LOOSE, pLevel_Audio_SndFx>
+  [289] extcall 188 ............................. dsSetVolume(pSND_LOOSE, pLevel_Audio_SndFx)
+  [291] getprop 159 ............................. <pPath_Audio_SndFx>
+  [293] pushcons 24 ............................. <"KSKNB_01.wav">
+  [295] joinstr ................................. <pPath_Audio_SndFx & "KSKNB_01.wav">
+  [296] pushzero ................................ <0>
+  [297] pusharglist 2 ........................... <pPath_Audio_SndFx & "KSKNB_01.wav", 0>
+  [299] extcall 187 ............................. <dsNewSound(pPath_Audio_SndFx & "KSKNB_01.wav", 0)>
+  [301] setprop 193 ............................. set pSND_KSKNB to dsNewSound(pPath_Audio_SndFx & "KSKNB_01.wav", 0)
+  [303] getprop 193 ............................. <pSND_KSKNB>
+  [305] getprop 165 ............................. <pLevel_Audio_SndFx>
+  [307] pusharglistnoret 2 ...................... <pSND_KSKNB, pLevel_Audio_SndFx>
+  [309] extcall 188 ............................. dsSetVolume(pSND_KSKNB, pLevel_Audio_SndFx)
+  [311] getprop 159 ............................. <pPath_Audio_SndFx>
+  [313] pushcons 32 ............................. <"Zoom.wav">
+  [315] joinstr ................................. <pPath_Audio_SndFx & "Zoom.wav">
+  [316] pushzero ................................ <0>
+  [317] pusharglist 2 ........................... <pPath_Audio_SndFx & "Zoom.wav", 0>
+  [319] extcall 187 ............................. <dsNewSound(pPath_Audio_SndFx & "Zoom.wav", 0)>
+  [321] setprop 194 ............................. set pSND_Zoom to dsNewSound(pPath_Audio_SndFx & "Zoom.wav", 0)
+  [323] getprop 194 ............................. <pSND_Zoom>
+  [325] pushint8 1 .............................. <1>
+  [327] pusharglistnoret 2 ...................... <pSND_Zoom, 1>
+  [329] extcall 189 ............................. dsSetLoop(pSND_Zoom, 1)
+  [331] getprop 194 ............................. <pSND_Zoom>
+  [333] getprop 165 ............................. <pLevel_Audio_SndFx>
+  [335] pusharglistnoret 2 ...................... <pSND_Zoom, pLevel_Audio_SndFx>
+  [337] extcall 188 ............................. dsSetVolume(pSND_Zoom, pLevel_Audio_SndFx)
+  [339] getprop 159 ............................. <pPath_Audio_SndFx>
+  [341] pushcons 40 ............................. <"BTN_BACK.wav">
+  [343] joinstr ................................. <pPath_Audio_SndFx & "BTN_BACK.wav">
+  [344] pushzero ................................ <0>
+  [345] pusharglist 2 ........................... <pPath_Audio_SndFx & "BTN_BACK.wav", 0>
+  [347] extcall 187 ............................. <dsNewSound(pPath_Audio_SndFx & "BTN_BACK.wav", 0)>
+  [349] setprop 195 ............................. set pSND_BTN_BACK to dsNewSound(pPath_Audio_SndFx & "BTN_BACK.wav", 0)
+  [351] getprop 195 ............................. <pSND_BTN_BACK>
+  [353] getprop 165 ............................. <pLevel_Audio_SndFx>
+  [355] pusharglistnoret 2 ...................... <pSND_BTN_BACK, pLevel_Audio_SndFx>
+  [357] extcall 188 ............................. dsSetVolume(pSND_BTN_BACK, pLevel_Audio_SndFx)
+  [359] pushcons 48 ............................. <"RandomIndexUnit">
+  [361] pusharglist 1 ........................... <"RandomIndexUnit">
+  [363] extcall 5 ............................... <script "RandomIndexUnit">
+  [365] pusharglist 1 ........................... <script "RandomIndexUnit">
+  [367] extcall 4 ............................... <new(script "RandomIndexUnit")>
+  [369] setprop 147 ............................. set pRIU to new(script "RandomIndexUnit")
+  [371] getprop 147 ............................. <pRIU>
+  [373] pushsymb 196 ............................ <#KS_GD_RC>
+  [375] pushint8 8 .............................. <8>
+  [377] pusharglistnoret 3 ...................... <pRIU, #KS_GD_RC, 8>
+  [379] extcall 46 .............................. add(pRIU, #KS_GD_RC, 8)
+  [381] getprop 147 ............................. <pRIU>
+  [383] pushsymb 197 ............................ <#KS_FT_RC>
+  [385] pushint8 8 .............................. <8>
+  [387] pusharglistnoret 3 ...................... <pRIU, #KS_FT_RC, 8>
+  [389] extcall 46 .............................. add(pRIU, #KS_FT_RC, 8)
+  [391] getprop 147 ............................. <pRIU>
+  [393] pushsymb 198 ............................ <#KS_LT_RC>
+  [395] pushint8 4 .............................. <4>
+  [397] pusharglistnoret 3 ...................... <pRIU, #KS_LT_RC, 4>
+  [399] extcall 46 .............................. add(pRIU, #KS_LT_RC, 4)
+  [401] getprop 147 ............................. <pRIU>
+  [403] pushsymb 199 ............................ <#KS_RA_RC>
+  [405] pushint8 4 .............................. <4>
+  [407] pusharglistnoret 3 ...................... <pRIU, #KS_RA_RC, 4>
+  [409] extcall 46 .............................. add(pRIU, #KS_RA_RC, 4)
+  [411] pusharglist 0 ........................... <[]>
+  [413] pushlist ................................ <[]>
+  [414] setprop 200 ............................. set pVlek_Channels to []
+  [416] pusharglist 0 ........................... <[]>
+  [418] pushlist ................................ <[]>
+  [419] setprop 201 ............................. set pKasKey_Channels to []
+  [421] pusharglist 0 ........................... <[]>
+  [423] pushlist ................................ <[]>
+  [424] setprop 202 ............................. set pBLN_Free_Channels to []
+  [426] pusharglist 0 ........................... <[]>
+  [428] pushlist ................................ <[]>
+  [429] setprop 203 ............................. set pBLN_Busy_Channels to []
+  [431] pusharglist 0 ........................... <[]>
+  [433] pushlist ................................ <[]>
+  [434] setprop 204 ............................. set pGridBLN_List to []
+  [436] pusharglist 0 ........................... <[]>
+  [438] pushlist ................................ <[]>
+  [439] setprop 205 ............................. set pSCLT_Channels to []
+  [441] pushint8 1 .............................. <1>
+  [443] setprop 206 ............................. set pSCLT_Index to 1
+  [445] pusharglist 0 ........................... <[]>
+  [447] pushlist ................................ <[]>
+  [448] setprop 207 ............................. set pBTN_Channels to []
+  [450] pushint8 1 .............................. <1>
+  [452] setprop 208 ............................. set pBLN_Index to 1
+  [454] pushcons 56 ............................. <"MIDX_FE03_CNT">
+  [456] getprop 149 ............................. <pPlayerLevel>
+  [458] joinstr ................................. <"MIDX_FE03_CNT" & pPlayerLevel>
+  [459] pushcons 64 ............................. <"_">
+  [461] joinstr ................................. <"MIDX_FE03_CNT" & pPlayerLevel & "_">
+  [462] pushint8 1 .............................. <1>
+  [464] pusharglist 1 ........................... <1>
+  [466] extcall 42 .............................. <random(1)>
+  [468] joinstr ................................. <"MIDX_FE03_CNT" & pPlayerLevel & "_" & random(1)>
+  [469] pusharglist 1 ........................... <"MIDX_FE03_CNT" & pPlayerLevel & "_" & random(1)>
+  [471] extcall 78 .............................. <member ("MIDX_FE03_CNT" & pPlayerLevel & "_" & random(1))>
+  [473] getobjprop 209 .......................... <the memberNum of member ("MIDX_FE03_CNT" & pPlayerLevel & "_" & random(1))>
+  [475] setlocal 16 ............................. set myREFMEM to the memberNum of member ("MIDX_FE03_CNT" & pPlayerLevel & "_" & random(1))
+  [477] pushint8 6 .............................. <6>
+  [479] setlocal 24 ............................. set myC to 6
+  [481] pusharglist 0 ........................... <[]>
+  [483] pushlist ................................ <[]>
+  [484] setprop 210 ............................. set pLBD_MemList to []
+  [486] pushint8 1 .............................. <1>
+  [488] setlocal 32
+  [490] getlocal 32
+  [492] getlocal 24 ............................. <myC>
+  [494] lteq
+  [495] jmpifz [515] ............................ repeat with i = 1 to myC
+  [498] getprop 210 ............................. <pLBD_MemList>
+  [500] getlocal 32 ............................. <i>
+  [502] pusharglistnoret 2 ...................... <pLBD_MemList, i>
+  [504] extcall 46 .............................. add(pLBD_MemList, i)
+  [506] pushint8 1
+  [508] getlocal 32
+  [510] add
+  [511] setlocal 32
+  [513] endrepeat [490]
+  [515] getprop 210 ............................. <pLBD_MemList>
+  [517] getlocal 16 ............................. <myREFMEM>
+  [519] add ..................................... <pLBD_MemList + myREFMEM>
+  [520] setprop 210 ............................. set pLBD_MemList to pLBD_MemList + myREFMEM
+  [522] getprop 210 ............................. <pLBD_MemList>
+  [524] pusharglist 1 ........................... <pLBD_MemList>
+  [526] extcall 41 .............................. <count(pLBD_MemList)>
+  [528] setprop 211 ............................. set pLBD_Count to count(pLBD_MemList)
+  [530] getprop 211 ............................. <pLBD_Count>
+  [532] setprop 212 ............................. set pLBD_Index to pLBD_Count
+  [534] pusharglist 0 ........................... <[]>
+  [536] pushlist ................................ <[]>
+  [537] setprop 213 ............................. set pLBD_IndexList to []
+  [539] pushint8 1 .............................. <1>
+  [541] setlocal 32
+  [543] getlocal 32
+  [545] getprop 211 ............................. <pLBD_Count>
+  [547] lteq
+  [548] jmpifz [568] ............................ repeat with i = 1 to pLBD_Count
+  [551] getprop 213 ............................. <pLBD_IndexList>
+  [553] getlocal 32 ............................. <i>
+  [555] pusharglistnoret 2 ...................... <pLBD_IndexList, i>
+  [557] extcall 46 .............................. add(pLBD_IndexList, i)
+  [559] pushint8 1
+  [561] getlocal 32
+  [563] add
+  [564] setlocal 32
+  [566] endrepeat [543]
+  [568] pushzero ................................ <0>
+  [569] setprop 24 .............................. set pFS to 0
+  [571] pushzero ................................ <0>
+  [572] setprop 214 ............................. set pFH to 0
+  [574] pushzero ................................ <0>
+  [575] setprop 215 ............................. set pNextFS to 0
+  [577] ret
+end
+
+on idle me
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 218 .......................... <the mouseH>
+  [  4] setlocal 0 .............................. set myMH to the mouseH
+  [  6] pusharglist 0 ........................... <>
+  [  8] thebuiltin 219 .......................... <the mouseV>
+  [ 10] setlocal 8 .............................. set myMV to the mouseV
+  [ 12] getprop 175 ............................. <pCRS_R>
+  [ 14] getprop 171 ............................. <pCRS_L>
+  [ 16] getlocal 0 .............................. <myMH>
+  [ 18] pusharglist 2 ........................... <pCRS_L, myMH>
+  [ 20] extcall 60 .............................. <max(pCRS_L, myMH)>
+  [ 22] pusharglist 2 ........................... <pCRS_R, max(pCRS_L, myMH)>
+  [ 24] extcall 61 .............................. <min(pCRS_R, max(pCRS_L, myMH))>
+  [ 26] setlocal 16 ............................. set myRH to min(pCRS_R, max(pCRS_L, myMH))
+  [ 28] getprop 177 ............................. <pCRS_B>
+  [ 30] getprop 173 ............................. <pCRS_T>
+  [ 32] getlocal 8 .............................. <myMV>
+  [ 34] pusharglist 2 ........................... <pCRS_T, myMV>
+  [ 36] extcall 60 .............................. <max(pCRS_T, myMV)>
+  [ 38] pusharglist 2 ........................... <pCRS_B, max(pCRS_T, myMV)>
+  [ 40] extcall 61 .............................. <min(pCRS_B, max(pCRS_T, myMV))>
+  [ 42] setlocal 24 ............................. set myRV to min(pCRS_B, max(pCRS_T, myMV))
+  [ 44] getlocal 0 .............................. <myMH>
+  [ 46] getlocal 16 ............................. <myRH>
+  [ 48] nteq .................................... <myMH <> myRH>
+  [ 49] getlocal 8 .............................. <myMV>
+  [ 51] getlocal 24 ............................. <myRV>
+  [ 53] nteq .................................... <myMV <> myRV>
+  [ 54] or ...................................... <(myMH <> myRH) or (myMV <> myRV)>
+  [ 55] jmpifz [ 76] ............................ if (myMH <> myRH) or (myMV <> myRV) then
+  [ 58] pusharglist 0 ........................... <>
+  [ 60] thebuiltin 221 .......................... <the stageLeft>
+  [ 62] getlocal 16 ............................. <myRH>
+  [ 64] add ..................................... <the stageLeft + myRH>
+  [ 65] pusharglist 0 ........................... <>
+  [ 67] thebuiltin 222 .......................... <the stageTop>
+  [ 69] getlocal 24 ............................. <myRV>
+  [ 71] add ..................................... <the stageTop + myRV>
+  [ 72] pusharglistnoret 2 ...................... <the stageLeft + myRH, the stageTop + myRV>
+  [ 74] extcall 220 ............................. SetCursorPos(the stageLeft + myRH, the stageTop + myRV)
+  [ 76] pushint8 119 ............................ <119>
+  [ 78] pusharglist 0 ........................... <>
+  [ 80] thebuiltin 218 .......................... <the mouseH>
+  [ 82] pushint8 13 ............................. <13>
+  [ 84] set 6 ................................... set the locH of sprite 119 to the mouseH
+  [ 86] pushint8 119 ............................ <119>
+  [ 88] pusharglist 0 ........................... <>
+  [ 90] thebuiltin 219 .......................... <the mouseV>
+  [ 92] pushint8 14 ............................. <14>
+  [ 94] set 6 ................................... set the locV of sprite 119 to the mouseV
+  [ 96] pusharglistnoret 0 ...................... <>
+  [ 98] extcall 223 ............................. updateStage()
+  [100] ret
+end
+
+on CP_Init me, wFile
+  [  0] getprop 229 ............................. <pTalkFile>
+  [  2] pusharglist 1 ........................... <pTalkFile>
+  [  4] extcall 228 ............................. <voidp(pTalkFile)>
+  [  6] not ..................................... <not voidp(pTalkFile)>
+  [  7] jmpifz [ 22] ............................ if not voidp(pTalkFile) then
+  [ 10] getprop 229 ............................. <pTalkFile>
+  [ 12] pusharglistnoret 1 ...................... <pTalkFile>
+  [ 14] extcall 230 ............................. dsDelSound(pTalkFile)
+  [ 16] pusharglist 0 ........................... <>
+  [ 18] extcall 6 ............................... <VOID>
+  [ 20] setprop 229 ............................. set pTalkFile to VOID
+  [ 22] getprop 180 ............................. <pCPD_NameList>
+  [ 24] getparam 8 .............................. <wFile>
+  [ 26] pusharglist 2 ........................... <pCPD_NameList, wFile>
+  [ 28] extcall 105 ............................. <getPos(pCPD_NameList, wFile)>
+  [ 30] setlocal 0 .............................. set myPos to getPos(pCPD_NameList, wFile)
+  [ 32] getlocal 0 .............................. <myPos>
+  [ 34] not ..................................... <not myPos>
+  [ 35] jmpifz [ 48] ............................ if not myPos then
+  [ 38] pushcons 72 ............................. <"MyPos = ZERO">
+  [ 40] pusharglistnoret 1 ...................... <"MyPos = ZERO">
+  [ 42] extcall 231 ............................. alert("MyPos = ZERO")
+  [ 44] pusharglistnoret 0 ...................... <>
+  [ 46] extcall 232 ............................. abort()
+  [ 48] getprop 157 ............................. <pPath_Audio_Voice>
+  [ 50] getprop 181 ............................. <pCPD_FileList>
+  [ 52] getlocal 0 .............................. <myPos>
+  [ 54] pusharglist 2 ........................... <pCPD_FileList, myPos>
+  [ 56] extcall 28 .............................. <getAt(pCPD_FileList, myPos)>
+  [ 58] joinstr ................................. <pPath_Audio_Voice & getAt(pCPD_FileList, myPos)>
+  [ 59] pushzero ................................ <0>
+  [ 60] pusharglist 2 ........................... <pPath_Audio_Voice & getAt(pCPD_FileList, myPos), 0>
+  [ 62] extcall 187 ............................. <dsNewSound(pPath_Audio_Voice & getAt(pCPD_FileList, myPos), 0)>
+  [ 64] setprop 229 ............................. set pTalkFile to dsNewSound(pPath_Audio_Voice & getAt(pCPD_FileList, myPos), 0)
+  [ 66] getprop 229 ............................. <pTalkFile>
+  [ 68] getprop 163 ............................. <pLevel_Audio_Voice>
+  [ 70] pusharglistnoret 2 ...................... <pTalkFile, pLevel_Audio_Voice>
+  [ 72] extcall 188 ............................. dsSetVolume(pTalkFile, pLevel_Audio_Voice)
+  [ 74] pushint8 1 .............................. <1>
+  [ 76] setprop 233 ............................. set pTalkFile_Flag to 1
+  [ 78] getprop 182 ............................. <pCPD_CPNamesList>
+  [ 80] getlocal 0 .............................. <myPos>
+  [ 82] pusharglist 2 ........................... <pCPD_CPNamesList, myPos>
+  [ 84] extcall 28 .............................. <getAt(pCPD_CPNamesList, myPos)>
+  [ 86] setprop 234 ............................. set pCP_Name_List to getAt(pCPD_CPNamesList, myPos)
+  [ 88] getprop 234 ............................. <pCP_Name_List>
+  [ 90] pushint8 1 .............................. <1>
+  [ 92] pusharglist 2 ........................... <pCP_Name_List, 1>
+  [ 94] extcall 28 .............................. <getAt(pCP_Name_List, 1)>
+  [ 96] setprop 235 ............................. set pCP_NextName to getAt(pCP_Name_List, 1)
+  [ 98] getprop 183 ............................. <pCPD_CPTimesList>
+  [100] getlocal 0 .............................. <myPos>
+  [102] pusharglist 2 ........................... <pCPD_CPTimesList, myPos>
+  [104] extcall 28 .............................. <getAt(pCPD_CPTimesList, myPos)>
+  [106] setprop 236 ............................. set pCP_Time_List to getAt(pCPD_CPTimesList, myPos)
+  [108] getprop 236 ............................. <pCP_Time_List>
+  [110] pushint8 1 .............................. <1>
+  [112] pusharglist 2 ........................... <pCP_Time_List, 1>
+  [114] extcall 28 .............................. <getAt(pCP_Time_List, 1)>
+  [116] pusharglist 1 ........................... <getAt(pCP_Time_List, 1)>
+  [118] extcall 57 .............................. <integer(getAt(pCP_Time_List, 1))>
+  [120] setprop 237 ............................. set pCP_NextTime to integer(getAt(pCP_Time_List, 1))
+  [122] getprop 234 ............................. <pCP_Name_List>
+  [124] pusharglist 1 ........................... <pCP_Name_List>
+  [126] extcall 41 .............................. <count(pCP_Name_List)>
+  [128] setprop 238 ............................. set pCP_Count to count(pCP_Name_List)
+  [130] pushint8 1 .............................. <1>
+  [132] setprop 239 ............................. set pCP_Index to 1
+  [134] pushint8 1 .............................. <1>
+  [136] setprop 240 ............................. set pCP_Frame to 1
+  [138] pushint8 1 .............................. <1>
+  [140] setprop 241 ............................. set pCP_Flag to 1
+  [142] ret
+end
+
+on CP_Passed me, wName
+  [  0] getparam 8 .............................. <wName>
+  [  2] pusharglist 1 ........................... <wName>
+  [  4] extcall 179 ............................. <value(wName)>
+  [  6] setlocal 0 .............................. set myCPList to value(wName)
+  [  8] getlocal 0 .............................. <myCPList>
+  [ 10] pusharglist 1 ........................... <myCPList>
+  [ 12] extcall 242 ............................. <listp(myCPList)>
+  [ 14] jmpifz [ 63] ............................ if listp(myCPList) then / else
+  [ 17] getlocal 0 .............................. <myCPList>
+  [ 19] peek 0
+  [ 21] pusharglist 1
+  [ 23] extcall 41
+  [ 25] pushint8 1
+  [ 27] peek 0
+  [ 29] peek 2
+  [ 31] lteq
+  [ 32] jmpifz [ 58] ............................ repeat with myProp in myCPList
+  [ 35] peek 2
+  [ 37] peek 1
+  [ 39] pusharglist 2
+  [ 41] extcall 28
+  [ 43] setlocal 8
+  [ 45] getprop 243 ............................. <pAudioCueChannel>
+  [ 47] getlocal 8 .............................. <myProp>
+  [ 49] pusharglistnoret 2 ...................... <pAudioCueChannel, myProp>
+  [ 51] extcall 20 .............................. sendSprite(pAudioCueChannel, myProp)
+  [ 53] pushint8 1
+  [ 55] add
+  [ 56] endrepeat [ 27]
+  [ 58] pop 3
+  [ 60] jmp [ 70]
+  [ 63] getprop 215 ............................. <pNextFS>
+  [ 65] setprop 24 .............................. set pFS to pNextFS
+  [ 67] pushzero ................................ <0>
+  [ 68] setprop 215 ............................. set pNextFS to 0
+  [ 70] ret
+end
+
+on exitFrame me
+  [  0] getprop 233 ............................. <pTalkFile_Flag>
+  [  2] pushint8 1 .............................. <1>
+  [  4] eq ...................................... <pTalkFile_Flag = 1>
+  [  5] jmpifz [ 17] ............................ if pTalkFile_Flag = 1 then
+  [  8] pushzero ................................ <0>
+  [  9] setprop 233 ............................. set pTalkFile_Flag to 0
+  [ 11] getprop 229 ............................. <pTalkFile>
+  [ 13] pusharglistnoret 1 ...................... <pTalkFile>
+  [ 15] extcall 190 ............................. dsPlay(pTalkFile)
+  [ 17] getprop 241 ............................. <pCP_Flag>
+  [ 19] jmpifz [108] ............................ if pCP_Flag then
+  [ 22] getprop 240 ............................. <pCP_Frame>
+  [ 24] getprop 237 ............................. <pCP_NextTime>
+  [ 26] eq ...................................... <pCP_Frame = pCP_NextTime>
+  [ 27] jmpifz [101] ............................ if pCP_Frame = pCP_NextTime then
+  [ 30] getparam 0 .............................. <me>
+  [ 32] getprop 235 ............................. <pCP_NextName>
+  [ 34] pusharglistnoret 2 ...................... <me, pCP_NextName>
+  [ 36] localcall 4 ............................. CP_Passed(me, pCP_NextName)
+  [ 38] getprop 239 ............................. <pCP_Index>
+  [ 40] getprop 238 ............................. <pCP_Count>
+  [ 42] eq ...................................... <pCP_Index = pCP_Count>
+  [ 43] jmpifz [ 52] ............................ if pCP_Index = pCP_Count then / else
+  [ 46] pushzero ................................ <0>
+  [ 47] setprop 241 ............................. set pCP_Flag to 0
+  [ 49] jmp [101]
+  [ 52] getprop 239 ............................. <pCP_Index>
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] add ..................................... <pCP_Index + 1>
+  [ 57] setprop 239 ............................. set pCP_Index to pCP_Index + 1
+  [ 59] getprop 236 ............................. <pCP_Time_List>
+  [ 61] getprop 239 ............................. <pCP_Index>
+  [ 63] pusharglist 2 ........................... <pCP_Time_List, pCP_Index>
+  [ 65] extcall 28 .............................. <getAt(pCP_Time_List, pCP_Index)>
+  [ 67] pusharglist 1 ........................... <getAt(pCP_Time_List, pCP_Index)>
+  [ 69] extcall 57 .............................. <integer(getAt(pCP_Time_List, pCP_Index))>
+  [ 71] setprop 237 ............................. set pCP_NextTime to integer(getAt(pCP_Time_List, pCP_Index))
+  [ 73] getprop 234 ............................. <pCP_Name_List>
+  [ 75] getprop 239 ............................. <pCP_Index>
+  [ 77] pusharglist 2 ........................... <pCP_Name_List, pCP_Index>
+  [ 79] extcall 28 .............................. <getAt(pCP_Name_List, pCP_Index)>
+  [ 81] setprop 235 ............................. set pCP_NextName to getAt(pCP_Name_List, pCP_Index)
+  [ 83] getprop 237 ............................. <pCP_NextTime>
+  [ 85] getprop 240 ............................. <pCP_Frame>
+  [ 87] pushint8 1 .............................. <1>
+  [ 89] add ..................................... <pCP_Frame + 1>
+  [ 90] lt ...................................... <pCP_NextTime < (pCP_Frame + 1)>
+  [ 91] jmpifz [101] ............................ if pCP_NextTime < (pCP_Frame + 1) then
+  [ 94] getprop 240 ............................. <pCP_Frame>
+  [ 96] pushint8 1 .............................. <1>
+  [ 98] add ..................................... <pCP_Frame + 1>
+  [ 99] setprop 237 ............................. set pCP_NextTime to pCP_Frame + 1
+  [101] getprop 240 ............................. <pCP_Frame>
+  [103] pushint8 1 .............................. <1>
+  [105] add ..................................... <pCP_Frame + 1>
+  [106] setprop 240 ............................. set pCP_Frame to pCP_Frame + 1
+  [108] getprop 24 .............................. <pFS>
+  [110] not ..................................... <not pFS>
+  [111] jmpifz [117] ............................ if not pFS then / else
+  [114] jmp [141]
+  [117] getprop 214 ............................. <pFH>
+  [119] not ..................................... <not pFH>
+  [120] jmpifz [134] ............................ if not pFH then / else
+  [123] getprop 24 .............................. <pFS>
+  [125] getparam 0 .............................. <me>
+  [127] pusharglistnoret 2 ...................... <pFS, me>
+  [129] extcall 247 ............................. call(pFS, me)
+  [131] jmp [141]
+  [134] getprop 214 ............................. <pFH>
+  [136] pushint8 1 .............................. <1>
+  [138] sub ..................................... <pFH - 1>
+  [139] setprop 214 ............................. set pFH to pFH - 1
+  [141] pusharglist 0 ........................... <>
+  [143] thebuiltin 248 .......................... <the frame>
+  [145] pusharglistnoret 1 ...................... <the frame>
+  [147] extcall 249 ............................. go(the frame)
+  [149] ret
+end
+
+on EventDone me
+  [  0] getprop 215 ............................. <pNextFS>
+  [  2] setprop 24 .............................. set pFS to pNextFS
+  [  4] pushzero ................................ <0>
+  [  5] setprop 215 ............................. set pNextFS to 0
+  [  7] ret
+end
+
+on InitFrame me
+  [  0] getprop 250 ............................. <pRCUL_Channel>
+  [  2] pushsymb 251 ............................ <#setBTN_Channel>
+  [  4] getprop 252 ............................. <pBTN_Stop_Channel>
+  [  6] pusharglistnoret 3 ...................... <pRCUL_Channel, #setBTN_Channel, pBTN_Stop_Channel>
+  [  8] extcall 20 .............................. sendSprite(pRCUL_Channel, #setBTN_Channel, pBTN_Stop_Channel)
+  [ 10] getprop 250 ............................. <pRCUL_Channel>
+  [ 12] pushsymb 253 ............................ <#init>
+  [ 14] getprop 254 ............................. <pKAS_Channel>
+  [ 16] getprop 252 ............................. <pBTN_Stop_Channel>
+  [ 18] pusharglistnoret 4 ...................... <pRCUL_Channel, #init, pKAS_Channel, pBTN_Stop_Channel>
+  [ 20] extcall 20 .............................. sendSprite(pRCUL_Channel, #init, pKAS_Channel, pBTN_Stop_Channel)
+  [ 22] getprop 254 ............................. <pKAS_Channel>
+  [ 24] pushsymb 255 ............................ <#display>
+  [ 26] getprop 149 ............................. <pPlayerLevel>
+  [ 28] pusharglistnoret 3 ...................... <pKAS_Channel, #display, pPlayerLevel>
+  [ 30] extcall 20 .............................. sendSprite(pKAS_Channel, #display, pPlayerLevel)
+  [ 32] getprop 256 ............................. <pLBD_Channel>
+  [ 35] pushsymb 257 ............................ <#setMem>
+  [ 38] getprop 210 ............................. <pLBD_MemList>
+  [ 40] getprop 211 ............................. <pLBD_Count>
+  [ 42] pusharglist 1 ........................... <pLBD_Count>
+  [ 44] extcall 42 .............................. <random(pLBD_Count)>
+  [ 46] pusharglist 2 ........................... <pLBD_MemList, random(pLBD_Count)>
+  [ 48] extcall 28 .............................. <getAt(pLBD_MemList, random(pLBD_Count))>
+  [ 50] pusharglistnoret 3 ...................... <pLBD_Channel, #setMem, getAt(pLBD_MemList, random(pLBD_Count))>
+  [ 52] extcall 20 .............................. sendSprite(pLBD_Channel, #setMem, getAt(pLBD_MemList, random(pLBD_Count)))
+  [ 54] getprop 256 ............................. <pLBD_Channel>
+  [ 57] pushsymb 255 ............................ <#display>
+  [ 59] pusharglistnoret 2 ...................... <pLBD_Channel, #display>
+  [ 61] extcall 20 .............................. sendSprite(pLBD_Channel, #display)
+  [ 63] pushsymb 116 ............................ <#RCUL_WalkIn>
+  [ 65] setprop 24 .............................. set pFS to #RCUL_WalkIn
+  [ 67] pushzero ................................ <0>
+  [ 68] setprop 214 ............................. set pFH to 0
+  [ 70] ret
+end
+
+on RCUL_WalkIn me
+  [  0] getprop 250 ............................. <pRCUL_Channel>
+  [  2] pushsymb 258 ............................ <#WalkIn>
+  [  5] pusharglistnoret 2 ...................... <pRCUL_Channel, #WalkIn>
+  [  7] extcall 20 .............................. sendSprite(pRCUL_Channel, #WalkIn)
+  [  9] pushzero ................................ <0>
+  [ 10] setprop 24 .............................. set pFS to 0
+  [ 12] pushzero ................................ <0>
+  [ 13] setprop 214 ............................. set pFH to 0
+  [ 15] pushsymb 117 ............................ <#RCUL_WalkIn_Done>
+  [ 17] setprop 215 ............................. set pNextFS to #RCUL_WalkIn_Done
+  [ 19] ret
+end
+
+on RCUL_WalkIn_Done me
+  [  0] getprop 153 ............................. <pHelpText>
+  [  2] not ..................................... <not pHelpText>
+  [  3] jmpifz [ 13] ............................ if not pHelpText then / else
+  [  6] pushsymb 118 ............................ <#RCUL_ULOFF>
+  [  8] setprop 24 .............................. set pFS to #RCUL_ULOFF
+  [ 10] jmp [ 17]
+  [ 13] pushsymb 119 ............................ <#RCUL_UL1>
+  [ 15] setprop 24 .............................. set pFS to #RCUL_UL1
+  [ 17] pushzero ................................ <0>
+  [ 18] setprop 214 ............................. set pFH to 0
+  [ 20] ret
+end
+
+on RCUL_ULOFF me
+  [  0] getprop 250 ............................. <pRCUL_Channel>
+  [  2] setprop 243 ............................. set pAudioCueChannel to pRCUL_Channel
+  [  4] getprop 149 ............................. <pPlayerLevel>
+  [  6] pushint8 1 .............................. <1>
+  [  8] gt ...................................... <pPlayerLevel > 1>
+  [  9] jmpifz [ 34] ............................ if pPlayerLevel > 1 then / else
+  [ 12] pushcons 80 ............................. <"03RCULS1">
+  [ 14] pushcons 88 ............................. <"03RCULS2">
+  [ 16] pusharglist 2 ........................... <["03RCULS1", "03RCULS2"]>
+  [ 18] pushlist ................................ <["03RCULS1", "03RCULS2"]>
+  [ 19] pushint8 2 .............................. <2>
+  [ 21] pusharglist 1 ........................... <2>
+  [ 23] extcall 42 .............................. <random(2)>
+  [ 25] pusharglist 2 ........................... <["03RCULS1", "03RCULS2"], random(2)>
+  [ 27] extcall 28 .............................. <getAt(["03RCULS1", "03RCULS2"], random(2))>
+  [ 29] setlocal 0 .............................. set myFile to getAt(["03RCULS1", "03RCULS2"], random(2))
+  [ 31] jmp [ 38]
+  [ 34] pushcons 96 ............................. <"03RCULS3">
+  [ 36] setlocal 0 .............................. set myFile to "03RCULS3"
+  [ 38] getparam 0 .............................. <me>
+  [ 40] getlocal 0 .............................. <myFile>
+  [ 42] pusharglistnoret 2 ...................... <me, myFile>
+  [ 44] localcall 3 ............................. CP_Init(me, myFile)
+  [ 46] pushzero ................................ <0>
+  [ 47] setprop 24 .............................. set pFS to 0
+  [ 49] pushzero ................................ <0>
+  [ 50] setprop 214 ............................. set pFH to 0
+  [ 52] pushsymb 123 ............................ <#RCUL_END>
+  [ 54] setprop 215 ............................. set pNextFS to #RCUL_END
+  [ 56] ret
+end
+
+on RCUL_UL1 me
+  [  0] getprop 250 ............................. <pRCUL_Channel>
+  [  2] setprop 243 ............................. set pAudioCueChannel to pRCUL_Channel
+  [  4] pushcons 104 ............................ <"03RCUL01">
+  [  6] setlocal 0 .............................. set myFile to "03RCUL01"
+  [  8] getparam 0 .............................. <me>
+  [ 10] getlocal 0 .............................. <myFile>
+  [ 12] pusharglistnoret 2 ...................... <me, myFile>
+  [ 14] localcall 3 ............................. CP_Init(me, myFile)
+  [ 16] pushzero ................................ <0>
+  [ 17] setprop 24 .............................. set pFS to 0
+  [ 19] pushsymb 120 ............................ <#RCUL_UL2>
+  [ 21] setprop 215 ............................. set pNextFS to #RCUL_UL2
+  [ 23] ret
+end
+
+on RCUL_UL2 me
+  [  0] getprop 149 ............................. <pPlayerLevel>
+  [  2] pushint8 1 .............................. <1>
+  [  4] gt ...................................... <pPlayerLevel > 1>
+  [  5] jmpifz [ 15] ............................ if pPlayerLevel > 1 then / else
+  [  8] pushcons 112 ............................ <"03RCUL03">
+  [ 10] setlocal 0 .............................. set myFile to "03RCUL03"
+  [ 12] jmp [ 19]
+  [ 15] pushcons 120 ............................ <"03RCUL02">
+  [ 17] setlocal 0 .............................. set myFile to "03RCUL02"
+  [ 19] getparam 0 .............................. <me>
+  [ 21] getlocal 0 .............................. <myFile>
+  [ 23] pusharglistnoret 2 ...................... <me, myFile>
+  [ 25] localcall 3 ............................. CP_Init(me, myFile)
+  [ 27] pushzero ................................ <0>
+  [ 28] setprop 24 .............................. set pFS to 0
+  [ 30] pushsymb 121 ............................ <#RCUL_UL3>
+  [ 32] setprop 215 ............................. set pNextFS to #RCUL_UL3
+  [ 34] ret
+end
+
+on RCUL_UL3 me
+  [  0] pushcons 128 ............................ <"03RCUL04">
+  [  2] setlocal 0 .............................. set myFile to "03RCUL04"
+  [  4] getparam 0 .............................. <me>
+  [  6] getlocal 0 .............................. <myFile>
+  [  8] pusharglistnoret 2 ...................... <me, myFile>
+  [ 10] localcall 3 ............................. CP_Init(me, myFile)
+  [ 12] pushzero ................................ <0>
+  [ 13] setprop 24 .............................. set pFS to 0
+  [ 15] pushsymb 122 ............................ <#RCUL_UL4>
+  [ 17] setprop 215 ............................. set pNextFS to #RCUL_UL4
+  [ 19] ret
+end
+
+on RCUL_UL4 me
+  [  0] pushcons 136 ............................ <"03RCUL05">
+  [  2] setlocal 0 .............................. set myFile to "03RCUL05"
+  [  4] getparam 0 .............................. <me>
+  [  6] getlocal 0 .............................. <myFile>
+  [  8] pusharglistnoret 2 ...................... <me, myFile>
+  [ 10] localcall 3 ............................. CP_Init(me, myFile)
+  [ 12] pushzero ................................ <0>
+  [ 13] setprop 24 .............................. set pFS to 0
+  [ 15] pushzero ................................ <0>
+  [ 16] setprop 214 ............................. set pFH to 0
+  [ 18] pushsymb 123 ............................ <#RCUL_END>
+  [ 20] setprop 215 ............................. set pNextFS to #RCUL_END
+  [ 22] ret
+end
+
+on RCUL_END me
+  [  0] getprop 250 ............................. <pRCUL_Channel>
+  [  2] pushsymb 259 ............................ <#setDefault>
+  [  5] pusharglistnoret 2 ...................... <pRCUL_Channel, #setDefault>
+  [  7] extcall 20 .............................. sendSprite(pRCUL_Channel, #setDefault)
+  [  9] getprop 256 ............................. <pLBD_Channel>
+  [ 12] pushsymb 260 ............................ <#Plof>
+  [ 15] pushint8 1 .............................. <1>
+  [ 17] pusharglistnoret 3 ...................... <pLBD_Channel, #Plof, 1>
+  [ 19] extcall 20 .............................. sendSprite(pLBD_Channel, #Plof, 1)
+  [ 21] pushzero ................................ <0>
+  [ 22] setprop 24 .............................. set pFS to 0
+  [ 24] pushsymb 124 ............................ <#StartGame>
+  [ 26] setprop 215 ............................. set pNextFS to #StartGame
+  [ 28] ret
+end
+
+on StartGame me
+  [  0] getprop 194 ............................. <pSND_Zoom>
+  [  2] pusharglistnoret 1 ...................... <pSND_Zoom>
+  [  4] extcall 190 ............................. dsPlay(pSND_Zoom)
+  [  6] getprop 200 ............................. <pVlek_Channels>
+  [  8] peek 0
+  [ 10] pusharglist 1
+  [ 12] extcall 41
+  [ 14] pushint8 1
+  [ 16] peek 0
+  [ 18] peek 2
+  [ 20] lteq
+  [ 21] jmpifz [ 48] ............................ repeat with myChannel in pVlek_Channels
+  [ 24] peek 2
+  [ 26] peek 1
+  [ 28] pusharglist 2
+  [ 30] extcall 28
+  [ 32] setlocal 0
+  [ 34] getlocal 0 .............................. <myChannel>
+  [ 36] pushsymb 261 ............................ <#Start>
+  [ 39] pusharglistnoret 2 ...................... <myChannel, #Start>
+  [ 41] extcall 20 .............................. sendSprite(myChannel, #Start)
+  [ 43] pushint8 1
+  [ 45] add
+  [ 46] endrepeat [ 16]
+  [ 48] pop 3
+  [ 50] pushsymb 125 ............................ <#LBD_New>
+  [ 52] setprop 24 .............................. set pFS to #LBD_New
+  [ 54] pushzero ................................ <0>
+  [ 55] setprop 214 ............................. set pFH to 0
+  [ 57] ret
+end
+
+on LBD_New me
+  [  0] getprop 212 ............................. <pLBD_Index>
+  [  2] getprop 211 ............................. <pLBD_Count>
+  [  4] eq ...................................... <pLBD_Index = pLBD_Count>
+  [  5] jmpifz [ 23] ............................ if pLBD_Index = pLBD_Count then / else
+  [  8] getprop 213 ............................. <pLBD_IndexList>
+  [ 10] pusharglist 1 ........................... <pLBD_IndexList>
+  [ 12] extcall 35 .............................. <ShuffleList(pLBD_IndexList)>
+  [ 14] setprop 213 ............................. set pLBD_IndexList to ShuffleList(pLBD_IndexList)
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] setprop 212 ............................. set pLBD_Index to 1
+  [ 20] jmp [ 30]
+  [ 23] getprop 212 ............................. <pLBD_Index>
+  [ 25] pushint8 1 .............................. <1>
+  [ 27] add ..................................... <pLBD_Index + 1>
+  [ 28] setprop 212 ............................. set pLBD_Index to pLBD_Index + 1
+  [ 30] getprop 213 ............................. <pLBD_IndexList>
+  [ 32] getprop 212 ............................. <pLBD_Index>
+  [ 34] pusharglist 2 ........................... <pLBD_IndexList, pLBD_Index>
+  [ 36] extcall 28 .............................. <getAt(pLBD_IndexList, pLBD_Index)>
+  [ 38] setlocal 0 .............................. set myIndex to getAt(pLBD_IndexList, pLBD_Index)
+  [ 40] pushint8 2 .............................. <2>
+  [ 42] pushzero ................................ <0>
+  [ 43] pushzero ................................ <0>
+  [ 44] pushzero ................................ <0>
+  [ 45] pushzero ................................ <0>
+  [ 46] pushzero ................................ <0>
+  [ 47] pushzero ................................ <0>
+  [ 48] pushzero ................................ <0>
+  [ 49] getprop 210 ............................. <pLBD_MemList>
+  [ 51] getlocal 0 .............................. <myIndex>
+  [ 53] pusharglist 2 ........................... <pLBD_MemList, myIndex>
+  [ 55] extcall 28 .............................. <getAt(pLBD_MemList, myIndex)>
+  [ 57] pusharglist 1 ........................... <getAt(pLBD_MemList, myIndex)>
+  [ 59] extcall 78 .............................. <member getAt(pLBD_MemList, myIndex)>
+  [ 61] getobjprop 264 .......................... <the name of member getAt(pLBD_MemList, myIndex)>
+  [ 64] getchunk ................................ <char 2 of (the name of member getAt(pLBD_MemList, myIndex))>
+  [ 65] pusharglist 1 ........................... <char 2 of (the name of member getAt(pLBD_MemList, myIndex))>
+  [ 67] extcall 179 ............................. <value(char 2 of (the name of member getAt(pLBD_MemList, myIndex)))>
+  [ 69] setprop 263 ............................. set pLBD_Num to value(char 2 of (the name of member getAt(pLBD_MemList, myIndex)))
+  [ 72] getprop 256 ............................. <pLBD_Channel>
+  [ 75] pushsymb 257 ............................ <#setMem>
+  [ 78] getprop 210 ............................. <pLBD_MemList>
+  [ 80] getlocal 0 .............................. <myIndex>
+  [ 82] pusharglist 2 ........................... <pLBD_MemList, myIndex>
+  [ 84] extcall 28 .............................. <getAt(pLBD_MemList, myIndex)>
+  [ 86] pusharglistnoret 3 ...................... <pLBD_Channel, #setMem, getAt(pLBD_MemList, myIndex)>
+  [ 88] extcall 20 .............................. sendSprite(pLBD_Channel, #setMem, getAt(pLBD_MemList, myIndex))
+  [ 90] getprop 256 ............................. <pLBD_Channel>
+  [ 93] pushsymb 265 ............................ <#roll>
+  [ 96] pusharglistnoret 2 ...................... <pLBD_Channel, #roll>
+  [ 98] extcall 20 .............................. sendSprite(pLBD_Channel, #roll)
+  [100] pushzero ................................ <0>
+  [101] setprop 24 .............................. set pFS to 0
+  [103] pushzero ................................ <0>
+  [104] setprop 214 ............................. set pFH to 0
+  [106] pushsymb 127 ............................ <#LBD_TimesUp>
+  [108] setprop 215 ............................. set pNextFS to #LBD_TimesUp
+  [110] ret
+end
+
+on enable_Kassa me
+  [  0] getprop 201 ............................. <pKasKey_Channels>
+  [  2] peek 0
+  [  4] pusharglist 1
+  [  6] extcall 41
+  [  8] pushint8 1
+  [ 10] peek 0
+  [ 12] peek 2
+  [ 14] lteq
+  [ 15] jmpifz [ 41] ............................ repeat with myChannel in pKasKey_Channels
+  [ 18] peek 2
+  [ 20] peek 1
+  [ 22] pusharglist 2
+  [ 24] extcall 28
+  [ 26] setlocal 0
+  [ 28] getlocal 0 .............................. <myChannel>
+  [ 30] pushsymb 11 ............................. <#enable>
+  [ 32] pusharglistnoret 2 ...................... <myChannel, #enable>
+  [ 34] extcall 20 .............................. sendSprite(myChannel, #enable)
+  [ 36] pushint8 1
+  [ 38] add
+  [ 39] endrepeat [ 10]
+  [ 41] pop 3
+  [ 43] ret
+end
+
+on LBD_TimesUp me
+  [  0] getprop 201 ............................. <pKasKey_Channels>
+  [  2] peek 0
+  [  4] pusharglist 1
+  [  6] extcall 41
+  [  8] pushint8 1
+  [ 10] peek 0
+  [ 12] peek 2
+  [ 14] lteq
+  [ 15] jmpifz [ 42] ............................ repeat with myChannel in pKasKey_Channels
+  [ 18] peek 2
+  [ 20] peek 1
+  [ 22] pusharglist 2
+  [ 24] extcall 28
+  [ 26] setlocal 0
+  [ 28] getlocal 0 .............................. <myChannel>
+  [ 30] pushsymb 266 ............................ <#Disable>
+  [ 33] pusharglistnoret 2 ...................... <myChannel, #Disable>
+  [ 35] extcall 20 .............................. sendSprite(myChannel, #Disable)
+  [ 37] pushint8 1
+  [ 39] add
+  [ 40] endrepeat [ 10]
+  [ 42] pop 3
+  [ 44] getprop 256 ............................. <pLBD_Channel>
+  [ 47] pushsymb 260 ............................ <#Plof>
+  [ 50] pushint8 1 .............................. <1>
+  [ 52] pusharglistnoret 3 ...................... <pLBD_Channel, #Plof, 1>
+  [ 54] extcall 20 .............................. sendSprite(pLBD_Channel, #Plof, 1)
+  [ 56] pushzero ................................ <0>
+  [ 57] setprop 24 .............................. set pFS to 0
+  [ 59] pushint8 6 .............................. <6>
+  [ 61] setprop 214 ............................. set pFH to 6
+  [ 63] pushsymb 128 ............................ <#LBD_TimesUp_Done>
+  [ 65] setprop 215 ............................. set pNextFS to #LBD_TimesUp_Done
+  [ 67] ret
+end
+
+on LBD_TimesUp_Done me
+  [  0] getprop 192 ............................. <pSND_LOOSE>
+  [  2] pusharglistnoret 1 ...................... <pSND_LOOSE>
+  [  4] extcall 190 ............................. dsPlay(pSND_LOOSE)
+  [  6] pushsymb 129 ............................ <#RCLB_Talk_ToLate>
+  [  8] setprop 24 .............................. set pFS to #RCLB_Talk_ToLate
+  [ 10] ret
+end
+
+on RCLB_Talk_ToLate me
+  [  0] getprop 147 ............................. <pRIU>
+  [  2] pushsymb 198 ............................ <#KS_LT_RC>
+  [  4] pusharglist 2 ........................... <pRIU, #KS_LT_RC>
+  [  6] extcall 94 .............................. <get(pRIU, #KS_LT_RC)>
+  [  8] setlocal 0 .............................. set myIDX to get(pRIU, #KS_LT_RC)
+  [ 10] pushcons 144 ............................ <"03RCLT0">
+  [ 12] getlocal 0 .............................. <myIDX>
+  [ 14] joinstr ................................. <"03RCLT0" & myIDX>
+  [ 15] setlocal 8 .............................. set myFile to "03RCLT0" & myIDX
+  [ 17] getparam 0 .............................. <me>
+  [ 19] getlocal 8 .............................. <myFile>
+  [ 21] pusharglistnoret 2 ...................... <me, myFile>
+  [ 23] localcall 3 ............................. CP_Init(me, myFile)
+  [ 25] pushzero ................................ <0>
+  [ 26] setprop 24 .............................. set pFS to 0
+  [ 28] pushzero ................................ <0>
+  [ 29] setprop 214 ............................. set pFH to 0
+  [ 31] pushsymb 125 ............................ <#LBD_New>
+  [ 33] setprop 215 ............................. set pNextFS to #LBD_New
+  [ 35] ret
+end
+
+on KasKey_Select me, wSprite
+  [  0] getprop 201 ............................. <pKasKey_Channels>
+  [  2] peek 0
+  [  4] pusharglist 1
+  [  6] extcall 41
+  [  8] pushint8 1
+  [ 10] peek 0
+  [ 12] peek 2
+  [ 14] lteq
+  [ 15] jmpifz [ 42] ............................ repeat with myChannel in pKasKey_Channels
+  [ 18] peek 2
+  [ 20] peek 1
+  [ 22] pusharglist 2
+  [ 24] extcall 28
+  [ 26] setlocal 0
+  [ 28] getlocal 0 .............................. <myChannel>
+  [ 30] pushsymb 266 ............................ <#Disable>
+  [ 33] pusharglistnoret 2 ...................... <myChannel, #Disable>
+  [ 35] extcall 20 .............................. sendSprite(myChannel, #Disable)
+  [ 37] pushint8 1
+  [ 39] add
+  [ 40] endrepeat [ 10]
+  [ 42] pop 3
+  [ 44] getprop 201 ............................. <pKasKey_Channels>
+  [ 46] getparam 8 .............................. <wSprite>
+  [ 48] pusharglist 2 ........................... <pKasKey_Channels, wSprite>
+  [ 50] extcall 105 ............................. <getPos(pKasKey_Channels, wSprite)>
+  [ 52] setprop 268 ............................. set pClick to getPos(pKasKey_Channels, wSprite)
+  [ 55] getprop 268 ............................. <pClick>
+  [ 58] getprop 263 ............................. <pLBD_Num>
+  [ 61] eq ...................................... <pClick = pLBD_Num>
+  [ 62] jmpifz [ 87] ............................ if pClick = pLBD_Num then / else
+  [ 65] pushint8 1 .............................. <1>
+  [ 67] setprop 269 ............................. set pClickResult to 1
+  [ 70] getprop 205 ............................. <pSCLT_Channels>
+  [ 72] getprop 206 ............................. <pSCLT_Index>
+  [ 74] pusharglist 2 ........................... <pSCLT_Channels, pSCLT_Index>
+  [ 76] extcall 28 .............................. <getAt(pSCLT_Channels, pSCLT_Index)>
+  [ 78] pushsymb 9 .............................. <#startflash>
+  [ 80] pusharglistnoret 2 ...................... <getAt(pSCLT_Channels, pSCLT_Index), #startflash>
+  [ 82] extcall 20 .............................. sendSprite(getAt(pSCLT_Channels, pSCLT_Index), #startflash)
+  [ 84] jmp [ 91]
+  [ 87] pushzero ................................ <0>
+  [ 88] setprop 269 ............................. set pClickResult to 0
+  [ 91] getprop 193 ............................. <pSND_KSKNB>
+  [ 93] pusharglistnoret 1 ...................... <pSND_KSKNB>
+  [ 95] extcall 190 ............................. dsPlay(pSND_KSKNB)
+  [ 97] pushsymb 131 ............................ <#KasKey_Release>
+  [ 99] setprop 24 .............................. set pFS to #KasKey_Release
+  [101] pushint8 1 .............................. <1>
+  [103] setprop 214 ............................. set pFH to 1
+  [105] ret
+end
+
+on KasKey_Release me
+  [  0] getprop 201 ............................. <pKasKey_Channels>
+  [  2] getprop 268 ............................. <pClick>
+  [  5] pusharglist 2 ........................... <pKasKey_Channels, pClick>
+  [  7] extcall 28 .............................. <getAt(pKasKey_Channels, pClick)>
+  [  9] setlocal 0 .............................. set myChannel to getAt(pKasKey_Channels, pClick)
+  [ 11] getlocal 0 .............................. <myChannel>
+  [ 13] pushsymb 271 ............................ <#reset>
+  [ 16] pusharglistnoret 2 ...................... <myChannel, #reset>
+  [ 18] extcall 20 .............................. sendSprite(myChannel, #reset)
+  [ 20] getprop 269 ............................. <pClickResult>
+  [ 23] jmpifz [ 84] ............................ if pClickResult then / else
+  [ 26] getprop 202 ............................. <pBLN_Free_Channels>
+  [ 28] getprop 208 ............................. <pBLN_Index>
+  [ 30] pusharglist 2 ........................... <pBLN_Free_Channels, pBLN_Index>
+  [ 32] extcall 28 .............................. <getAt(pBLN_Free_Channels, pBLN_Index)>
+  [ 34] pushsymb 272 ............................ <#blowUp>
+  [ 37] getprop 256 ............................. <pLBD_Channel>
+  [ 40] pushint8 33 ............................. <33>
+  [ 42] get 6 ................................... <the loc of sprite pLBD_Channel>
+  [ 44] getprop 263 ............................. <pLBD_Num>
+  [ 47] getprop 204 ............................. <pGridBLN_List>
+  [ 49] getprop 208 ............................. <pBLN_Index>
+  [ 51] pusharglist 2 ........................... <pGridBLN_List, pBLN_Index>
+  [ 53] extcall 28 .............................. <getAt(pGridBLN_List, pBLN_Index)>
+  [ 55] pusharglistnoret 5 ...................... <getAt(pBLN_Free_Channels, pBLN_Index), #blowUp, the loc of sprite pLBD_Channel, pLBD_Num, getAt(pGridBLN_List, pBLN_Index)>
+  [ 57] extcall 20 .............................. sendSprite(getAt(pBLN_Free_Channels, pBLN_Index), #blowUp, the loc of sprite pLBD_Channel, pLBD_Num, getAt(pGridBLN_List, pBLN_Index))
+  [ 59] getprop 208 ............................. <pBLN_Index>
+  [ 61] pushint8 1 .............................. <1>
+  [ 63] add ..................................... <pBLN_Index + 1>
+  [ 64] setprop 208 ............................. set pBLN_Index to pBLN_Index + 1
+  [ 66] pushint8 6 .............................. <6>
+  [ 68] setprop 214 ............................. set pFH to 6
+  [ 70] getprop 256 ............................. <pLBD_Channel>
+  [ 73] pushsymb 260 ............................ <#Plof>
+  [ 76] pushzero ................................ <0>
+  [ 77] pusharglistnoret 3 ...................... <pLBD_Channel, #Plof, 0>
+  [ 79] extcall 20 .............................. sendSprite(pLBD_Channel, #Plof, 0)
+  [ 81] jmp [ 99]
+  [ 84] pushzero ................................ <0>
+  [ 85] setprop 214 ............................. set pFH to 0
+  [ 87] getprop 256 ............................. <pLBD_Channel>
+  [ 90] pushsymb 260 ............................ <#Plof>
+  [ 93] pushint8 1 .............................. <1>
+  [ 95] pusharglistnoret 3 ...................... <pLBD_Channel, #Plof, 1>
+  [ 97] extcall 20 .............................. sendSprite(pLBD_Channel, #Plof, 1)
+  [ 99] pushzero ................................ <0>
+  [100] setprop 24 .............................. set pFS to 0
+  [102] pushsymb 132 ............................ <#SNDFX_WINLOOSE>
+  [104] setprop 215 ............................. set pNextFS to #SNDFX_WINLOOSE
+  [106] ret
+end
+
+on SNDFX_WINLOOSE me
+  [  0] getprop 269 ............................. <pClickResult>
+  [  3] not ..................................... <not pClickResult>
+  [  4] jmpifz [ 20] ............................ if not pClickResult then / else
+  [  7] getprop 192 ............................. <pSND_LOOSE>
+  [  9] pusharglistnoret 1 ...................... <pSND_LOOSE>
+  [ 11] extcall 190 ............................. dsPlay(pSND_LOOSE)
+  [ 13] pushsymb 136 ............................ <#RCLB_TalkWrong>
+  [ 15] setprop 24 .............................. set pFS to #RCLB_TalkWrong
+  [ 17] jmp [ 30]
+  [ 20] getprop 191 ............................. <pSND_WIN>
+  [ 22] pusharglistnoret 1 ...................... <pSND_WIN>
+  [ 24] extcall 190 ............................. dsPlay(pSND_WIN)
+  [ 26] pushsymb 133 ............................ <#RCLB_TalkRight1>
+  [ 28] setprop 24 .............................. set pFS to #RCLB_TalkRight1
+  [ 30] pushint8 2 .............................. <2>
+  [ 32] setprop 214 ............................. set pFH to 2
+  [ 34] ret
+end
+
+on RCLB_TalkRight1 me
+  [  0] getprop 147 ............................. <pRIU>
+  [  2] pushsymb 196 ............................ <#KS_GD_RC>
+  [  4] pusharglist 2 ........................... <pRIU, #KS_GD_RC>
+  [  6] extcall 94 .............................. <get(pRIU, #KS_GD_RC)>
+  [  8] setlocal 0 .............................. set myIDX to get(pRIU, #KS_GD_RC)
+  [ 10] pushcons 152 ............................ <"03RCGD0">
+  [ 12] getlocal 0 .............................. <myIDX>
+  [ 14] joinstr ................................. <"03RCGD0" & myIDX>
+  [ 15] setlocal 8 .............................. set myFile to "03RCGD0" & myIDX
+  [ 17] getparam 0 .............................. <me>
+  [ 19] getlocal 8 .............................. <myFile>
+  [ 21] pusharglistnoret 2 ...................... <me, myFile>
+  [ 23] localcall 3 ............................. CP_Init(me, myFile)
+  [ 25] pushzero ................................ <0>
+  [ 26] setprop 24 .............................. set pFS to 0
+  [ 28] pushint8 1 .............................. <1>
+  [ 30] setprop 214 ............................. set pFH to 1
+  [ 32] pushsymb 134 ............................ <#RCLB_TalkRight2>
+  [ 34] setprop 215 ............................. set pNextFS to #RCLB_TalkRight2
+  [ 36] ret
+end
+
+on RCLB_TalkRight2 me
+  [  0] getprop 149 ............................. <pPlayerLevel>
+  [  2] pushint8 1 .............................. <1>
+  [  4] eq ...................................... <pPlayerLevel = 1>
+  [  5] jmpifz [ 23] ............................ if pPlayerLevel = 1 then / else
+  [  8] pushcons 160 ............................ <"03RCR10">
+  [ 10] getprop 268 ............................. <pClick>
+  [ 13] joinstr ................................. <"03RCR10" & pClick>
+  [ 14] setlocal 0 .............................. set myFile to "03RCR10" & pClick
+  [ 16] pushsymb 137 ............................ <#RCLB_TalkRight_Done>
+  [ 18] setprop 215 ............................. set pNextFS to #RCLB_TalkRight_Done
+  [ 20] jmp [ 76]
+  [ 23] getprop 147 ............................. <pRIU>
+  [ 25] pushsymb 199 ............................ <#KS_RA_RC>
+  [ 27] pusharglist 2 ........................... <pRIU, #KS_RA_RC>
+  [ 29] extcall 94 .............................. <get(pRIU, #KS_RA_RC)>
+  [ 31] setlocal 8 .............................. set myIDX to get(pRIU, #KS_RA_RC)
+  [ 33] getprop 268 ............................. <pClick>
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] eq ...................................... <pClick = 1>
+  [ 39] jmpifz [ 53] ............................ if pClick = 1 then / else
+  [ 42] pushcons 168 ............................ <"03RCR101">
+  [ 44] setlocal 0 .............................. set myFile to "03RCR101"
+  [ 46] pushsymb 137 ............................ <#RCLB_TalkRight_Done>
+  [ 48] setprop 215 ............................. set pNextFS to #RCLB_TalkRight_Done
+  [ 50] jmp [ 76]
+  [ 53] pushcons 176 ............................ <"03RCR201">
+  [ 55] pushcons 184 ............................ <"03RCR202">
+  [ 57] pushcons 192 ............................ <"03RCR203">
+  [ 59] pushcons 200 ............................ <"03RCR205">
+  [ 61] pusharglist 4 ........................... <["03RCR201", "03RCR202", "03RCR203", "03RCR205"]>
+  [ 63] pushlist ................................ <["03RCR201", "03RCR202", "03RCR203", "03RCR205"]>
+  [ 64] getlocal 8 .............................. <myIDX>
+  [ 66] pusharglist 2 ........................... <["03RCR201", "03RCR202", "03RCR203", "03RCR205"], myIDX>
+  [ 68] extcall 28 .............................. <getAt(["03RCR201", "03RCR202", "03RCR203", "03RCR205"], myIDX)>
+  [ 70] setlocal 0 .............................. set myFile to getAt(["03RCR201", "03RCR202", "03RCR203", "03RCR205"], myIDX)
+  [ 72] pushsymb 135 ............................ <#RCLB_TalkRight3>
+  [ 74] setprop 215 ............................. set pNextFS to #RCLB_TalkRight3
+  [ 76] getparam 0 .............................. <me>
+  [ 78] getlocal 0 .............................. <myFile>
+  [ 80] pusharglistnoret 2 ...................... <me, myFile>
+  [ 82] localcall 3 ............................. CP_Init(me, myFile)
+  [ 84] pushzero ................................ <0>
+  [ 85] setprop 24 .............................. set pFS to 0
+  [ 87] pushint8 1 .............................. <1>
+  [ 89] setprop 214 ............................. set pFH to 1
+  [ 91] ret
+end
+
+on RCLB_TalkRight3 me
+  [  0] pushcons 208 ............................ <"RCTL0">
+  [  2] getprop 268 ............................. <pClick>
+  [  5] joinstr ................................. <"RCTL0" & pClick>
+  [  6] pushcons 216 ............................ <"A">
+  [  8] joinstr ................................. <"RCTL0" & pClick & "A">
+  [  9] setlocal 0 .............................. set myFile to "RCTL0" & pClick & "A"
+  [ 11] getparam 0 .............................. <me>
+  [ 13] getlocal 0 .............................. <myFile>
+  [ 15] pusharglistnoret 2 ...................... <me, myFile>
+  [ 17] localcall 3 ............................. CP_Init(me, myFile)
+  [ 19] pushzero ................................ <0>
+  [ 20] setprop 24 .............................. set pFS to 0
+  [ 22] pushsymb 137 ............................ <#RCLB_TalkRight_Done>
+  [ 24] setprop 215 ............................. set pNextFS to #RCLB_TalkRight_Done
+  [ 26] ret
+end
+
+on RCLB_TalkWrong me
+  [  0] getprop 147 ............................. <pRIU>
+  [  2] pushsymb 197 ............................ <#KS_FT_RC>
+  [  4] pusharglist 2 ........................... <pRIU, #KS_FT_RC>
+  [  6] extcall 94 .............................. <get(pRIU, #KS_FT_RC)>
+  [  8] setlocal 0 .............................. set myIDX to get(pRIU, #KS_FT_RC)
+  [ 10] pushcons 224 ............................ <"03RCFT0">
+  [ 12] getlocal 0 .............................. <myIDX>
+  [ 14] joinstr ................................. <"03RCFT0" & myIDX>
+  [ 15] setlocal 8 .............................. set myFile to "03RCFT0" & myIDX
+  [ 17] getparam 0 .............................. <me>
+  [ 19] getlocal 8 .............................. <myFile>
+  [ 21] pusharglistnoret 2 ...................... <me, myFile>
+  [ 23] localcall 3 ............................. CP_Init(me, myFile)
+  [ 25] pushzero ................................ <0>
+  [ 26] setprop 24 .............................. set pFS to 0
+  [ 28] pushzero ................................ <0>
+  [ 29] setprop 214 ............................. set pFH to 0
+  [ 31] pushsymb 138 ............................ <#RCLB_TalkWrong_Done>
+  [ 33] setprop 215 ............................. set pNextFS to #RCLB_TalkWrong_Done
+  [ 35] ret
+end
+
+on RCLB_TalkRight_Done me
+  [  0] getprop 205 ............................. <pSCLT_Channels>
+  [  2] getprop 206 ............................. <pSCLT_Index>
+  [  4] pusharglist 2 ........................... <pSCLT_Channels, pSCLT_Index>
+  [  6] extcall 28 .............................. <getAt(pSCLT_Channels, pSCLT_Index)>
+  [  8] pushsymb 10 ............................. <#stopFlash>
+  [ 10] pusharglistnoret 2 ...................... <getAt(pSCLT_Channels, pSCLT_Index), #stopFlash>
+  [ 12] extcall 20 .............................. sendSprite(getAt(pSCLT_Channels, pSCLT_Index), #stopFlash)
+  [ 14] getprop 206 ............................. <pSCLT_Index>
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] add ..................................... <pSCLT_Index + 1>
+  [ 19] setprop 206 ............................. set pSCLT_Index to pSCLT_Index + 1
+  [ 21] getprop 206 ............................. <pSCLT_Index>
+  [ 23] getprop 205 ............................. <pSCLT_Channels>
+  [ 25] pusharglist 1 ........................... <pSCLT_Channels>
+  [ 27] extcall 41 .............................. <count(pSCLT_Channels)>
+  [ 29] gt ...................................... <pSCLT_Index > count(pSCLT_Channels)>
+  [ 30] jmpifz [112] ............................ if pSCLT_Index > count(pSCLT_Channels) then / else
+  [ 33] pushzero ................................ <0>
+  [ 34] setprop 24 .............................. set pFS to 0
+  [ 36] getprop 194 ............................. <pSND_Zoom>
+  [ 38] pusharglist 1 ........................... <pSND_Zoom>
+  [ 40] extcall 228 ............................. <voidp(pSND_Zoom)>
+  [ 42] not ..................................... <not voidp(pSND_Zoom)>
+  [ 43] jmpifz [ 59] ............................ if not voidp(pSND_Zoom) then
+  [ 46] getprop 194 ............................. <pSND_Zoom>
+  [ 48] pusharglistnoret 1 ...................... <pSND_Zoom>
+  [ 50] extcall 273 ............................. dsStop(pSND_Zoom)
+  [ 53] pusharglist 0 ........................... <>
+  [ 55] extcall 6 ............................... <VOID>
+  [ 57] setprop 194 ............................. set pSND_Zoom to VOID
+  [ 59] getprop 200 ............................. <pVlek_Channels>
+  [ 61] peek 0
+  [ 63] pusharglist 1
+  [ 65] extcall 41
+  [ 67] pushint8 1
+  [ 69] peek 0
+  [ 71] peek 2
+  [ 73] lteq
+  [ 74] jmpifz [101] ............................ repeat with myChannel in pVlek_Channels
+  [ 77] peek 2
+  [ 79] peek 1
+  [ 81] pusharglist 2
+  [ 83] extcall 28
+  [ 85] setlocal 0
+  [ 87] getlocal 0 .............................. <myChannel>
+  [ 89] pushsymb 274 ............................ <#stop>
+  [ 92] pusharglistnoret 2 ...................... <myChannel, #stop>
+  [ 94] extcall 20 .............................. sendSprite(myChannel, #stop)
+  [ 96] pushint8 1
+  [ 98] add
+  [ 99] endrepeat [ 69]
+  [101] pop 3
+  [103] getparam 0 .............................. <me>
+  [105] pusharglistnoret 1 ...................... <me>
+  [107] localcall 31 ............................ HOERA_INIT(me)
+  [109] jmp [116]
+  [112] pushsymb 125 ............................ <#LBD_New>
+  [114] setprop 24 .............................. set pFS to #LBD_New
+  [116] ret
+end
+
+on RCLB_TalkWrong_Done me
+  [  0] pushsymb 125 ............................ <#LBD_New>
+  [  2] setprop 24 .............................. set pFS to #LBD_New
+  [  4] ret
+end
+
+on HOERA_INIT me
+  [  0] getprop 250 ............................. <pRCUL_Channel>
+  [  2] pushsymb 275 ............................ <#WalkOut>
+  [  5] pusharglistnoret 2 ...................... <pRCUL_Channel, #WalkOut>
+  [  7] extcall 20 .............................. sendSprite(pRCUL_Channel, #WalkOut)
+  [  9] pushzero ................................ <0>
+  [ 10] setprop 24 .............................. set pFS to 0
+  [ 12] pushsymb 140 ............................ <#HOERA_INIT2>
+  [ 14] setprop 215 ............................. set pNextFS to #HOERA_INIT2
+  [ 16] ret
+end
+
+on HOERA_INIT2 me
+  [  0] getprop 276 ............................. <pEC_Channel>
+  [  3] pushsymb 258 ............................ <#WalkIn>
+  [  6] pusharglistnoret 2 ...................... <pEC_Channel, #WalkIn>
+  [  8] extcall 20 .............................. sendSprite(pEC_Channel, #WalkIn)
+  [ 10] pushzero ................................ <0>
+  [ 11] setprop 24 .............................. set pFS to 0
+  [ 13] pushsymb 141 ............................ <#HOERA_2>
+  [ 15] setprop 215 ............................. set pNextFS to #HOERA_2
+  [ 17] ret
+end
+
+on HOERA_2 me
+  [  0] getprop 276 ............................. <pEC_Channel>
+  [  3] setprop 243 ............................. set pAudioCueChannel to pEC_Channel
+  [  5] pushcons 232 ............................ <"GOVER_01">
+  [  7] setlocal 0 .............................. set myFile to "GOVER_01"
+  [  9] getparam 0 .............................. <me>
+  [ 11] getlocal 0 .............................. <myFile>
+  [ 13] pusharglistnoret 2 ...................... <me, myFile>
+  [ 15] localcall 3 ............................. CP_Init(me, myFile)
+  [ 17] pushzero ................................ <0>
+  [ 18] setprop 24 .............................. set pFS to 0
+  [ 20] pushsymb 142 ............................ <#HOERA_3>
+  [ 22] setprop 215 ............................. set pNextFS to #HOERA_3
+  [ 24] ret
+end
+
+on HOERA_3 me
+  [  0] getprop 276 ............................. <pEC_Channel>
+  [  3] pushsymb 275 ............................ <#WalkOut>
+  [  6] pusharglistnoret 2 ...................... <pEC_Channel, #WalkOut>
+  [  8] extcall 20 .............................. sendSprite(pEC_Channel, #WalkOut)
+  [ 10] pushzero ................................ <0>
+  [ 11] setprop 24 .............................. set pFS to 0
+  [ 13] pushsymb 143 ............................ <#HOERA_4>
+  [ 15] setprop 215 ............................. set pNextFS to #HOERA_4
+  [ 17] ret
+end
+
+on HOERA_4 me
+  [  0] pushsymb 144 ............................ <#GO_MENU>
+  [  2] setprop 24 .............................. set pFS to #GO_MENU
+  [  4] ret
+end
+
+on BTN_BACK me
+  [  0] getprop 229 ............................. <pTalkFile>
+  [  2] pusharglist 1 ........................... <pTalkFile>
+  [  4] extcall 228 ............................. <voidp(pTalkFile)>
+  [  6] not ..................................... <not voidp(pTalkFile)>
+  [  7] jmpifz [ 16] ............................ if not voidp(pTalkFile) then
+  [ 10] getprop 229 ............................. <pTalkFile>
+  [ 12] pusharglistnoret 1 ...................... <pTalkFile>
+  [ 14] extcall 230 ............................. dsDelSound(pTalkFile)
+  [ 16] pusharglist 0 ........................... <>
+  [ 18] extcall 6 ............................... <VOID>
+  [ 20] setprop 229 ............................. set pTalkFile to VOID
+  [ 22] pushzero ................................ <0>
+  [ 23] setprop 233 ............................. set pTalkFile_Flag to 0
+  [ 25] pushzero ................................ <0>
+  [ 26] setprop 241 ............................. set pCP_Flag to 0
+  [ 28] getprop 195 ............................. <pSND_BTN_BACK>
+  [ 30] pusharglistnoret 1 ...................... <pSND_BTN_BACK>
+  [ 32] extcall 190 ............................. dsPlay(pSND_BTN_BACK)
+  [ 34] getprop 250 ............................. <pRCUL_Channel>
+  [ 36] pushsymb 277 ............................ <#halt>
+  [ 39] pusharglistnoret 2 ...................... <pRCUL_Channel, #halt>
+  [ 41] extcall 20 .............................. sendSprite(pRCUL_Channel, #halt)
+  [ 43] getprop 256 ............................. <pLBD_Channel>
+  [ 46] pushsymb 277 ............................ <#halt>
+  [ 49] pusharglistnoret 2 ...................... <pLBD_Channel, #halt>
+  [ 51] extcall 20 .............................. sendSprite(pLBD_Channel, #halt)
+  [ 53] getprop 276 ............................. <pEC_Channel>
+  [ 56] pushsymb 277 ............................ <#halt>
+  [ 59] pusharglistnoret 2 ...................... <pEC_Channel, #halt>
+  [ 61] extcall 20 .............................. sendSprite(pEC_Channel, #halt)
+  [ 63] getprop 194 ............................. <pSND_Zoom>
+  [ 65] pusharglist 1 ........................... <pSND_Zoom>
+  [ 67] extcall 228 ............................. <voidp(pSND_Zoom)>
+  [ 69] not ..................................... <not voidp(pSND_Zoom)>
+  [ 70] jmpifz [ 86] ............................ if not voidp(pSND_Zoom) then
+  [ 73] getprop 194 ............................. <pSND_Zoom>
+  [ 75] pusharglistnoret 1 ...................... <pSND_Zoom>
+  [ 77] extcall 273 ............................. dsStop(pSND_Zoom)
+  [ 80] pusharglist 0 ........................... <>
+  [ 82] extcall 6 ............................... <VOID>
+  [ 84] setprop 194 ............................. set pSND_Zoom to VOID
+  [ 86] getprop 200 ............................. <pVlek_Channels>
+  [ 88] peek 0
+  [ 90] pusharglist 1
+  [ 92] extcall 41
+  [ 94] pushint8 1
+  [ 96] peek 0
+  [ 98] peek 2
+  [100] lteq
+  [101] jmpifz [128] ............................ repeat with myChannel in pVlek_Channels
+  [104] peek 2
+  [106] peek 1
+  [108] pusharglist 2
+  [110] extcall 28
+  [112] setlocal 0
+  [114] getlocal 0 .............................. <myChannel>
+  [116] pushsymb 274 ............................ <#stop>
+  [119] pusharglistnoret 2 ...................... <myChannel, #stop>
+  [121] extcall 20 .............................. sendSprite(myChannel, #stop)
+  [123] pushint8 1
+  [125] add
+  [126] endrepeat [ 96]
+  [128] pop 3
+  [130] getprop 205 ............................. <pSCLT_Channels>
+  [132] peek 0
+  [134] pusharglist 1
+  [136] extcall 41
+  [138] pushint8 1
+  [140] peek 0
+  [142] peek 2
+  [144] lteq
+  [145] jmpifz [172] ............................ repeat with myChannel in pSCLT_Channels
+  [148] peek 2
+  [150] peek 1
+  [152] pusharglist 2
+  [154] extcall 28
+  [156] setlocal 0
+  [158] getlocal 0 .............................. <myChannel>
+  [160] pushsymb 277 ............................ <#halt>
+  [163] pusharglistnoret 2 ...................... <myChannel, #halt>
+  [165] extcall 20 .............................. sendSprite(myChannel, #halt)
+  [167] pushint8 1
+  [169] add
+  [170] endrepeat [140]
+  [172] pop 3
+  [174] getprop 202 ............................. <pBLN_Free_Channels>
+  [176] peek 0
+  [178] pusharglist 1
+  [180] extcall 41
+  [182] pushint8 1
+  [184] peek 0
+  [186] peek 2
+  [188] lteq
+  [189] jmpifz [216] ............................ repeat with myChannel in pBLN_Free_Channels
+  [192] peek 2
+  [194] peek 1
+  [196] pusharglist 2
+  [198] extcall 28
+  [200] setlocal 0
+  [202] getlocal 0 .............................. <myChannel>
+  [204] pushsymb 277 ............................ <#halt>
+  [207] pusharglistnoret 2 ...................... <myChannel, #halt>
+  [209] extcall 20 .............................. sendSprite(myChannel, #halt)
+  [211] pushint8 1
+  [213] add
+  [214] endrepeat [184]
+  [216] pop 3
+  [218] pushsymb 144 ............................ <#GO_MENU>
+  [220] setprop 24 .............................. set pFS to #GO_MENU
+  [222] pushint8 4 .............................. <4>
+  [224] setprop 214 ............................. set pFH to 4
+  [226] pushzero ................................ <0>
+  [227] setprop 215 ............................. set pNextFS to 0
+  [229] ret
+end
+
+on GO_MENU me
+  [  0] pushsymb 145 ............................ <#fadeOut>
+  [  2] setprop 24 .............................. set pFS to #fadeOut
+  [  4] getprop 169 ............................. <pVScale_Count>
+  [  6] setprop 25 .............................. set pFR to pVScale_Count
+  [  8] ret
+end
+
+on fadeOut me
+  [  0] getprop 25 .............................. <pFR>
+  [  2] not ..................................... <not pFR>
+  [  3] jmpifz [ 20] ............................ if not pFR then / else
+  [  6] pushint8 1 .............................. <1>
+  [  8] pushcons 240 ............................ <"MENU">
+  [ 10] pusharglistnoret 2 ...................... <1, "MENU">
+  [ 12] extcall 249 ............................. go(1, "MENU")
+  [ 14] pushzero ................................ <0>
+  [ 15] setprop 24 .............................. set pFS to 0
+  [ 17] jmp [ 59]
+  [ 20] getprop 170 ............................. <pVScale_Index>
+  [ 22] pushzero ................................ <0>
+  [ 23] gt ...................................... <pVScale_Index > 0>
+  [ 24] jmpifz [ 52] ............................ if pVScale_Index > 0 then
+  [ 27] getprop 167 ............................. <pVScale_Music>
+  [ 29] getprop 170 ............................. <pVScale_Index>
+  [ 31] pusharglist 2 ........................... <pVScale_Music, pVScale_Index>
+  [ 33] extcall 28 .............................. <getAt(pVScale_Music, pVScale_Index)>
+  [ 35] setlocal 0 .............................. set myVolume to getAt(pVScale_Music, pVScale_Index)
+  [ 37] getprop 186 ............................. <pDSound>
+  [ 39] getlocal 0 .............................. <myVolume>
+  [ 41] pusharglistnoret 2 ...................... <pDSound, myVolume>
+  [ 43] extcall 188 ............................. dsSetVolume(pDSound, myVolume)
+  [ 45] getprop 170 ............................. <pVScale_Index>
+  [ 47] pushint8 1 .............................. <1>
+  [ 49] sub ..................................... <pVScale_Index - 1>
+  [ 50] setprop 170 ............................. set pVScale_Index to pVScale_Index - 1
+  [ 52] getprop 25 .............................. <pFR>
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] sub ..................................... <pFR - 1>
+  [ 57] setprop 25 .............................. set pFR to pFR - 1
+  [ 59] ret
+end
+
+on addChannel me, wLabel, wChannel
+  [  0] getparam 8 .............................. <wLabel>
+  [  2] pushsymb 279 ............................ <#LBD>
+  [  5] eq ...................................... <wLabel = #LBD>
+  [  6] jmpifz [ 17] ............................ if wLabel = #LBD then / else
+  [  9] getparam 16 ............................. <wChannel>
+  [ 11] setprop 256 ............................. set pLBD_Channel to wChannel
+  [ 14] jmp [178]
+  [ 17] getparam 8 .............................. <wLabel>
+  [ 19] pushsymb 280 ............................ <#RCUL>
+  [ 22] eq ...................................... <wLabel = #RCUL>
+  [ 23] jmpifz [ 33] ............................ if wLabel = #RCUL then / else
+  [ 26] getparam 16 ............................. <wChannel>
+  [ 28] setprop 250 ............................. set pRCUL_Channel to wChannel
+  [ 30] jmp [178]
+  [ 33] getparam 8 .............................. <wLabel>
+  [ 35] pushsymb 22 ............................. <#BTN_BACK>
+  [ 37] eq ...................................... <wLabel = #BTN_BACK>
+  [ 38] jmpifz [ 48] ............................ if wLabel = #BTN_BACK then / else
+  [ 41] getparam 16 ............................. <wChannel>
+  [ 43] setprop 252 ............................. set pBTN_Stop_Channel to wChannel
+  [ 45] jmp [178]
+  [ 48] getparam 8 .............................. <wLabel>
+  [ 50] pushsymb 281 ............................ <#Kassa>
+  [ 53] eq ...................................... <wLabel = #Kassa>
+  [ 54] jmpifz [ 64] ............................ if wLabel = #Kassa then / else
+  [ 57] getparam 16 ............................. <wChannel>
+  [ 59] setprop 254 ............................. set pKAS_Channel to wChannel
+  [ 61] jmp [178]
+  [ 64] getparam 8 .............................. <wLabel>
+  [ 66] pushsymb 282 ............................ <#VLEK>
+  [ 69] eq ...................................... <wLabel = #VLEK>
+  [ 70] jmpifz [ 84] ............................ if wLabel = #VLEK then / else
+  [ 73] getprop 200 ............................. <pVlek_Channels>
+  [ 75] getparam 16 ............................. <wChannel>
+  [ 77] pusharglistnoret 2 ...................... <pVlek_Channels, wChannel>
+  [ 79] extcall 46 .............................. add(pVlek_Channels, wChannel)
+  [ 81] jmp [178]
+  [ 84] getparam 8 .............................. <wLabel>
+  [ 86] pushsymb 283 ............................ <#KasKey>
+  [ 89] eq ...................................... <wLabel = #KasKey>
+  [ 90] jmpifz [104] ............................ if wLabel = #KasKey then / else
+  [ 93] getprop 201 ............................. <pKasKey_Channels>
+  [ 95] getparam 16 ............................. <wChannel>
+  [ 97] pusharglistnoret 2 ...................... <pKasKey_Channels, wChannel>
+  [ 99] extcall 46 .............................. add(pKasKey_Channels, wChannel)
+  [101] jmp [178]
+  [104] getparam 8 .............................. <wLabel>
+  [106] pushsymb 284 ............................ <#BLN>
+  [109] eq ...................................... <wLabel = #BLN>
+  [110] jmpifz [124] ............................ if wLabel = #BLN then / else
+  [113] getprop 202 ............................. <pBLN_Free_Channels>
+  [115] getparam 16 ............................. <wChannel>
+  [117] pusharglistnoret 2 ...................... <pBLN_Free_Channels, wChannel>
+  [119] extcall 46 .............................. add(pBLN_Free_Channels, wChannel)
+  [121] jmp [178]
+  [124] getparam 8 .............................. <wLabel>
+  [126] pushsymb 285 ............................ <#BTN>
+  [129] eq ...................................... <wLabel = #BTN>
+  [130] jmpifz [144] ............................ if wLabel = #BTN then / else
+  [133] getprop 207 ............................. <pBTN_Channels>
+  [135] getparam 16 ............................. <wChannel>
+  [137] pusharglistnoret 2 ...................... <pBTN_Channels, wChannel>
+  [139] extcall 46 .............................. add(pBTN_Channels, wChannel)
+  [141] jmp [178]
+  [144] getparam 8 .............................. <wLabel>
+  [146] pushsymb 286 ............................ <#SCLT>
+  [149] eq ...................................... <wLabel = #SCLT>
+  [150] jmpifz [164] ............................ if wLabel = #SCLT then / else
+  [153] getprop 205 ............................. <pSCLT_Channels>
+  [155] getparam 16 ............................. <wChannel>
+  [157] pusharglistnoret 2 ...................... <pSCLT_Channels, wChannel>
+  [159] extcall 46 .............................. add(pSCLT_Channels, wChannel)
+  [161] jmp [178]
+  [164] getparam 8 .............................. <wLabel>
+  [166] pushsymb 287 ............................ <#EC>
+  [169] eq ...................................... <wLabel = #EC>
+  [170] jmpifz [178] ............................ if wLabel = #EC then
+  [173] getparam 16 ............................. <wChannel>
+  [175] setprop 276 ............................. set pEC_Channel to wChannel
+  [178] ret
+end
+
+on addGrid_BLN me, wLoc
+  [  0] getprop 204 ............................. <pGridBLN_List>
+  [  2] getparam 8 .............................. <wLoc>
+  [  4] pusharglistnoret 2 ...................... <pGridBLN_List, wLoc>
+  [  6] extcall 46 .............................. add(pGridBLN_List, wLoc)
+  [  8] ret
+end

@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 112,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 3390123009,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 26,
+    "scriptSrcText": "",
+    "name": "RCUL_OOG"
+  },
+  "member": {
+    "scriptType": 1
+  }
+}

@@ -1,0 +1,5 @@
+address,in,kind,function,function_name,next_call,index_in_table
+0x0040240c,entry,mov,0x00401edf,FUN_00401edf,esi,0
+0x00402419,entry,mov,0x004020a0,FUN_004020a0,esi,0
+0x00402423,entry,mov,0x00402f9f,_StubFileWrite@12,esi,0
+0x00402799,FUN_00402787,mov,0x00402a09,_MainWndProc@16,USER32.dll!LoadIconA,0

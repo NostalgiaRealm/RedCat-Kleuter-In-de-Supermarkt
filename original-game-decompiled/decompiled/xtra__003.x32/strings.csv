@@ -1,0 +1,222 @@
+address,length,type,value,referenced_from_functions
+10010cc8,6,string,IsTNT,10006de0
+10010cd0,13,string,kernel32.dll,10006de0
+10010ce6,12,unicode,null),10008400
+10010cf5,6,string,null),10008400
+10010d5c,16,string,runtime error ,
+10010d70,16,string,"TLOSS error
+",
+10010d80,16,string,"SING error
+",
+10010d90,16,string,"DOMAIN error
+",
+10010da0,40,string,"R6028
+- unable to initialize heap
+",
+10010dc8,56,string,"R6027
+- not enough space for lowio initialization
+",
+10010e00,56,string,"R6026
+- not enough space for stdio initialization
+",
+10010e38,40,string,"R6025
+- pure virtual function call
+",
+10010e60,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+10010e98,44,string,"R6019
+- unable to open console device
+",
+10010ec4,36,string,"R6018
+- unexpected heap error
+",
+10010ee8,48,string,"R6017
+- unexpected multithread lock error
+",
+10010f18,44,string,"R6016
+- not enough space for thread data
+",
+10010f44,36,string,"
+abnormal program termination
+",
+10010f68,44,string,"R6009
+- not enough space for environment
+",100098d0;10009ad0;10013c94
+10010f94,44,string,"R6008
+- not enough space for arguments
+",10009ad0;10013c8c
+10010fc0,40,string,"R6002
+- floating point not loaded
+",
+10010fe8,37,string,Microsoft Visual C++ Runtime Library,100098d0
+10011014,28,string,"Runtime Error!
+
+Program: ",100098d0
+10011034,24,string,<program name unknown>,100098d0
+10011050,24,string,SunMonTueWedThuFriSat,
+10011068,40,string,JanFebMarAprMayJunJulAugSepOctNovDec,
+10011094,19,string,GetLastActivePopup,1000b5b0
+100110a8,16,string,GetActiveWindow,1000b5b0
+100110b8,12,string,MessageBoxA,1000b5b0
+100110c4,11,string,user32.dll,1000b5b0
+100113ea,11,TerminatedCString,FILEIO.x32,1001139c
+100113f5,16,TerminatedCString,DllCanUnloadNow,100113cc
+10011405,16,TerminatedCString,DllGetClassForm,100113d0
+10011415,16,TerminatedCString,DllGetClassInfo,100113d4
+10011425,18,TerminatedCString,DllGetClassObject,100113d8
+10011437,16,TerminatedCString,DllGetInterface,100113dc
+10012a30,20,string,0123456789ABCDEF,10001de0
+10012a60,1960,string,"xtra fileio -- CH 18apr97
+new object me -- create a new child instance
+-- FILEIO --
+fileName object me -- return fileName string of the open file
+status object me -- return the error code of the last method called
+error object me, int error -- return the error string of the error
+setFilterMask object me, string mask -- set the filter mask for dialogs
+openFile object me, string fileName, int mode -- opens named file. valid modes: 0=r/w 1=r 2=w
+closeFile object me -- close the file
+displayOpen object me -- displays an open dialog and returns the selected fileName to lingo
+displaySave object me, string title, string defaultFileName -- displays save dialog and returns selected fileName to lingo
+createFile object me, string fileName -- creates a new file called fileName
+setPosition object me, int position -- set the file position
+getPosition object me -- get the file position
+getLength object me -- get the length of the open file
+writeChar object me, string theChar -- write a single character (by ASCII code) to the file
+writeString object me, string theString -- write a null-terminated string to the file
+readChar object me -- read the next character of the file and return it as an ASCII code value
+readLine object me -- read the next line of the file (including the next RETURN) and return as a string
+readFile object me -- read from current position to EOF and return as a string
+readWord object me -- read the next word of the file and return it as a string
+readToken object me, string skip, string break -- read the next token and return it as a string
+getFinderInfo object me -- get the finder info for the open file (Mac Only)
+setFinderInfo object me, string attributes -- set the finder info for the open file (Mac Only)
+delete object me -- deletes the open file
++ version xtraRef -- display fileIO version and build information in the message window
+* getOSDirectory -- returns the full path to the Mac System Folder or Windows Directory
+",10003570
+10013394,9,string,msgTable,10003570
+100133b4,12,string,MOA_DEBUG,10003a20
+100133c0,10,string,All Files,100043f0;100049f0
+100133d8,112,string,The FileSupport Xtra is required by the FileIO Xtra. Please place it in your Xtras folder and restart Director.,100043f0
+10013460,6,string,alert,100044c0
+10013468,16,string,Unknown error,100045c0
+10013478,26,string,File is opened write-only,100045c0
+10013498,28,string,File is opened read-only,100045c0
+100134b8,20,string,File already exists,100045c0
+100134d0,26,string,Instance has an open file,100045c0
+100134f0,20,string,Directory not found,100045c0
+10013508,20,string,No disk in drive,100045c0
+1001351c,16,string,No such drive,100045c0
+1001352c,16,string,File not found,100045c0
+10013540,20,string,Too many files open,100045c0
+10013558,16,string,File not open,100045c0
+10013568,16,string,Bad file name,100045c0
+10013578,12,string,I/O Error,100045c0
+10013584,20,string,Volume not found,100045c0
+10013598,12,string,Volume full,100045c0
+100135a8,20,string,File directory full,100045c0
+100135c0,28,string,Memory allocation failure,100045c0
+100135f4,32,string,FileIO for Director 6.0 (%s %s),10006150
+1001361c,6,string,1.0.3,10006150
+10013624,12,string,Dec  8 1997,10006150
+10017476,9,TerminatedCString,OpenFile,
+10017482,8,TerminatedCString,_lclose,
+1001748c,7,TerminatedCString,_hread,
+10017496,8,TerminatedCString,_llseek,
+100174a0,8,TerminatedCString,_hwrite,
+100174aa,13,TerminatedCString,GetLastError,
+100174ba,21,TerminatedCString,GetCurrentDirectoryA,
+100174d2,13,TerminatedCString,GetTempPathA,
+100174e2,19,TerminatedCString,GetFileAttributesA,
+100174f8,20,TerminatedCString,MultiByteToWideChar,
+1001750e,12,TerminatedCString,CloseHandle,
+1001751c,12,TerminatedCString,CreateFileA,
+1001752a,17,TerminatedCString,CreateDirectoryA,
+1001753e,12,TerminatedCString,DeleteFileA,
+1001754c,17,TerminatedCString,RemoveDirectoryA,
+10017560,10,TerminatedCString,FindClose,
+1001756c,14,TerminatedCString,FindNextFileA,
+1001757c,15,TerminatedCString,FindFirstFileA,
+1001758e,10,TerminatedCString,MoveFileA,
+1001759a,13,TerminatedCString,SetEndOfFile,
+100175aa,15,TerminatedCString,SetFilePointer,
+100175bc,15,TerminatedCString,IsDBCSLeadByte,
+100175ce,21,TerminatedCString,GetWindowsDirectoryA,
+100175e4,13,TerminatedCString,KERNEL32.dll,
+100175f4,16,TerminatedCString,GetActiveWindow,
+10017606,12,TerminatedCString,MessageBoxA,
+10017614,11,TerminatedCString,wvsprintfA,
+10017620,11,TerminatedCString,USER32.dll,
+1001762e,17,TerminatedCString,GetOpenFileNameA,
+10017642,17,TerminatedCString,GetSaveFileNameA,
+10017654,13,TerminatedCString,comdlg32.dll,
+10017664,17,TerminatedCString,CoCreateInstance,
+10017676,10,TerminatedCString,ole32.dll,
+10017682,17,TerminatedCString,GetFullPathNameA,
+10017696,21,TerminatedCString,FileTimeToSystemTime,
+100176ae,24,TerminatedCString,FileTimeToLocalFileTime,
+100176c8,14,TerminatedCString,GetDriveTypeA,
+100176d8,16,TerminatedCString,GetCommandLineA,
+100176ea,15,TerminatedCString,GetProcAddress,
+100176fc,17,TerminatedCString,GetModuleHandleA,
+10017710,11,TerminatedCString,GetVersion,
+1001771e,13,TerminatedCString,LCMapStringA,
+1001772e,20,TerminatedCString,WideCharToMultiByte,
+10017744,13,TerminatedCString,LCMapStringW,
+10017754,10,TerminatedCString,GetCPInfo,
+10017760,7,TerminatedCString,GetACP,
+1001776a,9,TerminatedCString,GetOEMCP,
+10017776,9,TerminatedCString,HeapFree,
+10017782,12,TerminatedCString,ExitProcess,
+10017790,17,TerminatedCString,TerminateProcess,
+100177a4,18,TerminatedCString,GetCurrentProcess,
+100177b8,10,TerminatedCString,HeapAlloc,
+100177c4,21,TerminatedCString,SetCurrentDirectoryA,
+100177dc,12,TerminatedCString,HeapDestroy,
+100177ea,11,TerminatedCString,HeapCreate,
+100177f8,12,TerminatedCString,VirtualFree,
+10017806,15,TerminatedCString,SetHandleCount,
+10017818,12,TerminatedCString,GetFileType,
+10017826,13,TerminatedCString,GetStdHandle,
+10017836,16,TerminatedCString,GetStartupInfoA,
+10017848,19,TerminatedCString,GetModuleFileNameA,
+1001785e,24,TerminatedCString,FreeEnvironmentStringsA,
+10017878,22,TerminatedCString,GetEnvironmentStrings,
+10017890,24,TerminatedCString,FreeEnvironmentStringsW,
+100178aa,23,TerminatedCString,GetEnvironmentStringsW,
+100178c4,10,TerminatedCString,WriteFile,
+100178d0,15,TerminatedCString,GetStringTypeA,
+100178e2,15,TerminatedCString,GetStringTypeW,
+100178f4,13,TerminatedCString,VirtualAlloc,
+10017904,23,TerminatedCString,GetTimeZoneInformation,
+1001791e,13,TerminatedCString,LoadLibraryA,
+1001792e,13,TerminatedCString,SetStdHandle,
+1001793e,17,TerminatedCString,FlushFileBuffers,
+10017952,15,TerminatedCString,CompareStringA,
+10017964,15,TerminatedCString,CompareStringW,
+10017976,24,TerminatedCString,SetEnvironmentVariableA,
+10017990,12,TerminatedCString,HeapReAlloc,
+100180ba,30,TerminatedUnicode,StringFileInfo,
+100180de,18,TerminatedUnicode,040904b0,
+100180f6,24,TerminatedUnicode,CompanyName,
+10018110,34,TerminatedUnicode,"Macromedia, Inc.",
+1001813a,32,TerminatedUnicode,FileDescription,
+1001815c,24,TerminatedUnicode,FileIO Xtra,
+1001817a,24,TerminatedUnicode,FileVersion,
+10018194,12,TerminatedUnicode,6.0r7,
+100181a6,26,TerminatedUnicode,InternalName,
+100181c0,2,TerminatedUnicode,,
+100181ca,30,TerminatedUnicode,LegalCopyright,
+100181e8,78,TerminatedUnicode,"Copyright © 1985-1997 Macromedia, Inc.",
+1001823e,32,TerminatedUnicode,LegalTrademarks,
+10018260,100,TerminatedUnicode,Director® is a registered trademark of Macromedia,
+100182ca,34,TerminatedUnicode,OriginalFilename,
+100182ec,2,TerminatedUnicode,,
+100182f6,24,TerminatedUnicode,ProductName,
+10018310,40,TerminatedUnicode,Macromedia Director,
+1001833e,30,TerminatedUnicode,ProductVersion,
+1001835c,8,TerminatedUnicode,6.5,
+1001836a,24,TerminatedUnicode,VarFileInfo,
+1001838a,24,TerminatedUnicode,Translation,
+100183a8,92,string,PADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGX,

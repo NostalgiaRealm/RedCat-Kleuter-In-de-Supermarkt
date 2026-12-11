@@ -1,0 +1,23 @@
+1	Not enough memory to load the movie "^0".
+2	File not found: "^0"
+3	Problem opening "^0".
+4	Sorry, you can't load a color document like "^0". 
+5	Cast "^0" uses castmembers from an internal cast of movie "^1". This is not supported.
+6	Cast "^0" uses castmembers from an non-existant internal cast of movie "^1".
+7	Cast "^0" uses castmembers from an internal cast of movie "^1", but we found an external cast instead.
+8	This request cannot be completed because cast "^0" has not been saved. Would you like to save it now? 
+9	Cast "^0" uses castmembers from an internal cast of movie "^1", which is not loaded. The current movie's cast will be used instead.
+10	Too many nested go to movie commands in startMovie handler
+11	Problem connecting to "^0"
+12	Error while disconnecting
+13	Unsupported URL variant "^0"
+14	Invalid URL "^0"
+15	Connection timed out: "^0"
+16	Authentication failed for file: "^0"
+17	Problem connecting to proxy server
+18	Internal network error
+19	URL not found "^0"
+20	Could not complete this operation because of a problem using an Xtra.
+21	Could not complete this operation because an Xtra is missing.
+22	Internal file system error.
+23	This movie contains an on enterFrame, on exitFrame, or on new handler attached to a sprite.  These handlers had no effect in previous versions of Director, but will run now.  If this creates a problem, please refer to the readme.txt file for details.

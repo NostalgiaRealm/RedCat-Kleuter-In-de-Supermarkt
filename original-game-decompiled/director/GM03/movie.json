@@ -1,0 +1,59 @@
+{
+ "movie": "GM03",
+ "file": "GM03.dxr",
+ "codec": "MV93",
+ "config": {
+  "length": 84,
+  "fileVersion": 5692,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 1,
+  "maxMember": 499,
+  "stageColor": 255,
+  "bitDepth": 24,
+  "directorVersion": 1223,
+  "frameRate": 12,
+  "platform": 2,
+  "protection": 20493,
+  "checksum": 4054253698
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 410,
+  "CAS*": 1,
+  "CASt": 433,
+  "CLUT": 1,
+  "Cinf": 1,
+  "DRCF": 1,
+  "FXmp": 1,
+  "Fmap": 1,
+  "KEY*": 1,
+  "Lctx": 1,
+  "Lnam": 1,
+  "Lscr": 22,
+  "MCsL": 1,
+  "RIFX": 1,
+  "Sord": 1,
+  "VWFI": 1,
+  "VWLB": 1,
+  "VWSC": 1,
+  "imap": 1,
+  "mmap": 1
+ },
+ "members": 433,
+ "scripts": 22,
+ "handlers": 144
+}

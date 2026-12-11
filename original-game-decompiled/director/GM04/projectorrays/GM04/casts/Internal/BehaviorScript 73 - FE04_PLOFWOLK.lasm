@@ -1,0 +1,112 @@
+property pFS, pFR, pSprite, pMem, pLoc, pSND_Plof
+global gAppSettings
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 67 ........................... <the spriteNum of me>
+  [  4] setprop 58 .............................. set pSprite to the spriteNum of me
+  [  6] getprop 58 .............................. <pSprite>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] get 6 ................................... <the memberNum of sprite pSprite>
+  [ 12] setprop 59 .............................. set pMem to the memberNum of sprite pSprite
+  [ 14] getprop 58 .............................. <pSprite>
+  [ 16] pushint8 400 ............................ <400>
+  [ 19] inv ..................................... <-400>
+  [ 20] pushint8 13 ............................. <13>
+  [ 22] set 6 ................................... set the locH of sprite pSprite to -400
+  [ 24] getglobal 111 ........................... <gAppSettings>
+  [ 26] pushsymb 122 ............................ <#FE04_PATH_SNDFX>
+  [ 28] pusharglist 2 ........................... <gAppSettings, #FE04_PATH_SNDFX>
+  [ 30] extcall 110 ............................. <getaProp(gAppSettings, #FE04_PATH_SNDFX)>
+  [ 32] setlocal 0 .............................. set myPath to getaProp(gAppSettings, #FE04_PATH_SNDFX)
+  [ 34] getglobal 111 ........................... <gAppSettings>
+  [ 36] pushsymb 128 ............................ <#VOLUME_SNDFX>
+  [ 38] pusharglist 2 ........................... <gAppSettings, #VOLUME_SNDFX>
+  [ 40] extcall 110 ............................. <getaProp(gAppSettings, #VOLUME_SNDFX)>
+  [ 42] setlocal 8 .............................. set myVolume to getaProp(gAppSettings, #VOLUME_SNDFX)
+  [ 44] getlocal 0 .............................. <myPath>
+  [ 46] pushcons 0 .............................. <"LLZF_01.wav">
+  [ 48] joinstr ................................. <myPath & "LLZF_01.wav">
+  [ 49] pushzero ................................ <0>
+  [ 50] pusharglist 2 ........................... <myPath & "LLZF_01.wav", 0>
+  [ 52] extcall 149 ............................. <dsNewSound(myPath & "LLZF_01.wav", 0)>
+  [ 54] setprop 298 ............................. set pSND_Plof to dsNewSound(myPath & "LLZF_01.wav", 0)
+  [ 57] getprop 298 ............................. <pSND_Plof>
+  [ 60] getlocal 8 .............................. <myVolume>
+  [ 62] pusharglistnoret 2 ...................... <pSND_Plof, myVolume>
+  [ 64] extcall 150 ............................. dsSetVolume(pSND_Plof, myVolume)
+  [ 66] pushzero ................................ <0>
+  [ 67] setprop 72 .............................. set pFS to 0
+  [ 69] pushzero ................................ <0>
+  [ 70] pushsymb 70 ............................. <#addChannel>
+  [ 72] pushsymb 290 ............................ <#PLW>
+  [ 75] getprop 58 .............................. <pSprite>
+  [ 77] pusharglistnoret 4 ...................... <0, #addChannel, #PLW, pSprite>
+  [ 79] extcall 53 .............................. sendSprite(0, #addChannel, #PLW, pSprite)
+  [ 81] ret
+end
+
+on exitFrame me
+  [  0] getprop 72 .............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [ 10] ............................ if not pFS then / else
+  [  6] ret ..................................... exit
+  [  7] jmp [ 95]
+  [ 10] getprop 72 .............................. <pFS>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] eq ...................................... <pFS = 1>
+  [ 15] jmpifz [ 95] ............................ if pFS = 1 then
+  [ 18] getprop 73 .............................. <pFR>
+  [ 20] pushint8 1 .............................. <1>
+  [ 22] eq ...................................... <pFR = 1>
+  [ 23] jmpifz [ 52] ............................ if pFR = 1 then / else
+  [ 26] getprop 298 ............................. <pSND_Plof>
+  [ 29] pusharglistnoret 1 ...................... <pSND_Plof>
+  [ 31] extcall 152 ............................. dsPlay(pSND_Plof)
+  [ 33] getprop 58 .............................. <pSprite>
+  [ 35] getprop 75 .............................. <pLoc>
+  [ 37] pushint8 33 ............................. <33>
+  [ 39] set 6 ................................... set the loc of sprite pSprite to pLoc
+  [ 41] getprop 58 .............................. <pSprite>
+  [ 43] getprop 59 .............................. <pMem>
+  [ 45] pushint8 35 ............................. <35>
+  [ 47] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 49] jmp [ 95]
+  [ 52] getprop 73 .............................. <pFR>
+  [ 54] pushint8 2 .............................. <2>
+  [ 56] eq ...................................... <pFR = 2>
+  [ 57] jmpifz [ 74] ............................ if pFR = 2 then / else
+  [ 60] getprop 58 .............................. <pSprite>
+  [ 62] getprop 59 .............................. <pMem>
+  [ 64] pushint8 1 .............................. <1>
+  [ 66] add ..................................... <pMem + 1>
+  [ 67] pushint8 35 ............................. <35>
+  [ 69] set 6 ................................... set the memberNum of sprite pSprite to pMem + 1
+  [ 71] jmp [ 95]
+  [ 74] getprop 73 .............................. <pFR>
+  [ 76] pushint8 3 .............................. <3>
+  [ 78] eq ...................................... <pFR = 3>
+  [ 79] jmpifz [ 95] ............................ if pFR = 3 then
+  [ 82] getprop 58 .............................. <pSprite>
+  [ 84] pushint8 400 ............................ <400>
+  [ 87] inv ..................................... <-400>
+  [ 88] pushint8 13 ............................. <13>
+  [ 90] set 6 ................................... set the locH of sprite pSprite to -400
+  [ 92] pushzero ................................ <0>
+  [ 93] setprop 72 .............................. set pFS to 0
+  [ 95] getprop 73 .............................. <pFR>
+  [ 97] pushint8 1 .............................. <1>
+  [ 99] add ..................................... <pFR + 1>
+  [100] setprop 73 .............................. set pFR to pFR + 1
+  [102] ret
+end
+
+on Plof me, wLoc
+  [  0] getparam 8 .............................. <wLoc>
+  [  2] setprop 75 .............................. set pLoc to wLoc
+  [  4] pushint8 1 .............................. <1>
+  [  6] setprop 72 .............................. set pFS to 1
+  [  8] pushint8 1 .............................. <1>
+  [ 10] setprop 73 .............................. set pFR to 1
+  [ 12] ret
+end

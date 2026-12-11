@@ -1,0 +1,29 @@
+property pDown_Flag
+
+on beginSprite me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 169 ............................. set pDown_Flag to 0
+  [  3] ret
+end
+
+on idle
+  [  0] getprop 169 ............................. <pDown_Flag>
+  [  2] not ..................................... <not pDown_Flag>
+  [  3] jmpifz [ 21] ............................ if not pDown_Flag then
+  [  6] pusharglist 0 ........................... <>
+  [  8] thebuiltin 58 ........................... <the mouseDown>
+  [ 10] jmpifz [ 21] ............................ if the mouseDown then
+  [ 13] pushint8 1 .............................. <1>
+  [ 15] setprop 169 ............................. set pDown_Flag to 1
+  [ 17] pusharglistnoret 0 ...................... <>
+  [ 19] extcall 170 ............................. beep()
+  [ 21] ret
+end
+
+on exitFrame
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 31 ........................... <the frame>
+  [  4] pusharglistnoret 1 ...................... <the frame>
+  [  6] extcall 32 .............................. go(the frame)
+  [  8] ret
+end

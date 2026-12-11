@@ -1,0 +1,14 @@
+{
+  "name": "redcat-kleuter-supermarkt-recomp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RedCat Kleuter - In de Supermarkt (Davilex, 2000): the original Director 6.5 projector recompiled to WebAssembly",
+  "type": "module",
+  "scripts": {
+    "recompile": "~/.local/share/reverse-engineering/python-analysis/bin/python tools/recomp/build.py --out public/game",
+    "build": "node tools/build.mjs",
+    "build:link": "node tools/build.mjs --link",
+    "serve": "node tools/serve.mjs",
+    "headless": "node tools/run-headless.mjs"
+  }
+}

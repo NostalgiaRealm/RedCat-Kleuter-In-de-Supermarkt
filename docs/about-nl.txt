@@ -1,0 +1,19 @@
+RedCat Kleuter – In de Supermarkt (Davilex, 2000)
+
+Dit is het originele Windows-programma van de cd-rom (RCK1.exe, een Macromedia
+Director 6.5-projector), omgezet naar WebAssembly. De spellen, tekeningen, stemmen,
+muziek en geluiden komen ongewijzigd van de cd.
+
+Bediening
+- Muis, aanraakscherm of controller: aanwijzen en klikken zoals op de pc.
+- Het logofilmpje en het introfilmpje sla je over met een klik of tik, net als
+  op de cd-rom.
+- Tijdens een gesproken uitleg verschijnt rechtsonder "Overslaan" (ook met de
+  spatiebalk, Enter of Esc).
+- ⚙ Beeld en geluid: resolutie, renderschaal (25–200 %), scherp of vloeiend
+  schalen en het volume. Deze keuzes worden in je browser bewaard; het spel zelf
+  bewaart niets tussen twee sessies, net als het origineel.
+
+Het Indeo 4-filmpje wordt gedecodeerd met een JavaScript-versie van de Indeo 4-
+decoder van FFmpeg (LGPL 2.1 of later), overgenomen uit de browserversie van
+David Stolk.

@@ -1,0 +1,203 @@
+property pLabel_List, pIndex_List, pSize_List, pData_List
+
+on new me
+  [  0] pusharglist 0 ........................... <[]>
+  [  2] pushlist ................................ <[]>
+  [  3] setprop 297 ............................. set pLabel_List to []
+  [  6] pusharglist 0 ........................... <[]>
+  [  8] pushlist ................................ <[]>
+  [  9] setprop 298 ............................. set pIndex_List to []
+  [ 12] pusharglist 0 ........................... <[]>
+  [ 14] pushlist ................................ <[]>
+  [ 15] setprop 299 ............................. set pSize_List to []
+  [ 18] pusharglist 0 ........................... <[]>
+  [ 20] pushlist ................................ <[]>
+  [ 21] setprop 300 ............................. set pData_List to []
+  [ 24] getparam 0 .............................. <me>
+  [ 26] pusharglistnoret 1 ...................... <me>
+  [ 28] extcall 282 ............................. return me
+  [ 31] ret
+end
+
+on add me, wLabel, wCount
+  [  0] getparam 8 .............................. <wLabel>
+  [  2] pusharglist 1 ........................... <wLabel>
+  [  4] extcall 289 ............................. <ilk(wLabel)>
+  [  7] pushsymb 252 ............................ <#string>
+  [  9] eq ...................................... <ilk(wLabel) = #string>
+  [ 10] jmpifz [ 22] ............................ if ilk(wLabel) = #string then
+  [ 13] getparam 8 .............................. <wLabel>
+  [ 15] pusharglist 1 ........................... <wLabel>
+  [ 17] extcall 301 ............................. <symbol(wLabel)>
+  [ 20] setparam 8 .............................. set wLabel to symbol(wLabel)
+  [ 22] getprop 297 ............................. <pLabel_List>
+  [ 25] getparam 8 .............................. <wLabel>
+  [ 27] pusharglistnoret 2 ...................... <pLabel_List, wLabel>
+  [ 29] localcall 1 ............................. add(pLabel_List, wLabel)
+  [ 31] getprop 298 ............................. <pIndex_List>
+  [ 34] pushint8 1 .............................. <1>
+  [ 36] pusharglistnoret 2 ...................... <pIndex_List, 1>
+  [ 38] localcall 1 ............................. add(pIndex_List, 1)
+  [ 40] getprop 299 ............................. <pSize_List>
+  [ 43] getparam 16 ............................. <wCount>
+  [ 45] pusharglistnoret 2 ...................... <pSize_List, wCount>
+  [ 47] localcall 1 ............................. add(pSize_List, wCount)
+  [ 49] pusharglist 0 ........................... <[]>
+  [ 51] pushlist ................................ <[]>
+  [ 52] setlocal 0 .............................. set myLST1 to []
+  [ 54] pushint8 1 .............................. <1>
+  [ 56] setlocal 8
+  [ 58] getlocal 8
+  [ 60] getparam 16 ............................. <wCount>
+  [ 62] lteq
+  [ 63] jmpifz [ 83] ............................ repeat with i = 1 to wCount
+  [ 66] getlocal 0 .............................. <myLST1>
+  [ 68] getlocal 8 .............................. <i>
+  [ 70] pusharglistnoret 2 ...................... <myLST1, i>
+  [ 72] localcall 1 ............................. add(myLST1, i)
+  [ 74] pushint8 1
+  [ 76] getlocal 8
+  [ 78] add
+  [ 79] setlocal 8
+  [ 81] endrepeat [ 58]
+  [ 83] getprop 300 ............................. <pData_List>
+  [ 86] getparam 0 .............................. <me>
+  [ 88] getlocal 0 .............................. <myLST1>
+  [ 90] pusharglist 2 ........................... <me, myLST1>
+  [ 92] localcall 3 ............................. <shuffle(me, myLST1)>
+  [ 94] pusharglistnoret 2 ...................... <pData_List, shuffle(me, myLST1)>
+  [ 96] localcall 1 ............................. add(pData_List, shuffle(me, myLST1))
+  [ 98] ret
+end
+
+on get me, wLabel
+  [  0] getparam 8 .............................. <wLabel>
+  [  2] pusharglist 1 ........................... <wLabel>
+  [  4] extcall 289 ............................. <ilk(wLabel)>
+  [  7] pushsymb 252 ............................ <#string>
+  [  9] eq ...................................... <ilk(wLabel) = #string>
+  [ 10] jmpifz [ 22] ............................ if ilk(wLabel) = #string then
+  [ 13] getparam 8 .............................. <wLabel>
+  [ 15] pusharglist 1 ........................... <wLabel>
+  [ 17] extcall 301 ............................. <symbol(wLabel)>
+  [ 20] setparam 8 .............................. set wLabel to symbol(wLabel)
+  [ 22] getprop 297 ............................. <pLabel_List>
+  [ 25] getparam 8 .............................. <wLabel>
+  [ 27] pusharglist 2 ........................... <pLabel_List, wLabel>
+  [ 29] extcall 91 .............................. <getPos(pLabel_List, wLabel)>
+  [ 31] setlocal 0 .............................. set myPos to getPos(pLabel_List, wLabel)
+  [ 33] getprop 298 ............................. <pIndex_List>
+  [ 36] getlocal 0 .............................. <myPos>
+  [ 38] pusharglist 2 ........................... <pIndex_List, myPos>
+  [ 40] extcall 103 ............................. <getAt(pIndex_List, myPos)>
+  [ 42] setlocal 8 .............................. set myIndex to getAt(pIndex_List, myPos)
+  [ 44] getprop 299 ............................. <pSize_List>
+  [ 47] getlocal 0 .............................. <myPos>
+  [ 49] pusharglist 2 ........................... <pSize_List, myPos>
+  [ 51] extcall 103 ............................. <getAt(pSize_List, myPos)>
+  [ 53] setlocal 16 ............................. set mySize to getAt(pSize_List, myPos)
+  [ 55] getprop 300 ............................. <pData_List>
+  [ 58] getlocal 0 .............................. <myPos>
+  [ 60] pusharglist 2 ........................... <pData_List, myPos>
+  [ 62] extcall 103 ............................. <getAt(pData_List, myPos)>
+  [ 64] setlocal 24 ............................. set myData to getAt(pData_List, myPos)
+  [ 66] getlocal 8 .............................. <myIndex>
+  [ 68] pushint8 1 .............................. <1>
+  [ 70] eq ...................................... <myIndex = 1>
+  [ 71] jmpifz [ 96] ............................ if myIndex = 1 then
+  [ 74] getparam 0 .............................. <me>
+  [ 76] getlocal 24 ............................. <myData>
+  [ 78] pusharglist 2 ........................... <me, myData>
+  [ 80] localcall 3 ............................. <shuffle(me, myData)>
+  [ 82] setlocal 24 ............................. set myData to shuffle(me, myData)
+  [ 84] getprop 300 ............................. <pData_List>
+  [ 87] getlocal 0 .............................. <myPos>
+  [ 89] getlocal 24 ............................. <myData>
+  [ 91] pusharglistnoret 3 ...................... <pData_List, myPos, myData>
+  [ 93] extcall 264 ............................. setAt(pData_List, myPos, myData)
+  [ 96] getlocal 8 .............................. <myIndex>
+  [ 98] getlocal 16 ............................. <mySize>
+  [100] eq ...................................... <myIndex = mySize>
+  [101] jmpifz [119] ............................ if myIndex = mySize then / else
+  [104] getprop 298 ............................. <pIndex_List>
+  [107] getlocal 0 .............................. <myPos>
+  [109] pushint8 1 .............................. <1>
+  [111] pusharglistnoret 3 ...................... <pIndex_List, myPos, 1>
+  [113] extcall 264 ............................. setAt(pIndex_List, myPos, 1)
+  [116] jmp [134]
+  [119] getprop 298 ............................. <pIndex_List>
+  [122] getlocal 0 .............................. <myPos>
+  [124] getlocal 8 .............................. <myIndex>
+  [126] pushint8 1 .............................. <1>
+  [128] add ..................................... <myIndex + 1>
+  [129] pusharglistnoret 3 ...................... <pIndex_List, myPos, myIndex + 1>
+  [131] extcall 264 ............................. setAt(pIndex_List, myPos, myIndex + 1)
+  [134] getlocal 24 ............................. <myData>
+  [136] getlocal 8 .............................. <myIndex>
+  [138] pusharglist 2 ........................... <myData, myIndex>
+  [140] extcall 103 ............................. <getAt(myData, myIndex)>
+  [142] pusharglistnoret 1 ...................... <getAt(myData, myIndex)>
+  [144] extcall 282 ............................. return getAt(myData, myIndex)
+  [147] ret
+end
+
+on shuffle me, wList
+  [  0] pusharglist 0 ........................... <[]>
+  [  2] pushlist ................................ <[]>
+  [  3] setlocal 0 .............................. set myLST1 to []
+  [  5] getparam 8 .............................. <wList>
+  [  7] pusharglist 1 ........................... <wList>
+  [  9] extcall 221 ............................. <duplicate(wList)>
+  [ 11] setlocal 8 .............................. set myLST2 to duplicate(wList)
+  [ 13] getlocal 8 .............................. <myLST2>
+  [ 15] pusharglist 1 ........................... <myLST2>
+  [ 17] extcall 89 .............................. <count(myLST2)>
+  [ 19] setlocal 16 ............................. set myC to count(myLST2)
+  [ 21] getlocal 16 ............................. <myC>
+  [ 23] jmpifz [ 66] ............................ repeat while myC
+  [ 26] getlocal 16 ............................. <myC>
+  [ 28] pusharglist 1 ........................... <myC>
+  [ 30] extcall 219 ............................. <random(myC)>
+  [ 32] setlocal 24 ............................. set myIndex to random(myC)
+  [ 34] getlocal 0 .............................. <myLST1>
+  [ 36] getlocal 8 .............................. <myLST2>
+  [ 38] getlocal 24 ............................. <myIndex>
+  [ 40] pusharglist 2 ........................... <myLST2, myIndex>
+  [ 42] extcall 103 ............................. <getAt(myLST2, myIndex)>
+  [ 44] pusharglistnoret 2 ...................... <myLST1, getAt(myLST2, myIndex)>
+  [ 46] localcall 1 ............................. add(myLST1, getAt(myLST2, myIndex))
+  [ 48] getlocal 8 .............................. <myLST2>
+  [ 50] getlocal 24 ............................. <myIndex>
+  [ 52] pusharglistnoret 2 ...................... <myLST2, myIndex>
+  [ 54] extcall 208 ............................. deleteAt(myLST2, myIndex)
+  [ 56] getlocal 8 .............................. <myLST2>
+  [ 58] pusharglist 1 ........................... <myLST2>
+  [ 60] extcall 89 .............................. <count(myLST2)>
+  [ 62] setlocal 16 ............................. set myC to count(myLST2)
+  [ 64] endrepeat [ 21]
+  [ 66] getparam 8 .............................. <wList>
+  [ 68] pushint8 1 .............................. <1>
+  [ 70] pusharglist 2 ........................... <wList, 1>
+  [ 72] extcall 235 ............................. <getLast(wList, 1)>
+  [ 74] getlocal 0 .............................. <myLST1>
+  [ 76] pushint8 1 .............................. <1>
+  [ 78] pusharglist 2 ........................... <myLST1, 1>
+  [ 80] extcall 103 ............................. <getAt(myLST1, 1)>
+  [ 82] eq ...................................... <getLast(wList, 1) = getAt(myLST1, 1)>
+  [ 83] jmpifz [108] ............................ if getLast(wList, 1) = getAt(myLST1, 1) then
+  [ 86] getlocal 0 .............................. <myLST1>
+  [ 88] pushint8 1 .............................. <1>
+  [ 90] pusharglistnoret 2 ...................... <myLST1, 1>
+  [ 92] extcall 208 ............................. deleteAt(myLST1, 1)
+  [ 94] getlocal 0 .............................. <myLST1>
+  [ 96] getparam 8 .............................. <wList>
+  [ 98] pushint8 1 .............................. <1>
+  [100] pusharglist 2 ........................... <wList, 1>
+  [102] extcall 235 ............................. <getLast(wList, 1)>
+  [104] pusharglistnoret 2 ...................... <myLST1, getLast(wList, 1)>
+  [106] localcall 1 ............................. add(myLST1, getLast(wList, 1))
+  [108] getlocal 0 .............................. <myLST1>
+  [110] pusharglistnoret 1 ...................... <myLST1>
+  [112] extcall 282 ............................. return myLST1
+  [115] ret
+end

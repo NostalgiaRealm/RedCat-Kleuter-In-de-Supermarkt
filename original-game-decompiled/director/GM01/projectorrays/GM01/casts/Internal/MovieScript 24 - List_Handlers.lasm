@@ -1,0 +1,104 @@
+on ShuffleList wList
+  [  0] getparam 0 .............................. <wList>
+  [  2] pushint8 1 .............................. <1>
+  [  4] pusharglist 2 ........................... <wList, 1>
+  [  6] extcall 34 .............................. <getAt(wList, 1)>
+  [  8] setlocal 0 .............................. set myFirstVal to getAt(wList, 1)
+  [ 10] getparam 0 .............................. <wList>
+  [ 12] pusharglist 1 ........................... <wList>
+  [ 14] extcall 27 .............................. <ilk(wList)>
+  [ 16] pushsymb 28 ............................. <#propList>
+  [ 18] eq ...................................... <ilk(wList) = #propList>
+  [ 19] jmpifz [101] ............................ if ilk(wList) = #propList then / else
+  [ 22] pusharglist 0 ........................... <[:]>
+  [ 24] pushproplist ............................ <[:]>
+  [ 25] setlocal 8 .............................. set myLST1 to [:]
+  [ 27] pushsymb 30 ............................. <#wPropList>
+  [ 29] pusharglist 1 ........................... <wPropList>
+  [ 31] pushvarref 29 ........................... <duplicate>
+  [ 33] objcallv4 1 ............................. <duplicate(wPropList)>
+  [ 35] setlocal 16 ............................. set myLST2 to duplicate(wPropList)
+  [ 37] getlocal 16 ............................. <myLST2>
+  [ 39] pusharglist 1 ........................... <myLST2>
+  [ 41] extcall 31 .............................. <count(myLST2)>
+  [ 43] setlocal 24 ............................. set myC to count(myLST2)
+  [ 45] getlocal 24 ............................. <myC>
+  [ 47] jmpifz [ 98] ............................ repeat while myC
+  [ 50] getlocal 24 ............................. <myC>
+  [ 52] pusharglist 1 ........................... <myC>
+  [ 54] extcall 23 .............................. <random(myC)>
+  [ 56] setlocal 32 ............................. set myIndex to random(myC)
+  [ 58] getlocal 8 .............................. <myLST1>
+  [ 60] getlocal 16 ............................. <myLST2>
+  [ 62] getlocal 32 ............................. <myIndex>
+  [ 64] pusharglist 2 ........................... <myLST2, myIndex>
+  [ 66] extcall 33 .............................. <getPropAt(myLST2, myIndex)>
+  [ 68] getlocal 16 ............................. <myLST2>
+  [ 70] getlocal 32 ............................. <myIndex>
+  [ 72] pusharglist 2 ........................... <myLST2, myIndex>
+  [ 74] extcall 34 .............................. <getAt(myLST2, myIndex)>
+  [ 76] pusharglistnoret 3 ...................... <myLST1, getPropAt(myLST2, myIndex), getAt(myLST2, myIndex)>
+  [ 78] extcall 32 .............................. setaProp(myLST1, getPropAt(myLST2, myIndex), getAt(myLST2, myIndex))
+  [ 80] getlocal 16 ............................. <myLST2>
+  [ 82] getlocal 32 ............................. <myIndex>
+  [ 84] pusharglistnoret 2 ...................... <myLST2, myIndex>
+  [ 86] extcall 35 .............................. deleteAt(myLST2, myIndex)
+  [ 88] getlocal 16 ............................. <myLST2>
+  [ 90] pusharglist 1 ........................... <myLST2>
+  [ 92] extcall 31 .............................. <count(myLST2)>
+  [ 94] setlocal 24 ............................. set myC to count(myLST2)
+  [ 96] endrepeat [ 45]
+  [ 98] jmp [167]
+  [101] pusharglist 0 ........................... <[]>
+  [103] pushlist ................................ <[]>
+  [104] setlocal 8 .............................. set myLST1 to []
+  [106] getparam 0 .............................. <wList>
+  [108] pusharglist 1 ........................... <wList>
+  [110] extcall 29 .............................. <duplicate(wList)>
+  [112] setlocal 16 ............................. set myLST2 to duplicate(wList)
+  [114] getlocal 16 ............................. <myLST2>
+  [116] pusharglist 1 ........................... <myLST2>
+  [118] extcall 31 .............................. <count(myLST2)>
+  [120] setlocal 24 ............................. set myC to count(myLST2)
+  [122] getlocal 24 ............................. <myC>
+  [124] jmpifz [167] ............................ repeat while myC
+  [127] getlocal 24 ............................. <myC>
+  [129] pusharglist 1 ........................... <myC>
+  [131] extcall 23 .............................. <random(myC)>
+  [133] setlocal 32 ............................. set myIndex to random(myC)
+  [135] getlocal 8 .............................. <myLST1>
+  [137] getlocal 16 ............................. <myLST2>
+  [139] getlocal 32 ............................. <myIndex>
+  [141] pusharglist 2 ........................... <myLST2, myIndex>
+  [143] extcall 34 .............................. <getAt(myLST2, myIndex)>
+  [145] pusharglistnoret 2 ...................... <myLST1, getAt(myLST2, myIndex)>
+  [147] extcall 21 .............................. add(myLST1, getAt(myLST2, myIndex))
+  [149] getlocal 16 ............................. <myLST2>
+  [151] getlocal 32 ............................. <myIndex>
+  [153] pusharglistnoret 2 ...................... <myLST2, myIndex>
+  [155] extcall 35 .............................. deleteAt(myLST2, myIndex)
+  [157] getlocal 16 ............................. <myLST2>
+  [159] pusharglist 1 ........................... <myLST2>
+  [161] extcall 31 .............................. <count(myLST2)>
+  [163] setlocal 24 ............................. set myC to count(myLST2)
+  [165] endrepeat [122]
+  [167] getlocal 0 .............................. <myFirstVal>
+  [169] getlocal 8 .............................. <myLST1>
+  [171] pushint8 1 .............................. <1>
+  [173] pusharglist 2 ........................... <myLST1, 1>
+  [175] extcall 34 .............................. <getAt(myLST1, 1)>
+  [177] eq ...................................... <myFirstVal = getAt(myLST1, 1)>
+  [178] jmpifz [197] ............................ if myFirstVal = getAt(myLST1, 1) then
+  [181] getlocal 8 .............................. <myLST1>
+  [183] pushint8 1 .............................. <1>
+  [185] pusharglistnoret 2 ...................... <myLST1, 1>
+  [187] extcall 35 .............................. deleteAt(myLST1, 1)
+  [189] getlocal 8 .............................. <myLST1>
+  [191] getlocal 0 .............................. <myFirstVal>
+  [193] pusharglistnoret 2 ...................... <myLST1, myFirstVal>
+  [195] extcall 21 .............................. add(myLST1, myFirstVal)
+  [197] getlocal 8 .............................. <myLST1>
+  [199] pusharglistnoret 1 ...................... <myLST1>
+  [201] extcall 12 .............................. return myLST1
+  [203] ret
+end

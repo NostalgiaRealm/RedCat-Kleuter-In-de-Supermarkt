@@ -1,0 +1,73 @@
+kind,function,call_sites,movies
+builtin,sendSprite,532,GM01 GM02 GM03 GM04 GM05 MAIN MENU
+builtin,getAt,476,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,getaProp,295,GM01 GM02 GM03 GM04 GM05 INTRO MAIN MENU
+builtin,count,181,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,random,165,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,setaProp,150,GM01 GM02 GM03 GM04 GM05 INTRO MAIN MENU
+builtin,return,57,GM01 GM02 GM03 GM04 GM05 MAIN MENU
+builtin,member,52,GM01 GM02 GM03 GM04 GM05 MAIN MENU
+builtin,VOID,49,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,voidp,46,GM01 GM02 GM03 GM04 GM05 INTRO MENU
+builtin,deleteAt,42,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,getPos,41,GM01 GM02 GM03 GM04 GM05 MAIN MENU
+builtin,go,39,GM01 GM02 GM03 GM04 GM05 INTRO MAIN MENU STUP_BLANK
+builtin,duplicate,30,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,getLast,28,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,min,27,GM01 GM02 GM03 GM04 GM05 MAIN MENU
+builtin,max,23,GM01 GM02 GM03 GM04 GM05 MAIN MENU
+builtin,setAt,23,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,ilk,21,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,integer,20,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,symbol,20,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,call,19,GM01 GM02 GM03 GM04 GM05 MAIN MENU STUP_BLANK
+builtin,value,18,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,script,15,GM01 GM02 GM03 GM04 GM05 INTRO MAIN MENU
+builtin,updateStage,14,GM01 GM02 GM03 GM04 GM05 MAIN MENU
+builtin,deleteOne,10,GM01 GM02 GM04 GM05 MENU
+builtin,rollOver,10,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,getPropAt,9,GM01 GM02 GM03 GM04 GM05
+builtin,cursor,8,GM01 GM02 GM03 GM04 GM05 INTRO MAIN MENU
+builtin,alert,8,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,abort,8,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,listp,8,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,string,7,GM01 GM02 INTRO
+builtin,addAt,6,GM01 MENU
+builtin,xtra,6,GM01 GM02 GM03 GM04 GM05 MENU
+builtin,length,5,GM02 GM05 MAIN
+builtin,PI,4,GM03
+builtin,quit,3,MAIN MENU
+builtin,charToNum,3,GM02 GM05
+builtin,numToChar,3,GM02 GM05
+builtin,add,2,MAIN
+builtin,point,2,GM03 MAIN
+builtin,float,2,GM03
+builtin,atan,2,GM03
+builtin,power,2,GM03
+builtin,getNthFileNameInFolder,1,MAIN
+builtin,beep,1,MAIN
+builtin,preLoad,1,MAIN
+builtin,symbolp,1,INTRO
+builtin,reset,1,MENU
+builtin,put,1,GM01
+builtin,sqrt,1,GM03
+builtin,cos,1,GM03
+builtin,sin,1,GM03
+xtra:DirectOS (001.x32),SetCursorPos,9,GM01 GM02 GM03 GM04 GM05 MAIN MENU
+xtra:DirectOS (001.x32),ReadINI,2,MAIN
+xtra:DirectOS (001.x32),GetDriveType,1,MAIN
+xtra:DirectOS (001.x32),KeysBlock,1,MAIN
+xtra:DirectOS (001.x32),KeysUnBlock,1,MENU
+xtra:DirectSound (002.x32),dsNewSound,140,GM01 GM02 GM03 GM04 GM05 INTRO MENU
+xtra:DirectSound (002.x32),dsSetVolume,139,GM01 GM02 GM03 GM04 GM05 INTRO MENU
+xtra:DirectSound (002.x32),dsPlay,125,GM01 GM02 GM03 GM04 GM05 INTRO MENU
+xtra:DirectSound (002.x32),dsDelSound,76,GM01 GM02 GM03 GM04 GM05 INTRO MENU
+xtra:DirectSound (002.x32),dsSetLoop,12,GM01 GM02 GM03 GM04 GM05 INTRO MENU
+xtra:DirectSound (002.x32),dsOpen,10,GM01 GM02 GM03 GM04 GM05 INTRO MENU
+xtra:DirectSound (002.x32),dsClose,10,GM01 GM02 GM03 GM04 GM05 INTRO MENU
+xtra:DirectSound (002.x32),dsStop,6,GM03 MENU
+xtra:DirectSound (002.x32),dsIsPlaying,2,MENU
+xtra:DirectSound (002.x32),dsSetPosition,1,MENU
+xtra:FileIO (003.x32),OpenFile,6,GM01 GM02 GM03 GM04 GM05 MENU
+xtra:FileIO (003.x32),readFile,6,GM01 GM02 GM03 GM04 GM05 MENU
+xtra:FileIO (003.x32),closeFile,6,GM01 GM02 GM03 GM04 GM05 MENU

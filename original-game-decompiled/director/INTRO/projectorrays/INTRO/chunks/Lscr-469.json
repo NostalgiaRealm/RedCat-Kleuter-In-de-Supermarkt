@@ -1,0 +1,57 @@
+{
+  "totalLength": 278,
+  "totalLength2": 278,
+  "headerLength": 92,
+  "scriptNumber": 3,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 0,
+  "unk42": 0,
+  "castID": 65667,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 0,
+  "handlerVectorsOffset": 0,
+  "handlerVectorsSize": 0,
+  "propertiesCount": 0,
+  "propertiesOffset": 202,
+  "globalsCount": 4,
+  "globalsOffset": 202,
+  "handlersCount": 1,
+  "handlersOffset": 210,
+  "literalsCount": 1,
+  "literalsOffset": 252,
+  "literalsDataCount": 18,
+  "literalsDataOffset": 260,
+  "propertyNameIDs": [],
+  "globalNameIDs": [
+    4,
+    14,
+    22,
+    21
+  ],
+  "handlers": [
+    {
+      "nameID": 52,
+      "vectorPos": 65535,
+      "compiledLen": 83,
+      "compiledOffset": 92,
+      "argumentCount": 0,
+      "argumentOffset": 176,
+      "localsCount": 4,
+      "localsOffset": 176,
+      "globalsCount": 0,
+      "globalsOffset": 202,
+      "unknown1": 82,
+      "unknown2": 4,
+      "lineCount": 18,
+      "lineOffset": 184
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "Bintr_001.wav"
+    }
+  ]
+}

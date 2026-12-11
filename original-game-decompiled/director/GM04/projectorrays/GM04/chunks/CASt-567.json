@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 111,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 3994692609,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 16,
+    "scriptSrcText": "",
+    "name": "LC_MOND"
+  },
+  "member": {
+    "scriptType": 1
+  }
+}

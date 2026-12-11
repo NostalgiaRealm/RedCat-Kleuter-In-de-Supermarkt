@@ -1,0 +1,61 @@
+{
+ "movie": "GM02",
+ "file": "GM02.dxr",
+ "codec": "MV93",
+ "config": {
+  "length": 84,
+  "fileVersion": 5692,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 1,
+  "maxMember": 609,
+  "stageColor": 255,
+  "bitDepth": 24,
+  "directorVersion": 1223,
+  "frameRate": 12,
+  "platform": 2,
+  "protection": 32039,
+  "checksum": 3176674186
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 400,
+  "CAS*": 1,
+  "CASt": 429,
+  "CLUT": 1,
+  "Cinf": 1,
+  "DRCF": 1,
+  "FXmp": 1,
+  "Fmap": 1,
+  "KEY*": 1,
+  "Lctx": 1,
+  "Lnam": 1,
+  "Lscr": 27,
+  "MCsL": 1,
+  "RIFX": 1,
+  "STXT": 1,
+  "Sord": 1,
+  "VWFI": 1,
+  "VWLB": 1,
+  "VWSC": 1,
+  "XTRl": 1,
+  "imap": 1,
+  "mmap": 1
+ },
+ "members": 429,
+ "scripts": 27,
+ "handlers": 196
+}

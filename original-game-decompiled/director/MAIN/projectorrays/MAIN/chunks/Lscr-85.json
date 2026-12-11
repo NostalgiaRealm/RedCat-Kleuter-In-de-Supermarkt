@@ -1,0 +1,138 @@
+{
+  "totalLength": 644,
+  "totalLength2": 644,
+  "headerLength": 92,
+  "scriptNumber": 9,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 0,
+  "unk42": 0,
+  "castID": 65610,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 16,
+  "handlerVectorsOffset": 612,
+  "handlerVectorsSize": 33792,
+  "propertiesCount": 6,
+  "propertiesOffset": 318,
+  "globalsCount": 0,
+  "globalsOffset": 330,
+  "handlersCount": 5,
+  "handlersOffset": 330,
+  "literalsCount": 4,
+  "literalsOffset": 540,
+  "literalsDataCount": 40,
+  "literalsDataOffset": 572,
+  "propertyNameIDs": [
+    27,
+    169,
+    177,
+    173,
+    175,
+    179
+  ],
+  "globalNameIDs": [],
+  "handlers": [
+    {
+      "nameID": 8,
+      "vectorPos": 65535,
+      "compiledLen": 26,
+      "compiledOffset": 92,
+      "argumentCount": 1,
+      "argumentOffset": 118,
+      "localsCount": 0,
+      "localsOffset": 120,
+      "globalsCount": 0,
+      "globalsOffset": 330,
+      "unknown1": 544,
+      "unknown2": 9,
+      "lineCount": 7,
+      "lineOffset": 120
+    },
+    {
+      "nameID": 9,
+      "vectorPos": 15,
+      "compiledLen": 26,
+      "compiledOffset": 128,
+      "argumentCount": 1,
+      "argumentOffset": 154,
+      "localsCount": 0,
+      "localsOffset": 156,
+      "globalsCount": 0,
+      "globalsOffset": 330,
+      "unknown1": 885,
+      "unknown2": 20,
+      "lineCount": 8,
+      "lineOffset": 156
+    },
+    {
+      "nameID": 77,
+      "vectorPos": 10,
+      "compiledLen": 29,
+      "compiledOffset": 164,
+      "argumentCount": 0,
+      "argumentOffset": 194,
+      "localsCount": 0,
+      "localsOffset": 194,
+      "globalsCount": 0,
+      "globalsOffset": 330,
+      "unknown1": 1057,
+      "unknown2": 31,
+      "lineCount": 9,
+      "lineOffset": 194
+    },
+    {
+      "nameID": 171,
+      "vectorPos": 65535,
+      "compiledLen": 68,
+      "compiledOffset": 204,
+      "argumentCount": 1,
+      "argumentOffset": 272,
+      "localsCount": 0,
+      "localsOffset": 274,
+      "globalsCount": 0,
+      "globalsOffset": 330,
+      "unknown1": 1386,
+      "unknown2": 44,
+      "lineCount": 12,
+      "lineOffset": 274
+    },
+    {
+      "nameID": 172,
+      "vectorPos": 65535,
+      "compiledLen": 24,
+      "compiledOffset": 286,
+      "argumentCount": 1,
+      "argumentOffset": 310,
+      "localsCount": 0,
+      "localsOffset": 312,
+      "globalsCount": 0,
+      "globalsOffset": 330,
+      "unknown1": 1893,
+      "unknown2": 60,
+      "lineCount": 6,
+      "lineOffset": 312
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "Video"
+    },
+    {
+      "type": 1,
+      "offset": 10,
+      "value": "INTRO"
+    },
+    {
+      "type": 1,
+      "offset": 20,
+      "value": "INTRO"
+    },
+    {
+      "type": 1,
+      "offset": 30,
+      "value": "INTRO"
+    }
+  ]
+}

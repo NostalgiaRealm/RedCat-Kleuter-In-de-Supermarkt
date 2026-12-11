@@ -1,0 +1,69 @@
+global gCursor, gAppSettings, gSND_MenuMusic
+
+on prepareMovie
+  [  0] pushcons 0 .............................. <"Class_Cursor">
+  [  2] pusharglist 1 ........................... <"Class_Cursor">
+  [  4] extcall 5 ............................... <script "Class_Cursor">
+  [  6] pusharglist 1 ........................... <script "Class_Cursor">
+  [  8] extcall 4 ............................... <new(script "Class_Cursor")>
+  [ 10] setglobal 3 ............................. set gCursor to new(script "Class_Cursor")
+  [ 12] pushint8 200 ............................ <200>
+  [ 15] pusharglistnoret 1 ...................... <200>
+  [ 17] extcall 6 ............................... cursor(200)
+  [ 19] ret
+end
+
+on showNiveau
+  [  0] pushint8 16 ............................. <16>
+  [  2] pushint8 65 ............................. <65>
+  [  4] pushint8 35 ............................. <35>
+  [  6] set 6 ................................... set the memberNum of sprite 16 to 65
+  [  8] pushint8 18 ............................. <18>
+  [ 10] pushint8 65 ............................. <65>
+  [ 12] pushint8 35 ............................. <35>
+  [ 14] set 6 ................................... set the memberNum of sprite 18 to 65
+  [ 16] pushint8 20 ............................. <20>
+  [ 18] pushint8 65 ............................. <65>
+  [ 20] pushint8 35 ............................. <35>
+  [ 22] set 6 ................................... set the memberNum of sprite 20 to 65
+  [ 24] getglobal 8 ............................. <gAppSettings>
+  [ 26] pushsymb 9 .............................. <#PLAYER_LEVEL>
+  [ 28] pusharglist 2 ........................... <gAppSettings, #PLAYER_LEVEL>
+  [ 30] extcall 7 ............................... <getaProp(gAppSettings, #PLAYER_LEVEL)>
+  [ 32] setlocal 0 .............................. set myLevel to getaProp(gAppSettings, #PLAYER_LEVEL)
+  [ 34] getlocal 0 .............................. <myLevel>
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] eq ...................................... <myLevel = 1>
+  [ 39] jmpifz [ 53] ............................ if myLevel = 1 then / else
+  [ 42] pushint8 16 ............................. <16>
+  [ 44] pushint8 66 ............................. <66>
+  [ 46] pushint8 35 ............................. <35>
+  [ 48] set 6 ................................... set the memberNum of sprite 16 to 66
+  [ 50] jmp [ 80]
+  [ 53] getlocal 0 .............................. <myLevel>
+  [ 55] pushint8 2 .............................. <2>
+  [ 57] eq ...................................... <myLevel = 2>
+  [ 58] jmpifz [ 72] ............................ if myLevel = 2 then / else
+  [ 61] pushint8 18 ............................. <18>
+  [ 63] pushint8 66 ............................. <66>
+  [ 65] pushint8 35 ............................. <35>
+  [ 67] set 6 ................................... set the memberNum of sprite 18 to 66
+  [ 69] jmp [ 80]
+  [ 72] pushint8 20 ............................. <20>
+  [ 74] pushint8 66 ............................. <66>
+  [ 76] pushint8 35 ............................. <35>
+  [ 78] set 6 ................................... set the memberNum of sprite 20 to 66
+  [ 80] ret
+end
+
+on stopMovie
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 12 .............................. <VOID>
+  [  4] setglobal 11 ............................ set gSND_MenuMusic to VOID
+  [  6] pusharglist 0 ........................... <>
+  [  8] extcall 12 .............................. <VOID>
+  [ 10] setglobal 3 ............................. set gCursor to VOID
+  [ 12] pusharglistnoret 0 ...................... <>
+  [ 14] extcall 13 .............................. dsClose()
+  [ 16] ret
+end

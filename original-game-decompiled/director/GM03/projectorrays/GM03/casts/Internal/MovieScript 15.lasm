@@ -1,0 +1,26 @@
+on setregP wStartMem, wStopMem, wOffset
+  [  0] getparam 0 .............................. <wStartMem>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] getparam 8 .............................. <wStopMem>
+  [  8] lteq
+  [  9] jmpifz [ 44] ............................ repeat with myMem = wStartMem to wStopMem
+  [ 12] getlocal 0 .............................. <myMem>
+  [ 14] pusharglist 1 ........................... <myMem>
+  [ 16] extcall 78 .............................. <member myMem>
+  [ 18] getobjprop 79 ........................... <the regPoint of member myMem>
+  [ 20] setlocal 8 .............................. set myRegP to the regPoint of member myMem
+  [ 22] getlocal 0 .............................. <myMem>
+  [ 24] pusharglist 1 ........................... <myMem>
+  [ 26] extcall 78 .............................. <member myMem>
+  [ 28] getlocal 8 .............................. <myRegP>
+  [ 30] getparam 16 ............................. <wOffset>
+  [ 32] add ..................................... <myRegP + wOffset>
+  [ 33] setobjprop 79 ........................... set the regPoint of member myMem to myRegP + wOffset
+  [ 35] pushint8 1
+  [ 37] getlocal 0
+  [ 39] add
+  [ 40] setlocal 0
+  [ 42] endrepeat [  4]
+  [ 44] ret
+end

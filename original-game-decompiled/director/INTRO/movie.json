@@ -1,0 +1,57 @@
+{
+ "movie": "INTRO",
+ "file": "INTRO.dxr",
+ "codec": "MV93",
+ "config": {
+  "length": 84,
+  "fileVersion": 5692,
+  "stage": {
+   "top": 242,
+   "left": 16,
+   "bottom": 722,
+   "right": 656,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 1,
+  "maxMember": 149,
+  "stageColor": 255,
+  "bitDepth": 24,
+  "directorVersion": 1223,
+  "frameRate": 12,
+  "platform": 2,
+  "protection": 31096,
+  "checksum": 3377443398
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "BITD": 102,
+  "CAS*": 1,
+  "CASt": 125,
+  "CLUT": 1,
+  "Cinf": 1,
+  "DRCF": 1,
+  "FXmp": 1,
+  "KEY*": 1,
+  "Lctx": 1,
+  "Lnam": 1,
+  "Lscr": 22,
+  "MCsL": 1,
+  "RIFX": 1,
+  "Sord": 1,
+  "VWFI": 1,
+  "VWSC": 1,
+  "imap": 1,
+  "mmap": 1
+ },
+ "members": 125,
+ "scripts": 22,
+ "handlers": 26
+}

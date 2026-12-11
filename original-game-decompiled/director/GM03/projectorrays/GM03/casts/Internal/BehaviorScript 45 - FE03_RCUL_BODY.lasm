@@ -1,0 +1,541 @@
+property pSprite, pFS, pFrame, pMem, pHold, pLocH, pFH, pChannels, pKAS_Channel, pPL_Channel, pSND_WalkIn, pSND_WalkOut1, pSND_WalkOut2, pBTN_Channels, pBTN_Channel, pBody_Channel, pMond_Channel, pOog_Channel, pHand_Channel
+global gAppSettings
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 16 ........................... <the spriteNum of me>
+  [  4] setprop 319 ............................. set pBody_Channel to the spriteNum of me
+  [  7] getprop 319 ............................. <pBody_Channel>
+  [ 10] pushint8 1 .............................. <1>
+  [ 12] add ..................................... <pBody_Channel + 1>
+  [ 13] setprop 320 ............................. set pMond_Channel to pBody_Channel + 1
+  [ 16] getprop 319 ............................. <pBody_Channel>
+  [ 19] pushint8 2 .............................. <2>
+  [ 21] add ..................................... <pBody_Channel + 2>
+  [ 22] setprop 321 ............................. set pOog_Channel to pBody_Channel + 2
+  [ 25] getprop 319 ............................. <pBody_Channel>
+  [ 28] pushint8 3 .............................. <3>
+  [ 30] add ..................................... <pBody_Channel + 3>
+  [ 31] setprop 322 ............................. set pHand_Channel to pBody_Channel + 3
+  [ 34] pushcons 0 .............................. <"MIDX_FE03_RCUL">
+  [ 36] pusharglist 1 ........................... <"MIDX_FE03_RCUL">
+  [ 38] extcall 78 .............................. <member "MIDX_FE03_RCUL">
+  [ 40] getobjprop 209 .......................... <the memberNum of member "MIDX_FE03_RCUL">
+  [ 42] setprop 17 .............................. set pMem to the memberNum of member "MIDX_FE03_RCUL"
+  [ 44] getprop 319 ............................. <pBody_Channel>
+  [ 47] pushint8 13 ............................. <13>
+  [ 49] get 6 ................................... <the locH of sprite pBody_Channel>
+  [ 51] setprop 294 ............................. set pLocH to the locH of sprite pBody_Channel
+  [ 54] getglobal 151 ........................... <gAppSettings>
+  [ 56] pushsymb 160 ............................ <#FE03_PATH_SNDFX>
+  [ 58] pusharglist 2 ........................... <gAppSettings, #FE03_PATH_SNDFX>
+  [ 60] extcall 150 ............................. <getaProp(gAppSettings, #FE03_PATH_SNDFX)>
+  [ 62] setlocal 0 .............................. set myPath to getaProp(gAppSettings, #FE03_PATH_SNDFX)
+  [ 64] getglobal 151 ........................... <gAppSettings>
+  [ 66] pushsymb 166 ............................ <#VOLUME_SNDFX>
+  [ 68] pusharglist 2 ........................... <gAppSettings, #VOLUME_SNDFX>
+  [ 70] extcall 150 ............................. <getaProp(gAppSettings, #VOLUME_SNDFX)>
+  [ 72] setlocal 8 .............................. set myLevel to getaProp(gAppSettings, #VOLUME_SNDFX)
+  [ 74] getlocal 0 .............................. <myPath>
+  [ 76] pushcons 8 .............................. <"RCZF_01.wav">
+  [ 78] joinstr ................................. <myPath & "RCZF_01.wav">
+  [ 79] pushzero ................................ <0>
+  [ 80] pusharglist 2 ........................... <myPath & "RCZF_01.wav", 0>
+  [ 82] extcall 187 ............................. <dsNewSound(myPath & "RCZF_01.wav", 0)>
+  [ 84] setprop 323 ............................. set pSND_WalkIn to dsNewSound(myPath & "RCZF_01.wav", 0)
+  [ 87] getlocal 0 .............................. <myPath>
+  [ 89] pushcons 16 ............................. <"RCZF_02.wav">
+  [ 91] joinstr ................................. <myPath & "RCZF_02.wav">
+  [ 92] pushzero ................................ <0>
+  [ 93] pusharglist 2 ........................... <myPath & "RCZF_02.wav", 0>
+  [ 95] extcall 187 ............................. <dsNewSound(myPath & "RCZF_02.wav", 0)>
+  [ 97] setprop 324 ............................. set pSND_WalkOut1 to dsNewSound(myPath & "RCZF_02.wav", 0)
+  [100] getlocal 0 .............................. <myPath>
+  [102] pushcons 24 ............................. <"RCZF_03.wav">
+  [104] joinstr ................................. <myPath & "RCZF_03.wav">
+  [105] pushzero ................................ <0>
+  [106] pusharglist 2 ........................... <myPath & "RCZF_03.wav", 0>
+  [108] extcall 187 ............................. <dsNewSound(myPath & "RCZF_03.wav", 0)>
+  [110] setprop 325 ............................. set pSND_WalkOut2 to dsNewSound(myPath & "RCZF_03.wav", 0)
+  [113] getprop 323 ............................. <pSND_WalkIn>
+  [116] getlocal 8 .............................. <myLevel>
+  [118] pusharglistnoret 2 ...................... <pSND_WalkIn, myLevel>
+  [120] extcall 188 ............................. dsSetVolume(pSND_WalkIn, myLevel)
+  [122] getprop 324 ............................. <pSND_WalkOut1>
+  [125] getlocal 8 .............................. <myLevel>
+  [127] pusharglistnoret 2 ...................... <pSND_WalkOut1, myLevel>
+  [129] extcall 188 ............................. dsSetVolume(pSND_WalkOut1, myLevel)
+  [131] getprop 325 ............................. <pSND_WalkOut2>
+  [134] getlocal 8 .............................. <myLevel>
+  [136] pusharglistnoret 2 ...................... <pSND_WalkOut2, myLevel>
+  [138] extcall 188 ............................. dsSetVolume(pSND_WalkOut2, myLevel)
+  [140] getprop 319 ............................. <pBody_Channel>
+  [143] pushint8 200 ............................ <200>
+  [146] inv ..................................... <-200>
+  [147] pushint8 13 ............................. <13>
+  [149] set 6 ................................... set the locH of sprite pBody_Channel to -200
+  [151] getprop 320 ............................. <pMond_Channel>
+  [154] pushint8 200 ............................ <200>
+  [157] inv ..................................... <-200>
+  [158] pushint8 13 ............................. <13>
+  [160] set 6 ................................... set the locH of sprite pMond_Channel to -200
+  [162] getprop 321 ............................. <pOog_Channel>
+  [165] pushint8 200 ............................ <200>
+  [168] inv ..................................... <-200>
+  [169] pushint8 13 ............................. <13>
+  [171] set 6 ................................... set the locH of sprite pOog_Channel to -200
+  [173] getprop 322 ............................. <pHand_Channel>
+  [176] pushint8 200 ............................ <200>
+  [179] inv ..................................... <-200>
+  [180] pushint8 13 ............................. <13>
+  [182] set 6 ................................... set the locH of sprite pHand_Channel to -200
+  [184] pushzero ................................ <0>
+  [185] pushsymb 21 ............................. <#addChannel>
+  [187] pushsymb 280 ............................ <#RCUL>
+  [190] getprop 319 ............................. <pBody_Channel>
+  [193] pusharglistnoret 4 ...................... <0, #addChannel, #RCUL, pBody_Channel>
+  [195] extcall 20 .............................. sendSprite(0, #addChannel, #RCUL, pBody_Channel)
+  [197] ret
+end
+
+on exitFrame me
+  [  0] getprop 24 .............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [ 10] ............................ if not pFS then / else
+  [  6] ret ..................................... exit
+  [  7] jmp [402]
+  [ 10] getprop 24 .............................. <pFS>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] eq ...................................... <pFS = 1>
+  [ 15] jmpifz [193] ............................ if pFS = 1 then / else
+  [ 18] getprop 297 ............................. <pFrame>
+  [ 21] pushint8 1 .............................. <1>
+  [ 23] eq ...................................... <pFrame = 1>
+  [ 24] jmpifz [ 59] ............................ if pFrame = 1 then / else
+  [ 27] getprop 323 ............................. <pSND_WalkIn>
+  [ 30] pusharglistnoret 1 ...................... <pSND_WalkIn>
+  [ 32] extcall 190 ............................. dsPlay(pSND_WalkIn)
+  [ 34] getprop 319 ............................. <pBody_Channel>
+  [ 37] getprop 294 ............................. <pLocH>
+  [ 40] pushint8 13 ............................. <13>
+  [ 42] set 6 ................................... set the locH of sprite pBody_Channel to pLocH
+  [ 44] getprop 319 ............................. <pBody_Channel>
+  [ 47] getprop 17 .............................. <pMem>
+  [ 49] pushint8 1 .............................. <1>
+  [ 51] add ..................................... <pMem + 1>
+  [ 52] pushint8 35 ............................. <35>
+  [ 54] set 6 ................................... set the memberNum of sprite pBody_Channel to pMem + 1
+  [ 56] jmp [190]
+  [ 59] getprop 297 ............................. <pFrame>
+  [ 62] pushint8 2 .............................. <2>
+  [ 64] eq ...................................... <pFrame = 2>
+  [ 65] jmpifz [ 83] ............................ if pFrame = 2 then / else
+  [ 68] getprop 319 ............................. <pBody_Channel>
+  [ 71] getprop 17 .............................. <pMem>
+  [ 73] pushint8 2 .............................. <2>
+  [ 75] add ..................................... <pMem + 2>
+  [ 76] pushint8 35 ............................. <35>
+  [ 78] set 6 ................................... set the memberNum of sprite pBody_Channel to pMem + 2
+  [ 80] jmp [190]
+  [ 83] getprop 297 ............................. <pFrame>
+  [ 86] pushint8 3 .............................. <3>
+  [ 88] eq ...................................... <pFrame = 3>
+  [ 89] jmpifz [190] ............................ if pFrame = 3 then
+  [ 92] getprop 319 ............................. <pBody_Channel>
+  [ 95] getprop 17 .............................. <pMem>
+  [ 97] pushint8 3 .............................. <3>
+  [ 99] add ..................................... <pMem + 3>
+  [100] pushint8 35 ............................. <35>
+  [102] set 6 ................................... set the memberNum of sprite pBody_Channel to pMem + 3
+  [104] getprop 320 ............................. <pMond_Channel>
+  [107] getprop 294 ............................. <pLocH>
+  [110] pushint8 13 ............................. <13>
+  [112] set 6 ................................... set the locH of sprite pMond_Channel to pLocH
+  [114] getprop 320 ............................. <pMond_Channel>
+  [117] getprop 17 .............................. <pMem>
+  [119] pushint8 4 .............................. <4>
+  [121] add ..................................... <pMem + 4>
+  [122] pushint8 35 ............................. <35>
+  [124] set 6 ................................... set the memberNum of sprite pMond_Channel to pMem + 4
+  [126] getprop 321 ............................. <pOog_Channel>
+  [129] getprop 294 ............................. <pLocH>
+  [132] pushint8 13 ............................. <13>
+  [134] set 6 ................................... set the locH of sprite pOog_Channel to pLocH
+  [136] getprop 321 ............................. <pOog_Channel>
+  [139] getprop 17 .............................. <pMem>
+  [141] pushint8 7 .............................. <7>
+  [143] add ..................................... <pMem + 7>
+  [144] pushint8 35 ............................. <35>
+  [146] set 6 ................................... set the memberNum of sprite pOog_Channel to pMem + 7
+  [148] getprop 322 ............................. <pHand_Channel>
+  [151] getprop 294 ............................. <pLocH>
+  [154] pushint8 13 ............................. <13>
+  [156] set 6 ................................... set the locH of sprite pHand_Channel to pLocH
+  [158] getprop 322 ............................. <pHand_Channel>
+  [161] getprop 17 .............................. <pMem>
+  [163] pushint8 10 ............................. <10>
+  [165] add ..................................... <pMem + 10>
+  [166] pushint8 35 ............................. <35>
+  [168] set 6 ................................... set the memberNum of sprite pHand_Channel to pMem + 10
+  [170] pushzero ................................ <0>
+  [171] setprop 24 .............................. set pFS to 0
+  [173] getprop 321 ............................. <pOog_Channel>
+  [176] pushsymb 261 ............................ <#Start>
+  [179] pusharglistnoret 2 ...................... <pOog_Channel, #Start>
+  [181] extcall 20 .............................. sendSprite(pOog_Channel, #Start)
+  [183] pushzero ................................ <0>
+  [184] pushsymb 115 ............................ <#EventDone>
+  [186] pusharglistnoret 2 ...................... <0, #EventDone>
+  [188] extcall 20 .............................. sendSprite(0, #EventDone)
+  [190] jmp [402]
+  [193] getprop 24 .............................. <pFS>
+  [195] pushint8 2 .............................. <2>
+  [197] eq ...................................... <pFS = 2>
+  [198] jmpifz [402] ............................ if pFS = 2 then
+  [201] getprop 214 ............................. <pFH>
+  [203] pushzero ................................ <0>
+  [204] gt ...................................... <pFH > 0>
+  [205] jmpifz [216] ............................ if pFH > 0 then
+  [208] getprop 214 ............................. <pFH>
+  [210] pushint8 1 .............................. <1>
+  [212] sub ..................................... <pFH - 1>
+  [213] setprop 214 ............................. set pFH to pFH - 1
+  [215] ret ..................................... exit
+  [216] getprop 297 ............................. <pFrame>
+  [219] pushint8 1 .............................. <1>
+  [221] eq ...................................... <pFrame = 1>
+  [222] jmpifz [284] ............................ if pFrame = 1 then / else
+  [225] getprop 324 ............................. <pSND_WalkOut1>
+  [228] pusharglistnoret 1 ...................... <pSND_WalkOut1>
+  [230] extcall 190 ............................. dsPlay(pSND_WalkOut1)
+  [232] getprop 319 ............................. <pBody_Channel>
+  [235] getprop 17 .............................. <pMem>
+  [237] pushint8 33 ............................. <33>
+  [239] add ..................................... <pMem + 33>
+  [240] pushint8 35 ............................. <35>
+  [242] set 6 ................................... set the memberNum of sprite pBody_Channel to pMem + 33
+  [244] getprop 320 ............................. <pMond_Channel>
+  [247] pushint8 200 ............................ <200>
+  [250] inv ..................................... <-200>
+  [251] pushint8 13 ............................. <13>
+  [253] set 6 ................................... set the locH of sprite pMond_Channel to -200
+  [255] getprop 321 ............................. <pOog_Channel>
+  [258] pushint8 200 ............................ <200>
+  [261] inv ..................................... <-200>
+  [262] pushint8 13 ............................. <13>
+  [264] set 6 ................................... set the locH of sprite pOog_Channel to -200
+  [266] getprop 322 ............................. <pHand_Channel>
+  [269] pushint8 200 ............................ <200>
+  [272] inv ..................................... <-200>
+  [273] pushint8 13 ............................. <13>
+  [275] set 6 ................................... set the locH of sprite pHand_Channel to -200
+  [277] pushint8 2 .............................. <2>
+  [279] setprop 214 ............................. set pFH to 2
+  [281] jmp [402]
+  [284] getprop 297 ............................. <pFrame>
+  [287] pushint8 2 .............................. <2>
+  [289] eq ...................................... <pFrame = 2>
+  [290] jmpifz [337] ............................ if pFrame = 2 then / else
+  [293] getprop 325 ............................. <pSND_WalkOut2>
+  [296] pusharglistnoret 1 ...................... <pSND_WalkOut2>
+  [298] extcall 190 ............................. dsPlay(pSND_WalkOut2)
+  [300] getprop 319 ............................. <pBody_Channel>
+  [303] getprop 17 .............................. <pMem>
+  [305] pushint8 1 .............................. <1>
+  [307] add ..................................... <pMem + 1>
+  [308] pushint8 35 ............................. <35>
+  [310] set 6 ................................... set the memberNum of sprite pBody_Channel to pMem + 1
+  [312] getprop 320 ............................. <pMond_Channel>
+  [315] getprop 294 ............................. <pLocH>
+  [318] pushint8 13 ............................. <13>
+  [320] set 6 ................................... set the locH of sprite pMond_Channel to pLocH
+  [322] getprop 320 ............................. <pMond_Channel>
+  [325] getprop 17 .............................. <pMem>
+  [327] pushint8 34 ............................. <34>
+  [329] add ..................................... <pMem + 34>
+  [330] pushint8 35 ............................. <35>
+  [332] set 6 ................................... set the memberNum of sprite pMond_Channel to pMem + 34
+  [334] jmp [402]
+  [337] getprop 297 ............................. <pFrame>
+  [340] pushint8 3 .............................. <3>
+  [342] eq ...................................... <pFrame = 3>
+  [343] jmpifz [372] ............................ if pFrame = 3 then / else
+  [346] getprop 319 ............................. <pBody_Channel>
+  [349] pushint8 200 ............................ <200>
+  [352] inv ..................................... <-200>
+  [353] pushint8 13 ............................. <13>
+  [355] set 6 ................................... set the locH of sprite pBody_Channel to -200
+  [357] getprop 320 ............................. <pMond_Channel>
+  [360] getprop 17 .............................. <pMem>
+  [362] pushint8 35 ............................. <35>
+  [364] add ..................................... <pMem + 35>
+  [365] pushint8 35 ............................. <35>
+  [367] set 6 ................................... set the memberNum of sprite pMond_Channel to pMem + 35
+  [369] jmp [402]
+  [372] getprop 297 ............................. <pFrame>
+  [375] pushint8 4 .............................. <4>
+  [377] eq ...................................... <pFrame = 4>
+  [378] jmpifz [402] ............................ if pFrame = 4 then
+  [381] getprop 320 ............................. <pMond_Channel>
+  [384] pushint8 200 ............................ <200>
+  [387] inv ..................................... <-200>
+  [388] pushint8 13 ............................. <13>
+  [390] set 6 ................................... set the locH of sprite pMond_Channel to -200
+  [392] pushzero ................................ <0>
+  [393] setprop 24 .............................. set pFS to 0
+  [395] pushzero ................................ <0>
+  [396] pushsymb 115 ............................ <#EventDone>
+  [398] pusharglistnoret 2 ...................... <0, #EventDone>
+  [400] extcall 20 .............................. sendSprite(0, #EventDone)
+  [402] getprop 297 ............................. <pFrame>
+  [405] pushint8 1 .............................. <1>
+  [407] add ..................................... <pFrame + 1>
+  [408] setprop 297 ............................. set pFrame to pFrame + 1
+  [411] ret
+end
+
+on init me, wKAS_Channel, wPL_Channel
+  [  0] getparam 8 .............................. <wKAS_Channel>
+  [  2] setprop 254 ............................. set pKAS_Channel to wKAS_Channel
+  [  4] getparam 16 ............................. <wPL_Channel>
+  [  6] setprop 328 ............................. set pPL_Channel to wPL_Channel
+  [  9] ret
+end
+
+on WalkIn me
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 24 .............................. set pFS to 1
+  [  4] pushint8 1 .............................. <1>
+  [  6] setprop 297 ............................. set pFrame to 1
+  [  9] ret
+end
+
+on WalkOut me
+  [  0] getprop 321 ............................. <pOog_Channel>
+  [  3] pushsymb 274 ............................ <#stop>
+  [  6] pusharglistnoret 2 ...................... <pOog_Channel, #stop>
+  [  8] extcall 20 .............................. sendSprite(pOog_Channel, #stop)
+  [ 10] pushint8 2 .............................. <2>
+  [ 12] setprop 24 .............................. set pFS to 2
+  [ 14] pushzero ................................ <0>
+  [ 15] setprop 214 ............................. set pFH to 0
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] setprop 297 ............................. set pFrame to 1
+  [ 22] ret
+end
+
+on halt me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 24 .............................. set pFS to 0
+  [  3] getprop 254 ............................. <pKAS_Channel>
+  [  5] pushsymb 10 ............................. <#stopFlash>
+  [  7] pusharglistnoret 2 ...................... <pKAS_Channel, #stopFlash>
+  [  9] extcall 20 .............................. sendSprite(pKAS_Channel, #stopFlash)
+  [ 11] getprop 320 ............................. <pMond_Channel>
+  [ 14] pushsymb 274 ............................ <#stop>
+  [ 17] pusharglistnoret 2 ...................... <pMond_Channel, #stop>
+  [ 19] extcall 20 .............................. sendSprite(pMond_Channel, #stop)
+  [ 21] getprop 320 ............................. <pMond_Channel>
+  [ 24] pushsymb 274 ............................ <#stop>
+  [ 27] pusharglistnoret 2 ...................... <pMond_Channel, #stop>
+  [ 29] extcall 20 .............................. sendSprite(pMond_Channel, #stop)
+  [ 31] getprop 321 ............................. <pOog_Channel>
+  [ 34] pushsymb 274 ............................ <#stop>
+  [ 37] pusharglistnoret 2 ...................... <pOog_Channel, #stop>
+  [ 39] extcall 20 .............................. sendSprite(pOog_Channel, #stop)
+  [ 41] ret
+end
+
+on setDefault me
+  [  0] getprop 319 ............................. <pBody_Channel>
+  [  3] getprop 17 .............................. <pMem>
+  [  5] pushint8 3 .............................. <3>
+  [  7] add ..................................... <pMem + 3>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pBody_Channel to pMem + 3
+  [ 12] getprop 320 ............................. <pMond_Channel>
+  [ 15] getprop 17 .............................. <pMem>
+  [ 17] pushint8 4 .............................. <4>
+  [ 19] add ..................................... <pMem + 4>
+  [ 20] pushint8 35 ............................. <35>
+  [ 22] set 6 ................................... set the memberNum of sprite pMond_Channel to pMem + 4
+  [ 24] getprop 321 ............................. <pOog_Channel>
+  [ 27] getprop 17 .............................. <pMem>
+  [ 29] pushint8 7 .............................. <7>
+  [ 31] add ..................................... <pMem + 7>
+  [ 32] pushint8 35 ............................. <35>
+  [ 34] set 6 ................................... set the memberNum of sprite pOog_Channel to pMem + 7
+  [ 36] getprop 322 ............................. <pHand_Channel>
+  [ 39] getprop 17 .............................. <pMem>
+  [ 41] pushint8 10 ............................. <10>
+  [ 43] add ..................................... <pMem + 10>
+  [ 44] pushint8 35 ............................. <35>
+  [ 46] set 6 ................................... set the memberNum of sprite pHand_Channel to pMem + 10
+  [ 48] getprop 319 ............................. <pBody_Channel>
+  [ 51] getprop 294 ............................. <pLocH>
+  [ 54] pushint8 13 ............................. <13>
+  [ 56] set 6 ................................... set the locH of sprite pBody_Channel to pLocH
+  [ 58] getprop 320 ............................. <pMond_Channel>
+  [ 61] getprop 294 ............................. <pLocH>
+  [ 64] pushint8 13 ............................. <13>
+  [ 66] set 6 ................................... set the locH of sprite pMond_Channel to pLocH
+  [ 68] getprop 321 ............................. <pOog_Channel>
+  [ 71] getprop 294 ............................. <pLocH>
+  [ 74] pushint8 13 ............................. <13>
+  [ 76] set 6 ................................... set the locH of sprite pOog_Channel to pLocH
+  [ 78] getprop 322 ............................. <pHand_Channel>
+  [ 81] getprop 294 ............................. <pLocH>
+  [ 84] pushint8 13 ............................. <13>
+  [ 86] set 6 ................................... set the locH of sprite pHand_Channel to pLocH
+  [ 88] getprop 321 ............................. <pOog_Channel>
+  [ 91] pushsymb 261 ............................ <#Start>
+  [ 94] pusharglistnoret 2 ...................... <pOog_Channel, #Start>
+  [ 96] extcall 20 .............................. sendSprite(pOog_Channel, #Start)
+  [ 98] getprop 320 ............................. <pMond_Channel>
+  [101] pushsymb 274 ............................ <#stop>
+  [104] pusharglistnoret 2 ...................... <pMond_Channel, #stop>
+  [106] extcall 20 .............................. sendSprite(pMond_Channel, #stop)
+  [108] ret
+end
+
+on A1 me
+  [  0] getprop 322 ............................. <pHand_Channel>
+  [  3] getprop 17 .............................. <pMem>
+  [  5] pushint8 11 ............................. <11>
+  [  7] add ..................................... <pMem + 11>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pHand_Channel to pMem + 11
+  [ 12] ret
+end
+
+on A2 me
+  [  0] getprop 322 ............................. <pHand_Channel>
+  [  3] getprop 17 .............................. <pMem>
+  [  5] pushint8 12 ............................. <12>
+  [  7] add ..................................... <pMem + 12>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pHand_Channel to pMem + 12
+  [ 12] ret
+end
+
+on A3 me
+  [  0] getprop 322 ............................. <pHand_Channel>
+  [  3] getprop 17 .............................. <pMem>
+  [  5] pushint8 13 ............................. <13>
+  [  7] add ..................................... <pMem + 13>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pHand_Channel to pMem + 13
+  [ 12] ret
+end
+
+on A4 me
+  [  0] getprop 322 ............................. <pHand_Channel>
+  [  3] getprop 17 .............................. <pMem>
+  [  5] pushint8 14 ............................. <14>
+  [  7] add ..................................... <pMem + 14>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pHand_Channel to pMem + 14
+  [ 12] ret
+end
+
+on A5 me
+  [  0] getprop 322 ............................. <pHand_Channel>
+  [  3] getprop 17 .............................. <pMem>
+  [  5] pushint8 15 ............................. <15>
+  [  7] add ..................................... <pMem + 15>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pHand_Channel to pMem + 15
+  [ 12] ret
+end
+
+on A6 me
+  [  0] getprop 322 ............................. <pHand_Channel>
+  [  3] getprop 17 .............................. <pMem>
+  [  5] pushint8 16 ............................. <16>
+  [  7] add ..................................... <pMem + 16>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pHand_Channel to pMem + 16
+  [ 12] ret
+end
+
+on A7 me
+  [  0] getprop 322 ............................. <pHand_Channel>
+  [  3] getprop 17 .............................. <pMem>
+  [  5] pushint8 17 ............................. <17>
+  [  7] add ..................................... <pMem + 17>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pHand_Channel to pMem + 17
+  [ 12] ret
+end
+
+on AX me
+  [  0] getprop 322 ............................. <pHand_Channel>
+  [  3] getprop 17 .............................. <pMem>
+  [  5] pushint8 10 ............................. <10>
+  [  7] add ..................................... <pMem + 10>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pHand_Channel to pMem + 10
+  [ 12] ret
+end
+
+on S1 me
+  [  0] getprop 331 ............................. <pBTN_Channel>
+  [  3] pushsymb 9 .............................. <#startflash>
+  [  5] pusharglistnoret 2 ...................... <pBTN_Channel, #startflash>
+  [  7] extcall 20 .............................. sendSprite(pBTN_Channel, #startflash)
+  [  9] ret
+end
+
+on SX me
+  [  0] getprop 331 ............................. <pBTN_Channel>
+  [  3] pushsymb 10 ............................. <#stopFlash>
+  [  5] pusharglistnoret 2 ...................... <pBTN_Channel, #stopFlash>
+  [  7] extcall 20 .............................. sendSprite(pBTN_Channel, #stopFlash)
+  [  9] ret
+end
+
+on MX me
+  [  0] getprop 320 ............................. <pMond_Channel>
+  [  3] pushsymb 274 ............................ <#stop>
+  [  6] pusharglistnoret 2 ...................... <pMond_Channel, #stop>
+  [  8] extcall 20 .............................. sendSprite(pMond_Channel, #stop)
+  [ 10] ret
+end
+
+on M1 me
+  [  0] getprop 320 ............................. <pMond_Channel>
+  [  3] pushsymb 332 ............................ <#open>
+  [  6] pusharglistnoret 2 ...................... <pMond_Channel, #open>
+  [  8] extcall 20 .............................. sendSprite(pMond_Channel, #open)
+  [ 10] ret
+end
+
+on M2 me
+  [  0] getprop 320 ............................. <pMond_Channel>
+  [  3] pushsymb 333 ............................ <#Talk>
+  [  6] pusharglistnoret 2 ...................... <pMond_Channel, #Talk>
+  [  8] extcall 20 .............................. sendSprite(pMond_Channel, #Talk)
+  [ 10] ret
+end
+
+on KS me
+  [  0] getprop 254 ............................. <pKAS_Channel>
+  [  2] pushsymb 9 .............................. <#startflash>
+  [  4] pusharglistnoret 2 ...................... <pKAS_Channel, #startflash>
+  [  6] extcall 20 .............................. sendSprite(pKAS_Channel, #startflash)
+  [  8] ret
+end
+
+on KX me
+  [  0] getprop 254 ............................. <pKAS_Channel>
+  [  2] pushsymb 10 ............................. <#stopFlash>
+  [  4] pusharglistnoret 2 ...................... <pKAS_Channel, #stopFlash>
+  [  6] extcall 20 .............................. sendSprite(pKAS_Channel, #stopFlash)
+  [  8] ret
+end
+
+on setBTN_Channel me, wChannel
+  [  0] getparam 8 .............................. <wChannel>
+  [  2] setprop 331 ............................. set pBTN_Channel to wChannel
+  [  5] ret
+end

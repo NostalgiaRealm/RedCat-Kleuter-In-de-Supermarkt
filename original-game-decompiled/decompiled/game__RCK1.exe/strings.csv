@@ -1,0 +1,1331 @@
+address,length,type,value,referenced_from_functions
+00400291,63,string, Copyright 1988-1995 Apple Computer Inc. All Rights Reserved.,
+00524058,197,string,FCMMfnifserFsrevNWORFPWV#tpW#ttT#tpSWVMMFCRDFCWV*SACLTWVMFWVBLWVIFWVCSWVRCWVTULCTUYSTXTSdroSatdT#muN#KcsNCImctWVPMZSOTUADTIBICWVFRCSDIHL dnsUNMCHTAPYEKHIUMMbtcaelitllit#CCAtrlAFRPWNPOWTESWFRPRMide,0040aeb8;0040aebe
+00524120,14,string,Dir_Dgv_Class,0040f01a
+00524198,73,string,*YEKFCRDFCWVlRTXdroS*SACtSACxtcLmanLCSWVrcsLpamFBLWVLTWVMFWVIFWVLsCMfniC,004281e5
+00525a28,136,string,DELOTAWVVEWVIBWVIVOMTTUBPAHSIRCSSTXTvoom dnsTCIPTULClaPCJBOXWVCSWVCSICWVTPGRBLWVRCIPnrTCDEMXTXET0ETRSETROSALHdnsSdnstpucMideNGRCTESS,0040c9ce;0040cc12
+00525ab0,23,string,Director 6.0 OLE Scrap,0046b1b2;00529990
+00525ac8,20,string,Director 6.0 Action,0046b1b2;00529994
+00525ae0,19,string,Director 6.0 Event,00529998
+00525af8,23,string,Director 6.0 Behaviour,0052999c
+00525b10,19,string,Director 6.0 Movie,005299a0
+00525b28,20,string,Director 6.0 Button,005299a4
+00525b40,19,string,Director 6.0 Shape,005299a8
+00525b58,20,string,Director 6.0 Script,005299ac
+00525b70,30,string,Director 6.0 Field Castmember,005299b0
+00525b90,27,string,Director 6.0 Digital Video,005299b4
+00525bb0,19,string,Director 6.0 Sound,005299b8
+00525bc8,18,string,Director 6.0 Pict,005299bc
+00525be0,21,string,Director 6.0 Palette,005299c0
+00525bf8,29,string,Director 6.0 Palette segment,005299c4
+00525c18,21,string,Director 6.0 XObject,005299c8
+00525c30,19,string,Director 6.0 Score,005299cc
+00525c48,18,string,Director 6.0 Cast,005299d0
+00525c60,22,string,Director 6.0 CastInfo,005299d4
+00525c78,23,string,Director 6.0 Reg Point,005299d8
+00525c90,20,string,Director 6.0 Labels,005299dc
+00525ca8,27,string,Director 6.0 Picture Frame,005299e0
+00525cc8,24,string,Director 6.0 Transition,005299e4
+00525ce0,29,string,Director 6.0 Xtra CastMember,005299e8
+00525d00,25,string,Director 6.0 Text String,005299ec
+00525d20,29,string,Director 6.0 Text Castmember,005299f0
+00525d40,23,string,Director 6.0 Text Info,005299f4
+00525d58,25,string,Director 6.0 Bitmap Info,005299f8
+00525d78,26,string,Director 6.0 Sound Header,005299fc
+00525d98,27,string,Director 6.0 Sound Samples,00529a00
+00525db8,24,string,Director 6.0 Cue Points,00529a04
+00525dd0,28,string,Director 6.0 Editable Media,00529a08
+00525df0,26,string,Director 6.0 Score Region,00529a0c
+00525e10,22,string,Director 6.0 Set Data,00529a10
+00527180,60,string,"Out of memory.  Please free some memory, then choose retry.",0050f670
+005271d0,18,string,SmartHeap Library,0050f740
+00527236,12,unicode,null),00513530
+00527245,6,string,null),00513530
+005272d7,21,string,?GetCurrentThread,
+005272ec,22,string,SetThreadAffinityMask,00514800
+00527304,18,string,GetCurrentProcess,00514800
+00527318,23,string,GetProcessAffinityMask,00514800
+00527330,9,string,KERNEL32,00514800
+00527394,8,string,floor,
+00527450,16,string,runtime error ,
+00527460,16,string,"TLOSS error
+",
+00527470,16,string,"SING error
+",
+00527480,16,string,"DOMAIN error
+",
+00527490,56,string,"R6027
+- not enough space for lowio initialization
+",
+005274c8,56,string,"R6026
+- not enough space for stdio initialization
+",
+00527500,40,string,"R6025
+- pure virtual function call
+",
+00527528,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+00527560,44,string,"R6019
+- unable to open console device
+",
+0052758c,36,string,"R6018
+- unexpected heap error
+",
+005275b0,48,string,"R6017
+- unexpected multithread lock error
+",
+005275e0,44,string,"R6016
+- not enough space for thread data
+",
+0052760c,36,string,"
+abnormal program termination
+",
+00527630,44,string,"R6009
+- not enough space for environment
+",00516090;0052d38c
+0052765c,44,string,"R6008
+- not enough space for arguments
+",
+00527688,40,string,"R6002
+- floating point not loaded
+",
+005276b0,37,string,Microsoft Visual C++ Runtime Library,00516090
+005276dc,28,string,"Runtime Error!
+
+Program: ",00516090
+005276fc,24,string,<program name unknown>,00516090
+00527718,24,string,SunMonTueWedThuFriSat,
+00527730,40,string,JanFebMarAprMayJunJulAugSepOctNovDec,
+005277ff,21,string,?GetLastActivePopup,
+00527814,16,string,GetActiveWindow,0051aa30
+00527824,12,string,MessageBoxA,0051aa30
+00527830,11,string,user32.dll,0051aa30
+00528030,16,string,DllGetClassInfo,004010b0
+00528040,16,string,DllCanUnloadNow,004010b0
+00528050,16,string,DllGetClassForm,004010b0
+00528060,16,string,DllGetInterface,004010b0
+00528070,18,string,DllGetClassObject,004010b0
+00528084,14,string,XtraClassInfo,004013f0;004014a0
+00528094,17,string,kMoaCfFormat_BMP,00402652
+005280a8,18,string,kMoaCfFormat_PICT,00402652;004375c7;004377ab;005030a1
+00528108,21,string, AEProcessAppleEvent,0040aea8
+00528138,12,string,"
+Player.EXE",
+0052823c,7,string,System,0040ba58
+00528244,9,string,FontInfo,0040ba58
+00528250,12,string,ASIFONT.FON,0040bb32;0040bda8
+0052825c,10,string,ASI_wFlag,0040c30c
+0052826c,12,string,ASIPORT.RSR,0040c30c;0040d312
+00528278,18,string,ASISubMDIWndClass,0040c30c;0040d312
+0052828c,15,string,ASISubWndClass,0040c30c;0040d18f;0040d312;0040d8c5
+0052829c,16,string,ASIMainWndClass,0040c30c;0040d18f;0040d312;0040d8c5
+005282d4,17,string,MMDialogWndClass,0040d18f;0040d8c5
+005282e8,8,string,APPICON,0040d18f
+005282f0,7,string,DIRDIB,0040d312
+005282f8,9,string,Graphics,0040d312;004def93
+00528304,18,string,DIBToScreenMethod,0040d312
+00528318,7,string,MemDbg,0040d312
+00528320,7,string,Memory,0040d312;004bffa9
+00528328,9,string,SubAlloc,0040d312
+00528468,24,string,ImmSetCompositionWindow,0040da58
+00528480,23,string,ImmSetCompositionFontA,0040da58
+00528498,18,string,ImmReleaseContext,0040da58
+005284ac,25,string,ImmGetCompositionStringA,0040da58
+005284c8,14,string,ImmGetContext,0040da58
+005284d8,10,string,IMM32.DLL,0040da58
+005284e4,68,string,"Director could not lauch Windows Help.
+Try closing some application",0040dbe7
+00528528,9,string,Director,0040dbe7;00445971
+00528534,8,string,windows,0040dbe7;004c38dd;004c398e
+0052853c,11,string,procedures,0040dbe7
+00528548,9,string,glossary,0040dbe7
+00528554,8,string,command,0040dbe7
+0052855c,8,string,AppIcon,0040e467
+00528570,30,string,Macromedia Composition Engine,00410172
+00528590,20,string,Macromedia Director,00410172
+005285ac,19,string,InverseArrowCursor,0041047e
+005285c0,11,string,PlusCursor,0041047e
+005285cc,23,string, unknown byteswap type,00410e89
+00528604,10,string,Unknown-1,00412aeb
+00528610,10,string,Unknown-3,00412d03
+0052861c,10,string,Unknown-2,00412d03
+00528630,10,string,Unknown-4,00412fc7
+0052863c,11,string,2222441111,00415940
+00528658,12,string,42211111111,0041597f
+00528668,18,string,kMoaCfFormat_WAVE,0041b18a;0041b209;0041be0c
+0052867c,17,string,kMoaCfFormat_snd,0041b18a;0041c170;0041c494;004b0ddd
+00528690,17,string,kMoaCfFormat_SWA,0041c170
+005286ac,26,string,MIOKey_NetStreamCacheFile,004203c3
+005286e4,7,string,444444,00424fc1
+0052875c,7,string,444224,00428201
+00528764,8,string,2244444,00428201
+00528818,9,string,combobox,0042b31b
+00528824,10,string,scrollbar,0042b31b
+00528830,7,string,button,0042b31b;0042ca50;00431413
+00528950,6,string,sound,0042f30c
+00528974,9,string,ComboBox,004310db;0043fa5b
+00528980,8,string,ListBox,004310db;00431413
+00528988,7,string,Static,004310db;00431413
+00528998,7,string,Button,004310db;00431413
+005289a8,7,string,static,00431413
+005289e0,17,string,kMoaCfFormat_WMF,00528aac
+005289f4,17,string,kMoaCfFormat_EPS,00528aa8
+00528a08,17,string,kMoaCfFormat_PCX,004375c7;00528aa4
+00528a1c,17,string,kMoaCfFormat_PCD,004375c7;00528aa0
+00528b00,12,string,SoundLevel0,0043dcca
+00528b0c,8,string,DLLName,0043dcca
+00528b14,13,string,MACRMX32.DLL,0043dcca
+00528b24,17,string,SpoolBufferCount,0043dcca
+00528b38,17,string,LowSpoolBufferMs,0043dcca
+00528b4c,18,string,HighSpoolBufferMs,0043dcca
+00528b60,6,string,Sound,0043dcca;0051dde9;0051e64b;0051fa11
+00528b68,17,string,SpoolBufferAlloc,0043dcca
+00528b7c,23,string,wave_SetCallerInstance,0043e3d7
+00528b94,12,string,MacroMix_26,0043e3d7
+00528ba0,17,string,wave_GetModuleID,0043e3d7
+00528bb4,12,string,MacroMix_25,0043e3d7
+00528bc0,16,string,wave_GetVersion,0043e3d7
+00528bd0,12,string,MacroMix_24,0043e3d7
+00528bdc,10,string,wave_Pump,0043e3d7
+00528be8,12,string,MacroMix_23,0043e3d7
+00528bf4,13,string,wave_Service,0043e3d7
+00528c04,12,string,MacroMix_22,0043e3d7
+00528c10,21,string,wave_MasterGetVolume,0043e3d7
+00528c28,12,string,MacroMix_21,0043e3d7
+00528c34,21,string,wave_MasterSetVolume,0043e3d7
+00528c4c,12,string,MacroMix_20,0043e3d7
+00528c58,22,string,wave_ChannelGetVolume,0043e3d7
+00528c70,12,string,MacroMix_19,0043e3d7
+00528c7c,22,string,wave_ChannelSetVolume,0043e3d7
+00528c94,12,string,MacroMix_18,0043e3d7
+00528ca0,20,string,wave_ChannelRestart,0043e3d7
+00528cb4,12,string,MacroMix_17,0043e3d7
+00528cc0,18,string,wave_ChannelPause,0043e3d7
+00528cd4,12,string,MacroMix_16,0043e3d7
+00528ce0,17,string,wave_ChannelBusy,0043e3d7
+00528cf4,12,string,MacroMix_15,0043e3d7
+00528d00,22,string,wave_ChannelBreakLoop,0043e3d7
+00528d18,12,string,MacroMix_14,0043e3d7
+00528d24,18,string,wave_ChannelFlush,0043e3d7
+00528d38,12,string,MacroMix_13,0043e3d7
+00528d44,18,string,wave_ChannelClose,0043e3d7
+00528d58,12,string,MacroMix_12,0043e3d7
+00528d64,17,string,wave_ChannelOpen,0043e3d7
+00528d78,12,string,MacroMix_11,0043e3d7
+00528d84,24,string,wave_ChannelGetPlayTime,0043e3d7
+00528d9c,12,string,MacroMix_27,0043e3d7
+00528da8,21,string,wave_BufferGetStatus,0043e3d7
+00528dc0,12,string,MacroMix_10,0043e3d7
+00528dcc,16,string,wave_BufferPlay,0043e3d7
+00528ddc,12,string,MacroMix_09,0043e3d7
+00528de8,19,string,wave_BufferDispose,0043e3d7
+00528dfc,12,string,MacroMix_08,0043e3d7
+00528e08,18,string,wave_BufferCreate,0043e3d7
+00528e1c,12,string,MacroMix_07,0043e3d7
+00528e28,25,string,wave_SessionGetAttribute,0043e3d7
+00528e44,12,string,MacroMix_06,0043e3d7
+00528e50,25,string,wave_SessionSetAttribute,0043e3d7
+00528e6c,12,string,MacroMix_05,0043e3d7
+00528e78,21,string,wave_SessionActivate,0043e3d7
+00528e90,12,string,MacroMix_04,0043e3d7
+00528e9c,27,string,wave_SessionGetNumChannels,0043e3d7
+00528eb8,12,string,MacroMix_03,0043e3d7
+00528ec4,20,string,wave_SessionDispose,0043e3d7
+00528ed8,12,string,MacroMix_02,0043e3d7
+00528ee4,19,string,wave_SessionCreate,0043e3d7
+00528ef8,12,string,MacroMix_01,0043e3d7
+00528f60,25,string,SoundEdit Cue Point Data,004432e1
+00528fb8,10,string,Projector,00445971
+00528fe8,10,string,actorType,0044cf02;0044d159
+00528ff4,13,string,symbolString,0044cf55;0044d159
+00529004,18,string,displayNameString,0044cf55;0044d159;0044d2bc
+00529018,22,string,displayCategoryString,0044d159
+00529030,10,string,assetCaps,0044d000
+005291b0,11,string,TIMERCOUNT,004596cb
+00529210,12,string,FFIACFIA,
+00529220,16,string,FFIADSSFlifs,
+00529770,9,string,DirTypes,00463564
+0052977c,8,string,Formats,00463564;004b67de;00503e12
+00529784,6,string,Speed,00463564;004b6862;004b6a21;00503e12
+00529794,15,string," we have data
+",00463f39
+005297a8,9,string,Untitled,00465aca;005297b4
+005297d0,26,string,invalid bit length repeat,00468f7b
+005297ec,36,string,too many length or distance symbols,00468f7b
+00529810,29,string,invalid stored block lengths,00468f7b
+00529830,19,string,invalid block type,00468f7b
+00529844,22,string,invalid distance code,00469ada;0046a2c7
+0052985c,28,string,invalid literal/length code,00469ada;0046a2c7
+00529878,21,string,incorrect data check,0046a725
+00529890,23,string,incorrect header check,0046a725
+005298a8,21,string,invalid reserved bit,0046a725
+005298c0,20,string,invalid window size,0046a725
+005298d4,27,string,unknown compression method,0046a725
+00529900,36,string,incomplete dynamic bit lengths tree,0046a9d8
+00529924,40,string,oversubscribed dynamic bit lengths tree,0046a9d8
+0052994c,31,string,incomplete literal/length tree,0046ae36
+0052996c,35,string,oversubscribed literal/length tree,0046ae36
+00529a38,11,string,sShortDate,0046b805;004e9d2d
+00529a44,6,string,iDate,0046b805
+00529a4c,6,string,sList,0046b805
+00529a54,6,string,sTime,0046b805;004e9d2d
+00529a5c,6,string,sDate,0046b805
+00529a64,9,string,sDecimal,0046b805
+00529a70,10,string,sThousand,0046b805
+00529a7c,9,string,iNegCurr,0046b805
+00529a88,8,string,iDigits,0046b805
+00529a90,7,string,iLZero,0046b805
+00529a98,6,string,iTime,0046b805;004e9d2d
+00529aa0,10,string,sCurrency,0046b805
+00529aac,6,string,s2359,0046b805;004e9d2d
+00529abc,6,string,s1159,0046b805;004e9d2d
+00529ac4,10,string,sLongDate,0046bb79;0046bbc8;004e9d2d
+00529ad0,19,string,"dddd, MMMM d, yyyy",0046bbc8;004e9d2d
+0052a140,10,string,444422222,00474863
+0052a14c,15,string,22442424244224,004748c9
+0052a15c,25,string,222244442422442424242444,004748c9
+0052a1cc,6,string,s3sdd,00477505
+0052a358,15,string,199719590615.0,00481876
+0052a3c8,8,string,<%d %x>,00482ede
+0052a404,9,string,msgTable,00485d51
+0052a478,15,string,"--   Xtra: %p
+",004872dd
+0052a4d8,7,string,d4sddd,0048b4cc
+0052a4e0,7,string,s4dddd,0048b4cc
+0052a704,19,string,ThunkFreeLibrary32,0049be3d
+0052a718,23,string,ThunkFreeXMethHandle32,0049bef9;0049c267
+0052a730,20,string,ThunkGetXMethData32,0049bef9;0049c267
+0052a744,22,string,ThunkGetXMethHandle32,0049bef9;0049c267
+0052a75c,20,string,ThunkGetXMethSize32,0049bef9;0049c267
+0052a770,24,string,ThunkGetXMethResource32,0049bef9;0049c267
+0052a788,11,string,XMethTable,0049bef9;0049c267
+0052a798,17,string,ThunkCallFixed32,0049c0e8
+0052a7ac,19,string,ThunkCallGeneral32,0049c0e8
+0052a7c0,16,string,MyLoadLibrary32,0049c453
+0052a7d0,13,string,xobglu32.dll,0049c453
+0052a7e0,29,string,ThunkGetXObjectProcAddress32,0049c5e0
+0052a808,9,string,"-- ""%p""
+",0049c726
+0052a814,17,string,register_QTActor,0049ca2b
+0052a828,18,string,register_StageEar,0049ca3a
+0052a83c,17,string,SetOverrideDrive,0049cbc8
+0052a850,13,string,ResetPalette,0049cbd9
+0052a866,21,string, CombineTransparent2,0049dab5
+0052a87c,16,string, ColorizeSrcOr2,0049db83
+0052a88d,17,string, ColorizeSrcBic2,0049dba9
+0052a89f,19,string, ColorizeNotSrcOr2,0049dbcf
+0052a8b3,20,string, ColorizeNotSrcBic2,0049dbf5
+0052a8c8,22,string, ColorizeTransparent2,0049dc1b
+0052a8df,20,string, MaskSrcCopyPV32Bit,004a1010
+0052a8f4,28,string, MaskColorizeSrcCopyPV32Bit,004a1036
+0052a911,27,string, ReverseMaskSrcCopyPV32Bit,004a10f2
+0052a92d,35,string, ReverseMaskColorizeSrcCopyPV32Bit,004a1118
+0052a951,28,string, ColorizeRGBFrom1BitStretch,004a23a9
+0052a96e,28,string, ColorizeRGBFrom2BitStretch,004a2466
+0052a98b,28,string, ColorizeRGBFrom4BitStretch,004a2524
+0052a9a8,28,string, ColorizeRGBFrom8BitStretch,004a25b6
+0052a9c5,29,string, ColorizeRGBFrom16BitStretch,004a2648
+0052a9e3,29,string, ColorizeRGBFrom24BitStretch,004a26c0
+0052aa01,29,string, ColorizeRGBFrom32BitStretch,004a2734
+0052aa3c,8,string,Palette,004a3f20;004a3f5f
+0052aa44,19,string,PatchWindowsColors,004a3f20
+0052aa58,10,string,Animation,004a3f5f
+0052aa80,40,string,"GetFrameFromScore: Bad frame length %d
+",004a69b1
+0052aaa8,60,string,"Then update to the current format with the current release
+",004a73e6;004a772b
+0052aae4,63,string,"Use release v60d31 to update this file to near current format
+",004a73e6;004a772b
+0052ab24,49,string,"This file's score format is no longer supported
+",004a73e6;004a772b
+0052abd0,36,string, Cannot create private MenuMgr data,004aaf84
+0052abf4,7,string,ABCjpq,004abbe9
+0052ac04,23,string,MIOKey_VolumeFreeSpace,004acf41;004ad244;004ad52b;004e0c09
+0052ac1c,24,string,MIOKey_VolumeSectorSize,004acf41;004ad244;004ad52b
+0052ac34,23,string,MIOKey_VolumeBlockSize,004acf41;004ad244;004ad52b
+0052ac4c,19,string,MIOKey_VolumeFlags,004acf41;004ad244;004ad52b
+0052ac60,25,string,MIOKey_FileCachePriority,004acf41;004ad244;004ad52b;004ad6c9
+0052ac7c,22,string,MIOKey_FileAccessDate,004acf41;004ad244;004ad52b;004ad6c9
+0052ac94,22,string,MIOKey_FileModifyDate,004acf41;004ad244;004ad52b;004ad6c9
+0052acac,22,string,MIOKey_FileCreateDate,004acf41;004ad244;004ad52b;004ad6c9
+0052acc4,19,string,MIOKey_FileCreator,004acf41;004ad244;004ad52b;004ad6c9
+0052acd8,20,string,MIOKey_FileEncoding,004acf41;004ad244;004ad52b;004ad6c9
+0052acec,16,string,MIOKey_FileType,004acf41;004ad244;004ad52b;004ad6c9
+0052acfc,18,string,MIOKey_FileLength,004acf41;004ad244;004ad52b
+0052ad10,22,string,MIOKey_FileAccessPerm,004acf41;004ad244;004ad52b
+0052ad28,17,string,MIOKey_FileFlags,004acf41;004ad244;004ad52b
+0052ad3c,26,string,MIOKey_StreamPositionType,004acf41;004ad244;004ad52b
+0052ad58,22,string,MIOKey_StreamPosition,004acf41;004ad244
+0052ad70,27,string,MIOKey_StreamCurrentLength,004acf41;004ad244;004ad52b
+0052ad8c,17,string,MIOKey_StreamEnd,004acf41;004ad244;004ad52b
+0052ada0,22,string,MIOKey_StreamDataRate,004acf41;004ad244;004ad52b
+0052adb8,24,string,MIOKey_StreamBufferSize,004acf41;004ad244;004ad52b
+0052add0,24,string,MIOKey_StreamAccessMode,004acf41;004ad244;004ad52b
+0052ade8,19,string,MIOKey_StreamFlags,004acf41;004ad244;004ad52b
+0052ae14,9,string,Override,0051e06c;0051fc75;0052ae64;0052c00c
+0052ae20,6,string,High ,0052ae60;0052c008
+0052ae30,10,string,Low Mono ,0052ae58;0052c000
+0052ae3c,14,string,Default Sound,0051e06c;0051fc75;0052ae50;0052bffc
+0052ae74,14,string,WorldCupFever,0051d000
+0052ae84,15,string,MixMaxFidelity,0051dde9;0051fa11
+0052ae94,19,string,MixDeferredRelease,0051dde9;0051fa11
+0052aea8,14,string,MixWaveDevice,0051dde9;0051fa11
+0052aeb8,15,string,MixMaxChannels,0051dde9;0051fa11
+0052aec8,12,string,MixPlayMode,0051deda;0051faec
+0052aed4,19,string,MixIntResolutionMs,0051deda;0051faec
+0052aee8,15,string,MixIntPeriodMs,0051deda;0051faec
+0052aef8,15,string,MixServiceMode,0051deda;0051faec
+0052af08,15,string,MixBufferCount,0051deda;0051faec
+0052af18,15,string,MixBufferBytes,0051deda;0051faec
+0052af28,12,string,MixBufferMs,0051deda;0051faec
+0052af38,30,string,Windows Sound System Playback,0051e06c;0051fc75
+0052afc4,35,string,"
+=== TEST PATTERN MISMATCH! ===
+",0051e19d
+0052aff0,18,string,ImportData_Object,004ae22d
+0052b00c,19,string,ImportImage_Handle,004ae6e0;004b177f
+0052b028,21,string,ImportPalette_Handle,004aeecd;004b17ef
+0052b05c,21,string,ImportSound_Playable,004afae5;004b185f;004b1e81
+0052b074,19,string,ImportSound_Header,004afb8e;004b185f;004b1a15;004b1b45;004b1e81
+0052b088,19,string,ImportSound_Handle,004afc42;004b185f;004b1d09;004b1e81
+0052b09c,19,string,ImportSound_Stream,004afd56;004b1a15;004b1b45
+0052b0b0,13,string,Anchor_Label,004afdd0;004b04c7
+0052b0c0,17,string,Anchor_TimeStart,004afdd0
+0052b0d4,18,string,Anchor_FrameStart,004afdd0;004b04c7
+0052b0e8,20,string,ImportSound_Anchors,004affe8;004b185f;004b1a15;004b1b45;004b1d09;004b1e81
+0052b0fc,20,string,UnderstoodReceptors,004b016f
+0052b110,7,string,*.sndS,004b016f
+0052b118,9,string,FileExts,004b016f
+0052b124,14,string,MacScrapTypes,004b016f
+0052b13c,10,string,FileTypes,004b016f
+0052b150,12,string,FileCreator,004b016f
+0052b15c,24,string,kMoaCfFormat_sndSamples,004b016f;004b0400;004b0bc7
+0052b174,7,string,Format,004b016f
+0052b17c,13,string,SoundSamples,004b016f
+0052b18c,18,string,kMoaCfFormat_AIFF,004b0983;004b2069
+0052b1a0,17,string,MCI Error: %d %d,004b30d3
+0052b1b4,12,string,MCI Error: ,004b30d3
+0052b1cc,9,string,mpXXXXXX,004b4f8e
+0052b1e0,25,string,ChangeDisplaySettingsExA,004b6510
+0052b1fc,20,string,EnumDisplayDevicesA,004b6510
+0052b210,16,string,GetMonitorInfoA,004b6510
+0052b220,20,string,EnumDisplayMonitors,004b6510
+0052b234,17,string,MonitorFromPoint,004b6510
+0052b248,16,string,MonitorFromRect,004b6510
+0052b258,18,string,MonitorFromWindow,004b6510
+0052b26c,17,string,GetSystemMetrics,004b6510
+0052b280,7,string,USER32,004b6510
+0052b288,13,string,\\.\Display1,004b673d
+0052b2f4,7,string,	Ctrl+,004b8826
+0052b2fc,8,string,TESTACC,004b8c69
+0052b330,7,string,file:/,004bb4fc;004bb96e
+0052b338,7,string,ftp://,004bb4fc;004bb96e
+0052b340,8,string,http://,004bb4fc;004bb96e
+0052b3a0,17,string,HeadRoomNegative,004bffa9
+0052b3b4,12,string,ExtraMemory,004bffa9
+0052b3ec,12,string,"extcast %x
+",004c1c86
+0052b4c4,19,string,DeviceCapabilities,004c22c8
+0052b4e0,11,string,PostScript,004c24cc;004c2eb9
+0052b4ec,9,string,AbortDlg,004c2eb9
+0052b4f8,8,string,devices,004c38dd
+0052b500,7,string,device,004c38dd;004c398e
+0052b58c,40,string, Oops! Copybits got a NULL color table.,004c589a
+0052b5c0,13,string,"
+grestore
+",004c7884
+0052b5d0,55,string,"
+gsave
+%d %d translate %d %d scale %d %d translate
+",004c7884
+0052b608,17,string,"
+end grestore
+",004c7884
+0052b61c,14,string,"%s %s scale
+",004c7884
+0052b62c,72,string,"currentfont [%s 0 0 %s 0 (M) stringwidth pop %s mul] makefont setfont
+",004c7884
+0052b674,72,string,"Negative {/settransfer {{1 exch sub} catprocs _settrans} bind def} if
+",004c7884
+0052b6bc,53,string,"/Negative 0 _curtrans exec 1 _curtrans exec gt def
+",004c7884
+0052b6f4,45,string," length proc2 putinterval newproc cvx} def
+",004c7884
+0052b724,45,string," newproc 0 proc1 putinterval newproc proc1
+",004c7884
+0052b754,52,string," /newproc proc1 length proc2 length add array def
+",004c7884
+0052b788,55,string,"/catprocs{/proc2 exch cvlit def/proc1 exch cvlit def
+",004c7884
+0052b7c0,45,string,"/_settrans systemdict /settransfer get def
+",004c7884
+0052b7f0,49,string,"/_curtrans systemdict /currenttransfer get def
+",004c7884
+0052b824,24,string,"
+gsave 30 dict begin
+",004c7884
+0052b83c,38,string, Undefined CreateMaskCombineProc case,004c812e
+0052b8e8,32,string, Need DIBSection in NewWPMtoDIB,004c8e65
+0052b92c,47,string, EmulTrigValues() called before EmulTrigInit(),004ccd14
+0052b9c0,32,string, Undefined PrepareColorize case,004cd216
+0052b9e0,39,string, Invalid PrepareColorize case (notXor),004cd216
+0052ba08,36,string, Invalid PrepareColorize case (Xor),004cd216
+0052ba2c,35,string, Undefined PixelValueMaskProc case,004ce6bf
+0052ba50,29,string, Undefined ColorizeProc case,004ce920
+0052ba70,38,string, Undefined PixelValueCombineProc case,004cec00
+0052ba98,31,string, Undefined RGBCombineProc case,004cf037
+0052bab8,29,string, Undefined ResizePVProc case,004cf1ba
+0052bad8,27,string, Undefined DitherProc case,004cf248
+0052baf4,30,string, Undefined PreparePVToPV case,004cf2dd
+0052bb14,28,string, Undefined RGBToPVProc case,004cf4cc
+0052bb30,28,string, Undefined PVToRGBProc case,004cf5b3
+0052bbd0,12,string,taliesin,
+0052bbdc,12,string,losAngeles,
+0052bbe8,8,string,cairo,
+0052bbf0,8,string,toronto,
+0052bbf8,8,string,sanFran,
+0052bc00,8,string,athens,
+0052bc08,8,string,london,
+0052bc10,8,string,venice,
+0052bc18,8,string,monaco,
+0052bc20,8,string,geneva,
+0052bc30,12,string,applFont,
+0052bc3c,8,string,symbol,
+0052bc44,8,string,courier,
+0052bc4c,12,string,helvetica,
+0052bc58,6,string,times,004d1a25;005266f6
+0052bc60,11,string,systemFont,004d1a25;005266ea
+0052bc6c,11,string,Decorative,0052bd74
+0052bc78,7,string,Script,0052bd70
+0052bc80,7,string,Modern,0052bd6c
+0052bc88,6,string,Swiss,004d1a25;0052bd68
+0052bc90,6,string,Roman,004d1c4e;0052bd64
+0052bc98,9,string,DontCare,004d1c4e;0052bd60
+0052bd00,12,string,asifont.map,004d1a25;004d228b
+0052bd10,7,string,System,004d1a25;005266ee
+0052bd18,12,string,Courier New,
+0052bd28,8,string,Arial,
+0052bd30,16,string,Times New Roman,
+0052bd40,8,string,Symbol,
+0052bd48,12,string,Wingdings,
+0052bd80,7,string,TTOnly,004d199d
+0052bd88,9,string,TrueType,004d199d
+0052bd94,9,string,TTEnable,004d199d
+0052bde4,40,string, Cannot allocate memory for trig tables,004d2405
+0052be20,27,string, SDNotSimple unimplemented,004d586a
+0052be6c,25,string, FrameRgn - bitmap style,004d8c7f
+0052bec8,14,string,Dir_Qtw_Class,004dcbbd
+0052bf60,36,string, Need DIBSection copy in CopyPixMap,004dd69a
+0052bf84,14,string,FixedBitDepth,004def93
+0052bf94,14,string,mmkey-realurl,004e0c64
+0052bfbc,9,string,USER.EXE,004e1365
+0052c018,34,string,RsxPerChannelPercentageMultiplier,0051e64b
+0052c044,12,string,directsound,0051e64b;0051ebc5
+0052c050,12,string,Device Type,0051e64b;0051ebc5
+0052c05c,22,string,RsxDontUseDirectSound,0051e64b
+0052c07c,11,string,Buffersize,0051e64b;0051ebc5
+0052c088,46,string,SOFTWARE\Intel\Realistic Sound Experience\2.0,0051e64b;0051ebc5
+0052c0b8,29,string,Failed to load COM libraries,0051e64b;0051e9ba
+0052c0d8,6,string,Error,004e3001;0051e64b;0051e9ba
+0052c0e0,45,string,"Failed to create RSX object - run RSX setup
+",0051e9ba
+0052c110,13,string,GetLastError,004e3001
+0052c120,22,string,Error creating events,004e3001
+0052c13c,18,string, fp68k4 (subcode),004e6294
+0052c150,19,string,000000000000000000,004e6294
+0052c164,6,string,%09ld,004e6294
+0052c16c,10,string,000000000,004e6294
+0052c178,17,string, fp68k (subcode),004e65a7
+0052c1b8,11,string,	scrapfile,004e9a17
+0052c234,7,string,MmDdYy,004e9d2d
+0052c23c,7,string,M/d/yy,004e9d2d
+0052c24c,8,string,iTLZero,004e9d2d
+0052c2d4,31,string,"rawFile_Read: fname=%p err=%d
+",004f8ff1
+0052c304,11,string,4222112222,004fb8e0
+0052c338,37,string,\StringFileInfo\040904E4\FileVersion,004fcded
+0052c360,7,string,444422,004fd6bb
+0052c368,6,string,44442,004fd6d0
+0052c424,16,string,RestoreButtonDn,004ffa37
+0052c434,16,string,RestoreButtonUp,004ffa37
+0052c444,13,string,ZoomButtonDn,004ffa37
+0052c454,13,string,ZoomButtonUp,004ffa37
+0052c464,14,string,CloseButtonDn,004ffa37
+0052c474,14,string,CloseButtonUp,004ffa37
+0052c484,20,string,RestoreButtonDnMono,004ffa37
+0052c498,20,string,RestoreButtonUpMono,004ffa37
+0052c4ac,17,string,ZoomButtonDnMono,004ffa37
+0052c4c0,17,string,ZoomButtonUpMono,004ffa37
+0052c4d4,18,string,CloseButtonDnMono,004ffa37
+0052c4e8,18,string,CloseButtonUpMono,004ffa37
+0052c518,10,string,DIR_COVER,005024d6
+0052c530,13,string,442211111111,0050373c;0050388d
+0052c540,26,string,callback isn't ready yet.,00503e12
+0052c570,13,string,buffer error,0052c5f0
+0052c580,20,string,insufficient memory,0052c5ec
+0052c594,11,string,data error,0052c5e8
+0052c5a0,13,string,stream error,0052c5e4
+0052c5b0,11,string,file error,0052c5e0
+0052c5bc,11,string,stream end,0052c5d8
+0052c614,12,string,_EntryPoint,005054f0;00505560
+0052c620,11,string,QTIM32.DLL,005054f0
+0052c62c,16,string,_CMgrInitialize,00505560
+0052c63c,11,string,CMGR32.DLL,00505560
+0052c648,15,string,VerQueryValueA,00505610
+0052c658,20,string,GetFileVersionInfoA,00505610
+0052c66c,24,string,GetFileVersionInfoSizeA,00505610
+0052c684,12,string,version.dll,00505610
+0052c690,38,string,"Library not freed ... call microsoft
+",00505720
+0052c6b8,15,string,_CMgrTerminate,00505790
+0052c6c8,10,string,MOA_DEBUG,00506ff0
+0052c6d4,15,string,DllGetMojoHook,00507680
+0052c6e8,8,string,DirSpec,00509630;00509670
+0052c6f0,17,string,_rt_FileDictList,005096b0;00509710
+0052c704,9,string,FileName,005097a0;005097e0
+0052c718,7,string,OsType,005098c0;00509920
+0052c720,24,string,FileHasXtraEntriesAdded,00509960;005099c0
+0052c738,16,string,_rt_KeepInCache,00509a00;00509a60
+0052c748,17,string,_rt_XtraDictList,00509aa0;00509b00
+0052c75c,30,string,_rt_CalledRegisterOnceThisRun,00509b90;00509bf0
+0052c77c,19,string,AlwaysCallRegister,00509c30;00509c90
+0052c790,12,string,_rt_XtraRef,00509cd0;00509d30
+0052c79c,22,string,_rt_NeedsRegistration,00509d70;00509dd0
+0052c7b4,16,string,_rt_RegDictList,00509e10;00509e70
+0052c7c4,8,string,ClassID,00509f00;00509f80
+0052c7cc,12,string,InterfaceID,00509fc0;0050a040
+0052c7d8,18,string,_rt_SavedInstance,0050a080;0050a0e0
+0052c7ec,20,string,MoaCacheWin32_32,0050b230;0050b470
+0052c800,23,string,XtraLoadControlOptions,0050bf00
+0052c86d,19,string,MEM_INTERNAL_ERROR,
+0052c89f,21,string,MEM_BLOCK_TOO_BIG,
+0052c8b8,16,string,MEM_ALLOC_ZERO,
+0052c8d1,19,string,MEM_RESIZE_FAILED,
+0052c8ea,18,string,MEM_LOCK_ERROR,
+0052c903,21,string,MEM_EXCEEDED_CEILING,
+0052c91c,20,string,MEM_TOO_MANY_PAGES,
+0052c935,19,string,MEM_TOO_MANY_TASKS,
+0052c94e,18,string,MEM_BAD_MEM_POOL,
+0052c967,17,string,MEM_BAD_BLOCK,
+0052c980,20,string,MEM_BAD_FREE_BLOCK,
+0052c999,15,string,MEM_BAD_HANDLE,
+0052c9b2,18,string,MEM_BAD_POINTER,
+0052c9cb,17,string,MEM_WRONG_TASK,
+0052c9e0,52,string,"
+SmartHeap error handler recursively re-entered.
+",0050f5b0
+0053af56,11,TerminatedCString,GetVersion,
+0053af64,13,TerminatedCString,FreeResource,
+0053af74,13,TerminatedCString,LockResource,
+0053af84,13,TerminatedCString,LoadResource,
+0053af94,14,TerminatedCString,FindResourceA,
+0053afa4,13,TerminatedCString,GetTickCount,
+0053afb4,15,TerminatedCString,GlobalAddAtomA,
+0053afc6,17,TerminatedCString,GlobalDeleteAtom,
+0053afda,9,TerminatedCString,lstrcatA,
+0053afe6,19,TerminatedCString,GetModuleFileNameA,
+0053affc,9,TerminatedCString,lstrcpyA,
+0053b008,9,TerminatedCString,lstrlenA,
+0053b014,21,TerminatedCString,GetCurrentDirectoryA,
+0053b02c,11,TerminatedCString,GlobalLock,
+0053b03a,13,TerminatedCString,GlobalUnlock,
+0053b04a,11,TerminatedCString,GlobalSize,
+0053b058,12,TerminatedCString,GlobalAlloc,
+0053b066,17,TerminatedCString,FlushFileBuffers,
+0053b07a,13,TerminatedCString,GetLastError,
+0053b08a,21,TerminatedCString,SetCurrentDirectoryA,
+0053b0a2,12,TerminatedCString,DeleteFileA,
+0053b0b0,10,TerminatedCString,MoveFileA,
+0053b0bc,19,TerminatedCString,GetFileAttributesA,
+0053b0d2,22,TerminatedCString,GetPrivateProfileIntA,
+0053b0ea,19,TerminatedCString,GlobalMemoryStatus,
+0053b100,10,TerminatedCString,FindClose,
+0053b10c,15,TerminatedCString,FindFirstFileA,
+0053b11e,14,TerminatedCString,GlobalCompact,
+0053b12e,15,TerminatedCString,GetProcAddress,
+0053b140,13,TerminatedCString,SetErrorMode,
+0053b150,13,TerminatedCString,LoadLibraryA,
+0053b160,11,TerminatedCString,GlobalFree,
+0053b16e,26,TerminatedCString,InitializeCriticalSection,
+0053b18a,22,TerminatedCString,DeleteCriticalSection,
+0053b1a2,20,TerminatedCString,MultiByteToWideChar,
+0053b1b8,14,TerminatedCString,GlobalReAlloc,
+0053b1c8,21,TerminatedCString,LeaveCriticalSection,
+0053b1e0,21,TerminatedCString,EnterCriticalSection,
+0053b1f8,9,TerminatedCString,lstrlenW,
+0053b204,20,TerminatedCString,WideCharToMultiByte,
+0053b21a,15,TerminatedCString,SizeofResource,
+0053b22c,10,TerminatedCString,lstrcmpiA,
+0053b238,25,TerminatedCString,GetPrivateProfileStringA,
+0053b254,12,TerminatedCString,FreeLibrary,
+0053b262,12,TerminatedCString,CloseHandle,
+0053b270,18,TerminatedCString,ReadProcessMemory,
+0053b284,12,TerminatedCString,OpenProcess,
+0053b292,7,TerminatedCString,MulDiv,
+0053b29c,15,TerminatedCString,IsDBCSLeadByte,
+0053b2ae,8,TerminatedCString,_lwrite,
+0053b2b8,7,TerminatedCString,_lread,
+0053b2c2,8,TerminatedCString,_lclose,
+0053b2cc,8,TerminatedCString,_llseek,
+0053b2d6,9,TerminatedCString,OpenFile,
+0053b2e2,8,TerminatedCString,_lcreat,
+0053b2ec,21,TerminatedCString,GetWindowsDirectoryA,
+0053b304,14,TerminatedCString,GetDriveTypeA,
+0053b314,17,TerminatedCString,GetLogicalDrives,
+0053b328,15,TerminatedCString,CompareStringA,
+0053b33a,15,TerminatedCString,GetDateFormatA,
+0053b34c,15,TerminatedCString,GetProfileIntA,
+0053b35e,18,TerminatedCString,GetProfileStringA,
+0053b372,8,TerminatedCString,WinExec,
+0053b37c,17,TerminatedCString,GetModuleHandleA,
+0053b390,18,TerminatedCString,GetDiskFreeSpaceA,
+0053b3a4,14,TerminatedCString,GetSystemInfo,
+0053b3b4,13,TerminatedCString,VirtualQuery,
+0053b3c4,13,TerminatedCString,GlobalHandle,
+0053b3d4,6,TerminatedCString,Sleep,
+0053b3dc,11,TerminatedCString,ExitThread,
+0053b3ea,13,TerminatedCString,ResumeThread,
+0053b3fa,18,TerminatedCString,SetThreadPriority,
+0053b40e,13,TerminatedCString,CreateThread,
+0053b41e,19,TerminatedCString,OutputDebugStringA,
+0053b434,13,TerminatedCString,GetTempPathA,
+0053b444,20,TerminatedCString,WaitForSingleObject,
+0053b45a,17,TerminatedCString,ReleaseSemaphore,
+0053b46e,17,TerminatedCString,CreateSemaphoreA,
+0053b482,20,TerminatedCString,WriteProfileStringA,
+0053b498,19,TerminatedCString,GetCurrentThreadId,
+0053b4ae,13,TerminatedCString,IsBadReadPtr,
+0053b4be,10,TerminatedCString,LocalFree,
+0053b4ca,15,TerminatedCString,FormatMessageA,
+0053b4dc,13,TerminatedCString,CreateEventA,
+0053b4ec,16,TerminatedCString,TerminateThread,
+0053b4fe,9,TerminatedCString,SetEvent,
+0053b50a,14,TerminatedCString,SuspendThread,
+0053b51a,23,TerminatedCString,WaitForMultipleObjects,
+0053b534,20,TerminatedCString,GetCurrentProcessId,
+0053b548,13,TerminatedCString,KERNEL32.dll,
+0053b558,13,TerminatedCString,EnableWindow,
+0053b568,12,TerminatedCString,LoadStringA,
+0053b576,16,TerminatedCString,IsWindowEnabled,
+0053b588,10,TerminatedCString,GetParent,
+0053b594,15,TerminatedCString,GetWindowLongA,
+0053b5a6,9,TerminatedCString,GetFocus,
+0053b5b2,10,TerminatedCString,LoadIconA,
+0053b5be,12,TerminatedCString,MessageBoxA,
+0053b5cc,10,TerminatedCString,ReleaseDC,
+0053b5d8,6,TerminatedCString,GetDC,
+0053b5e0,12,TerminatedCString,GetSysColor,
+0053b5ee,12,TerminatedCString,GetWindowDC,
+0053b5fc,19,TerminatedCString,GetDoubleClickTime,
+0053b612,8,TerminatedCString,GetMenu,
+0053b61c,17,TerminatedCString,GetDesktopWindow,
+0053b630,11,TerminatedCString,OemToCharA,
+0053b63e,17,TerminatedCString,GetClipboardData,
+0053b652,17,TerminatedCString,SetClipboardData,
+0053b666,15,TerminatedCString,RegisterClassA,
+0053b678,12,TerminatedCString,LoadCursorA,
+0053b686,16,TerminatedCString,SetMessageQueue,
+0053b698,21,TerminatedCString,ChangeClipboardChain,
+0053b6b0,19,TerminatedCString,SetClipboardViewer,
+0053b6c6,13,TerminatedCString,UpdateWindow,
+0053b6d6,11,TerminatedCString,ShowWindow,
+0053b6e4,16,TerminatedCString,CreateWindowExA,
+0053b6f6,8,TerminatedCString,SetMenu,
+0053b700,11,TerminatedCString,CreateMenu,
+0053b70e,14,TerminatedCString,GetClientRect,
+0053b71e,13,TerminatedCString,PeekMessageA,
+0053b72e,11,TerminatedCString,ShowCursor,
+0053b73c,17,TerminatedCString,UnregisterClassA,
+0053b750,14,TerminatedCString,DestroyWindow,
+0053b760,13,TerminatedCString,SendMessageA,
+0053b770,10,TerminatedCString,GetWindow,
+0053b77c,15,TerminatedCString,DefWindowProcA,
+0053b78e,9,TerminatedCString,WinHelpA,
+0053b79a,15,TerminatedCString,InvalidateRect,
+0053b7ac,13,TerminatedCString,PostMessageA,
+0053b7bc,9,TerminatedCString,EndPaint,
+0053b7c8,11,TerminatedCString,BeginPaint,
+0053b7d6,9,TerminatedCString,IsIconic,
+0053b7e2,13,TerminatedCString,SetWindowPos,
+0053b7f2,16,TerminatedCString,PostQuitMessage,
+0053b804,12,TerminatedCString,DefDlgProcA,
+0053b812,9,TerminatedCString,DrawIcon,
+0053b81e,15,TerminatedCString,SetWindowTextA,
+0053b830,17,TerminatedCString,GetAsyncKeyState,
+0053b844,10,TerminatedCString,wsprintfA,
+0053b850,9,TerminatedCString,IsWindow,
+0053b85c,11,TerminatedCString,MoveWindow,
+0053b86a,14,TerminatedCString,GetClassInfoA,
+0053b87a,14,TerminatedCString,SetWindowWord,
+0053b88a,10,TerminatedCString,EqualRect,
+0053b896,15,TerminatedCString,ScreenToClient,
+0053b8a8,15,TerminatedCString,ClientToScreen,
+0053b8ba,14,TerminatedCString,GetWindowWord,
+0053b8ca,14,TerminatedCString,DestroyCursor,
+0053b8da,13,TerminatedCString,CreateCursor,
+0053b8ea,15,TerminatedCString,SetScrollRange,
+0053b8fc,15,TerminatedCString,SetWindowLongA,
+0053b90e,13,TerminatedCString,GetDlgCtrlID,
+0053b91e,16,TerminatedCString,MapWindowPoints,
+0053b930,16,TerminatedCString,IsWindowVisible,
+0053b942,15,TerminatedCString,GetWindowTextA,
+0053b954,21,TerminatedCString,GetWindowTextLengthA,
+0053b96c,14,TerminatedCString,GetWindowRect,
+0053b97c,13,TerminatedCString,ValidateRect,
+0053b98c,13,TerminatedCString,SetScrollPos,
+0053b99c,13,TerminatedCString,GetCursorPos,
+0053b9ac,11,TerminatedCString,SetCapture,
+0053b9ba,17,TerminatedCString,DrawFrameControl,
+0053b9ce,9,TerminatedCString,FillRect,
+0053b9da,11,TerminatedCString,OffsetRect,
+0053b9e8,8,TerminatedCString,SetRect,
+0053b9f2,11,TerminatedCString,GetDlgItem,
+0053ba00,20,TerminatedCString,SendDlgItemMessageA,
+0053ba16,16,TerminatedCString,WindowFromPoint,
+0053ba28,12,TerminatedCString,InflateRect,
+0053ba36,14,TerminatedCString,IntersectRect,
+0053ba46,16,TerminatedCString,CallWindowProcA,
+0053ba58,27,TerminatedCString,CreateDialogIndirectParamA,
+0053ba76,10,TerminatedCString,KillTimer,
+0053ba82,9,TerminatedCString,SetTimer,
+0053ba8e,19,TerminatedCString,IsDlgButtonChecked,
+0053baa4,14,TerminatedCString,GetClassNameA,
+0053bab4,9,TerminatedCString,GetPropA,
+0053bac0,14,TerminatedCString,SetClassLongA,
+0053bad0,10,TerminatedCString,GetCursor,
+0053badc,10,TerminatedCString,SetCursor,
+0053bae8,9,TerminatedCString,PtInRect,
+0053baf4,15,TerminatedCString,CallNextHookEx,
+0053bb06,13,TerminatedCString,GetUpdateRgn,
+0053bb16,16,TerminatedCString,DialogBoxParamA,
+0053bb28,17,TerminatedCString,DispatchMessageA,
+0053bb3c,17,TerminatedCString,TranslateMessage,
+0053bb50,22,TerminatedCString,TranslateAcceleratorA,
+0053bb68,17,TerminatedCString,IsDialogMessageA,
+0053bb7c,12,TerminatedCString,GetMessageA,
+0053bb8a,12,TerminatedCString,GetKeyState,
+0053bb98,8,TerminatedCString,ToAscii,
+0053bba2,17,TerminatedCString,GetKeyboardState,
+0053bbb6,17,TerminatedCString,GetSystemMetrics,
+0053bbca,8,TerminatedCString,IsChild,
+0053bbd4,15,TerminatedCString,ReleaseCapture,
+0053bbe6,11,TerminatedCString,GetCapture,
+0053bbf4,18,TerminatedCString,GetCaretBlinkTime,
+0053bc08,9,TerminatedCString,SetFocus,
+0053bc14,16,TerminatedCString,GetActiveWindow,
+0053bc26,15,TerminatedCString,CharToOemBuffA,
+0053bc38,25,TerminatedCString,RegisterClipboardFormatA,
+0053bc54,15,TerminatedCString,CharUpperBuffA,
+0053bc66,23,TerminatedCString,ChangeDisplaySettingsA,
+0053bc80,12,TerminatedCString,AppendMenuA,
+0053bc8e,14,TerminatedCString,CheckMenuItem,
+0053bc9e,16,TerminatedCString,CreatePopupMenu,
+0053bcb0,11,TerminatedCString,DeleteMenu,
+0053bcbe,17,TerminatedCString,GetMenuItemCount,
+0053bcd2,12,TerminatedCString,DrawMenuBar,
+0053bce0,9,TerminatedCString,IsZoomed,
+0053bcec,12,TerminatedCString,InsertMenuA,
+0053bcfa,12,TerminatedCString,ModifyMenuA,
+0053bd08,11,TerminatedCString,GetSubMenu,
+0053bd16,11,TerminatedCString,RemoveMenu,
+0053bd24,15,TerminatedCString,GetMenuStringA,
+0053bd36,15,TerminatedCString,HiliteMenuItem,
+0053bd48,14,TerminatedCString,GetMenuItemID,
+0053bd58,12,TerminatedCString,DestroyMenu,
+0053bd66,15,TerminatedCString,TrackPopupMenu,
+0053bd78,27,TerminatedCString,GetMenuCheckMarkDimensions,
+0053bd96,10,TerminatedCString,EndDialog,
+0053bda2,14,TerminatedCString,ExitWindowsEx,
+0053bdb2,10,TerminatedCString,CharNextA,
+0053bdbe,22,TerminatedCString,SystemParametersInfoA,
+0053bdd6,22,TerminatedCString,CopyAcceleratorTableA,
+0053bdee,24,TerminatedCString,CreateAcceleratorTableA,
+0053be08,24,TerminatedCString,DestroyAcceleratorTable,
+0053be22,18,TerminatedCString,LoadAcceleratorsA,
+0053be36,13,TerminatedCString,GetMenuState,
+0053be46,15,TerminatedCString,EnableMenuItem,
+0053be58,12,TerminatedCString,MessageBeep,
+0053be66,12,TerminatedCString,FlashWindow,
+0053be74,17,TerminatedCString,BringWindowToTop,
+0053be88,16,TerminatedCString,SetDlgItemTextA,
+0053be9a,19,TerminatedCString,CreateDialogParamA,
+0053beb0,12,TerminatedCString,IsRectEmpty,
+0053bebe,13,TerminatedCString,SetSysColors,
+0053bece,17,TerminatedCString,EnumChildWindows,
+0053bee2,18,TerminatedCString,EnumThreadWindows,
+0053bef6,9,TerminatedCString,ScrollDC,
+0053bf02,15,TerminatedCString,CloseClipboard,
+0053bf14,21,TerminatedCString,EnumClipboardFormats,
+0053bf2c,14,TerminatedCString,OpenClipboard,
+0053bf3c,15,TerminatedCString,EmptyClipboard,
+0053bf4e,19,TerminatedCString,AdjustWindowRectEx,
+0053bf64,14,TerminatedCString,GetSystemMenu,
+0053bf74,13,TerminatedCString,GetTopWindow,
+0053bf84,9,TerminatedCString,SetPropA,
+0053bf90,12,TerminatedCString,RemovePropA,
+0053bf9e,12,TerminatedCString,LoadBitmapA,
+0053bfac,14,TerminatedCString,InvalidateRgn,
+0053bfbc,12,TerminatedCString,ValidateRgn,
+0053bfca,14,TerminatedCString,DefFrameProcA,
+0053bfda,9,TerminatedCString,DrawEdge,
+0053bfe6,10,TerminatedCString,FrameRect,
+0053bff2,12,TerminatedCString,DrawCaption,
+0053c000,10,TerminatedCString,DrawTextA,
+0053c00c,17,TerminatedCString,DefMDIChildProcA,
+0053c020,17,TerminatedCString,AdjustWindowRect,
+0053c032,11,TerminatedCString,USER32.dll,
+0053c040,14,TerminatedCString,GetDeviceCaps,
+0053c050,20,TerminatedCString,GetTextExtentPointA,
+0053c066,13,TerminatedCString,GetTextFaceA,
+0053c076,16,TerminatedCString,GetTextMetricsA,
+0053c088,13,TerminatedCString,SelectObject,
+0053c098,20,TerminatedCString,CreateFontIndirectA,
+0053c0ae,15,TerminatedCString,GetStockObject,
+0053c0c0,17,TerminatedCString,AddFontResourceA,
+0053c0d4,20,TerminatedCString,RemoveFontResourceA,
+0053c0ea,13,TerminatedCString,DeleteObject,
+0053c0fa,11,TerminatedCString,GetObjectA,
+0053c108,14,TerminatedCString,SelectPalette,
+0053c118,7,TerminatedCString,PatBlt,
+0053c122,17,TerminatedCString,CreateSolidBrush,
+0053c136,15,TerminatedCString,RealizePalette,
+0053c148,14,TerminatedCString,CreatePalette,
+0053c158,18,TerminatedCString,SetPaletteEntries,
+0053c16c,15,TerminatedCString,AnimatePalette,
+0053c17e,23,TerminatedCString,CreateCompatibleBitmap,
+0053c198,19,TerminatedCString,CreateCompatibleDC,
+0053c1ae,17,TerminatedCString,SetDIBColorTable,
+0053c1c2,9,TerminatedCString,DeleteDC,
+0053c1ce,13,TerminatedCString,SetTextAlign,
+0053c1de,13,TerminatedCString,GetTextAlign,
+0053c1ee,15,TerminatedCString,CreateDIBitmap,
+0053c200,14,TerminatedCString,StretchDIBits,
+0053c210,18,TerminatedCString,SetDIBitsToDevice,
+0053c224,7,TerminatedCString,BitBlt,
+0053c22e,11,TerminatedCString,CombineRgn,
+0053c23c,10,TerminatedCString,OffsetRgn,
+0053c248,14,TerminatedCString,CreateRectRgn,
+0053c258,7,TerminatedCString,LineTo,
+0053c262,9,TerminatedCString,MoveToEx,
+0053c26e,8,TerminatedCString,SetROP2,
+0053c278,10,TerminatedCString,CreatePen,
+0053c284,19,TerminatedCString,CreatePatternBrush,
+0053c29a,13,TerminatedCString,SetTextColor,
+0053c2aa,11,TerminatedCString,SetBkColor,
+0053c2b8,13,TerminatedCString,CreateBitmap,
+0053c2c8,14,TerminatedCString,SelectClipRgn,
+0053c2d8,18,TerminatedCString,IntersectClipRect,
+0053c2ec,11,TerminatedCString,GetClipBox,
+0053c2fa,18,TerminatedCString,GetPaletteEntries,
+0053c30e,12,TerminatedCString,ExtTextOutA,
+0053c31c,11,TerminatedCString,GetClipRgn,
+0053c32a,11,TerminatedCString,StretchBlt,
+0053c338,11,TerminatedCString,GetDCOrgEx,
+0053c346,9,TerminatedCString,TextOutA,
+0053c352,21,TerminatedCString,GetCurrentPositionEx,
+0053c36a,20,TerminatedCString,CreateBrushIndirect,
+0053c380,18,TerminatedCString,SetStretchBltMode,
+0053c394,18,TerminatedCString,GetStretchBltMode,
+0053c3a8,13,TerminatedCString,GetTextColor,
+0053c3b8,11,TerminatedCString,GetBkColor,
+0053c3c6,8,TerminatedCString,GetROP2,
+0053c3d0,10,TerminatedCString,SetBkMode,
+0053c3dc,10,TerminatedCString,GetBkMode,
+0053c3e8,17,TerminatedCString,SetViewportOrgEx,
+0053c3fc,10,TerminatedCString,SetDIBits,
+0053c408,14,TerminatedCString,GetBitmapBits,
+0053c418,24,TerminatedCString,GetSystemPaletteEntries,
+0053c432,10,TerminatedCString,GetDIBits,
+0053c43e,22,TerminatedCString,CreateRectRgnIndirect,
+0053c456,7,TerminatedCString,Escape,
+0053c460,10,TerminatedCString,CreateICA,
+0053c46c,10,TerminatedCString,StartDocA,
+0053c478,13,TerminatedCString,SetAbortProc,
+0053c488,7,TerminatedCString,EndDoc,
+0053c492,9,TerminatedCString,AbortDoc,
+0053c49e,7,TerminatedCString,DPtoLP,
+0053c4a8,10,TerminatedCString,StartPage,
+0053c4b4,8,TerminatedCString,EndPage,
+0053c4be,9,TerminatedCString,Polyline,
+0053c4ca,17,TerminatedCString,CreateDIBSection,
+0053c4de,14,TerminatedCString,SetBitmapBits,
+0053c4ee,22,TerminatedCString,CreateDIBPatternBrush,
+0053c506,16,TerminatedCString,UnrealizeObject,
+0053c518,14,TerminatedCString,SetBrushOrgEx,
+0053c528,7,TerminatedCString,LPtoDP,
+0053c532,17,TerminatedCString,GetDIBColorTable,
+0053c546,15,TerminatedCString,SetWindowOrgEx,
+0053c558,9,TerminatedCString,PaintRgn,
+0053c564,10,TerminatedCString,Rectangle,
+0053c570,10,TerminatedCString,RestoreDC,
+0053c57c,7,TerminatedCString,SaveDC,
+0053c586,16,TerminatedCString,SetPolyFillMode,
+0053c598,10,TerminatedCString,RoundRect,
+0053c5a4,8,TerminatedCString,Ellipse,
+0053c5ae,11,TerminatedCString,EnumFontsA,
+0053c5bc,8,TerminatedCString,Polygon,
+0053c5c6,17,TerminatedCString,GdiSetBatchLimit,
+0053c5da,26,TerminatedCString,CreateEllipticRgnIndirect,
+0053c5f6,20,TerminatedCString,SetSystemPaletteUse,
+0053c60c,12,TerminatedCString,PolyPolygon,
+0053c61a,10,TerminatedCString,GetRgnBox,
+0053c626,11,TerminatedCString,SetRectRgn,
+0053c634,9,TerminatedCString,EqualRgn,
+0053c640,17,TerminatedCString,CreatePolygonRgn,
+0053c654,11,TerminatedCString,PtInRegion,
+0053c662,8,TerminatedCString,FillRgn,
+0053c66c,10,TerminatedCString,InvertRgn,
+0053c678,9,TerminatedCString,FrameRgn,
+0053c684,19,TerminatedCString,CreateRoundRectRgn,
+0053c69a,21,TerminatedCString,SetTextJustification,
+0053c6b2,12,TerminatedCString,CreateFontA,
+0053c6be,10,TerminatedCString,GDI32.dll,
+0053c6ca,21,TerminatedCString,CommDlgExtendedError,
+0053c6e2,17,TerminatedCString,GetOpenFileNameA,
+0053c6f6,17,TerminatedCString,GetSaveFileNameA,
+0053c70a,10,TerminatedCString,PrintDlgA,
+0053c714,13,TerminatedCString,comdlg32.dll,
+0053c724,12,TerminatedCString,RegCloseKey,
+0053c732,15,TerminatedCString,RegSetValueExA,
+0053c744,17,TerminatedCString,RegQueryValueExA,
+0053c758,14,TerminatedCString,RegOpenKeyExA,
+0053c766,13,TerminatedCString,ADVAPI32.dll,
+0053c774,12,TerminatedCString,SHELL32.dll,
+0053c782,17,TerminatedCString,CoCreateInstance,
+0053c796,15,TerminatedCString,CoUninitialize,
+0053c7a8,13,TerminatedCString,CoInitialize,
+0053c7b6,10,TerminatedCString,ole32.dll,
+0053c7c2,12,TerminatedCString,timeGetTime,
+0053c7d0,16,TerminatedCString,mciSendCommandA,
+0053c7e2,14,TerminatedCString,DefDriverProc,
+0053c7f2,18,TerminatedCString,waveOutGetNumDevs,
+0053c806,17,TerminatedCString,waveOutSetVolume,
+0053c81a,17,TerminatedCString,waveOutGetVolume,
+0053c82e,19,TerminatedCString,waveOutGetDevCapsA,
+0053c844,13,TerminatedCString,waveOutWrite,
+0053c854,15,TerminatedCString,waveOutRestart,
+0053c866,13,TerminatedCString,waveOutPause,
+0053c876,13,TerminatedCString,timeSetEvent,
+0053c886,14,TerminatedCString,timeKillEvent,
+0053c896,13,TerminatedCString,waveOutClose,
+0053c8a6,23,TerminatedCString,waveOutUnprepareHeader,
+0053c8c0,13,TerminatedCString,waveOutReset,
+0053c8d0,12,TerminatedCString,waveOutOpen,
+0053c8de,21,TerminatedCString,waveOutPrepareHeader,
+0053c8f6,15,TerminatedCString,mciSendStringA,
+0053c908,19,TerminatedCString,mciGetErrorStringA,
+0053c91c,10,TerminatedCString,WINMM.dll,
+0053c928,8,TerminatedCString,ICClose,
+0053c932,19,TerminatedCString,ICGetDisplayFormat,
+0053c946,12,TerminatedCString,MSVFW32.dll,
+0053c954,15,TerminatedCString,VerQueryValueA,
+0053c966,20,TerminatedCString,GetFileVersionInfoA,
+0053c97c,24,TerminatedCString,GetFileVersionInfoSizeA,
+0053c994,12,TerminatedCString,VERSION.dll,
+0053c9a2,14,TerminatedCString,GetVersionExA,
+0053c9b2,17,TerminatedCString,CreateDirectoryA,
+0053c9c6,14,TerminatedCString,FindNextFileA,
+0053c9d6,7,TerminatedCString,_hread,
+0053c9e0,8,TerminatedCString,_hwrite,
+0053c9ea,12,TerminatedCString,VirtualFree,
+0053c9f8,13,TerminatedCString,VirtualAlloc,
+0053ca08,14,TerminatedCString,IsBadWritePtr,
+0053ca18,13,TerminatedCString,IsBadCodePtr,
+0053ca28,17,TerminatedCString,GetFullPathNameA,
+0053ca3c,21,TerminatedCString,FileTimeToSystemTime,
+0053ca54,24,TerminatedCString,FileTimeToLocalFileTime,
+0053ca6e,12,TerminatedCString,ExitProcess,
+0053ca7c,17,TerminatedCString,TerminateProcess,
+0053ca90,18,TerminatedCString,GetCurrentProcess,
+0053caa4,19,TerminatedCString,SetFileAttributesA,
+0053caba,12,TerminatedCString,SetFileTime,
+0053cac8,24,TerminatedCString,LocalFileTimeToFileTime,
+0053cae2,21,TerminatedCString,SystemTimeToFileTime,
+0053cafa,12,TerminatedCString,GetFileType,
+0053cb08,12,TerminatedCString,CreateFileA,
+0053cb16,9,TerminatedCString,ReadFile,
+0053cb22,15,TerminatedCString,SetFilePointer,
+0053cb34,10,TerminatedCString,WriteFile,
+0053cb40,13,TerminatedCString,SetEndOfFile,
+0053cb50,13,TerminatedCString,GetLocalTime,
+0053cb60,17,TerminatedCString,RemoveDirectoryA,
+0053cb74,10,TerminatedCString,RtlUnwind,
+0053cb80,16,TerminatedCString,GetStartupInfoA,
+0053cb92,16,TerminatedCString,GetCommandLineA,
+0053cba4,24,TerminatedCString,SetEnvironmentVariableA,
+0053cbbe,10,TerminatedCString,GetCPInfo,
+0053cbca,7,TerminatedCString,GetACP,
+0053cbd4,9,TerminatedCString,GetOEMCP,
+0053cbe0,15,TerminatedCString,GetStringTypeA,
+0053cbf2,15,TerminatedCString,GetStringTypeW,
+0053cc04,13,TerminatedCString,LCMapStringA,
+0053cc14,13,TerminatedCString,LCMapStringW,
+0053cc24,15,TerminatedCString,RaiseException,
+0053cc36,13,TerminatedCString,GetStdHandle,
+0053cc46,13,TerminatedCString,SetStdHandle,
+0053cc56,23,TerminatedCString,GetTimeZoneInformation,
+0053cc70,14,TerminatedCString,GetSystemTime,
+0053cc80,15,TerminatedCString,SetHandleCount,
+0053cc92,25,TerminatedCString,UnhandledExceptionFilter,
+0053ccae,24,TerminatedCString,FreeEnvironmentStringsA,
+0053ccc8,22,TerminatedCString,GetEnvironmentStrings,
+0053cce0,24,TerminatedCString,FreeEnvironmentStringsW,
+0053ccfa,23,TerminatedCString,GetEnvironmentStringsW,
+0053cd14,11,TerminatedCString,HeapCreate,
+0053cd22,28,TerminatedCString,SetUnhandledExceptionFilter,
+0053cd40,15,TerminatedCString,CompareStringW,
+0053cd52,11,TerminatedCString,wvsprintfA,
+0053cd60,11,TerminatedCString,CharUpperA,
+0053f0e0,2,PascalUnicode,,
+0053f0e2,2,PascalUnicode,,
+0053f0e4,2,PascalUnicode,,
+0053f0e6,2,PascalUnicode,,
+0053f0e8,2,PascalUnicode,,
+0053f0ea,2,PascalUnicode,,
+0053f0ec,2,PascalUnicode,,
+0053f0ee,2,PascalUnicode,,
+0053f0f0,2,PascalUnicode,,
+0053f0f2,2,PascalUnicode,,
+0053f0f4,2,PascalUnicode,,
+0053f0f6,54,PascalUnicode,Invalid projector file: %s,0045f6b4
+0053f12c,138,PascalUnicode,Must have either Full Screen or Show Caption set to show user menus.,0050223f
+0053f1b6,170,PascalUnicode,"Unable to copy the driver file %s to your Windows directory.
+
+Your disk may be full.",0045f7e5
+0053f260,2,PascalUnicode,,
+0053f262,134,PascalUnicode,This program requires at least %dMB of free virtual memory to run.,0040d312
+0053f2e8,112,PascalUnicode,"Could not load the player, check free system resources.",0040d98c
+0053f358,2,PascalUnicode,,
+0053f35a,2,PascalUnicode,,
+0053f35c,2,PascalUnicode,,
+0053f35e,2,PascalUnicode,,
+0053f360,2,PascalUnicode,,
+0053f362,2,PascalUnicode,,
+0053f364,2,PascalUnicode,,
+0053f366,2,PascalUnicode,,
+0053f368,2,PascalUnicode,,
+0053f36a,2,PascalUnicode,,
+0053f36c,2,PascalUnicode,,
+0053f36e,2,PascalUnicode,,
+0053f370,2,PascalUnicode,,
+0053f372,2,PascalUnicode,,
+0053f374,2,PascalUnicode,,
+0053f378,2,PascalUnicode,,
+0053f37a,2,PascalUnicode,,
+0053f37c,2,PascalUnicode,,
+0053f37e,2,PascalUnicode,,
+0053f380,2,PascalUnicode,,
+0053f382,2,PascalUnicode,,
+0053f384,2,PascalUnicode,,
+0053f386,2,PascalUnicode,,
+0053f388,16,PascalUnicode,January,
+0053f398,18,PascalUnicode,February,
+0053f3aa,12,PascalUnicode,March,
+0053f3b6,12,PascalUnicode,April,
+0053f3c2,8,PascalUnicode,May,
+0053f3ca,10,PascalUnicode,June,
+0053f3d4,10,PascalUnicode,July,
+0053f3de,14,PascalUnicode,August,
+0053f3ec,20,PascalUnicode,September,
+0053f400,16,PascalUnicode,October,
+0053f410,18,PascalUnicode,November,
+0053f422,18,PascalUnicode,December,
+0053f434,16,PascalUnicode,Janvier,
+0053f444,16,PascalUnicode,Februar,
+0053f454,10,PascalUnicode,März,
+0053f45e,12,PascalUnicode,April,
+0053f46a,8,PascalUnicode,Mai,
+0053f472,10,PascalUnicode,Juni,
+0053f47c,10,PascalUnicode,Juli,
+0053f486,14,PascalUnicode,August,
+0053f494,20,PascalUnicode,September,
+0053f4a8,16,PascalUnicode,Oktober,
+0053f4b8,18,PascalUnicode,November,
+0053f4ca,18,PascalUnicode,Dezember,
+0053f4dc,16,PascalUnicode,Janvier,
+0053f4ec,16,PascalUnicode,Février,
+0053f4fc,10,PascalUnicode,Mars,
+0053f506,12,PascalUnicode,Avril,
+0053f512,8,PascalUnicode,Mai,
+0053f51a,10,PascalUnicode,Juin,
+0053f524,16,PascalUnicode,Juillet,
+0053f534,10,PascalUnicode,Août,
+0053f53e,20,PascalUnicode,Septembre,
+0053f552,16,PascalUnicode,Octobre,
+0053f562,18,PascalUnicode,Novembre,
+0053f574,18,PascalUnicode,Décembre,
+0053f586,2,PascalUnicode,,
+0053f588,2,PascalUnicode,,
+0053f58a,2,PascalUnicode,,
+0053f58c,2,PascalUnicode,,
+0053f590,14,PascalUnicode,Sunday,
+0053f59e,14,PascalUnicode,Monday,
+0053f5ac,16,PascalUnicode,Tuesday,
+0053f5bc,20,PascalUnicode,Wednesday,
+0053f5d0,18,PascalUnicode,Thursday,
+0053f5e2,14,PascalUnicode,Friday,
+0053f5f0,18,PascalUnicode,Saturday,
+0053f602,16,PascalUnicode,Sonntag,
+0053f612,14,PascalUnicode,Montag,
+0053f620,18,PascalUnicode,Dienstag,
+0053f632,18,PascalUnicode,Mittwoch,
+0053f644,22,PascalUnicode,Donnerstag,
+0053f65a,16,PascalUnicode,Freitag,
+0053f66a,16,PascalUnicode,Samstag,
+0053f67a,18,PascalUnicode,dimanche,
+0053f68c,12,PascalUnicode,lundi,
+0053f698,12,PascalUnicode,mardi,
+0053f6a4,18,PascalUnicode,mercredi,
+0053f6b6,12,PascalUnicode,jeudi,
+0053f6c2,18,PascalUnicode,vendredi,
+0053f6d4,14,PascalUnicode,samedi,
+0053f6e2,2,PascalUnicode,,
+0053f6e4,2,PascalUnicode,,
+0053f6e6,2,PascalUnicode,,
+0053f6e8,2,PascalUnicode,,
+0053f6ea,2,PascalUnicode,,
+0053f6ec,2,PascalUnicode,,
+0053f6ee,2,PascalUnicode,,
+0053f6f0,2,PascalUnicode,,
+0053f6f2,2,PascalUnicode,,
+0053f6f4,2,PascalUnicode,,
+0053f6f6,2,PascalUnicode,,
+0053f6f8,12,PascalUnicode,Alert,
+0053f704,18,PascalUnicode,	Ctrl+%s,004aaf84;004fd8f8
+0053f716,22,PascalUnicode,Print File,004c1ffb
+0053f72c,52,PascalUnicode,Unable to start print job,004c2eb9
+0053f760,20,PascalUnicode,All Files,
+0053f774,20,PascalUnicode,Debug Str,
+0053f788,72,PascalUnicode, Could not find or open ASIPORT.RSR,004e2d5e
+0053f7d0,30,PascalUnicode,	Shift+Ctrl+%s,004aaf84
+0053f7ee,2,PascalUnicode,,004c1e1f
+0053f7f0,2,PascalUnicode,,
+0053f7f2,2,PascalUnicode,,
+0053f7f4,2,PascalUnicode,,
+0053f7f6,2,PascalUnicode,,
+0053f7f8,2,PascalUnicode,,
+0053f7fa,2,PascalUnicode,,
+0053f7fc,2,PascalUnicode,,
+0053f800,4,PascalUnicode,R,
+0053f804,32,PascalUnicode,P&rint Setup...,
+0053f824,4,PascalUnicode,X,
+0053f828,12,PascalUnicode,E&xit,
+0053f834,2,PascalUnicode,,
+0053f836,2,PascalUnicode,,
+0053f838,2,PascalUnicode,,
+0053f83a,2,PascalUnicode,,
+0053f83c,2,PascalUnicode,,
+0053f83e,2,PascalUnicode,,
+0053f840,2,PascalUnicode,,
+0053f842,2,PascalUnicode,,
+0053f844,2,PascalUnicode,,
+0053f846,2,PascalUnicode,,
+0053f848,2,PascalUnicode,,
+0053f84a,2,PascalUnicode,,
+0053f84c,42,PascalUnicode,Initialization Error,0040b3c0
+0053f876,78,PascalUnicode,Windows version must be 3.1 or higher.,0040b3c0
+0053f8c4,66,PascalUnicode,CPU must be Intel 386 or higher.,0040b3c0
+0053f906,96,PascalUnicode,Windows must be in enhanced and protected mode.,0040b3c0
+0053f966,2,PascalUnicode,,0040b3c0
+0053f968,2,PascalUnicode,,0040b3c0
+0053f96a,80,PascalUnicode,Not enough free memory to run Director.,0040b3c0
+0053f9ba,2,PascalUnicode,,
+0053f9bc,110,PascalUnicode,Problem during initialization. Director cannot be run.,0040b3c0
+0053fa2a,2,PascalUnicode,,
+0053fa2c,2,PascalUnicode,,
+0053fa2e,2,PascalUnicode,,
+0053fa30,2,PascalUnicode,,
+0053fa32,2,PascalUnicode,,
+0053fa34,2,PascalUnicode,,
+0053fa36,2,PascalUnicode,,
+0053fa38,40,PascalUnicode,Director Player 6.0,00409862;0040d312;0040d98c;0045f641;0050223f
+0053fa60,26,PascalUnicode,DIRECTOR.HLP,0040d312
+0053fa7a,2,PascalUnicode,,
+0053fa7c,2,PascalUnicode,,
+0053fa7e,2,PascalUnicode,,
+0053fa80,2,PascalUnicode,,
+0053fa82,2,PascalUnicode,,
+0053fa84,2,PascalUnicode,,
+0053fa86,2,PascalUnicode,,
+0053fa88,2,PascalUnicode,,
+0053fa8a,2,PascalUnicode,,
+0053fa8c,2,PascalUnicode,,
+0053fa8e,2,PascalUnicode,,
+0053fa90,2,PascalUnicode,,
+0053fa92,2,PascalUnicode,,
+0053fa94,2,PascalUnicode,,
+0053fa98,2,PascalUnicode,,
+0053fa9a,2,PascalUnicode,,
+0053fa9c,2,PascalUnicode,,
+0053fa9e,2,PascalUnicode,,
+0053faa0,2,PascalUnicode,,
+0053faa2,2,PascalUnicode,,
+0053faa4,2,PascalUnicode,,
+0053faa6,2,PascalUnicode,,
+0053faa8,16,PascalUnicode,More...,004aaf84
+0053fab8,2,PascalUnicode,,
+0053faba,2,PascalUnicode,,
+0053fabc,2,PascalUnicode,,
+0053fabe,2,PascalUnicode,,
+0053fac0,2,PascalUnicode,,
+0053fac2,2,PascalUnicode,,
+0053fac4,2,PascalUnicode,,
+0053fac8,2,PascalUnicode,,
+0053faca,2,PascalUnicode,,
+0053facc,2,PascalUnicode,,
+0053face,2,PascalUnicode,,
+0053fad0,2,PascalUnicode,,
+0053fad2,2,PascalUnicode,,
+0053fad4,2,PascalUnicode,,
+0053fad6,2,PascalUnicode,,
+0053fad8,2,PascalUnicode,,
+0053fada,2,PascalUnicode,,
+0053fadc,2,PascalUnicode,,
+0053fade,2,PascalUnicode,,
+0053fae0,58,PascalUnicode,Macromedia ziplib compressor,
+0053fb1a,62,PascalUnicode,Macromedia ziplib decompressor,00503e12
+0053fb58,178,PascalUnicode,"Missing decompression extra. To view this item, you need the following decompressor:  %s",
+0053fc0a,150,PascalUnicode,"Macromedia ziplib compression, contact Macromedia, Inc., San Francisco, CA",
+00540642,30,TerminatedUnicode,StringFileInfo,
+00540666,18,TerminatedUnicode,040904b0,
+0054067e,24,TerminatedUnicode,CompanyName,
+00540698,34,TerminatedUnicode,"Macromedia, Inc.",
+005406c2,32,TerminatedUnicode,FileDescription,
+005406e4,38,TerminatedUnicode,Projector Skeleton,
+00540712,24,TerminatedUnicode,FileVersion,
+0054072c,12,TerminatedUnicode,6.5r1,
+0054073e,26,TerminatedUnicode,InternalName,
+00540758,18,TerminatedUnicode,PROJECTR,
+00540772,30,TerminatedUnicode,LegalCopyright,
+00540790,78,TerminatedUnicode,"Copyright © 1985-1997 Macromedia, Inc.",
+005407e6,32,TerminatedUnicode,LegalTrademarks,
+00540808,100,TerminatedUnicode,Director® is a registered trademark of Macromedia,
+00540872,34,TerminatedUnicode,OriginalFilename,
+00540894,26,TerminatedUnicode,Projectr.skl,
+005408b6,24,TerminatedUnicode,ProductName,
+005408d0,40,TerminatedUnicode,Macromedia Director,
+005408fe,30,TerminatedUnicode,ProductVersion,
+0054091c,8,TerminatedUnicode,6.5,
+0054092a,18,TerminatedUnicode,040904e4,
+00540942,24,TerminatedUnicode,CompanyName,
+0054095c,34,TerminatedUnicode,"Macromedia, Inc.",
+00540986,32,TerminatedUnicode,FileDescription,
+005409a8,38,TerminatedUnicode,Projector Skeleton,
+005409d6,24,TerminatedUnicode,FileVersion,
+005409f0,12,TerminatedUnicode,6.5r1,
+00540a02,26,TerminatedUnicode,InternalName,
+00540a1c,18,TerminatedUnicode,PROJECTR,
+00540a36,30,TerminatedUnicode,LegalCopyright,
+00540a54,78,TerminatedUnicode,"Copyright © 1985-1997 Macromedia, Inc.",
+00540aaa,32,TerminatedUnicode,LegalTrademarks,
+00540acc,100,TerminatedUnicode,Director® is a registered trademark of Macromedia,
+00540b36,34,TerminatedUnicode,OriginalFilename,
+00540b58,26,TerminatedUnicode,Projectr.skl,
+00540b7a,24,TerminatedUnicode,ProductName,
+00540b94,40,TerminatedUnicode,Macromedia Director,
+00540bc2,30,TerminatedUnicode,ProductVersion,
+00540be0,8,TerminatedUnicode,6.5,
+00540bee,24,TerminatedUnicode,VarFileInfo,
+00540c0e,24,TerminatedUnicode,Translation,
+00540c32,2,TerminatedUnicode,,

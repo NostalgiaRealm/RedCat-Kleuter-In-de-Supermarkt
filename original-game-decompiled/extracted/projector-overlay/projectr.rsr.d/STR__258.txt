@@ -1,0 +1,48 @@
+1	Out of memory
+2	Name expected
+3	Symbol expected
+4	Handler definition expected
+5	Comma expected
+6	Variable already defined
+7	Command expected
+8	Right parenthesis expected
+9	Instance command not allow here
+10	Expected TO
+11	Expected WHILE or WITH
+12	Expected END REPEAT
+13	Expected =
+14	Expected TO
+15	Expected THEN
+16	Expected END IF
+17	Misplaced ELSE
+18	Expected OF
+19	Property name expected
+20	Cannot set this property
+21	Property modifier expected
+22	Factory name expected
+23	Misplaced END REPEAT
+24	Misplaced NEXT REPEAT
+25	Chunk expression expected
+26	Variable used before assigned a value
+27	Expected FIELD
+28	Expected WITHIN or INTERSECTS
+29	Number expected
+30	String does not end correctly
+31	Name already used
+32	Expected MOVIE
+33	Misspelled event
+34	Expected a variable
+35	Chunk specifier out of order
+36	Misplaced Operator
+37	Operator expected
+38	Operand expected
+39	Expected end of statement
+40	Unexpected end of statement
+41	Expected END TELL
+42	Misplaced EXIT TELL
+43	Property list did not start with property name
+44	End of property list expected
+45	Expected OF
+46	Expected END CASE
+47	Expected CASE clause
+48	Expected : 

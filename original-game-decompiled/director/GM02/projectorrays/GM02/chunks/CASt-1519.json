@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 112,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 1276259329,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 13,
+    "scriptSrcText": "",
+    "name": "BTN_BACK"
+  },
+  "member": {
+    "scriptType": 1
+  }
+}

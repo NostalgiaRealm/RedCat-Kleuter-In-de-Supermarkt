@@ -1,0 +1,187 @@
+{
+  "headerLength": 24,
+  "entryLength": 20,
+  "chunkCountMax": 40,
+  "chunkCountUsed": 22,
+  "junkHead": -1,
+  "junkHead2": -1,
+  "freeHead": 18,
+  "mapArray": [
+    {
+      "fourCC": "RIFX",
+      "len": 14400,
+      "offset": 0,
+      "flags": 1,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "imap",
+      "len": 24,
+      "offset": 12,
+      "flags": 1,
+      "unknown0": 0,
+      "next": 19661064
+    },
+    {
+      "fourCC": "mmap",
+      "len": 824,
+      "offset": 44,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 19661754
+    },
+    {
+      "fourCC": "KEY*",
+      "len": 252,
+      "offset": 876,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "DRCF",
+      "len": 84,
+      "offset": 1136,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "FXmp",
+      "len": 6847,
+      "offset": 1260,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 12
+    },
+    {
+      "fourCC": "MCsL",
+      "len": 58,
+      "offset": 8116,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Sord",
+      "len": 24,
+      "offset": 1228,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "VWFI",
+      "len": 121,
+      "offset": 8890,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "VWSC",
+      "len": 5380,
+      "offset": 9020,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 14
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 11
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": -1
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 13
+    },
+    {
+      "fourCC": "Lctx",
+      "len": 108,
+      "offset": 8318,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CAS*",
+      "len": 4,
+      "offset": 8182,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Cinf",
+      "len": 28,
+      "offset": 8854,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 6
+    },
+    {
+      "fourCC": "Lnam",
+      "len": 69,
+      "offset": 8776,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Lscr",
+      "len": 334,
+      "offset": 8434,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 116,
+      "offset": 8194,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    }
+  ]
+}

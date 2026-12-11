@@ -1,0 +1,180 @@
+address,length,type,value,referenced_from_functions
+10008060,76,string,Internet Wizard  Version 1.00 Copyright (C) 1995 Blue Sky Software Corp.,
+10009028,16,string,Process32Next,10001050
+10009038,15,string,Process32First,10001050
+10009048,25,string,CreateToolhelp32Snapshot,10001050
+10009064,13,string,KERNEL32.DLL,10001050
+10009074,9,string,Netscape,10001050;10001bc0
+10009088,8,string,unknown,10001640
+10009090,11,string,id process,10001640
+1000909c,8,string,process,10001640
+100090a4,9,string,Counters,10001640
+100090b0,8,string,%s\%03x,10001640
+100090b8,53,string,software\microsoft\windows nt\currentversion\perflib,10001640
+100090f0,6,string,%s %s,10001a90
+10009124,8,string,Browser,10001bc0;10002160
+1000912c,15,string,\LocalServer32,10001db0
+1000913c,7,string,CLSID\,10001db0
+10009144,7,string,\CLSID,10001db0
+1000914c,17,string,Programs (*.exe),10002000
+10009168,24,string,Application Global Data,10002160
+10009194,8,string,|SYSTEM,10002300
+10009b34,13,string,kernel32.dll,100034ad
+10009b44,15,string,GetStringTypeA,100034ad
+10009b58,15,string,GetStringTypeW,100034ad
+10009b6d,6,string,null),10003704
+10009b7a,12,unicode,null),10003704
+1000a1d8,40,string,"R6002
+- floating point not loaded
+",
+1000a200,42,string,"R6008
+- not enough space for arguments
+",10004704;1000a3d4
+1000a22c,44,string,"R6009
+- not enough space for environment
+",10004704;1000a3dc
+1000a258,36,string,"
+abnormal program termination
+",
+1000a27c,44,string,"R6016
+- not enough space for thread data
+",
+1000a2a8,48,string,"R6017
+- unexpected multithread lock error
+",
+1000a2d8,36,string,"R6018
+- unexpected heap error
+",
+1000a2fc,44,string,"R6019
+- unable to open console device
+",
+1000a328,52,string,"R6024
+- not enough space for _onexit/atexit table",
+1000a35c,40,string,"R6025
+- pure virtual function call
+",
+1000a384,16,string,"DOMAIN error
+",
+1000a394,16,string,"SING error
+",
+1000a3a4,16,string,"TLOSS error
+",
+1000a3b8,16,string,runtime error ,
+1000ab9c,13,string,kernel32.dll,1000587a
+1000abac,13,string,LCMapStringA,1000587a
+1000abc0,13,string,LCMapStringW,1000587a
+1000b2ae,14,TerminatedCString,GetVersionExA,
+1000b2be,12,TerminatedCString,CloseHandle,
+1000b2cc,9,TerminatedCString,lstrcatA,
+1000b2d8,10,TerminatedCString,lstrcmpiA,
+1000b2e4,15,TerminatedCString,GetProcAddress,
+1000b2f6,17,TerminatedCString,GetModuleHandleA,
+1000b30a,9,TerminatedCString,lstrlenA,
+1000b316,20,TerminatedCString,WideCharToMultiByte,
+1000b32c,15,TerminatedCString,CreateProcessA,
+1000b33e,9,TerminatedCString,lstrcpyA,
+1000b34a,18,TerminatedCString,GetProfileStringA,
+1000b35c,13,TerminatedCString,KERNEL32.dll,
+1000b36c,17,TerminatedCString,EnumChildWindows,
+1000b380,9,TerminatedCString,IsIconic,
+1000b38c,11,TerminatedCString,ShowWindow,
+1000b39a,12,TerminatedCString,EnumWindows,
+1000b3a8,12,TerminatedCString,LoadStringA,
+1000b3b6,25,TerminatedCString,GetWindowThreadProcessId,
+1000b3d2,16,TerminatedCString,IsWindowVisible,
+1000b3e4,16,TerminatedCString,IsWindowEnabled,
+1000b3f6,15,TerminatedCString,GetWindowLongA,
+1000b408,15,TerminatedCString,GetWindowTextA,
+1000b41a,10,TerminatedCString,GetParent,
+1000b426,10,TerminatedCString,wsprintfA,
+1000b432,13,TerminatedCString,PostMessageA,
+1000b442,13,TerminatedCString,SendMessageA,
+1000b452,13,TerminatedCString,SetWindowPos,
+1000b462,16,TerminatedCString,DialogBoxParamA,
+1000b474,16,TerminatedCString,SetDlgItemTextA,
+1000b486,10,TerminatedCString,EndDialog,
+1000b492,11,TerminatedCString,MoveWindow,
+1000b4a0,17,TerminatedCString,GetSystemMetrics,
+1000b4b4,11,TerminatedCString,OffsetRect,
+1000b4c2,14,TerminatedCString,GetWindowRect,
+1000b4d2,12,TerminatedCString,MessageBoxA,
+1000b4de,11,TerminatedCString,USER32.dll,
+1000b4ec,17,TerminatedCString,GetOpenFileNameA,
+1000b4fe,13,TerminatedCString,comdlg32.dll,
+1000b50e,17,TerminatedCString,RegQueryValueExA,
+1000b522,14,TerminatedCString,RegOpenKeyExA,
+1000b532,12,TerminatedCString,RegCloseKey,
+1000b540,15,TerminatedCString,RegSetValueExA,
+1000b552,16,TerminatedCString,RegCreateKeyExA,
+1000b562,13,TerminatedCString,ADVAPI32.dll,
+1000b572,22,TerminatedCString,GetEnvironmentStrings,
+1000b58a,16,TerminatedCString,GetCommandLineA,
+1000b59c,11,TerminatedCString,GetVersion,
+1000b5aa,7,TerminatedCString,GetACP,
+1000b5b4,9,TerminatedCString,GetOEMCP,
+1000b5c0,10,TerminatedCString,GetCPInfo,
+1000b5cc,26,TerminatedCString,InitializeCriticalSection,
+1000b5e8,22,TerminatedCString,DeleteCriticalSection,
+1000b600,21,TerminatedCString,EnterCriticalSection,
+1000b618,21,TerminatedCString,LeaveCriticalSection,
+1000b630,12,TerminatedCString,ExitProcess,
+1000b63e,12,TerminatedCString,VirtualFree,
+1000b64c,13,TerminatedCString,VirtualAlloc,
+1000b65c,13,TerminatedCString,GetLastError,
+1000b66c,20,TerminatedCString,MultiByteToWideChar,
+1000b682,19,TerminatedCString,GetCurrentThreadId,
+1000b698,12,TerminatedCString,TlsSetValue,
+1000b6a6,9,TerminatedCString,TlsAlloc,
+1000b6b2,8,TerminatedCString,TlsFree,
+1000b6bc,12,TerminatedCString,TlsGetValue,
+1000b6ca,19,TerminatedCString,GetModuleFileNameA,
+1000b6e0,13,TerminatedCString,GetStdHandle,
+1000b6f0,12,TerminatedCString,GetFileType,
+1000b6fe,16,TerminatedCString,GetStartupInfoA,
+1000b710,10,TerminatedCString,WriteFile,
+1000b71c,15,TerminatedCString,SetFilePointer,
+1000b72e,13,TerminatedCString,SetStdHandle,
+1000b73e,17,TerminatedCString,FlushFileBuffers,
+1000b752,19,TerminatedCString,GetFileAttributesA,
+1000c082,13,TerminatedCString,inetwh32.dll,1000c00c
+1000c08f,22,TerminatedCString,BrowserNameFromSystem,1000c04c
+1000c0a5,20,TerminatedCString,BrowserNameFromUser,1000c050
+1000c0b9,18,TerminatedCString,FindActiveBrowser,1000c054
+1000c0cb,18,TerminatedCString,INETWH_Initialize,1000c058
+1000c0dd,5,TerminatedCString,Inet,1000c05c
+1000c0e2,9,TerminatedCString,Internet,1000c060
+1000c0eb,12,TerminatedCString,LDLLHandler,1000c064
+1000c0f7,14,TerminatedCString,LaunchBrowser,1000c068
+1000c105,17,TerminatedCString,StoreBrowserName,1000c06c
+1000e0d0,2,PascalUnicode,,
+1000e0d2,26,PascalUnicode,IEXPLORE.EXE,
+1000e0ec,26,PascalUnicode,NETSCAPE.EXE,
+1000e106,22,PascalUnicode,MOSAIC.EXE,
+1000e11c,34,PascalUnicode,Mosaic.MosaicCCI,
+1000e13e,106,PascalUnicode,Software\Microsoft\Windows\CurrentVersion\App Paths\,100014c0;10001db0
+1000e1a8,86,PascalUnicode,Software\Blue Sky Software\Internet Wizard,10001bc0;10002160
+1000e1fe,32,PascalUnicode,Internet Wizard,10002460
+1000e21e,74,PascalUnicode,Kan actieve programma's niet checken,
+1000e268,140,PascalUnicode,Kan NetScape niet starten met behulp van de informatie in de Registry,
+1000e2f4,158,PascalUnicode,Kan Internet Explorer niet starten met behulp van de informatie in de Registry,
+1000e392,136,PascalUnicode,Kan Mosaic niet starten met behulp van de informatie in de Registry,
+1000e41a,114,PascalUnicode,Kan de gekozen bestandsnaam niet in de Registry plaatsen,10002160
+1000e48c,78,PascalUnicode,Kan het gekozen programma niet starten,10001a90;10002240
+1000e4da,44,PascalUnicode,Kan de DLL niet laden,
+1000e506,300,PascalUnicode,Dit Help bestand is gemaakt met een andere versie van de Help Compiler dan de Internet Access Wizard vereist. Open de Internet Access wizard opnieuw.,10002220
+1000e634,26,PascalUnicode,NETSCAPE.EXE,
+1000e64e,36,PascalUnicode,Software\Classes\,10001db0
+1000e672,2,PascalUnicode,,
+1000e674,2,PascalUnicode,,
+1000e676,2,PascalUnicode,,
+1000e678,2,PascalUnicode,,
+1000e67a,2,PascalUnicode,,
+1000e67c,2,PascalUnicode,,
+1000e67e,2,PascalUnicode,,
+1000e680,2,PascalUnicode,,
+1000e682,2,PascalUnicode,,
+1000e684,2,PascalUnicode,,
+1000e686,2,PascalUnicode,,
+1000e688,2,PascalUnicode,,
+1000e68a,2,PascalUnicode,,
+1000e68c,2,PascalUnicode,,

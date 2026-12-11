@@ -1,0 +1,224 @@
+property pFS, pFH, pFrame, pSprite, pMem, pLocH, pWolkMem, pSND_Display, pSND_Plof, pEnableKassaButtonsFlag, pAudioFlag
+global gAppSettings
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 16 ........................... <the spriteNum of me>
+  [  4] setprop 15 .............................. set pSprite to the spriteNum of me
+  [  6] getprop 15 .............................. <pSprite>
+  [  8] pushint8 13 ............................. <13>
+  [ 10] get 6 ................................... <the locH of sprite pSprite>
+  [ 12] setprop 294 ............................. set pLocH to the locH of sprite pSprite
+  [ 15] getprop 15 .............................. <pSprite>
+  [ 17] pushint8 300 ............................ <300>
+  [ 20] inv ..................................... <-300>
+  [ 21] pushint8 13 ............................. <13>
+  [ 23] set 6 ................................... set the locH of sprite pSprite to -300
+  [ 25] getprop 15 .............................. <pSprite>
+  [ 27] pushint8 35 ............................. <35>
+  [ 29] get 6 ................................... <the memberNum of sprite pSprite>
+  [ 31] setlocal 0 .............................. set myMem to the memberNum of sprite pSprite
+  [ 33] getlocal 0 .............................. <myMem>
+  [ 35] pushint8 1 .............................. <1>
+  [ 37] add ..................................... <myMem + 1>
+  [ 38] setprop 340 ............................. set pWolkMem to myMem + 1
+  [ 41] getglobal 151 ........................... <gAppSettings>
+  [ 43] pushsymb 160 ............................ <#FE03_PATH_SNDFX>
+  [ 45] pusharglist 2 ........................... <gAppSettings, #FE03_PATH_SNDFX>
+  [ 47] extcall 150 ............................. <getaProp(gAppSettings, #FE03_PATH_SNDFX)>
+  [ 49] setlocal 8 .............................. set myPath to getaProp(gAppSettings, #FE03_PATH_SNDFX)
+  [ 51] getglobal 151 ........................... <gAppSettings>
+  [ 53] pushsymb 166 ............................ <#VOLUME_SNDFX>
+  [ 55] pusharglist 2 ........................... <gAppSettings, #VOLUME_SNDFX>
+  [ 57] extcall 150 ............................. <getaProp(gAppSettings, #VOLUME_SNDFX)>
+  [ 59] setlocal 16 ............................. set myLevel to getaProp(gAppSettings, #VOLUME_SNDFX)
+  [ 61] getlocal 8 .............................. <myPath>
+  [ 63] pushcons 0 .............................. <"LBDFX_01.wav">
+  [ 65] joinstr ................................. <myPath & "LBDFX_01.wav">
+  [ 66] pushzero ................................ <0>
+  [ 67] pusharglist 2 ........................... <myPath & "LBDFX_01.wav", 0>
+  [ 69] extcall 187 ............................. <dsNewSound(myPath & "LBDFX_01.wav", 0)>
+  [ 71] setprop 341 ............................. set pSND_Display to dsNewSound(myPath & "LBDFX_01.wav", 0)
+  [ 74] getlocal 8 .............................. <myPath>
+  [ 76] pushcons 8 .............................. <"LBDFX_02.wav">
+  [ 78] joinstr ................................. <myPath & "LBDFX_02.wav">
+  [ 79] pushzero ................................ <0>
+  [ 80] pusharglist 2 ........................... <myPath & "LBDFX_02.wav", 0>
+  [ 82] extcall 187 ............................. <dsNewSound(myPath & "LBDFX_02.wav", 0)>
+  [ 84] setprop 342 ............................. set pSND_Plof to dsNewSound(myPath & "LBDFX_02.wav", 0)
+  [ 87] getprop 341 ............................. <pSND_Display>
+  [ 90] getlocal 16 ............................. <myLevel>
+  [ 92] pusharglistnoret 2 ...................... <pSND_Display, myLevel>
+  [ 94] extcall 188 ............................. dsSetVolume(pSND_Display, myLevel)
+  [ 96] getlocal 8 .............................. <myPath>
+  [ 98] pushcons 16 ............................. <"LBDFX_02.wav">
+  [100] joinstr ................................. <myPath & "LBDFX_02.wav">
+  [101] pushzero ................................ <0>
+  [102] pusharglist 2 ........................... <myPath & "LBDFX_02.wav", 0>
+  [104] extcall 187 ............................. <dsNewSound(myPath & "LBDFX_02.wav", 0)>
+  [106] setprop 342 ............................. set pSND_Plof to dsNewSound(myPath & "LBDFX_02.wav", 0)
+  [109] pushzero ................................ <0>
+  [110] setprop 24 .............................. set pFS to 0
+  [112] pushzero ................................ <0>
+  [113] pushsymb 21 ............................. <#addChannel>
+  [115] pushsymb 279 ............................ <#LBD>
+  [118] getprop 15 .............................. <pSprite>
+  [120] pusharglistnoret 4 ...................... <0, #addChannel, #LBD, pSprite>
+  [122] extcall 20 .............................. sendSprite(0, #addChannel, #LBD, pSprite)
+  [124] ret
+end
+
+on exitFrame me
+  [  0] getprop 24 .............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [ 10] ............................ if not pFS then / else
+  [  6] ret ..................................... exit
+  [  7] jmp [191]
+  [ 10] getprop 24 .............................. <pFS>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] eq ...................................... <pFS = 1>
+  [ 15] jmpifz [108] ............................ if pFS = 1 then / else
+  [ 18] getprop 297 ............................. <pFrame>
+  [ 21] pushint8 1 .............................. <1>
+  [ 23] eq ...................................... <pFrame = 1>
+  [ 24] jmpifz [ 52] ............................ if pFrame = 1 then / else
+  [ 27] getprop 343 ............................. <pAudioFlag>
+  [ 30] jmpifz [ 40] ............................ if pAudioFlag then
+  [ 33] getprop 342 ............................. <pSND_Plof>
+  [ 36] pusharglistnoret 1 ...................... <pSND_Plof>
+  [ 38] extcall 190 ............................. dsPlay(pSND_Plof)
+  [ 40] getprop 15 .............................. <pSprite>
+  [ 42] getprop 340 ............................. <pWolkMem>
+  [ 45] pushint8 35 ............................. <35>
+  [ 47] set 6 ................................... set the memberNum of sprite pSprite to pWolkMem
+  [ 49] jmp [105]
+  [ 52] getprop 297 ............................. <pFrame>
+  [ 55] pushint8 2 .............................. <2>
+  [ 57] eq ...................................... <pFrame = 2>
+  [ 58] jmpifz [ 76] ............................ if pFrame = 2 then / else
+  [ 61] getprop 15 .............................. <pSprite>
+  [ 63] getprop 340 ............................. <pWolkMem>
+  [ 66] pushint8 1 .............................. <1>
+  [ 68] add ..................................... <pWolkMem + 1>
+  [ 69] pushint8 35 ............................. <35>
+  [ 71] set 6 ................................... set the memberNum of sprite pSprite to pWolkMem + 1
+  [ 73] jmp [105]
+  [ 76] getprop 297 ............................. <pFrame>
+  [ 79] pushint8 3 .............................. <3>
+  [ 81] eq ...................................... <pFrame = 3>
+  [ 82] jmpifz [105] ............................ if pFrame = 3 then
+  [ 85] getprop 15 .............................. <pSprite>
+  [ 87] pushint8 300 ............................ <300>
+  [ 90] inv ..................................... <-300>
+  [ 91] pushint8 13 ............................. <13>
+  [ 93] set 6 ................................... set the locH of sprite pSprite to -300
+  [ 95] pushzero ................................ <0>
+  [ 96] setprop 24 .............................. set pFS to 0
+  [ 98] pushzero ................................ <0>
+  [ 99] pushsymb 115 ............................ <#EventDone>
+  [101] pusharglistnoret 2 ...................... <0, #EventDone>
+  [103] extcall 20 .............................. sendSprite(0, #EventDone)
+  [105] jmp [191]
+  [108] getprop 24 .............................. <pFS>
+  [110] pushint8 2 .............................. <2>
+  [112] eq ...................................... <pFS = 2>
+  [113] jmpifz [191] ............................ if pFS = 2 then
+  [116] getprop 15 .............................. <pSprite>
+  [118] pushint8 13 ............................. <13>
+  [120] get 6 ................................... <the locH of sprite pSprite>
+  [122] setlocal 0 .............................. set myLocH to the locH of sprite pSprite
+  [124] getprop 344 ............................. <pEnableKassaButtonsFlag>
+  [127] not ..................................... <not pEnableKassaButtonsFlag>
+  [128] jmpifz [154] ............................ if not pEnableKassaButtonsFlag then
+  [131] getprop 15 .............................. <pSprite>
+  [133] pushint8 11 ............................. <11>
+  [135] get 6 ................................... <the left of sprite pSprite>
+  [137] pushzero ................................ <0>
+  [138] gt ...................................... <the left of sprite pSprite > 0>
+  [139] jmpifz [154] ............................ if the left of sprite pSprite > 0 then
+  [142] pushint8 1 .............................. <1>
+  [144] setprop 344 ............................. set pEnableKassaButtonsFlag to 1
+  [147] pushzero ................................ <0>
+  [148] pushsymb 126 ............................ <#enable_Kassa>
+  [150] pusharglistnoret 2 ...................... <0, #enable_Kassa>
+  [152] extcall 20 .............................. sendSprite(0, #enable_Kassa)
+  [154] getlocal 0 .............................. <myLocH>
+  [156] pushint8 530 ............................ <530>
+  [159] lt ...................................... <myLocH < 530>
+  [160] jmpifz [181] ............................ if myLocH < 530 then / else
+  [163] getlocal 0 .............................. <myLocH>
+  [165] pushint8 6 .............................. <6>
+  [167] add ..................................... <myLocH + 6>
+  [168] setlocal 0 .............................. set myLocH to myLocH + 6
+  [170] getprop 15 .............................. <pSprite>
+  [172] getlocal 0 .............................. <myLocH>
+  [174] pushint8 13 ............................. <13>
+  [176] set 6 ................................... set the locH of sprite pSprite to myLocH
+  [178] jmp [191]
+  [181] pushzero ................................ <0>
+  [182] setprop 24 .............................. set pFS to 0
+  [184] pushzero ................................ <0>
+  [185] pushsymb 115 ............................ <#EventDone>
+  [187] pusharglistnoret 2 ...................... <0, #EventDone>
+  [189] extcall 20 .............................. sendSprite(0, #EventDone)
+  [191] getprop 297 ............................. <pFrame>
+  [194] pushint8 1 .............................. <1>
+  [196] add ..................................... <pFrame + 1>
+  [197] setprop 297 ............................. set pFrame to pFrame + 1
+  [200] ret
+end
+
+on display me
+  [  0] getprop 15 .............................. <pSprite>
+  [  2] getprop 294 ............................. <pLocH>
+  [  5] pushint8 13 ............................. <13>
+  [  7] set 6 ................................... set the locH of sprite pSprite to pLocH
+  [  9] ret
+end
+
+on Plof me, wFlag
+  [  0] getparam 8 .............................. <wFlag>
+  [  2] setprop 343 ............................. set pAudioFlag to wFlag
+  [  5] pushint8 1 .............................. <1>
+  [  7] setprop 24 .............................. set pFS to 1
+  [  9] pushint8 1 .............................. <1>
+  [ 11] setprop 297 ............................. set pFrame to 1
+  [ 14] ret
+end
+
+on halt me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 24 .............................. set pFS to 0
+  [  3] ret
+end
+
+on roll me
+  [  0] getprop 15 .............................. <pSprite>
+  [  2] pushzero ................................ <0>
+  [  3] getprop 17 .............................. <pMem>
+  [  5] pusharglist 1 ........................... <pMem>
+  [  7] extcall 78 .............................. <member pMem>
+  [  9] getobjprop 346 .......................... <the width of member pMem>
+  [ 12] pushint8 2 .............................. <2>
+  [ 14] div ..................................... <the width of member pMem / 2>
+  [ 15] sub ..................................... <0 - (the width of member pMem / 2)>
+  [ 16] pushint8 2 .............................. <2>
+  [ 18] sub ..................................... <0 - (the width of member pMem / 2) - 2>
+  [ 19] pushint8 13 ............................. <13>
+  [ 21] set 6 ................................... set the locH of sprite pSprite to 0 - (the width of member pMem / 2) - 2
+  [ 23] pushzero ................................ <0>
+  [ 24] setprop 344 ............................. set pEnableKassaButtonsFlag to 0
+  [ 27] pushint8 2 .............................. <2>
+  [ 29] setprop 24 .............................. set pFS to 2
+  [ 31] ret
+end
+
+on setMem me, wMem
+  [  0] getparam 8 .............................. <wMem>
+  [  2] setprop 17 .............................. set pMem to wMem
+  [  4] getprop 15 .............................. <pSprite>
+  [  6] getprop 17 .............................. <pMem>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 12] ret
+end

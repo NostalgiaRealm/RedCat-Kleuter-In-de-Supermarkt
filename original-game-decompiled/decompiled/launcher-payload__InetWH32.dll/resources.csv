@@ -1,0 +1,4 @@
+type,name,lang,size,file,note
+DIALOG,101,1033,628,resources/DIALOG/DIALOG_101_1033.bin,
+STRING,1,1033,1378,resources/STRING/STRING_1_1033.bin,
+STRING,2,1033,90,resources/STRING/STRING_2_1033.bin,

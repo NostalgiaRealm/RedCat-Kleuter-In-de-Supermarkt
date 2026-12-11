@@ -1,0 +1,72 @@
+property pPath_Audio_Music, pPath_Audio_Voice, pPath_Audio_SndFx, pLevel_Audio_Music, pLevel_Audio_Voice, pLevel_Audio_SndFx, pMusic
+
+on new me
+  [  0] getparam 0 .............................. <me>
+  [  2] pusharglistnoret 1 ...................... <me>
+  [  4] extcall 24 .............................. return me
+  [  6] ret
+end
+
+on init me
+  [  0] pushsymb 8 .............................. <#gAppSettings>
+  [  2] pushsymb 26 ............................. <#MNU_PATH_MUSIC>
+  [  4] pusharglist 2 ........................... <gAppSettings, #MNU_PATH_MUSIC>
+  [  6] pushvarref 7 ............................ <getaProp>
+  [  8] objcallv4 1 ............................. <getaProp(gAppSettings, #MNU_PATH_MUSIC)>
+  [ 10] setprop 25 .............................. set pPath_Audio_Music to getaProp(gAppSettings, #MNU_PATH_MUSIC)
+  [ 12] pushsymb 8 .............................. <#gAppSettings>
+  [ 14] pushsymb 28 ............................. <#MNU_PATH_VOICE>
+  [ 16] pusharglist 2 ........................... <gAppSettings, #MNU_PATH_VOICE>
+  [ 18] pushvarref 7 ............................ <getaProp>
+  [ 20] objcallv4 1 ............................. <getaProp(gAppSettings, #MNU_PATH_VOICE)>
+  [ 22] setprop 27 .............................. set pPath_Audio_Voice to getaProp(gAppSettings, #MNU_PATH_VOICE)
+  [ 24] pushsymb 8 .............................. <#gAppSettings>
+  [ 26] pushsymb 30 ............................. <#MNU_PATH_SNDFX>
+  [ 28] pusharglist 2 ........................... <gAppSettings, #MNU_PATH_SNDFX>
+  [ 30] pushvarref 7 ............................ <getaProp>
+  [ 32] objcallv4 1 ............................. <getaProp(gAppSettings, #MNU_PATH_SNDFX)>
+  [ 34] setprop 29 .............................. set pPath_Audio_SndFx to getaProp(gAppSettings, #MNU_PATH_SNDFX)
+  [ 36] pushsymb 8 .............................. <#gAppSettings>
+  [ 38] pushsymb 32 ............................. <#VOLUME_MUSIC>
+  [ 40] pusharglist 2 ........................... <gAppSettings, #VOLUME_MUSIC>
+  [ 42] pushvarref 7 ............................ <getaProp>
+  [ 44] objcallv4 1 ............................. <getaProp(gAppSettings, #VOLUME_MUSIC)>
+  [ 46] setprop 31 .............................. set pLevel_Audio_Music to getaProp(gAppSettings, #VOLUME_MUSIC)
+  [ 48] pushsymb 8 .............................. <#gAppSettings>
+  [ 50] pushsymb 34 ............................. <#VOLUME_VOICE>
+  [ 52] pusharglist 2 ........................... <gAppSettings, #VOLUME_VOICE>
+  [ 54] pushvarref 7 ............................ <getaProp>
+  [ 56] objcallv4 1 ............................. <getaProp(gAppSettings, #VOLUME_VOICE)>
+  [ 58] setprop 33 .............................. set pLevel_Audio_Voice to getaProp(gAppSettings, #VOLUME_VOICE)
+  [ 60] pushsymb 8 .............................. <#gAppSettings>
+  [ 62] pushsymb 36 ............................. <#VOLUME_SNDFX>
+  [ 64] pusharglist 2 ........................... <gAppSettings, #VOLUME_SNDFX>
+  [ 66] pushvarref 7 ............................ <getaProp>
+  [ 68] objcallv4 1 ............................. <getaProp(gAppSettings, #VOLUME_SNDFX)>
+  [ 70] setprop 35 .............................. set pLevel_Audio_SndFx to getaProp(gAppSettings, #VOLUME_SNDFX)
+  [ 72] pusharglistnoret 0 ...................... <>
+  [ 74] extcall 37 .............................. dsOpen()
+  [ 76] getprop 25 .............................. <pPath_Audio_Music>
+  [ 78] pushsymb 8 .............................. <#gAppSettings>
+  [ 80] pushsymb 40 ............................. <#MNU_FILE_MUSIC>
+  [ 82] pusharglist 2 ........................... <gAppSettings, #MNU_FILE_MUSIC>
+  [ 84] pushvarref 7 ............................ <getaProp>
+  [ 86] objcallv4 1 ............................. <getaProp(gAppSettings, #MNU_FILE_MUSIC)>
+  [ 88] joinstr ................................. <pPath_Audio_Music & getaProp(gAppSettings, #MNU_FILE_MUSIC)>
+  [ 89] pushzero ................................ <0>
+  [ 90] pusharglist 2 ........................... <pPath_Audio_Music & getaProp(gAppSettings, #MNU_FILE_MUSIC), 0>
+  [ 92] extcall 39 .............................. <dsNewSound(pPath_Audio_Music & getaProp(gAppSettings, #MNU_FILE_MUSIC), 0)>
+  [ 94] setprop 38 .............................. set pMusic to dsNewSound(pPath_Audio_Music & getaProp(gAppSettings, #MNU_FILE_MUSIC), 0)
+  [ 96] getprop 38 .............................. <pMusic>
+  [ 98] pushint8 1 .............................. <1>
+  [100] pusharglistnoret 2 ...................... <pMusic, 1>
+  [102] extcall 41 .............................. dsSetLoop(pMusic, 1)
+  [104] getprop 38 .............................. <pMusic>
+  [106] getprop 31 .............................. <pLevel_Audio_Music>
+  [108] pusharglistnoret 2 ...................... <pMusic, pLevel_Audio_Music>
+  [110] extcall 42 .............................. dsSetVolume(pMusic, pLevel_Audio_Music)
+  [112] getprop 38 .............................. <pMusic>
+  [114] pusharglistnoret 1 ...................... <pMusic>
+  [116] extcall 43 .............................. dsPlay(pMusic)
+  [118] ret
+end

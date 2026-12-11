@@ -1,0 +1,138 @@
+address,length,type,value,referenced_from_functions
+1008:003e,16,string,thk_ThunkData32,
+1010:0016,20,string,thkBack_ThunkData32,
+1028:0012,13,string,xobglu32.DLL,
+1028:001f,13,string,xobglu16.DLL,
+1028:002c,54,string,"
+In 16bit DllEntryPoint: thkThunkConnect16 ret FALSE",
+1028:0062,13,string,xobglu32.dll,
+1028:006f,13,string,xobglu16.dll,
+1028:007c,28,string,"
+thkBack_Connect16 failed.",
+1028:009a,33,string,"Found a master pointer at: %ld
+",
+1028:00bb,40,string,"FAILED to find a free master pointer.
+",
+1028:00e3,27,string,"Master Pointer is: 0x%lX
+",
+1028:00fe,27,string,"FAILED to get a selector
+",
+1028:0119,39,string,"AllocMasterPtr
+32-bit: 0x%lX -> 0x%lX",
+1028:0140,35,string,"16-bit handle is: 0x%lX -> 0x%lX
+",
+1028:0163,42,string,"  Got passed: 0x%lx
+  Returning: 0x%lX
+",
+1028:018d,11,string,XMethTable,
+1028:0198,22,string,"Entered: xmem_New16
+",
+1028:01ae,26,string,"Entered: xmem_Dispose16
+",
+1028:01c8,26,string,"Entered: xmem_SetSize16
+",
+1028:01e2,26,string,"Entered: xmem_GetSize16
+",
+1028:01fc,23,string,"Entered: xmem_Lock16
+",
+1028:0213,74,string,"32bit info: 0x%lX -> 0x%lX
+16bit info: %lX -> %lX
+Base: %lX
+Limit: %lX",
+1028:025d,25,string,"Entered: xmem_Unlock16
+",
+1028:0276,24,string,"Entered: xmem_Clone16
+",
+1028:028e,28,string,"Entered: xmem_AppendPtr16
+",
+1028:02aa,23,string,"Entered: xmem_Eqal16
+",
+1028:02c1,23,string,"Entered: xmem_Copy16
+",
+1028:02d8,26,string,"Entered: xmem_ZeroPtr16
+",
+1028:02f2,26,string,"Entered: xstring_New16
+",
+1028:0388,29,string,"Entered ThunkCallGeneral16
+",
+1028:03a5,40,string,Got a master Ptr for the instance data.,
+1028:03cd,34,string,"
+Out of Selectors.  Call failed.",
+1028:03ef,22,string,Converting string ptr,
+1028:0405,20,string,Converting a handle,
+1028:0419,17,string,Handle Size: %ld,
+1028:042a,30,string,"Failed to alloc a selector.
+",
+1028:0448,26,string,"Not returning a handle.
+",
+1028:0462,30,string,"Leaving ThunkCallGeneral16.
+",
+1028:0480,27,string,"Entered ThunkCallFixed16
+",
+1028:049b,45,string,"  32bitHandle: 0x%lX
+  16bitHandle: 0x%lX
+",
+1028:04c8,34,string,"
+Out of Selectors.  Call failed.",
+1028:04ea,30,string,"Failed to alloc a selector.
+",
+1028:0508,35,string,"Calling a procedure with no args.
+",
+1028:052b,50,string,"Returning a Handle, and freeing the master ptr.
+",
+1028:055d,26,string,"Not returning a handle.
+",
+1028:0577,29,string,"Leaving ThunkCallFixed16.
+",
+1028:090a,26,string,"R6000
+- stack overflow
+",1018:0e3c
+1028:0926,31,string,"R6003
+- integer divide by 0
+",
+1028:0947,44,string,"R6009
+- not enough space for environment
+",
+1028:0975,33,string,"R6018
+- unexpected heap error
+",
+1028:099d,16,string,run-time error ,
+1028:09af,47,string,"M6101: MATH
+- floating-point error: invalid
+",
+1028:09e0,48,string,"M6102: MATH
+- floating-point error: denormal
+",
+1028:0a12,51,string,"M6103: MATH
+- floating-point error: divide by 0
+",
+1028:0a47,48,string,"M6104: MATH
+- floating-point error: overflow
+",
+1028:0a79,49,string,"M6105: MATH
+- floating-point error: underflow
+",
+1028:0aac,47,string,"M6106: MATH
+- floating-point error: inexact
+",
+1028:0add,50,string,"M6107: MATH
+- floating-point error: unemulated
+",
+1028:0b11,51,string,"M6108: MATH
+- floating-point error: square root
+",
+1028:0b46,56,string,"M6109: MATH
+- floating-point error: integer overflow
+",
+1028:0b80,54,string,"M6110: MATH
+- floating-point error: stack overflow
+",
+1028:0bb8,55,string,"M6111: MATH
+- floating-point error: stack underflow
+",
+1028:0bf1,60,string,"M6100: MATH
+- floating-point error: explicitly generated
+",
+1028:0c2f,45,string,"R6002
+- floating-point support not loaded
+",

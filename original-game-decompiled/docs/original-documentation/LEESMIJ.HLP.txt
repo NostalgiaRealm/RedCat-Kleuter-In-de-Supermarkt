@@ -1,0 +1,1169 @@
+; Text extracted from LEESMIJ.HLP by winhelp_to_text.py. Formatting, hotspots and pictures omitted.
+; WinHelp version 1.33, flags 0, internal files: |CF1, |CONTEXT, |CTXOMAP, |FONT, |KWBTREE, |KWDATA, |KWMAP, |SYSTEM, |TOPIC, |TTLBTREE, |bm0
+
+
+===== TOPIC 1: Welkom bij de leesmij =====
+
+
+Welkom bij de leesmij 
+
+
+
+Wie is RedCat ? 
+
+RedCat is een jonge stoere kater, die altijd op zoek is naar avontuur. Nieuwsgierig als hij is onderzoekt RedCat alles wat er in de buurt is te zien. Op zijn tochten komt hij altijd weer Brutus en Max tegen die kattenkwaad willen gaan uithalen. Brutus is een niet al te slimme bulldog en Max is een beetje een geniepige muis. Hoewel ze niet echt vriendjes zijn, gaat RedCat ze wel helpen als ze er weer eens een rommeltje van hebben gemaakt. 
+
+
+
+Wat is RedCat Kleuter ?
+
+
+
+RedCat Kleuter is een edutainment titel van Davilex Software. De spelletjes zijn erop gericht om verantwoorde educatieve software te bieden met een stevige dosis plezier. Zo leert het kind, terwijl het een leuk spel speelt! In de vrolijk vormgegeven spelomgeving doet het kind ervaring op die bijdraagt aan de algehele ontwikkeling. RedCat Kleuter sluit aan bij het kennisniveau van kinderen in de leeftijdgroep van 3 t/m 6 jaar. 
+
+
+
+
+Er is ook een RedCat reeks voor kinderen van 6 t/m 12 jaar.
+
+
+
+
+===== TOPIC 2: Na installatie van DirectX heb ik geen beeld meer in Windows. =====
+
+
+Na installatie van DirectX heb ik geen beeld meer in Windows.
+
+
+
+
+
+Probleem: 
+
+Na installatie van DirectX
+â
+ werkt het beeld onder Windows 95/98 niet meer.
+
+
+
+Oplossing: 
+
+
+
+Tijdens de installatie van DirectX zijn onder andere nieuwe (algemene) stuurprogramma
+’
+s voor uw videokaart ge
+ï
+nstalleerd. Kennelijk werken deze nieuwe stuurprogramma
+’
+s niet goed samen met de videokaart van uw computer.
+
+
+
+De meeste fabrikanten van videokaarten plaatsen nieuwe stuurprogramma
+’
+s (aangepast aan de nieuwe versie van DirectX) op het Internet. Ook uw hardwareleverancier kan u van een nieuw stuurprogramma voorzien.
+
+
+
+Zie hiervoor vraag: 
+
+DirectX stuurprogramma's
+
+ 
+
+
+
+In het geval dat u geen nieuwe stuurprogramma
+’
+s kunt bemachtigen, kunt u de originele stuurprogramma
+’
+s voor uw videokaart terugplaatsen.
+
+
+
+Ga hiervoor als volgt te werk:
+
+
+
+1.
+Plaats de programma cd-rom in het cd-romstation.
+
+
+
+2.
+Open via 
+Start/Uitvoeren
+ het venster 
+Uitvoeren
+.
+
+
+
+3.
+Typ als opdrachtregel in: 
+
+X:\DXSETUP\DIRECTX\DXSETUP
+
+(X staat hierbij voor de letter van uw cd-romstation)
+
+
+en klik op 
+OK
+.
+
+
+
+4.
+Klik op de knop 
+Beelschermstuurprogramma's terugzetten 
+en volg de aanwijzingen van het setup-programma. 
+
+
+
+
+===== TOPIC 3: Welke versie videokaart stuurprogramma's zijn er geïnstalleerd? =====
+
+
+Welke versie videokaart stuurprogramma's zijn er geïnstalleerd?
+
+
+
+Om de juiste stuurprogramma
+’
+s voor uw videokaart te kunnen vinden, is het van belang te weten welke videokaart u heeft en welke versie stuurprogramma
+’
+s u heeft geïnstalleerd.
+U kunt dit op de volgende manier nagaan:
+
+
+
+
+1.
+U gaat naar 
+Start/Instellingen/Configuratiescherm
+.
+2.
+Dubbelklik op 
+Systeem
+.
+3.
+Klik op het tabblad 
+Apparaatbeheer
+.
+4.
+Open de lijst 'Beeldschermadapters' (klik op [+]).
+5.
+Klik op de daaronder vermelde adapter en klik op 
+Eigenschappen
+.
+6.
+In het tabblad 
+Algemeen
+ staat nu merk en type videokaart. Noteer deze.
+7.
+Klik op het tabblad 
+Stuurprogramma's
+.
+8.
+Noteer hieruit 'Datum
+'
+ en 'Versienummer
+'
+
+
+
+
+
+U bent nu in het bezit van alle informatie die nodig is om nieuwe stuurprogramma
+’
+s te vinden.
+
+
+
+
+Met deze informatie kunt u contact opnemen met de leverancier of producent van de videokaart om te controleren of u over de meest recente versie van de stuurprogramma's beschikt. 
+De stuurprogramma's zijn meestal gratis te downloaden vanaf de internetsite van de producent en/of leverancier van de videokaart.
+
+
+
+
+===== TOPIC 4: Wat is DirectX? =====
+
+
+Wat is DirectX?
+
+
+
+
+DirectX is een ondersteunend programma, bestaande uit een verzameling API
+’
+s (Application Programming Interface), die door software-ontwikkelaars gebruikt worden om de benodigde hardware, bijvoorbeeld uw geluidskaart, aan te spreken.
+
+Microsoft heeft DirectX ontwikkeld omdat het rechtstreeks aanspreken van hardware, zoals de video- en geluidskaart, onder Windows 95/98 nog nauwelijks toegestaan is (om de stabiliteit van Windows zoveel mogelijk te waarborgen).
+
+
+
+
+DirectX bestaat uit een aantal afzonderlijke componenten (allen API
+’
+s), met ieder hun eigen taak en stukje aan te sturen hardware: 
+
+
+
+
+§
+
+Direct 3D (3D-beelden) 
+
+
+
+§
+
+DirectAnimation (animaties) 
+
+
+
+§
+
+DirectDraw (beeldweergave) 
+
+
+
+§
+
+DirectInput (invoerapparatuur) 
+
+
+
+§
+
+DirectPlay (spellen) 
+
+
+
+§
+
+DirectSound en DirectSound 3D (geluidskaarten) 
+
+
+
+§
+
+DirectShow (afspelen van audio en video, inclusief MPEG, WAV, AVI en Apple QuickTime).
+
+
+
+§
+
+DirectShow stond tot kort bekend als ActiveMovie.
+
+
+
+DirectX is geoptimaliseerd voor verbeterde prestaties en om gebruik te maken van nieuwe hardware zoals AGP (Direct3D en DirectDraw), DVD en MMX (DirectDraw en DirectShow).
+
+
+
+
+===== TOPIC 5: DirectX stuurprogramma's =====
+
+
+DirectX stuurprogramma's
+
+
+
+RedCat maakt gebruik van DirectX dat wordt uitgegeven door Microsoft. Om goed te kunnen werken adviseren wij u de meest recente stuurprogramma
+’
+s te gebruiken.
+
+
+
+
+Voor uw gemak staan op de RedCat cd-rom een aantal stuurprogramma
+’
+s voor veel gebruikte videokaarten en geluidskaarten. U vindt deze in de directory 
+Helpdesk
+ op de cd-rom. 
+
+Mochten de stuurprogramma
+’
+s van uw videokaart of geluidskaart hier niet bij staan, dan kunt u zoeken naar de DirectX Homepage op 
+
+http://www.microsoft.com/directx/default.asp
+
+.
+Hier treft u de laatste informatie aan over alle door Microsoft DirectX ondersteunde stuurprogramma
+’
+s.
+
+
+
+
+Door Microsoft DirectX ondersteunde videokaart stuurprogramma
+’
+s:
+
+
+http://www.microsoft.com/directx/overview/hardware/vidcardlist.asp
+
+ 
+Door Microsoft DirectX ondersteunde geluidskaart stuurprogramma
+’
+s:
+
+
+http://www.microsoft.com/directx/overview/hardware/soundcardlist.asp
+
+ 
+
+
+
+
+===== TOPIC 6: Hoe (her)installeer ik Microsoft DirectX? =====
+
+
+Hoe (her)installeer ik Microsoft DirectX?
+
+
+
+
+
+U kunt op de volgende manier DirectX (her)installeren:
+
+
+
+
+
+1.
+Plaats de programma cd-rom in het cd-romstation.
+
+
+
+2.
+Open via 
+Start/Uitvoeren
+ het venster 
+Uitvoeren
+.
+
+
+
+3.
+Typ de opdracht: 
+
+X:\Dxsetup\Directx\Dxsetup
+
+en druk op 
+OK
+. 
+(X:\ staat hierbij voor de aanduiding van uw cd-romstation).
+
+
+
+4.
+Kies voor de optie 'DirectX (opnieuw) installeren' en volg de aanwijzingen van de setup wizard.
+
+
+
+Let op!
+ Tijdens de installatie kunt u de melding krijgen dat er oudere stuurprogramma's op uw systeem aanwezig zijn. Op de vraag of deze stuurprogramma's overschreven moeten worden, antwoordt u 
+Ja
+.
+
+
+
+5.
+Start Windows opnieuw door op 
+OK
+ te klikken. 
+
+
+
+
+===== TOPIC 7: Na installatie van DirectX heb ik geen geluid meer in Windows. =====
+
+
+Na installatie van DirectX heb ik geen geluid meer in Windows.
+
+
+
+
+
+Probleem: 
+
+Na installatie van DirectX
+â
+ werkt het geluid onder Windows 95/98 niet meer.
+
+
+
+Oplossing
+: 
+
+
+
+Tijdens de installatie van DirectX zijn onder andere nieuwe (algemene) stuurprogramma
+’
+s voor uw geluidskaart ge
+ï
+nstalleerd. Kennelijk werken deze nieuwe stuurprogramma
+’
+s niet goed samen met de geluidskaart van uw computer.
+
+
+
+De meeste fabrikanten van geluidskaarten plaatsen nieuwe stuurprogramma
+’
+s (aangepast aan de nieuwe versie van DirectX) op het Internet. Ook uw hardwareleverancier kan u van een nieuw stuurprogramma voorzien.
+
+
+
+Zie hiervoor vraag: 
+
+DirectX stuurprogramma's
+
+ 
+
+
+
+In het geval dat u geen nieuwe stuurprogramma
+’
+s kunt bemachtigen, kunt u de originele stuurprogramma
+’
+s voor uw geluidskaart terugplaatsen.
+
+
+
+Ga hiervoor als volgt te werk:
+
+
+
+1.
+Plaats de programma cd-rom in het cd-romstation.
+
+
+
+1.
+Open via 
+Start/Uitvoeren
+ het venster 
+Uitvoeren
+.
+
+
+
+2.
+Typ als opdrachtregel in: 
+
+X:\DXSETUP\DIRECTX\DXSETUP
+
+(X staat hierbij voor de letter van uw cd-romstation)
+
+
+en klik op 
+OK
+.
+
+
+
+3.
+Klik op de knop 
+Geluidsstuurprogramma
+’
+s terugzetten
+ en volg de aanwijzingen van het setup-programma. 
+
+
+
+
+===== TOPIC 8: Als ik RedCat opstart, heb ik geen geluid. =====
+
+
+Als ik RedCat opstart, heb ik geen geluid.
+
+
+
+Waarschijnlijk zijn de geïnstalleerde geluidskaart stuurprogramma
+’
+s op uw computer verouderd of niet goed geïnstalleerd. Herinstalleer DirectX. Als dit nog niet werkt, zoek en installeer dan nieuwe stuurprogramma
+’
+s voor uw geluidskaart.
+
+
+
+
+Zie ook vraag: 
+
+Hoe (her)installeer ik Microsoft DirectX?
+
+ 
+
+
+
+Zie ook vraag: 
+
+DirectX stuurprogramma's
+
+ 
+
+
+
+Zie ook vraag: 
+
+Welke versie geluidskaart stuurprogramma's zijn er geïnstalleerd?
+
+ 
+
+
+
+
+===== TOPIC 9: Welke versie geluidskaart stuurprogramma's zijn er geïnstalleerd? =====
+
+
+Welke versie geluidskaart stuurprogramma's zijn er geïnstalleerd?
+
+
+
+Om de juiste stuurprogramma
+’
+s voor uw geluidskaart te kunnen vinden, is het van belang te weten welke geluidskaart u heeft en welke versie stuurprogramma
+’
+s u heeft geïnstalleerd.
+U kunt dit op de volgende manier nagaan:
+
+
+
+1.
+U gaat naar 
+Start/Instellingen/Configuratiescherm
+.
+2.
+Dubbelklik op 
+Systeem
+.
+3.
+Klik op het tabblad 
+Apparaatbeheer
+.
+4.
+Open de lijst 'Besturing voor geluid, video en spelletjes' (klik op [+]).
+5.
+Klik op de daaronder vermelde geluidsadapter en klik op 
+Eigenschappen
+.
+6.
+In het tabblad 
+Algemeen
+ staat nu merk en type geluidskaart. Noteer deze.
+7.
+Klik op het tabblad 
+Stuurprogramma's
+.
+8.
+Noteer hieruit 'Datum
+'
+ en 'Versienummer
+'
+
+
+
+
+U bent nu in het bezit van alle informatie die nodig is om nieuwe stuurprogramma
+’
+s te vinden.
+
+
+
+
+Met deze informatie kunt u contact opnemen met de leverancier of producent van de geluidskaart om te controleren of u over de meest recente versie van de stuurprogramma's beschikt. 
+De stuurprogramma's zijn meestal gratis te downloaden vanaf de internetsite van de producent en/of leverancier van de geluidskaart.
+
+
+
+
+
+===== TOPIC 10: Corrupt installation detected =====
+
+
+Corrupt installation detected
+
+
+
+
+De melding "Corrupt installation detected" wordt waarschijnlijk veroorzaakt door een tekort aan harde schijfruimte.
+
+U kunt het probleem oplossen door ruimte vrij te maken op de harde schijf.
+Houdt u rekening met het volgende:
+
+
+
+1.
+Er minimaal 40 MB vrije schijfruimte aanwezig dient te zijn voor het spel zelf.
+
+
+
+2.
+Er minimaal 15 MB vrije schijfruimte aanwezig dient te zijn voor de installatie van DirectX.
+
+
+
+3.
+Een groot gedeelte van de bestanden in de directory van Windows zal worden geïnstalleerd. U dient dus altijd voldoende ruimte op C: beschikbaar te hebben.
+
+
+
+Als DirectX al op de computer geïnstalleerd is, is het bij problemen raadzaam om DirectX nogmaals te installeren. Hiervoor gaat u als volgt te werk:
+
+
+
+1.
+Plaats de RedCat cd-rom in het cd-romstation.
+
+
+
+2.
+Open via 
+Start/Uitvoeren
+ het venster 
+Uitvoeren
+.
+
+
+
+3.
+Typ de opdracht: 
+
+X:\Dxsetup\Directx\Dxsetup
+
+en klik op 
+OK
+ (X:\ staat hierbij voor de aanduiding van uw cd-romstation).
+
+
+
+4.
+Kies voor de optie 
+DirectX (opnieuw) installeren
+, en volg de aanwijzingen van de setup wizard. 
+
+
+
+
+===== TOPIC 11: De RedCat Kleuter cd-rom is niet aanwezig =====
+
+
+De RedCat Kleuter cd-rom is niet aanwezig
+
+
+
+
+Bij het starten van RedCat cd-rom ontvangt u de melding: 
+“
+De RedCat Kleuter cd-rom is niet aanwezig. Stop de cd in de cd-romspeler en klik dan op 
+OK
+". 
+
+
+
+Deze melding kan twee oorzaken hebben:
+
+
+
+1.
+De RedCat cd-rom zit niet in uw cd-romspeler.
+In dit geval is de oplossing eenvoudig. Stop de cd in de cd-romspeler en klik dan op 
+OK
+.
+
+
+
+2.
+U heeft een cd-recorder, cd-wisselaar of een tweede cd-romspeler en de RedCat cd-rom is niet in de cd-speler met de laagste stationsaanduiding geplaatst. 
+Het is noodzakelijk dat de RedCat cd-rom in de cd-romspeler met de laagste stationsaanduiding geplaatst wordt. U kunt de stationsaanduiding onder Windows 95/98 als volgt aanpassen:
+
+
+
+1.
+U kiest voor 
+Start/Instellingen/Configuratiescherm
+ en dubbelklikt vervolgens op het pictogram 
+Systeem
+.
+
+
+
+2.
+Kies nu voor het tabblad 
+Apparaatbeheer
+.
+
+
+
+3.
+Dubbelklik op het pictogram 
+cd-rom
+.
+
+
+
+4.
+U selecteert het onderliggende pictogram van de betreffende cd-romspeler en klikt op 
+Eigenschappen
+.
+
+
+
+5.
+Op het tabblad 
+Instellingen
+ kiest u bij 'Eerste stationsaanduiding
+'
+ de eerst beschikbare stationsaanduiding en klikt op 
+OK.
+
+
+
+
+
+===== TOPIC 12: Melding: could not create... (application out of free memory) =====
+
+
+Melding: could not create... (application out of free memory)
+
+
+
+Waarschijnlijk is er dit moment te weinig harde schijf ruimte vrij om het RedCat spel optimaal te kunnen spelen. Minimaal moet er 60 MB vrije schuifruimte aanwezig zijn op uw systeem. 
+
+U kunt via de volgende stappen controleren of er genoeg ruimte vrij is op de harde schijf:
+
+
+
+
+1.
+Dubbelklik op het pictogram 
+Mijn computer
+ op uw Bureaublad. 
+2.
+Selecteer uw Harde Schijf  (Meestal C: schijf) 
+3.
+Vervolgens kiest u Menu 
+Bestand/Eigenschappen
+.
+ 
+4.
+In het Menu 
+Eigenschappen voor …. (C:)
+ Op het Tabblad 
+Algemeen 
+staat het aantal beschikbare ruimte (Paars) dit moet minimaal 
+60 MB
+ of hoger zijn.
+
+
+
+
+Beschikt u over voldoende schijfruimte dan kan het nog zijn dat deze melding wordt gegenereerd door een andere applicatie. In dit geval kunt u dit probleem oplossen door uw andere applicaties inclusief uw schermbeveiliging af te sluiten. 
+
+
+
+
+===== TOPIC 13: Systeemoptimalisatie =====
+
+
+Systeemoptimalisatie
+
+
+
+
+U ondervindt problemen met RedCat die mogelijk veroorzaakt worden door zogenaamde schijfvervuiling en/of bepaalde instellingen op uw pc.
+
+
+Oplossing:
+
+Tijdens het gebruik van de computer treedt er ongewild bepaalde vervuiling van de harde schijf op. Hierdoor kan het voorkomen dat programma's die veel data van de harde schijf lezen of schrijven niet goed kunnen functioneren. Door regelmatig de harde schijf van de computer te controleren kunt u veel problemen voorkomen.
+
+
+
+1.
+
+
+Verwijder alle tijdelijke bestanden van de computer
+
+ 
+
+
+
+2.
+
+
+Scan de harde schijf op fouten m.b.v. het programma Scandisk
+
+ 
+
+
+
+3.
+
+
+Defragmenteer de harde schijf
+
+ 
+
+
+
+
+===== TOPIC 14: Credits RedCat Kleuter =====
+
+
+Credits RedCat Kleuter 
+
+
+
+Productontwerp
+
+
+Joost Smit
+Anko Elzes
+
+
+
+
+Technical Lead
+
+
+Joost Smit
+
+
+
+
+Graphical Lead
+
+
+Anko Elzes
+
+
+
+
+Afronding Productontwerp
+
+
+Joep van der Plas
+
+
+
+
+Projectleiding
+
+
+Henk van den Elzen
+
+
+
+
+
+Audio
+
+
+Nico Verrips
+Marwijn Mommersteeg
+
+
+
+Redactie
+
+
+Alfred Bekkers
+Marleen Overduin
+
+
+
+Kwaliteitsbewaking 
+
+
+Jan Molenaar
+Didier Pippel
+
+
+
+Met dank aan
+
+
+ArentJan Banck
+Redcat team
+
+
+
+
+
+===== TOPIC 15: Verwijder alle tijdelijke bestanden van de computer =====
+
+
+Verwijder alle tijdelijke bestanden van de computer
+
+
+
+
+Tijdens het gebruik van de computer worden er diverse tijdelijke bestanden op de pc geplaatst, die niet later niet meer nodig zijn, maar soms wel achterblijven op uw harde schijf. Als u alle tijdelijke bestanden van de computer verwijdert, kan dit de prestaties van RedCat aanzienlijk verbeteren. U verwijdert deze bestanden als volgt:
+
+
+
+
+
+1.
+Ga naar 
+Start/Afsluiten
+ en kies 
+Opstarten in MS-DOS modus
+
+2.
+Typ het volgende commando in:
+
+SET
+ 
+en druk op 
+<Enter>
+.
+3.
+Er verschijnt nu een lijst met de instellingen van uw pc-configuratie. Eén of meerdere van deze instellingen geven de mappen aan waar de tijdelijke bestanden worden bewaard (bijvoorbeeld C:\WINDOWS\TEMP).
+4.
+Ga naar de juiste map door bijvoorbeeld in te typen: 
+
+CD \WINDOWS\TEMP
+ 
+en druk op 
+<Enter>
+.
+
+
+
+5.
+Verwijder alle overbodige tijdelijke bestanden met het commando:
+
+DEL *.TMP
+ 
+en druk op 
+<Enter>
+.
+6.
+Keer terug naar Windows 95 door het volgende commando te geven:
+EXIT 
+en druk op 
+<Enter>
+.
+
+
+
+
+===== TOPIC 16: Scan de harde schijf op fouten m.b.v. het programma Scandisk =====
+
+
+Scan de harde schijf op fouten m.b.v. het programma Scandisk
+
+
+
+
+Als uw pc tijdens het gebruik vast is gelopen of u heeft een foutmelding gekregen, dan kan het voorkomen dat er fouten of ongebruikte data op de harde schijf achterblijven. U kunt dit controleren met het programma Scandisk.
+
+
+
+
+1.
+Kies voor 
+Start/Uitvoeren 
+en typ als opdrachtregel in:
+
+SCANDISK 
+en druk op 
+OK
+.
+
+
+
+
+2.
+Kies voor de opties 
+Uitgebreid
+ en 
+Fouten automatisch repareren
+, druk vervolgens op Beginnen en volg de aanwijzingen van het programma.
+
+
+
+
+===== TOPIC 17: Defragmenteer de harde schijf =====
+
+
+Defragmenteer de harde schijf
+
+
+
+
+Als u een nieuw programma installeert of een programma verwijdert, wordt dit soms op een willekeurige plaats op de harde schijf gedaan. U kunt uw schijf 'opruimen' door de pc alle bestanden netjes op de harde schijf te laten ordenen. 
+
+
+
+
+1.
+Kies voor 
+Start/Uitvoeren 
+en typ als opdrachtregel in:
+
+DEFRAG
+ 
+en druk op 
+OK
+. Mogelijk geeft het programma aan dat het defragmenteren niet noodzakelijk is, omdat slechts een klein percentage van de harde schijf gedefragmenteerd is. Indien u de harde schijf niet regelmatig gedefragmenteerd heeft, is het raadzaam de defragmentatie toch uit te laten voeren.
+2.
+Indien uw computer over meerdere harde schijven beschikt zult u DEFRAG voor elke harde schijf afzonderlijk uit moeten voeren.
+
+
+
+Let op!  
+Zowel de controle van de harde schijf als defragmentatie van grote schijven kan geruime tijd in beslag nemen.
+
+
+
+Tip: controleer het aantal gedeclareerde FILES in het bestand CONFIG.SYS.
+
+
+
+1.
+Kies voor 
+Start/Uitvoeren
+ en typ als opdrachtregel in:
+
+SYSEDIT 
+
+en druk op 
+OK
+.
+
+
+
+2.
+Controleer het aantal gedeclareerde FILES bij de instellingen van het bestand CONFIG.SYS. Indien dit er minder zijn dan 40 is het verstandig dit aantal te verhogen naar een aantal dat ligt tussen de 40 en de 80. 
+
+
+
+
+===== TOPIC 18: Wat betekent: Kan decompressieprogramma vids : IV41 niet vinden? =====
+
+
+Wat betekent: Kan decompressieprogramma vids : IV41 niet vinden?
+
+
+
+
+Na het openen van de RedCat Kleuter, krijgt u de melding:
+
+‘
+Video niet beschikbaar. Kan decompressieprogramma vids:IV41 niet vinden
+’
+.
+
+
+
+
+Oplossing:
+
+
+
+De melding 
+‘
+Video niet beschikbaar. Kan decompressieprogramma vids:IV41 niet vinden.
+’
+ wordt veroorzaakt doordat er tijdens de installatie van RedCat Kleuter bepaalde videodecompressie bestanden niet correct konden worden toegevoegd aan het besturingssysteem.
+
+U kunt deze bestanden afzonderlijk installeren vanaf de RedCat Kleuter cd-rom.
+
+U kunt dit als volgt installeren:
+
+
+
+
+
+1.
+Ga naar 
+Start/Programma
+’
+s/Windows Verkenner
+:
+
+
+
+2.
+Selecteer de cd-romspeler.
+
+
+
+3.
+Open achtereenvolgens de mappen 
+Helpdesk, Drivers (MultiMedia)
+.
+
+
+
+4.
+Open via menu 
+Bestand
+ð
+Openen
+ het bestand 
+Indeo.EXE
+
+
+
+
+5.
+Volg hier de instructies van het installatieprogramma.
+
+
+
+LET OP!
+ Zorg ervoor dat alle programma
+’
+s afgesloten zijn voordat u met het installeren van de video decompressie installatie begint.
+
+
+
+
+===== TOPIC 19: Beeldschermresolutie is niet correct =====
+
+
+Beeldschermresolutie is niet correct
+
+
+
+
+De problemen die u heeft, worden waarschijnlijk veroorzaakt door de ingestelde resolutie van uw beeldscherm. Door de instellingen van het beeldscherm te veranderen, wordt het probleem waarschijnlijk opgelost. U gaat hierbij als volgt te werk:
+
+
+
+
+1.
+Ga naar 
+Start/Instellingen/Configuratiescherm/Beeldscherm 
+en selecteer het tabblad
+ Instellingen.
+
+
+
+2.
+Stel het kleurenpalet in op 
+256 kleuren
+, de Tekengrootte op 
+Kleine lettertypen
+ en Bureaublad op 
+800 x 600 pixels
+.
+
+
+
+3.
+Klik op 
+OK.
+
+
+
+
+===== TOPIC 20:  =====

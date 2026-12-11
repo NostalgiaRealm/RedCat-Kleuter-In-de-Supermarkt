@@ -1,0 +1,42 @@
+property pSprite, pMem
+
+on new me
+  [  0] pushint8 119 ............................ <119>
+  [  2] setprop 318 ............................. set pSprite to 119
+  [  5] getprop 318 ............................. <pSprite>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] get 6 ................................... <the memberNum of sprite pSprite>
+  [ 12] setprop 319 ............................. set pMem to the memberNum of sprite pSprite
+  [ 15] getparam 0 .............................. <me>
+  [ 17] pusharglistnoret 1 ...................... <me>
+  [ 19] extcall 282 ............................. return me
+  [ 22] ret
+end
+
+on setState_Default me
+  [  0] getprop 318 ............................. <pSprite>
+  [  3] getprop 319 ............................. <pMem>
+  [  6] pushint8 35 ............................. <35>
+  [  8] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 10] ret
+end
+
+on setState_Active me
+  [  0] getprop 318 ............................. <pSprite>
+  [  3] getprop 319 ............................. <pMem>
+  [  6] pushint8 1 .............................. <1>
+  [  8] add ..................................... <pMem + 1>
+  [  9] pushint8 35 ............................. <35>
+  [ 11] set 6 ................................... set the memberNum of sprite pSprite to pMem + 1
+  [ 13] ret
+end
+
+on setState_Select me
+  [  0] getprop 318 ............................. <pSprite>
+  [  3] getprop 319 ............................. <pMem>
+  [  6] pushint8 2 .............................. <2>
+  [  8] add ..................................... <pMem + 2>
+  [  9] pushint8 35 ............................. <35>
+  [ 11] set 6 ................................... set the memberNum of sprite pSprite to pMem + 2
+  [ 13] ret
+end

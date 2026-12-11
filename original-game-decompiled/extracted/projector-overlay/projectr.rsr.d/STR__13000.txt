@@ -1,0 +1,26 @@
+1	Shared.cst
+2	Shared.dir
+3	Director 6.0 Preferences.prf
+4	Director.hlp
+5	Untitled
+6	^0.dir
+7	<Mac Only>
+8	<Mac Only>
+9	<Mac Only>
+10	<Mac Only>
+11	<Mac Only>
+12	.bmp
+13	.avi
+14	FontMap.Txt
+15	Shared.Cxt
+16	.dxr
+17	.dir
+18	Shared
+19	.cxt
+20	.cst
+21	Credits
+22	<Mac Only>
+23	.dcr
+24	.cct
+25	XtraInfo.txt
+26	LearningShell

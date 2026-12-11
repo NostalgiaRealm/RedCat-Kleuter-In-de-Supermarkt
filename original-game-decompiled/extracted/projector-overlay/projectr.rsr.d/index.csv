@@ -1,0 +1,142 @@
+type,id,name,attributes,length,offset
+STR#,13100,File Keys,32,747,0x100
+STR#,357,Action Errors,32,121,0xad1
+STR#,358,File Errors,32,1350,0xb4e
+STR#,8100,Find File,32,17,0x1098
+STR#,8200,Printing/Exporting,32,117,0x10df
+STR#,264,Lingo,32,147,0x1480
+STR#,263,Lingo Symbols,32,7156,0x1517
+STR#,265,Lingo output,32,984,0x310f
+STR#,258,Lingo Compile Errors,32,1005,0x34eb
+STR#,259,Lingo Runtime Errors,32,2416,0x38dc
+STR#,5000,Fm Compressor,32,138,0xdcce
+STR#,10800,MOA Strings,32,5,0xdd5c
+STR#,10801,MOA Alert Strings,32,1557,0xdd65
+STR#,10802,MOA File and Path Names,32,44,0xe37e
+STR#,8500,Splash,32,42,0x1ed55
+STR#,4000,,32,123,0x20a67
+STR#,13000,Filenames,32,253,0x20d72
+Tdta,1005,Transition Data,32,582,0x3ef
+PAT#,1413,Dissolves,0,522,0x639
+PAT#,259,QuickDraw,32,450,0x87f8
+ALRT,1020,Old Format,32,14,0x847
+ALRT,1030,File Problem,32,14,0x8b3
+ALRT,1040,File Not Found,32,14,0x913
+ALRT,1050,Initialization Failed,32,14,0x96f
+ALRT,1060,Color Depth,32,14,0x9bb
+ALRT,1070,Low Memory,32,14,0xa0b
+ALRT,1080,Insufficient Memory,32,14,0xa71
+ALRT,9100,Error,32,14,0x1428
+ALRT,9900,Resource Failure,32,14,0xf657
+ALRT,9200,Script Error,32,14,0x1edd7
+ALRT,28170,Xtras Missing,32,14,0x1ee67
+ALRT,128,,0,14,0x20963
+ALRT,129,,32,14,0x20ae6
+ALRT,3190,NoDecomp,4,14,0x20be8
+DITL,1020,Old Format,32,86,0x859
+DITL,1030,File Problem,32,74,0x8c5
+DITL,1040,File Not Found,32,70,0x925
+DITL,1050,Initialization Failed,32,54,0x981
+DITL,1060,Color Depth,32,58,0x9cd
+DITL,1070,Low Memory,32,80,0xa1d
+DITL,1080,Insufficient Memory,32,74,0xa83
+DITL,8200,,32,18,0x10c9
+DITL,8300,,32,50,0x1174
+DITL,8410,,32,450,0x1262
+DITL,9100,,32,66,0x143a
+DITL,9900,,32,86,0xf669
+DITL,8510,Student Projector Splash,32,18,0xf6f7
+DITL,8500,Made with Macromedia,32,32,0x1edb3
+DITL,9200,,32,122,0x1ede9
+DITL,28170,,32,248,0x1ee79
+DITL,128,,0,238,0x20975
+DITL,129,,32,236,0x20af8
+DITL,3190,,4,148,0x20bfa
+DLOG,8200,Printing/Exporting,32,24,0x10ad
+DLOG,8300,MOA Progress,32,24,0x1158
+DLOG,8410,Net Security Alert,32,42,0x1234
+DLOG,8510,Student Projector Splash,32,48,0xf6c3
+DLOG,8500,Made with Macromedia,32,44,0x1ed83
+ppat,8300,,0,134,0x11aa
+CMAP,0,Roman,0,1024,0x4250
+CMAP,256,Japanese,0,1024,0x4654
+CMAP,385,Japanese,0,1024,0x4a58
+CMAP,386,Japanese,0,1024,0x4e5c
+CMAP,387,Japanese,0,1024,0x5260
+CMAP,392,Japanese,0,1024,0x5664
+CMAP,512,TradChinese,0,1024,0x5a68
+CMAP,673,TradChinese,0,1024,0x5e6c
+CMAP,674,TradChinese,0,1024,0x6270
+CMAP,675,TradChinese,0,1024,0x6674
+CMAP,6656,SimpChinese,0,1024,0x6a78
+CMAP,6817,SimpChinese,0,1024,0x6e7c
+CMAP,6819,SimpChinese,0,1024,0x7280
+CMAP,6824,SimpChinese,0,1024,0x7684
+CMAP,768,Korean,0,1024,0x7a88
+CMAP,929,Korean,0,1024,0x7e8c
+CMAP,931,Korean,0,1024,0x8290
+clut,1004,,32,136,0x8694
+CURS,200,Blank,0,68,0x8720
+CURS,282,MouseUp,32,68,0x8768
+CURS,283,MouseDown,32,68,0x87b0
+CURS,254,Help,32,68,0xf06f
+CURS,256,Pencil,32,68,0xf0b7
+CURS,257,Eraser,32,68,0xf0ff
+CURS,258,Select,32,68,0xf147
+CURS,259,Bucket,32,68,0xf18f
+CURS,260,Hand,32,68,0xf1d7
+CURS,272,Lasso,32,68,0xf21f
+CURS,280,Finger,32,68,0xf267
+CURS,281,Dropper,32,68,0xf2af
+CURS,284,Vert stretcher,32,68,0xf2f7
+CURS,285,Horiz stretcher,32,68,0xf33f
+CURS,286,Corner stretcher,32,68,0xf387
+CURS,290,Closed hand,32,68,0xf3cf
+CURS,292,Copy closed-hand,32,68,0xf417
+CURS,291,NoDrop-closed-hand,32,68,0xf45f
+CURS,293,Mac Inverse Arrow,32,68,0xf4a7
+CURS,300,Smear Smooth Brush,32,68,0xf4ef
+CURS,301,Air Brush,32,68,0xf537
+CURS,302,Zoom In,32,68,0xf57f
+CURS,303,Zoom Out,32,68,0xf5c7
+CURS,304,Zoom Cancel,32,68,0xf60f
+SYUT,41,rainbow4,0,136,0x89be
+SYUT,42,grays4,0,136,0x8a4a
+SYUT,43,pastel4,0,136,0x8ad6
+SYUT,44,vivid4,0,136,0x8b62
+SYUT,45,original,0,136,0x8bee
+SYUT,47,VGA,0,136,0x8c7a
+SYUT,81,Rainbow,0,2056,0x8d06
+SYUT,82,Grayscale,32,2056,0x9512
+SYUT,83,Pastels,32,2056,0x9d1e
+SYUT,84,Vivid,32,2056,0xa52a
+SYUT,85,NTSC,32,2056,0xad36
+SYUT,86,Metallic,32,2056,0xb542
+SYUT,141,System - Win4,32,136,0xbd4e
+SYUT,181,System - Win8 4.0,32,2056,0xbdda
+SYUT,182,System - Win8 5.0,32,2056,0xc5e6
+TEXT,5000,,0,3800,0xcdf2
+till,1,Tiles,0,48,0xe3ae
+tile,1,Tile 1,0,1848,0xe3e2
+tile,2,Tile 2,0,256,0xeb1e
+tile,3,Tile 3,0,110,0xec22
+tile,4,Tile 4,0,256,0xec94
+tile,5,Tile 5,0,84,0xed98
+tile,6,Tile 6,0,256,0xedf0
+tile,7,Tile 7,0,115,0xeef4
+tile,8,Tile 8,0,256,0xef6b
+PICT,8510,Student Projector Splash,32,53914,0xf70d
+PICT,8500,Made with Macromedia,32,9126,0x1c9ab
+PICT,666,Shockwave Logo,32,6634,0x1ef75
+STR ,3150,,32,28,0x20c92
+STR ,3151,,32,8,0x20cb2
+STR ,3152,,32,17,0x20cbe
+STR ,3153,,32,5,0x20cd3
+STR ,3183,,32,14,0x20cdc
+STR ,3186,,32,17,0x20cee
+STR ,3187,,32,21,0x20d03
+STR ,3191,,32,26,0x20d1c
+STR ,3192,,32,22,0x20d3a
+WIND,1000,Stage,36,26,0x20d54
+vers,1,,0,60,0x20e73
+vers,2,,0,38,0x20eb3

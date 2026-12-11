@@ -1,0 +1,27 @@
+on readTextFile wFile
+  [  0] pushcons 0 .............................. <"FILEIO">
+  [  2] pusharglist 1 ........................... <"FILEIO">
+  [  4] extcall 8 ............................... <xtra("FILEIO")>
+  [  6] pusharglist 1 ........................... <xtra("FILEIO")>
+  [  8] extcall 4 ............................... <new(xtra("FILEIO"))>
+  [ 10] setlocal 0 .............................. set myFileIO to new(xtra("FILEIO"))
+  [ 12] getlocal 0 .............................. <myFileIO>
+  [ 14] getparam 0 .............................. <wFile>
+  [ 16] pushint8 1 .............................. <1>
+  [ 18] pusharglistnoret 3 ...................... <myFileIO, wFile, 1>
+  [ 20] extcall 9 ............................... OpenFile(myFileIO, wFile, 1)
+  [ 22] getlocal 0 .............................. <myFileIO>
+  [ 24] pusharglist 1 ........................... <myFileIO>
+  [ 26] extcall 10 .............................. <readFile(myFileIO)>
+  [ 28] setlocal 8 .............................. set myFileString to readFile(myFileIO)
+  [ 30] getlocal 0 .............................. <myFileIO>
+  [ 32] pusharglistnoret 1 ...................... <myFileIO>
+  [ 34] extcall 11 .............................. closeFile(myFileIO)
+  [ 36] pusharglist 0 ........................... <>
+  [ 38] extcall 6 ............................... <VOID>
+  [ 40] setlocal 0 .............................. set myFileIO to VOID
+  [ 42] getlocal 8 .............................. <myFileString>
+  [ 44] pusharglistnoret 1 ...................... <myFileString>
+  [ 46] extcall 12 .............................. return myFileString
+  [ 48] ret
+end

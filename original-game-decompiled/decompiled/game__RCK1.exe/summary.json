@@ -1,0 +1,23 @@
+{
+ "program": "RCK1.exe",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 9326,
+ "decompiled": 9326,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 1263,
+ "instructions": 388216,
+ "executable_bytes": 1190400,
+ "executable_bytes_without_instructions": 16048,
+ "gap_padding_bytes": 4720,
+ "gap_defined_data_bytes": 7810,
+ "gap_ambiguous_bytes": 2404,
+ "instruction_bytes_outside_functions": 54,
+ "unreachable_after_noreturn_regions": 9,
+ "unreachable_after_noreturn_bytes": 50,
+ "error_bookmarks": 8
+}

@@ -1,0 +1,93 @@
+{
+  "totalLength": 540,
+  "totalLength2": 540,
+  "headerLength": 92,
+  "scriptNumber": 9,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 0,
+  "unk42": 0,
+  "castID": 65609,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 16,
+  "handlerVectorsOffset": 508,
+  "handlerVectorsSize": 32768,
+  "propertiesCount": 6,
+  "propertiesOffset": 344,
+  "globalsCount": 1,
+  "globalsOffset": 356,
+  "handlersCount": 3,
+  "handlersOffset": 358,
+  "literalsCount": 1,
+  "literalsOffset": 484,
+  "literalsDataCount": 16,
+  "literalsDataOffset": 492,
+  "propertyNameIDs": [
+    72,
+    73,
+    58,
+    59,
+    75,
+    298
+  ],
+  "globalNameIDs": [
+    111
+  ],
+  "handlers": [
+    {
+      "nameID": 52,
+      "vectorPos": 65535,
+      "compiledLen": 82,
+      "compiledOffset": 92,
+      "argumentCount": 1,
+      "argumentOffset": 174,
+      "localsCount": 2,
+      "localsOffset": 176,
+      "globalsCount": 0,
+      "globalsOffset": 356,
+      "unknown1": 534,
+      "unknown2": 11,
+      "lineCount": 16,
+      "lineOffset": 180
+    },
+    {
+      "nameID": 60,
+      "vectorPos": 15,
+      "compiledLen": 103,
+      "compiledOffset": 196,
+      "argumentCount": 1,
+      "argumentOffset": 300,
+      "localsCount": 0,
+      "localsOffset": 302,
+      "globalsCount": 0,
+      "globalsOffset": 356,
+      "unknown1": 1123,
+      "unknown2": 31,
+      "lineCount": 18,
+      "lineOffset": 302
+    },
+    {
+      "nameID": 275,
+      "vectorPos": 65535,
+      "compiledLen": 13,
+      "compiledOffset": 320,
+      "argumentCount": 2,
+      "argumentOffset": 334,
+      "localsCount": 0,
+      "localsOffset": 338,
+      "globalsCount": 0,
+      "globalsOffset": 356,
+      "unknown1": 1705,
+      "unknown2": 53,
+      "lineCount": 5,
+      "lineOffset": 338
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "LLZF_01.wav"
+    }
+  ]
+}

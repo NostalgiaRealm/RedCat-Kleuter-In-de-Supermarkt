@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 114,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 1108487169,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 10,
+    "scriptSrcText": "",
+    "name": "FE03_FRAME"
+  },
+  "member": {
+    "scriptType": 1
+  }
+}

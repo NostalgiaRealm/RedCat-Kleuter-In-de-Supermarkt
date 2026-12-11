@@ -1,0 +1,87 @@
+{
+  "totalLength": 684,
+  "totalLength2": 684,
+  "headerLength": 92,
+  "scriptNumber": 1,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 0,
+  "unk42": 0,
+  "castID": 65658,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 16,
+  "handlerVectorsOffset": 652,
+  "handlerVectorsSize": 33792,
+  "propertiesCount": 2,
+  "propertiesOffset": 504,
+  "globalsCount": 0,
+  "globalsOffset": 508,
+  "handlersCount": 3,
+  "handlersOffset": 508,
+  "literalsCount": 1,
+  "literalsOffset": 634,
+  "literalsDataCount": 10,
+  "literalsDataOffset": 642,
+  "propertyNameIDs": [
+    46,
+    26
+  ],
+  "globalNameIDs": [],
+  "handlers": [
+    {
+      "nameID": 23,
+      "vectorPos": 65535,
+      "compiledLen": 292,
+      "compiledOffset": 92,
+      "argumentCount": 1,
+      "argumentOffset": 384,
+      "localsCount": 0,
+      "localsOffset": 386,
+      "globalsCount": 0,
+      "globalsOffset": 508,
+      "unknown1": 485,
+      "unknown2": 8,
+      "lineCount": 32,
+      "lineOffset": 386
+    },
+    {
+      "nameID": 24,
+      "vectorPos": 15,
+      "compiledLen": 39,
+      "compiledOffset": 418,
+      "argumentCount": 1,
+      "argumentOffset": 458,
+      "localsCount": 1,
+      "localsOffset": 460,
+      "globalsCount": 0,
+      "globalsOffset": 508,
+      "unknown1": 1675,
+      "unknown2": 44,
+      "lineCount": 6,
+      "lineOffset": 462
+    },
+    {
+      "nameID": 25,
+      "vectorPos": 10,
+      "compiledLen": 26,
+      "compiledOffset": 468,
+      "argumentCount": 1,
+      "argumentOffset": 494,
+      "localsCount": 0,
+      "localsOffset": 496,
+      "globalsCount": 0,
+      "globalsOffset": 508,
+      "unknown1": 1971,
+      "unknown2": 54,
+      "lineCount": 8,
+      "lineOffset": 496
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "MENU"
+    }
+  ]
+}

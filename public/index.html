@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#101418">
+<title>RedCat Kleuter – In de Supermarkt (2000)</title>
+<link rel="stylesheet" href="src/web/style.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <canvas id="screen" width="640" height="480" tabindex="0" aria-label="RedCat Kleuter – In de Supermarkt"></canvas>
+    <div id="vcursor" hidden></div>
+    <button id="b-skip" class="skip" hidden title="Uitleg overslaan (spatie, Enter of Esc)">Overslaan ⏭</button>
+    <div id="start" class="overlay">
+      <div class="card">
+        <h1>RedCat Kleuter – In de Supermarkt</h1>
+        <p class="sub">Cd-rom van Davilex (2000), het originele programma in je browser</p>
+        <button id="play" class="primary" disabled>Laden…</button>
+        <p id="status" class="status"></p>
+      </div>
+    </div>
+    <div id="dialog" class="overlay" hidden>
+      <div class="card">
+        <h2 id="dlg-title"></h2>
+        <p id="dlg-text"></p>
+        <div id="dlg-buttons" class="row"></div>
+      </div>
+    </div>
+    <div id="paused" class="overlay" hidden><div class="card"><h2>Gepauzeerd</h2><button id="resume" class="primary">Verder spelen</button></div></div>
+  </div>
+  <div id="bar" role="toolbar" aria-label="Bediening">
+    <button id="b-hover" title="Aanraken: aanwijzen zonder te klikken" aria-pressed="false">☝</button>
+    <button id="b-mute" title="Geluid aan/uit" aria-pressed="false">🔊</button>
+    <button id="b-full" title="Volledig scherm">⛶</button>
+    <button id="b-settings" title="Beeld en geluid">⚙</button>
+    <span id="res" title="Werkelijke beeldgrootte"></span>
+  </div>
+  <div id="settings" class="panel" hidden>
+    <h2>Beeld en geluid</h2>
+    <label>Resolutie
+      <select id="s-res">
+        <option value="auto">Automatisch (schermresolutie)</option>
+        <option value="640">640 × 480 (origineel)</option>
+        <option value="1280">1280 × 960</option>
+        <option value="1920">1920 × 1440</option>
+        <option value="2560">2560 × 1920</option>
+      </select>
+    </label>
+    <label>Renderschaal <output id="o-scale"></output>
+      <input id="s-scale" type="range" min="25" max="200" step="5" value="100">
+    </label>
+    <label>Schalen
+      <select id="s-smooth">
+        <option value="pixel">Scherpe pixels</option>
+        <option value="smooth">Vloeiend</option>
+      </select>
+    </label>
+    <label>Volume <output id="o-vol"></output>
+      <input id="s-vol" type="range" min="0" max="100" step="5" value="100">
+    </label>
+    <label class="check"><input id="s-hover" type="checkbox"> Aanraken wijst aan zonder te klikken</label>
+    <label>Snelheid controller-aanwijzer <output id="o-pad"></output>
+      <input id="s-pad" type="range" min="20" max="200" step="10" value="100">
+    </label>
+    <p class="hint" id="s-info"></p>
+    <p class="hint">Deze instellingen gaan alleen over het beeld en geluid van deze pagina; het spel zelf bewaart niets, net als op de cd-rom.</p>
+    <div class="row">
+      <button id="s-help">Over deze versie</button>
+      <button id="s-reset" hidden>Wissen</button>
+      <button id="s-close" class="primary">Sluiten</button>
+    </div>
+  </div>
+  <div id="help" class="panel" hidden>
+    <h2>Over deze versie</h2>
+    <pre id="help-text"></pre>
+    <div class="row"><button id="help-close" class="primary">Sluiten</button></div>
+  </div>
+</div>
+<script type="module" src="src/web/main.js"></script>
+</body>
+</html>

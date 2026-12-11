@@ -1,0 +1,1005 @@
+{
+  "totalLength": 7034,
+  "totalLength2": 7034,
+  "headerLength": 92,
+  "scriptNumber": 7,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 0,
+  "unk42": 0,
+  "castID": 65607,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 16,
+  "handlerVectorsOffset": 7002,
+  "handlerVectorsSize": 33792,
+  "propertiesCount": 61,
+  "propertiesOffset": 4174,
+  "globalsCount": 1,
+  "globalsOffset": 4296,
+  "handlersCount": 35,
+  "handlersOffset": 4298,
+  "literalsCount": 70,
+  "literalsOffset": 5768,
+  "literalsDataCount": 674,
+  "literalsDataOffset": 6328,
+  "propertyNameIDs": [
+    113,
+    283,
+    171,
+    72,
+    228,
+    206,
+    73,
+    267,
+    168,
+    261,
+    167,
+    274,
+    224,
+    293,
+    109,
+    148,
+    244,
+    294,
+    172,
+    119,
+    117,
+    121,
+    142,
+    143,
+    144,
+    145,
+    214,
+    216,
+    219,
+    220,
+    221,
+    222,
+    215,
+    217,
+    209,
+    213,
+    273,
+    257,
+    107,
+    245,
+    251,
+    266,
+    265,
+    115,
+    125,
+    123,
+    127,
+    169,
+    170,
+    153,
+    154,
+    278,
+    155,
+    247,
+    129,
+    131,
+    132,
+    133,
+    135,
+    137,
+    139
+  ],
+  "globalNameIDs": [
+    111
+  ],
+  "handlers": [
+    {
+      "nameID": 77,
+      "vectorPos": 65535,
+      "compiledLen": 11,
+      "compiledOffset": 92,
+      "argumentCount": 1,
+      "argumentOffset": 104,
+      "localsCount": 0,
+      "localsOffset": 106,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 1627,
+      "unknown2": 30,
+      "lineCount": 2,
+      "lineOffset": 106
+    },
+    {
+      "nameID": 52,
+      "vectorPos": 65535,
+      "compiledLen": 814,
+      "compiledOffset": 108,
+      "argumentCount": 1,
+      "argumentOffset": 922,
+      "localsCount": 2,
+      "localsOffset": 924,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 1843,
+      "unknown2": 36,
+      "lineCount": 117,
+      "lineOffset": 928
+    },
+    {
+      "nameID": 78,
+      "vectorPos": 65535,
+      "compiledLen": 147,
+      "compiledOffset": 1046,
+      "argumentCount": 2,
+      "argumentOffset": 1194,
+      "localsCount": 1,
+      "localsOffset": 1198,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 6431,
+      "unknown2": 157,
+      "lineCount": 25,
+      "lineOffset": 1200
+    },
+    {
+      "nameID": 79,
+      "vectorPos": 65535,
+      "compiledLen": 71,
+      "compiledOffset": 1226,
+      "argumentCount": 2,
+      "argumentOffset": 1298,
+      "localsCount": 2,
+      "localsOffset": 1302,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 7302,
+      "unknown2": 186,
+      "lineCount": 11,
+      "lineOffset": 1306
+    },
+    {
+      "nameID": 60,
+      "vectorPos": 15,
+      "compiledLen": 150,
+      "compiledOffset": 1318,
+      "argumentCount": 1,
+      "argumentOffset": 1468,
+      "localsCount": 0,
+      "localsOffset": 1470,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 7711,
+      "unknown2": 201,
+      "lineCount": 34,
+      "lineOffset": 1470
+    },
+    {
+      "nameID": 80,
+      "vectorPos": 65535,
+      "compiledLen": 8,
+      "compiledOffset": 1504,
+      "argumentCount": 1,
+      "argumentOffset": 1512,
+      "localsCount": 0,
+      "localsOffset": 1514,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 8624,
+      "unknown2": 239,
+      "lineCount": 4,
+      "lineOffset": 1514
+    },
+    {
+      "nameID": 81,
+      "vectorPos": 10,
+      "compiledLen": 101,
+      "compiledOffset": 1518,
+      "argumentCount": 1,
+      "argumentOffset": 1620,
+      "localsCount": 4,
+      "localsOffset": 1622,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 8845,
+      "unknown2": 247,
+      "lineCount": 10,
+      "lineOffset": 1630
+    },
+    {
+      "nameID": 54,
+      "vectorPos": 65535,
+      "compiledLen": 103,
+      "compiledOffset": 1640,
+      "argumentCount": 1,
+      "argumentOffset": 1744,
+      "localsCount": 4,
+      "localsOffset": 1746,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 9362,
+      "unknown2": 261,
+      "lineCount": 11,
+      "lineOffset": 1754
+    },
+    {
+      "nameID": 82,
+      "vectorPos": 65535,
+      "compiledLen": 110,
+      "compiledOffset": 1766,
+      "argumentCount": 1,
+      "argumentOffset": 1876,
+      "localsCount": 2,
+      "localsOffset": 1878,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 9869,
+      "unknown2": 276,
+      "lineCount": 15,
+      "lineOffset": 1882
+    },
+    {
+      "nameID": 83,
+      "vectorPos": 65535,
+      "compiledLen": 33,
+      "compiledOffset": 1898,
+      "argumentCount": 1,
+      "argumentOffset": 1932,
+      "localsCount": 0,
+      "localsOffset": 1934,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 10480,
+      "unknown2": 295,
+      "lineCount": 8,
+      "lineOffset": 1934
+    },
+    {
+      "nameID": 84,
+      "vectorPos": 65535,
+      "compiledLen": 29,
+      "compiledOffset": 1942,
+      "argumentCount": 1,
+      "argumentOffset": 1972,
+      "localsCount": 1,
+      "localsOffset": 1974,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 10814,
+      "unknown2": 307,
+      "lineCount": 9,
+      "lineOffset": 1976
+    },
+    {
+      "nameID": 85,
+      "vectorPos": 65535,
+      "compiledLen": 29,
+      "compiledOffset": 1986,
+      "argumentCount": 1,
+      "argumentOffset": 2016,
+      "localsCount": 1,
+      "localsOffset": 2018,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 11149,
+      "unknown2": 320,
+      "lineCount": 9,
+      "lineOffset": 2020
+    },
+    {
+      "nameID": 86,
+      "vectorPos": 65535,
+      "compiledLen": 25,
+      "compiledOffset": 2030,
+      "argumentCount": 1,
+      "argumentOffset": 2056,
+      "localsCount": 1,
+      "localsOffset": 2058,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 11480,
+      "unknown2": 333,
+      "lineCount": 8,
+      "lineOffset": 2060
+    },
+    {
+      "nameID": 87,
+      "vectorPos": 65535,
+      "compiledLen": 25,
+      "compiledOffset": 2068,
+      "argumentCount": 1,
+      "argumentOffset": 2094,
+      "localsCount": 1,
+      "localsOffset": 2096,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 11772,
+      "unknown2": 345,
+      "lineCount": 8,
+      "lineOffset": 2098
+    },
+    {
+      "nameID": 88,
+      "vectorPos": 65535,
+      "compiledLen": 25,
+      "compiledOffset": 2106,
+      "argumentCount": 1,
+      "argumentOffset": 2132,
+      "localsCount": 1,
+      "localsOffset": 2134,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 12064,
+      "unknown2": 357,
+      "lineCount": 8,
+      "lineOffset": 2136
+    },
+    {
+      "nameID": 89,
+      "vectorPos": 65535,
+      "compiledLen": 20,
+      "compiledOffset": 2144,
+      "argumentCount": 1,
+      "argumentOffset": 2164,
+      "localsCount": 0,
+      "localsOffset": 2166,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 12364,
+      "unknown2": 369,
+      "lineCount": 7,
+      "lineOffset": 2166
+    },
+    {
+      "nameID": 90,
+      "vectorPos": 65535,
+      "compiledLen": 107,
+      "compiledOffset": 2174,
+      "argumentCount": 1,
+      "argumentOffset": 2282,
+      "localsCount": 1,
+      "localsOffset": 2284,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 12648,
+      "unknown2": 380,
+      "lineCount": 19,
+      "lineOffset": 2286
+    },
+    {
+      "nameID": 91,
+      "vectorPos": 65535,
+      "compiledLen": 516,
+      "compiledOffset": 2306,
+      "argumentCount": 1,
+      "argumentOffset": 2822,
+      "localsCount": 5,
+      "localsOffset": 2824,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 13261,
+      "unknown2": 403,
+      "lineCount": 60,
+      "lineOffset": 2834
+    },
+    {
+      "nameID": 92,
+      "vectorPos": 65535,
+      "compiledLen": 59,
+      "compiledOffset": 2894,
+      "argumentCount": 1,
+      "argumentOffset": 2954,
+      "localsCount": 2,
+      "localsOffset": 2956,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 15552,
+      "unknown2": 467,
+      "lineCount": 10,
+      "lineOffset": 2960
+    },
+    {
+      "nameID": 93,
+      "vectorPos": 65535,
+      "compiledLen": 106,
+      "compiledOffset": 2970,
+      "argumentCount": 1,
+      "argumentOffset": 3076,
+      "localsCount": 2,
+      "localsOffset": 3078,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 15955,
+      "unknown2": 481,
+      "lineCount": 16,
+      "lineOffset": 3082
+    },
+    {
+      "nameID": 94,
+      "vectorPos": 65535,
+      "compiledLen": 205,
+      "compiledOffset": 3098,
+      "argumentCount": 2,
+      "argumentOffset": 3304,
+      "localsCount": 3,
+      "localsOffset": 3308,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 16490,
+      "unknown2": 501,
+      "lineCount": 23,
+      "lineOffset": 3314
+    },
+    {
+      "nameID": 95,
+      "vectorPos": 65535,
+      "compiledLen": 31,
+      "compiledOffset": 3338,
+      "argumentCount": 1,
+      "argumentOffset": 3370,
+      "localsCount": 0,
+      "localsOffset": 3372,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 17449,
+      "unknown2": 528,
+      "lineCount": 9,
+      "lineOffset": 3372
+    },
+    {
+      "nameID": 96,
+      "vectorPos": 65535,
+      "compiledLen": 54,
+      "compiledOffset": 3382,
+      "argumentCount": 1,
+      "argumentOffset": 3436,
+      "localsCount": 2,
+      "localsOffset": 3438,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 17777,
+      "unknown2": 541,
+      "lineCount": 9,
+      "lineOffset": 3442
+    },
+    {
+      "nameID": 97,
+      "vectorPos": 65535,
+      "compiledLen": 54,
+      "compiledOffset": 3452,
+      "argumentCount": 1,
+      "argumentOffset": 3506,
+      "localsCount": 2,
+      "localsOffset": 3508,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 18151,
+      "unknown2": 554,
+      "lineCount": 9,
+      "lineOffset": 3512
+    },
+    {
+      "nameID": 98,
+      "vectorPos": 65535,
+      "compiledLen": 49,
+      "compiledOffset": 3522,
+      "argumentCount": 1,
+      "argumentOffset": 3572,
+      "localsCount": 0,
+      "localsOffset": 3574,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 18536,
+      "unknown2": 567,
+      "lineCount": 9,
+      "lineOffset": 3574
+    },
+    {
+      "nameID": 99,
+      "vectorPos": 65535,
+      "compiledLen": 18,
+      "compiledOffset": 3584,
+      "argumentCount": 1,
+      "argumentOffset": 3602,
+      "localsCount": 0,
+      "localsOffset": 3604,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 18922,
+      "unknown2": 580,
+      "lineCount": 6,
+      "lineOffset": 3604
+    },
+    {
+      "nameID": 100,
+      "vectorPos": 65535,
+      "compiledLen": 53,
+      "compiledOffset": 3610,
+      "argumentCount": 1,
+      "argumentOffset": 3664,
+      "localsCount": 0,
+      "localsOffset": 3666,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 19202,
+      "unknown2": 590,
+      "lineCount": 14,
+      "lineOffset": 3666
+    },
+    {
+      "nameID": 101,
+      "vectorPos": 65535,
+      "compiledLen": 17,
+      "compiledOffset": 3680,
+      "argumentCount": 1,
+      "argumentOffset": 3698,
+      "localsCount": 0,
+      "localsOffset": 3700,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 19681,
+      "unknown2": 608,
+      "lineCount": 6,
+      "lineOffset": 3700
+    },
+    {
+      "nameID": 102,
+      "vectorPos": 65535,
+      "compiledLen": 26,
+      "compiledOffset": 3706,
+      "argumentCount": 1,
+      "argumentOffset": 3732,
+      "localsCount": 1,
+      "localsOffset": 3734,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 19944,
+      "unknown2": 618,
+      "lineCount": 8,
+      "lineOffset": 3736
+    },
+    {
+      "nameID": 103,
+      "vectorPos": 65535,
+      "compiledLen": 18,
+      "compiledOffset": 3744,
+      "argumentCount": 1,
+      "argumentOffset": 3762,
+      "localsCount": 0,
+      "localsOffset": 3764,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 20257,
+      "unknown2": 630,
+      "lineCount": 6,
+      "lineOffset": 3764
+    },
+    {
+      "nameID": 104,
+      "vectorPos": 65535,
+      "compiledLen": 5,
+      "compiledOffset": 3770,
+      "argumentCount": 1,
+      "argumentOffset": 3776,
+      "localsCount": 0,
+      "localsOffset": 3778,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 20521,
+      "unknown2": 640,
+      "lineCount": 3,
+      "lineOffset": 3778
+    },
+    {
+      "nameID": 71,
+      "vectorPos": 65535,
+      "compiledLen": 119,
+      "compiledOffset": 3782,
+      "argumentCount": 1,
+      "argumentOffset": 3902,
+      "localsCount": 1,
+      "localsOffset": 3904,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 20729,
+      "unknown2": 647,
+      "lineCount": 18,
+      "lineOffset": 3906
+    },
+    {
+      "nameID": 105,
+      "vectorPos": 65535,
+      "compiledLen": 9,
+      "compiledOffset": 3924,
+      "argumentCount": 1,
+      "argumentOffset": 3934,
+      "localsCount": 0,
+      "localsOffset": 3936,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 21308,
+      "unknown2": 669,
+      "lineCount": 4,
+      "lineOffset": 3936
+    },
+    {
+      "nameID": 106,
+      "vectorPos": 65535,
+      "compiledLen": 61,
+      "compiledOffset": 3940,
+      "argumentCount": 1,
+      "argumentOffset": 4002,
+      "localsCount": 1,
+      "localsOffset": 4004,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 21541,
+      "unknown2": 677,
+      "lineCount": 13,
+      "lineOffset": 4006
+    },
+    {
+      "nameID": 70,
+      "vectorPos": 65535,
+      "compiledLen": 137,
+      "compiledOffset": 4020,
+      "argumentCount": 3,
+      "argumentOffset": 4158,
+      "localsCount": 0,
+      "localsOffset": 4164,
+      "globalsCount": 0,
+      "globalsOffset": 4296,
+      "unknown1": 22006,
+      "unknown2": 694,
+      "lineCount": 10,
+      "lineOffset": 4164
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "voice.cpd"
+    },
+    {
+      "type": 1,
+      "offset": 14,
+      "value": "WIN.wav"
+    },
+    {
+      "type": 1,
+      "offset": 26,
+      "value": "LOOSE.wav"
+    },
+    {
+      "type": 1,
+      "offset": 40,
+      "value": "BTN_BACK.wav"
+    },
+    {
+      "type": 1,
+      "offset": 58,
+      "value": "RandomIndexUnit"
+    },
+    {
+      "type": 1,
+      "offset": 78,
+      "value": "01"
+    },
+    {
+      "type": 1,
+      "offset": 86,
+      "value": "02"
+    },
+    {
+      "type": 1,
+      "offset": 94,
+      "value": "03"
+    },
+    {
+      "type": 1,
+      "offset": 102,
+      "value": "04"
+    },
+    {
+      "type": 1,
+      "offset": 110,
+      "value": "05"
+    },
+    {
+      "type": 1,
+      "offset": 118,
+      "value": "06"
+    },
+    {
+      "type": 1,
+      "offset": 126,
+      "value": "07"
+    },
+    {
+      "type": 1,
+      "offset": 134,
+      "value": "08"
+    },
+    {
+      "type": 1,
+      "offset": 142,
+      "value": "09"
+    },
+    {
+      "type": 1,
+      "offset": 150,
+      "value": "15"
+    },
+    {
+      "type": 1,
+      "offset": 158,
+      "value": "16"
+    },
+    {
+      "type": 1,
+      "offset": 166,
+      "value": "17"
+    },
+    {
+      "type": 1,
+      "offset": 174,
+      "value": "18"
+    },
+    {
+      "type": 1,
+      "offset": 182,
+      "value": "19"
+    },
+    {
+      "type": 1,
+      "offset": 190,
+      "value": "20"
+    },
+    {
+      "type": 1,
+      "offset": 198,
+      "value": "21"
+    },
+    {
+      "type": 1,
+      "offset": 206,
+      "value": "22"
+    },
+    {
+      "type": 1,
+      "offset": 214,
+      "value": "23"
+    },
+    {
+      "type": 1,
+      "offset": 222,
+      "value": "24"
+    },
+    {
+      "type": 1,
+      "offset": 230,
+      "value": "25"
+    },
+    {
+      "type": 1,
+      "offset": 238,
+      "value": "26"
+    },
+    {
+      "type": 1,
+      "offset": 246,
+      "value": "27"
+    },
+    {
+      "type": 1,
+      "offset": 254,
+      "value": "28"
+    },
+    {
+      "type": 1,
+      "offset": 262,
+      "value": "29"
+    },
+    {
+      "type": 1,
+      "offset": 270,
+      "value": "30"
+    },
+    {
+      "type": 1,
+      "offset": 278,
+      "value": "31"
+    },
+    {
+      "type": 1,
+      "offset": 286,
+      "value": "32"
+    },
+    {
+      "type": 1,
+      "offset": 294,
+      "value": "33"
+    },
+    {
+      "type": 1,
+      "offset": 302,
+      "value": "34"
+    },
+    {
+      "type": 1,
+      "offset": 310,
+      "value": "35"
+    },
+    {
+      "type": 1,
+      "offset": 318,
+      "value": "36"
+    },
+    {
+      "type": 1,
+      "offset": 326,
+      "value": "37"
+    },
+    {
+      "type": 1,
+      "offset": 334,
+      "value": "38"
+    },
+    {
+      "type": 1,
+      "offset": 342,
+      "value": "MyPos = ZERO "
+    },
+    {
+      "type": 1,
+      "offset": 360,
+      "value": "04RCULSH"
+    },
+    {
+      "type": 1,
+      "offset": 374,
+      "value": "04RCUL01"
+    },
+    {
+      "type": 1,
+      "offset": 388,
+      "value": "04RCUL02"
+    },
+    {
+      "type": 1,
+      "offset": 402,
+      "value": "RCULSTOP"
+    },
+    {
+      "type": 1,
+      "offset": 416,
+      "value": "04RCUL04"
+    },
+    {
+      "type": 1,
+      "offset": 430,
+      "value": "04"
+    },
+    {
+      "type": 1,
+      "offset": 438,
+      "value": "VG09"
+    },
+    {
+      "type": 1,
+      "offset": 448,
+      "value": "VG10"
+    },
+    {
+      "type": 1,
+      "offset": 458,
+      "value": "VG02"
+    },
+    {
+      "type": 1,
+      "offset": 468,
+      "value": "VK"
+    },
+    {
+      "type": 1,
+      "offset": 476,
+      "value": "VG03"
+    },
+    {
+      "type": 1,
+      "offset": 486,
+      "value": "VK"
+    },
+    {
+      "type": 1,
+      "offset": 494,
+      "value": "VG02"
+    },
+    {
+      "type": 1,
+      "offset": 504,
+      "value": "VK"
+    },
+    {
+      "type": 1,
+      "offset": 512,
+      "value": "VG03"
+    },
+    {
+      "type": 1,
+      "offset": 522,
+      "value": "VK"
+    },
+    {
+      "type": 1,
+      "offset": 530,
+      "value": "VG03"
+    },
+    {
+      "type": 1,
+      "offset": 540,
+      "value": "VK"
+    },
+    {
+      "type": 1,
+      "offset": 548,
+      "value": "VG04"
+    },
+    {
+      "type": 1,
+      "offset": 558,
+      "value": "VK"
+    },
+    {
+      "type": 1,
+      "offset": 566,
+      "value": "LC_SZ_"
+    },
+    {
+      "type": 1,
+      "offset": 578,
+      "value": "04"
+    },
+    {
+      "type": 1,
+      "offset": 586,
+      "value": "SZ0"
+    },
+    {
+      "type": 1,
+      "offset": 594,
+      "value": "LC_GD_"
+    },
+    {
+      "type": 1,
+      "offset": 606,
+      "value": "04"
+    },
+    {
+      "type": 1,
+      "offset": 614,
+      "value": "GD0"
+    },
+    {
+      "type": 1,
+      "offset": 622,
+      "value": "LC_FT_"
+    },
+    {
+      "type": 1,
+      "offset": 634,
+      "value": "04"
+    },
+    {
+      "type": 1,
+      "offset": 642,
+      "value": "FT0"
+    },
+    {
+      "type": 1,
+      "offset": 650,
+      "value": "GOVER_01"
+    },
+    {
+      "type": 1,
+      "offset": 664,
+      "value": "MENU"
+    }
+  ]
+}

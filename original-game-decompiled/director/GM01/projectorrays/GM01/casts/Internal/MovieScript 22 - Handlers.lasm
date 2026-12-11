@@ -1,0 +1,267 @@
+on getScriptName wScript
+  [  0] pushzero ................................ <0>
+  [  1] pushzero ................................ <0>
+  [  2] pushint8 2 .............................. <2>
+  [  4] pushzero ................................ <0>
+  [  5] pushzero ................................ <0>
+  [  6] pushzero ................................ <0>
+  [  7] pushzero ................................ <0>
+  [  8] pushzero ................................ <0>
+  [  9] getparam 0 .............................. <wScript>
+  [ 11] pusharglist 1 ........................... <wScript>
+  [ 13] extcall 11 .............................. <string(wScript)>
+  [ 15] getchunk ................................ <word 2 of string(wScript)>
+  [ 16] setlocal 0 .............................. set myName to word 2 of string(wScript)
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] pushzero ................................ <0>
+  [ 21] pushzero ................................ <0>
+  [ 22] pushzero ................................ <0>
+  [ 23] pushzero ................................ <0>
+  [ 24] pushzero ................................ <0>
+  [ 25] pushzero ................................ <0>
+  [ 26] pushzero ................................ <0>
+  [ 27] pushzero ................................ <0>
+  [ 28] deletechunk 5 ........................... delete char 1 of myName
+  [ 30] pushint8 -30000 ......................... <-30000>
+  [ 33] pushzero ................................ <0>
+  [ 34] pushzero ................................ <0>
+  [ 35] pushzero ................................ <0>
+  [ 36] pushzero ................................ <0>
+  [ 37] pushzero ................................ <0>
+  [ 38] pushzero ................................ <0>
+  [ 39] pushzero ................................ <0>
+  [ 40] pushzero ................................ <0>
+  [ 41] deletechunk 5 ........................... delete char -30000 of myName
+  [ 43] pushint8 1 .............................. <1>
+  [ 45] pushzero ................................ <0>
+  [ 46] pushzero ................................ <0>
+  [ 47] pushzero ................................ <0>
+  [ 48] pushzero ................................ <0>
+  [ 49] pushzero ................................ <0>
+  [ 50] pushzero ................................ <0>
+  [ 51] pushzero ................................ <0>
+  [ 52] getparam 0 .............................. <wScript>
+  [ 54] pusharglist 1 ........................... <wScript>
+  [ 56] extcall 11 .............................. <string(wScript)>
+  [ 58] getchunk ................................ <char 1 of string(wScript)>
+  [ 59] pushcons 0 .............................. <"<">
+  [ 61] eq ...................................... <char 1 of string(wScript) = "<">
+  [ 62] not ..................................... <not (char 1 of string(wScript) = "<")>
+  [ 63] jmpifz [ 79] ............................ if not (char 1 of string(wScript) = "<") then
+  [ 66] pushint8 -30000 ......................... <-30000>
+  [ 69] pushzero ................................ <0>
+  [ 70] pushzero ................................ <0>
+  [ 71] pushzero ................................ <0>
+  [ 72] pushzero ................................ <0>
+  [ 73] pushzero ................................ <0>
+  [ 74] pushzero ................................ <0>
+  [ 75] pushzero ................................ <0>
+  [ 76] pushzero ................................ <0>
+  [ 77] deletechunk 5 ........................... delete char -30000 of myName
+  [ 79] getlocal 0 .............................. <myName>
+  [ 81] pusharglistnoret 1 ...................... <myName>
+  [ 83] extcall 12 .............................. return myName
+  [ 85] ret
+end
+
+on showBehaviors
+  [  0] pushint8 1 .............................. <1>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] pushint8 120 ............................ <120>
+  [  8] lteq
+  [  9] jmpifz [ 79] ............................ repeat with i = 1 to 120
+  [ 12] getlocal 0 .............................. <i>
+  [ 14] pushint8 29 ............................. <29>
+  [ 16] get 6 ................................... <the scriptNum of sprite i>
+  [ 18] setlocal 8 .............................. set myMem to the scriptNum of sprite i
+  [ 20] getlocal 0 .............................. <i>
+  [ 22] pushint8 36 ............................. <36>
+  [ 24] get 6 ................................... <the castLibNum of sprite i>
+  [ 26] setlocal 16 ............................. set myCast to the castLibNum of sprite i
+  [ 28] getlocal 8 .............................. <myMem>
+  [ 30] pushzero ................................ <0>
+  [ 31] gt ...................................... <myMem > 0>
+  [ 32] jmpifz [ 70] ............................ if myMem > 0 then
+  [ 35] pushcons 8 .............................. <"S:">
+  [ 37] getlocal 0 .............................. <i>
+  [ 39] joinstr ................................. <"S:" & i>
+  [ 40] pushcons 16 ............................. <"M:">
+  [ 42] joinpadstr .............................. <"S:" & i && "M:">
+  [ 43] getlocal 8 .............................. <myMem>
+  [ 45] joinstr ................................. <"S:" & i && "M:" & myMem>
+  [ 46] pushcons 24 ............................. <"C:">
+  [ 48] joinpadstr .............................. <"S:" & i && "M:" & myMem && "C:">
+  [ 49] getlocal 16 ............................. <myCast>
+  [ 51] joinstr ................................. <"S:" & i && "M:" & myMem && "C:" & myCast>
+  [ 52] pushcons 32 ............................. <"N:">
+  [ 54] joinpadstr .............................. <"S:" & i && "M:" & myMem && "C:" & myCast && "N:">
+  [ 55] getlocal 8 .............................. <myMem>
+  [ 57] getlocal 16 ............................. <myCast>
+  [ 59] pusharglist 2 ........................... <myMem, myCast>
+  [ 61] extcall 15 .............................. <member myMem of castLib myCast>
+  [ 63] getobjprop 16 ........................... <the name of member myMem of castLib myCast>
+  [ 65] joinstr ................................. <"S:" & i && "M:" & myMem && "C:" & myCast && "N:" & the name of member myMem of castLib myCast>
+  [ 66] pusharglistnoret 1 ...................... <"S:" & i && "M:" & myMem && "C:" & myCast && "N:" & the name of member myMem of castLib myCast>
+  [ 68] extcall 17 .............................. put "S:" & i && "M:" & myMem && "C:" & myCast && "N:" & the name of member myMem of castLib myCast
+  [ 70] pushint8 1
+  [ 72] getlocal 0
+  [ 74] add
+  [ 75] setlocal 0
+  [ 77] endrepeat [  4]
+  [ 79] ret
+end
+
+on makeRandomList_1 wCount
+  [  0] getparam 0 .............................. <wCount>
+  [  2] pushint8 2 .............................. <2>
+  [  4] div ..................................... <wCount / 2>
+  [  5] setlocal 0 .............................. set c to wCount / 2
+  [  7] pusharglist 0 ........................... <[]>
+  [  9] pushlist ................................ <[]>
+  [ 10] setlocal 8 .............................. set L to []
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] setlocal 16
+  [ 16] getlocal 16
+  [ 18] getlocal 0 .............................. <c>
+  [ 20] lteq
+  [ 21] jmpifz [ 49] ............................ repeat with i = 1 to c
+  [ 24] getlocal 8 .............................. <L>
+  [ 26] getlocal 16 ............................. <i>
+  [ 28] pusharglistnoret 2 ...................... <L, i>
+  [ 30] extcall 21 .............................. add(L, i)
+  [ 32] getlocal 8 .............................. <L>
+  [ 34] getlocal 16 ............................. <i>
+  [ 36] pusharglistnoret 2 ...................... <L, i>
+  [ 38] extcall 21 .............................. add(L, i)
+  [ 40] pushint8 1
+  [ 42] getlocal 16
+  [ 44] add
+  [ 45] setlocal 16
+  [ 47] endrepeat [ 16]
+  [ 49] pushint8 1 .............................. <1>
+  [ 51] setlocal 16
+  [ 53] getlocal 16
+  [ 55] getlocal 0 .............................. <c>
+  [ 57] lteq
+  [ 58] jmpifz [ 84] ............................ repeat with i = 1 to c
+  [ 61] getlocal 8 .............................. <L>
+  [ 63] getlocal 16 ............................. <i>
+  [ 65] pusharglist 1 ........................... <i>
+  [ 67] extcall 23 .............................. <random(i)>
+  [ 69] getlocal 16 ............................. <i>
+  [ 71] pusharglistnoret 3 ...................... <L, random(i), i>
+  [ 73] extcall 22 .............................. addAt(L, random(i), i)
+  [ 75] pushint8 1
+  [ 77] getlocal 16
+  [ 79] add
+  [ 80] setlocal 16
+  [ 82] endrepeat [ 53]
+  [ 84] pushint8 1 .............................. <1>
+  [ 86] setlocal 16
+  [ 88] getlocal 16
+  [ 90] getlocal 0 .............................. <c>
+  [ 92] lteq
+  [ 93] jmpifz [119] ............................ repeat with i = 1 to c
+  [ 96] getlocal 8 .............................. <L>
+  [ 98] getlocal 16 ............................. <i>
+  [100] pusharglist 1 ........................... <i>
+  [102] extcall 23 .............................. <random(i)>
+  [104] getlocal 16 ............................. <i>
+  [106] pusharglistnoret 3 ...................... <L, random(i), i>
+  [108] extcall 22 .............................. addAt(L, random(i), i)
+  [110] pushint8 1
+  [112] getlocal 16
+  [114] add
+  [115] setlocal 16
+  [117] endrepeat [ 88]
+  [119] getlocal 8 .............................. <L>
+  [121] pusharglistnoret 1 ...................... <L>
+  [123] extcall 12 .............................. return L
+  [125] ret
+end
+
+on ShuffleList wList
+  [  0] getparam 0 .............................. <wList>
+  [  2] pusharglist 1 ........................... <wList>
+  [  4] extcall 27 .............................. <ilk(wList)>
+  [  6] pushsymb 28 ............................. <#propList>
+  [  8] eq ...................................... <ilk(wList) = #propList>
+  [  9] jmpifz [ 91] ............................ if ilk(wList) = #propList then / else
+  [ 12] pusharglist 0 ........................... <[:]>
+  [ 14] pushproplist ............................ <[:]>
+  [ 15] setlocal 0 .............................. set myLST1 to [:]
+  [ 17] pushsymb 30 ............................. <#wPropList>
+  [ 19] pusharglist 1 ........................... <wPropList>
+  [ 21] pushvarref 29 ........................... <duplicate>
+  [ 23] objcallv4 1 ............................. <duplicate(wPropList)>
+  [ 25] setlocal 8 .............................. set myLST2 to duplicate(wPropList)
+  [ 27] getlocal 8 .............................. <myLST2>
+  [ 29] pusharglist 1 ........................... <myLST2>
+  [ 31] extcall 31 .............................. <count(myLST2)>
+  [ 33] setlocal 16 ............................. set myC to count(myLST2)
+  [ 35] getlocal 16 ............................. <myC>
+  [ 37] jmpifz [ 88] ............................ repeat while myC
+  [ 40] getlocal 16 ............................. <myC>
+  [ 42] pusharglist 1 ........................... <myC>
+  [ 44] extcall 23 .............................. <random(myC)>
+  [ 46] setlocal 24 ............................. set myIndex to random(myC)
+  [ 48] getlocal 0 .............................. <myLST1>
+  [ 50] getlocal 8 .............................. <myLST2>
+  [ 52] getlocal 24 ............................. <myIndex>
+  [ 54] pusharglist 2 ........................... <myLST2, myIndex>
+  [ 56] extcall 33 .............................. <getPropAt(myLST2, myIndex)>
+  [ 58] getlocal 8 .............................. <myLST2>
+  [ 60] getlocal 24 ............................. <myIndex>
+  [ 62] pusharglist 2 ........................... <myLST2, myIndex>
+  [ 64] extcall 34 .............................. <getAt(myLST2, myIndex)>
+  [ 66] pusharglistnoret 3 ...................... <myLST1, getPropAt(myLST2, myIndex), getAt(myLST2, myIndex)>
+  [ 68] extcall 32 .............................. setaProp(myLST1, getPropAt(myLST2, myIndex), getAt(myLST2, myIndex))
+  [ 70] getlocal 8 .............................. <myLST2>
+  [ 72] getlocal 24 ............................. <myIndex>
+  [ 74] pusharglistnoret 2 ...................... <myLST2, myIndex>
+  [ 76] extcall 35 .............................. deleteAt(myLST2, myIndex)
+  [ 78] getlocal 8 .............................. <myLST2>
+  [ 80] pusharglist 1 ........................... <myLST2>
+  [ 82] extcall 31 .............................. <count(myLST2)>
+  [ 84] setlocal 16 ............................. set myC to count(myLST2)
+  [ 86] endrepeat [ 35]
+  [ 88] jmp [157]
+  [ 91] pusharglist 0 ........................... <[]>
+  [ 93] pushlist ................................ <[]>
+  [ 94] setlocal 0 .............................. set myLST1 to []
+  [ 96] getparam 0 .............................. <wList>
+  [ 98] pusharglist 1 ........................... <wList>
+  [100] extcall 29 .............................. <duplicate(wList)>
+  [102] setlocal 8 .............................. set myLST2 to duplicate(wList)
+  [104] getlocal 8 .............................. <myLST2>
+  [106] pusharglist 1 ........................... <myLST2>
+  [108] extcall 31 .............................. <count(myLST2)>
+  [110] setlocal 16 ............................. set myC to count(myLST2)
+  [112] getlocal 16 ............................. <myC>
+  [114] jmpifz [157] ............................ repeat while myC
+  [117] getlocal 16 ............................. <myC>
+  [119] pusharglist 1 ........................... <myC>
+  [121] extcall 23 .............................. <random(myC)>
+  [123] setlocal 24 ............................. set myIndex to random(myC)
+  [125] getlocal 0 .............................. <myLST1>
+  [127] getlocal 8 .............................. <myLST2>
+  [129] getlocal 24 ............................. <myIndex>
+  [131] pusharglist 2 ........................... <myLST2, myIndex>
+  [133] extcall 34 .............................. <getAt(myLST2, myIndex)>
+  [135] pusharglistnoret 2 ...................... <myLST1, getAt(myLST2, myIndex)>
+  [137] extcall 21 .............................. add(myLST1, getAt(myLST2, myIndex))
+  [139] getlocal 8 .............................. <myLST2>
+  [141] getlocal 24 ............................. <myIndex>
+  [143] pusharglistnoret 2 ...................... <myLST2, myIndex>
+  [145] extcall 35 .............................. deleteAt(myLST2, myIndex)
+  [147] getlocal 8 .............................. <myLST2>
+  [149] pusharglist 1 ........................... <myLST2>
+  [151] extcall 31 .............................. <count(myLST2)>
+  [153] setlocal 16 ............................. set myC to count(myLST2)
+  [155] endrepeat [112]
+  [157] getlocal 0 .............................. <myLST1>
+  [159] pusharglistnoret 1 ...................... <myLST1>
+  [161] extcall 12 .............................. return myLST1
+  [163] ret
+end

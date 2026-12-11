@@ -1,0 +1,179 @@
+property pMouseDown_Flag, pCueList
+
+on beginSprite me
+  [  0] pusharglist 0 ........................... <[:]>
+  [  2] pushproplist ............................ <[:]>
+  [  3] setprop 26 .............................. set pCueList to [:]
+  [  5] getprop 26 .............................. <pCueList>
+  [  7] pushint8 13 ............................. <13>
+  [  9] pushsymb 27 ............................. <#Rintr_01>
+  [ 11] pusharglistnoret 3 ...................... <pCueList, 13, #Rintr_01>
+  [ 13] extcall 5 ............................... setaProp(pCueList, 13, #Rintr_01)
+  [ 15] getprop 26 .............................. <pCueList>
+  [ 17] pushint8 91 ............................. <91>
+  [ 19] pushsymb 28 ............................. <#BRZF_01>
+  [ 21] pusharglistnoret 3 ...................... <pCueList, 91, #BRZF_01>
+  [ 23] extcall 5 ............................... setaProp(pCueList, 91, #BRZF_01)
+  [ 25] getprop 26 .............................. <pCueList>
+  [ 27] pushint8 95 ............................. <95>
+  [ 29] pushsymb 29 ............................. <#Rintr_02>
+  [ 31] pusharglistnoret 3 ...................... <pCueList, 95, #Rintr_02>
+  [ 33] extcall 5 ............................... setaProp(pCueList, 95, #Rintr_02)
+  [ 35] getprop 26 .............................. <pCueList>
+  [ 37] pushint8 150 ............................ <150>
+  [ 40] pushsymb 30 ............................. <#Mintr_01>
+  [ 42] pusharglistnoret 3 ...................... <pCueList, 150, #Mintr_01>
+  [ 44] extcall 5 ............................... setaProp(pCueList, 150, #Mintr_01)
+  [ 46] getprop 26 .............................. <pCueList>
+  [ 48] pushint8 205 ............................ <205>
+  [ 51] pushsymb 31 ............................. <#Bintr_001>
+  [ 53] pusharglistnoret 3 ...................... <pCueList, 205, #Bintr_001>
+  [ 55] extcall 5 ............................... setaProp(pCueList, 205, #Bintr_001)
+  [ 57] getprop 26 .............................. <pCueList>
+  [ 59] pushint8 240 ............................ <240>
+  [ 62] pushsymb 32 ............................. <#Mintr_02>
+  [ 64] pusharglistnoret 3 ...................... <pCueList, 240, #Mintr_02>
+  [ 66] extcall 5 ............................... setaProp(pCueList, 240, #Mintr_02)
+  [ 68] getprop 26 .............................. <pCueList>
+  [ 70] pushint8 278 ............................ <278>
+  [ 73] pushsymb 33 ............................. <#Bintr_002>
+  [ 75] pusharglistnoret 3 ...................... <pCueList, 278, #Bintr_002>
+  [ 77] extcall 5 ............................... setaProp(pCueList, 278, #Bintr_002)
+  [ 79] getprop 26 .............................. <pCueList>
+  [ 81] pushint8 295 ............................ <295>
+  [ 84] pushsymb 34 ............................. <#Mintr_03>
+  [ 86] pusharglistnoret 3 ...................... <pCueList, 295, #Mintr_03>
+  [ 88] extcall 5 ............................... setaProp(pCueList, 295, #Mintr_03)
+  [ 90] getprop 26 .............................. <pCueList>
+  [ 92] pushint8 352 ............................ <352>
+  [ 95] pushsymb 35 ............................. <#BRZF_02>
+  [ 97] pusharglistnoret 3 ...................... <pCueList, 352, #BRZF_02>
+  [ 99] extcall 5 ............................... setaProp(pCueList, 352, #BRZF_02)
+  [101] getprop 26 .............................. <pCueList>
+  [103] pushint8 356 ............................ <356>
+  [106] pushsymb 36 ............................. <#BRZF_03>
+  [108] pusharglistnoret 3 ...................... <pCueList, 356, #BRZF_03>
+  [110] extcall 5 ............................... setaProp(pCueList, 356, #BRZF_03)
+  [112] getprop 26 .............................. <pCueList>
+  [114] pushint8 374 ............................ <374>
+  [117] pushsymb 37 ............................. <#Rintr_03>
+  [119] pusharglistnoret 3 ...................... <pCueList, 374, #Rintr_03>
+  [121] extcall 5 ............................... setaProp(pCueList, 374, #Rintr_03)
+  [123] getprop 26 .............................. <pCueList>
+  [125] pushint8 484 ............................ <484>
+  [128] pushsymb 38 ............................. <#RCZF_03>
+  [130] pusharglistnoret 3 ...................... <pCueList, 484, #RCZF_03>
+  [132] extcall 5 ............................... setaProp(pCueList, 484, #RCZF_03)
+  [134] getprop 26 .............................. <pCueList>
+  [136] pushint8 509 ............................ <509>
+  [139] pushsymb 39 ............................. <#Rintr_04>
+  [141] pusharglistnoret 3 ...................... <pCueList, 509, #Rintr_04>
+  [143] extcall 5 ............................... setaProp(pCueList, 509, #Rintr_04)
+  [145] getprop 26 .............................. <pCueList>
+  [147] pushint8 582 ............................ <582>
+  [150] pushsymb 40 ............................. <#RCZF_02>
+  [152] pusharglistnoret 3 ...................... <pCueList, 582, #RCZF_02>
+  [154] extcall 5 ............................... setaProp(pCueList, 582, #RCZF_02)
+  [156] getprop 26 .............................. <pCueList>
+  [158] pushint8 624 ............................ <624>
+  [161] pushsymb 40 ............................. <#RCZF_02>
+  [163] pusharglistnoret 3 ...................... <pCueList, 624, #RCZF_02>
+  [165] extcall 5 ............................... setaProp(pCueList, 624, #RCZF_02)
+  [167] getprop 26 .............................. <pCueList>
+  [169] pushint8 663 ............................ <663>
+  [172] pushsymb 41 ............................. <#Mintr_04>
+  [174] pusharglistnoret 3 ...................... <pCueList, 663, #Mintr_04>
+  [176] extcall 5 ............................... setaProp(pCueList, 663, #Mintr_04)
+  [178] getprop 26 .............................. <pCueList>
+  [180] pushint8 735 ............................ <735>
+  [183] pushsymb 42 ............................. <#Bintr_003>
+  [185] pusharglistnoret 3 ...................... <pCueList, 735, #Bintr_003>
+  [187] extcall 5 ............................... setaProp(pCueList, 735, #Bintr_003)
+  [189] getprop 26 .............................. <pCueList>
+  [191] pushint8 855 ............................ <855>
+  [194] pushsymb 43 ............................. <#Rintr_05>
+  [196] pusharglistnoret 3 ...................... <pCueList, 855, #Rintr_05>
+  [198] extcall 5 ............................... setaProp(pCueList, 855, #Rintr_05)
+  [200] getprop 26 .............................. <pCueList>
+  [202] pushint8 862 ............................ <862>
+  [205] pushsymb 44 ............................. <#MXZF_01>
+  [207] pusharglistnoret 3 ...................... <pCueList, 862, #MXZF_01>
+  [209] extcall 5 ............................... setaProp(pCueList, 862, #MXZF_01)
+  [211] getprop 26 .............................. <pCueList>
+  [213] pushint8 874 ............................ <874>
+  [216] pushsymb 35 ............................. <#BRZF_02>
+  [218] pusharglistnoret 3 ...................... <pCueList, 874, #BRZF_02>
+  [220] extcall 5 ............................... setaProp(pCueList, 874, #BRZF_02)
+  [222] getprop 26 .............................. <pCueList>
+  [224] pushint8 878 ............................ <878>
+  [227] pushsymb 36 ............................. <#BRZF_03>
+  [229] pusharglistnoret 3 ...................... <pCueList, 878, #BRZF_03>
+  [231] extcall 5 ............................... setaProp(pCueList, 878, #BRZF_03)
+  [233] getprop 26 .............................. <pCueList>
+  [235] pushint8 883 ............................ <883>
+  [238] pushsymb 44 ............................. <#MXZF_01>
+  [240] pusharglistnoret 3 ...................... <pCueList, 883, #MXZF_01>
+  [242] extcall 5 ............................... setaProp(pCueList, 883, #MXZF_01)
+  [244] getprop 26 .............................. <pCueList>
+  [246] pushint8 936 ............................ <936>
+  [249] pushsymb 45 ............................. <#Rintr_06>
+  [251] pusharglistnoret 3 ...................... <pCueList, 936, #Rintr_06>
+  [253] extcall 5 ............................... setaProp(pCueList, 936, #Rintr_06)
+  [255] getprop 26 .............................. <pCueList>
+  [257] pushint8 947 ............................ <947>
+  [260] pushsymb 44 ............................. <#MXZF_01>
+  [262] pusharglistnoret 3 ...................... <pCueList, 947, #MXZF_01>
+  [264] extcall 5 ............................... setaProp(pCueList, 947, #MXZF_01)
+  [266] getprop 26 .............................. <pCueList>
+  [268] pushint8 982 ............................ <982>
+  [271] pushsymb 38 ............................. <#RCZF_03>
+  [273] pusharglistnoret 3 ...................... <pCueList, 982, #RCZF_03>
+  [275] extcall 5 ............................... setaProp(pCueList, 982, #RCZF_03)
+  [277] getprop 26 .............................. <pCueList>
+  [279] pushint8 992 ............................ <992>
+  [282] pushsymb 44 ............................. <#MXZF_01>
+  [284] pusharglistnoret 3 ...................... <pCueList, 992, #MXZF_01>
+  [286] extcall 5 ............................... setaProp(pCueList, 992, #MXZF_01)
+  [288] pushzero ................................ <0>
+  [289] setprop 46 .............................. set pMouseDown_Flag to 0
+  [291] ret
+end
+
+on exitFrame me
+  [  0] getprop 26 .............................. <pCueList>
+  [  2] pusharglist 0 ........................... <>
+  [  4] thebuiltin 48 ........................... <the frame>
+  [  6] pushint8 1 .............................. <1>
+  [  8] add ..................................... <the frame + 1>
+  [  9] pusharglist 2 ........................... <pCueList, the frame + 1>
+  [ 11] extcall 16 .............................. <getaProp(pCueList, the frame + 1)>
+  [ 13] setlocal 0 .............................. set myCue to getaProp(pCueList, the frame + 1)
+  [ 15] getlocal 0 .............................. <myCue>
+  [ 17] pusharglist 1 ........................... <myCue>
+  [ 19] extcall 49 .............................. <symbolp(myCue)>
+  [ 21] jmpifz [ 38] ............................ if symbolp(myCue) then
+  [ 24] getlocal 0 .............................. <myCue>
+  [ 26] pusharglist 1 ........................... <myCue>
+  [ 28] extcall 50 .............................. <string(myCue)>
+  [ 30] pusharglist 1 ........................... <string(myCue)>
+  [ 32] extcall 51 .............................. <script string(myCue)>
+  [ 34] pusharglistnoret 1 ...................... <script string(myCue)>
+  [ 36] extcall 52 .............................. play frame script string(myCue)
+  [ 38] ret
+end
+
+on idle me
+  [  0] getprop 46 .............................. <pMouseDown_Flag>
+  [  2] not ..................................... <not pMouseDown_Flag>
+  [  3] jmpifz [ 25] ............................ if not pMouseDown_Flag then
+  [  6] pusharglist 0 ........................... <>
+  [  8] thebuiltin 54 ........................... <the mouseDown>
+  [ 10] jmpifz [ 25] ............................ if the mouseDown then
+  [ 13] pushint8 1 .............................. <1>
+  [ 15] setprop 46 .............................. set pMouseDown_Flag to 1
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] pushcons 0 .............................. <"MENU">
+  [ 21] pusharglistnoret 2 ...................... <1, "MENU">
+  [ 23] extcall 55 .............................. go(1, "MENU")
+  [ 25] ret
+end

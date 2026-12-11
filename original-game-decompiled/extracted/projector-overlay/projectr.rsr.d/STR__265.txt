@@ -1,0 +1,57 @@
+1	<Null>
+2	Void
+3	<Object:%x>
+4	-- Global Variables --
+5	-- XObject Factories --
+6	-- Macro Factories --
+7	-- Local Variables --
+8	-- No Local Variables --
+9	-- Instance Variables --
+10	---- %d Entries
+11	-- Can not Describe, resource file is closed
+12	-- Factory: %p ID:%d
+13	-- Resource files: current=%d sound=%d app=%d
+14	---- doc=%d shared=%d
+15	-- Res: %16p Type: %4p Id:%5d Home: %d
+16	-- XLibraries:
+17	== Macro ^0
+18	== Method ^0 of Factory: ^1
+19	== MouseUp Script
+20	== MouseDown Script
+21	== Clickon Script for sprite: 
+22	== KeyDown Script
+23	on mouseUp  end
+24	on mouseUp  end
+25	on exitFrame  end
+26	on startMovie  end
+27	Loaded cast %12p
+28	Unable to load cast %12p
+29	 frame=%4d movie=%12p seekOffset=%ld
+30	[
+31	]
+32	, 
+33	rect(
+34	)
+35	point(
+36	[:]
+37	: 
+38	(the stage)
+39	(window "%p")
+40	(member %d of castLib %d)
+41	(script "%p")
+42	<offspring "%p" %ld %lx>
+43	<actor %ld %lx>
+44	...
+45	<Xtra child "%p" %d %lx>
+46	<Xtra "%p" %d %lx>
+47	(castLib %d)
+48	(media %lx)
+49	(sprite %d)
+50	(sound %d)
+51	<Picture:%x>
+52	Macintosh,68k
+53	Macintosh,PowerPC
+54	Windows,16
+55	Windows,32
+56	 net
+57	Prefs

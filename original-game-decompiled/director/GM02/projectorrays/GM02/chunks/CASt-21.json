@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 111,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 4228983809,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 21,
+    "scriptSrcText": "",
+    "name": "BC_BODY"
+  },
+  "member": {
+    "scriptType": 1
+  }
+}

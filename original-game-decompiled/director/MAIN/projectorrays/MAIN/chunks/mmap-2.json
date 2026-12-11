@@ -1,0 +1,1683 @@
+{
+  "headerLength": 24,
+  "entryLength": 20,
+  "chunkCountMax": 303,
+  "chunkCountUsed": 209,
+  "junkHead": 11,
+  "junkHead2": -1,
+  "freeHead": 59,
+  "mapArray": [
+    {
+      "fourCC": "RIFX",
+      "len": 85984,
+      "offset": 0,
+      "flags": 1,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "imap",
+      "len": 24,
+      "offset": 12,
+      "flags": 1,
+      "unknown0": 0,
+      "next": 19661754
+    },
+    {
+      "fourCC": "mmap",
+      "len": 6084,
+      "offset": 44,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 19664544
+    },
+    {
+      "fourCC": "KEY*",
+      "len": 1212,
+      "offset": 6136,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "DRCF",
+      "len": 84,
+      "offset": 7356,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "FXmp",
+      "len": 6847,
+      "offset": 7576,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Fmap",
+      "len": 151,
+      "offset": 27566,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "MCsL",
+      "len": 58,
+      "offset": 14432,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Sord",
+      "len": 120,
+      "offset": 7448,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "VWFI",
+      "len": 154,
+      "offset": 27824,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "VWSC",
+      "len": 16756,
+      "offset": 27986,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "junk",
+      "len": 0,
+      "offset": 66222,
+      "flags": 4,
+      "unknown0": 0,
+      "next": 16
+    },
+    {
+      "fourCC": "junk",
+      "len": 0,
+      "offset": 67112,
+      "flags": 4,
+      "unknown0": 0,
+      "next": 13
+    },
+    {
+      "fourCC": "junk",
+      "len": 0,
+      "offset": 83678,
+      "flags": 4,
+      "unknown0": 0,
+      "next": 15
+    },
+    {
+      "fourCC": "CAS*",
+      "len": 376,
+      "offset": 14498,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "junk",
+      "len": 0,
+      "offset": 84388,
+      "flags": 4,
+      "unknown0": 0,
+      "next": 18
+    },
+    {
+      "fourCC": "junk",
+      "len": 0,
+      "offset": 82924,
+      "flags": 4,
+      "unknown0": 0,
+      "next": 12
+    },
+    {
+      "fourCC": "Cinf",
+      "len": 90,
+      "offset": 27726,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "junk",
+      "len": 0,
+      "offset": 70246,
+      "flags": 4,
+      "unknown0": 0,
+      "next": 19
+    },
+    {
+      "fourCC": "junk",
+      "len": 0,
+      "offset": 85186,
+      "flags": 4,
+      "unknown0": 0,
+      "next": 20
+    },
+    {
+      "fourCC": "junk",
+      "len": 0,
+      "offset": 73486,
+      "flags": 4,
+      "unknown0": 0,
+      "next": 21
+    },
+    {
+      "fourCC": "junk",
+      "len": 0,
+      "offset": 85984,
+      "flags": 4,
+      "unknown0": 0,
+      "next": -1
+    },
+    {
+      "fourCC": "CASt",
+      "len": 121,
+      "offset": 15600,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 24
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 26
+    },
+    {
+      "fourCC": "RTE2",
+      "len": 263,
+      "offset": 75082,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 29
+    },
+    {
+      "fourCC": "Lctx",
+      "len": 216,
+      "offset": 17746,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CLUT",
+      "len": 1536,
+      "offset": 44792,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 30
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 33
+    },
+    {
+      "fourCC": "CASt",
+      "len": 116,
+      "offset": 15352,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 116,
+      "offset": 15476,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 34
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 35
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 36
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 37
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 38
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 39
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 40
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 53
+    },
+    {
+      "fourCC": "CASt",
+      "len": 140,
+      "offset": 16398,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "RTE0",
+      "len": 1540,
+      "offset": 67120,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 78,
+      "offset": 15730,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "RTE1",
+      "len": 11,
+      "offset": 68668,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "RTE2",
+      "len": 759,
+      "offset": 68688,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "BITD",
+      "len": 19878,
+      "offset": 46336,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Lnam",
+      "len": 2031,
+      "offset": 25526,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Lscr",
+      "len": 234,
+      "offset": 17970,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 129,
+      "offset": 15082,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Lscr",
+      "len": 1530,
+      "offset": 18212,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Lscr",
+      "len": 770,
+      "offset": 19750,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 66,
+      "offset": 14882,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 63
+    },
+    {
+      "fourCC": "Lscr",
+      "len": 876,
+      "offset": 20528,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 88
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 141
+    },
+    {
+      "fourCC": "Lscr",
+      "len": 348,
+      "offset": 21412,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Lscr",
+      "len": 564,
+      "offset": 21768,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 61
+    },
+    {
+      "fourCC": "CASt",
+      "len": 121,
+      "offset": 16876,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 156
+    },
+    {
+      "fourCC": "CASt",
+      "len": 93,
+      "offset": 17006,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 65
+    },
+    {
+      "fourCC": "VWLB",
+      "len": 33,
+      "offset": 44750,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 67
+    },
+    {
+      "fourCC": "CASt",
+      "len": 118,
+      "offset": 14956,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 68
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 69
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 70
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 71
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 72
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 73
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 74
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 78
+    },
+    {
+      "fourCC": "CASt",
+      "len": 130,
+      "offset": 16546,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 88,
+      "offset": 16684,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "BITD",
+      "len": 873,
+      "offset": 66230,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 89
+    },
+    {
+      "fourCC": "CASt",
+      "len": 40,
+      "offset": 16780,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "BITD",
+      "len": 738,
+      "offset": 82932,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "BITD",
+      "len": 108,
+      "offset": 82808,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 40,
+      "offset": 16828,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "BITD",
+      "len": 693,
+      "offset": 83686,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Lscr",
+      "len": 300,
+      "offset": 24566,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "Lscr",
+      "len": 644,
+      "offset": 24874,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 147,
+      "offset": 17108,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 124,
+      "offset": 15220,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 23
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 91
+    },
+    {
+      "fourCC": "RTE2",
+      "len": 5688,
+      "offset": 77112,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 95
+    },
+    {
+      "fourCC": "CASt",
+      "len": 140,
+      "offset": 15954,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "RTE0",
+      "len": 1569,
+      "offset": 73494,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "RTE1",
+      "len": 2,
+      "offset": 75072,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 96
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 97
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 98
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 99
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 100
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 106
+    },
+    {
+      "fourCC": "CASt",
+      "len": 140,
+      "offset": 16102,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 129,
+      "offset": 17264,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "RTE0",
+      "len": 1386,
+      "offset": 70254,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "RTE1",
+      "len": 9,
+      "offset": 71648,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "RTE2",
+      "len": 1022,
+      "offset": 71666,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 107
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 108
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 109
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 110
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 115
+    },
+    {
+      "fourCC": "CASt",
+      "len": 140,
+      "offset": 16250,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 129,
+      "offset": 15816,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "RTE0",
+      "len": 1649,
+      "offset": 75354,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "RTE1",
+      "len": 91,
+      "offset": 77012,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 116
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 117
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 118
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 119
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 120
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 121
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 122
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 123
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 124
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 125
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 126
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 127
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 128
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 132
+    },
+    {
+      "fourCC": "Lscr",
+      "len": 336,
+      "offset": 24222,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "CASt",
+      "len": 78,
+      "offset": 17402,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "BITD",
+      "len": 782,
+      "offset": 69456,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 135
+    },
+    {
+      "fourCC": "CASt",
+      "len": 78,
+      "offset": 17488,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "BITD",
+      "len": 782,
+      "offset": 84396,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 138
+    },
+    {
+      "fourCC": "CASt",
+      "len": 78,
+      "offset": 17574,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "BITD",
+      "len": 782,
+      "offset": 72696,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 142
+    },
+    {
+      "fourCC": "CASt",
+      "len": 78,
+      "offset": 17660,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "BITD",
+      "len": 782,
+      "offset": 85194,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 55
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 143
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 144
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 145
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 146
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 147
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 148
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 149
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 150
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 151
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 152
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 153
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 154
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 155
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 157
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 56
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 158
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 159
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 160
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 161
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 162
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 163
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 164
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 166
+    },
+    {
+      "fourCC": "Lscr",
+      "len": 1874,
+      "offset": 22340,
+      "flags": 0,
+      "unknown0": 0,
+      "next": 0
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 167
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 168
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 169
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 170
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 171
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 172
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 173
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 174
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 175
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 176
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 177
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 178
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 179
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 180
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 181
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 182
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 183
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 184
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 185
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 186
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 187
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 188
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 189
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 190
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 191
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 192
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 193
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 194
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 195
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 196
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 197
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 198
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 199
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 200
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 201
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 202
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 203
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 204
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 205
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 206
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 207
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": 208
+    },
+    {
+      "fourCC": "free",
+      "len": 0,
+      "offset": 0,
+      "flags": 12,
+      "unknown0": 0,
+      "next": -1
+    }
+  ]
+}

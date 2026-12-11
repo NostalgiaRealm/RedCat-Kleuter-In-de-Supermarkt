@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 116,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 1108487169,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 14,
+    "scriptSrcText": "",
+    "name": "FE02_EC_BODY"
+  },
+  "member": {
+    "scriptType": 1
+  }
+}

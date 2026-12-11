@@ -1,0 +1,261 @@
+{
+  "totalLength": 1530,
+  "totalLength2": 1530,
+  "headerLength": 92,
+  "scriptNumber": 1,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 0,
+  "unk42": 0,
+  "castID": 65540,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 16,
+  "handlerVectorsOffset": 1498,
+  "handlerVectorsSize": 32768,
+  "propertiesCount": 9,
+  "propertiesOffset": 790,
+  "globalsCount": 1,
+  "globalsOffset": 808,
+  "handlersCount": 8,
+  "handlersOffset": 810,
+  "literalsCount": 18,
+  "literalsOffset": 1146,
+  "literalsDataCount": 208,
+  "literalsDataOffset": 1290,
+  "propertyNameIDs": [
+    27,
+    28,
+    25,
+    26,
+    37,
+    21,
+    22,
+    23,
+    24
+  ],
+  "globalNameIDs": [
+    7
+  ],
+  "handlers": [
+    {
+      "nameID": 8,
+      "vectorPos": 65535,
+      "compiledLen": 80,
+      "compiledOffset": 92,
+      "argumentCount": 1,
+      "argumentOffset": 172,
+      "localsCount": 0,
+      "localsOffset": 174,
+      "globalsCount": 0,
+      "globalsOffset": 808,
+      "unknown1": 776,
+      "unknown2": 13,
+      "lineCount": 18,
+      "lineOffset": 174
+    },
+    {
+      "nameID": 9,
+      "vectorPos": 15,
+      "compiledLen": 42,
+      "compiledOffset": 192,
+      "argumentCount": 1,
+      "argumentOffset": 234,
+      "localsCount": 0,
+      "localsOffset": 236,
+      "globalsCount": 0,
+      "globalsOffset": 808,
+      "unknown1": 1413,
+      "unknown2": 35,
+      "lineCount": 9,
+      "lineOffset": 236
+    },
+    {
+      "nameID": 10,
+      "vectorPos": 65535,
+      "compiledLen": 11,
+      "compiledOffset": 246,
+      "argumentCount": 1,
+      "argumentOffset": 258,
+      "localsCount": 0,
+      "localsOffset": 260,
+      "globalsCount": 0,
+      "globalsOffset": 808,
+      "unknown1": 1713,
+      "unknown2": 48,
+      "lineCount": 2,
+      "lineOffset": 260
+    },
+    {
+      "nameID": 11,
+      "vectorPos": 65535,
+      "compiledLen": 76,
+      "compiledOffset": 262,
+      "argumentCount": 1,
+      "argumentOffset": 338,
+      "localsCount": 0,
+      "localsOffset": 340,
+      "globalsCount": 0,
+      "globalsOffset": 808,
+      "unknown1": 1927,
+      "unknown2": 54,
+      "lineCount": 18,
+      "lineOffset": 340
+    },
+    {
+      "nameID": 12,
+      "vectorPos": 65535,
+      "compiledLen": 170,
+      "compiledOffset": 358,
+      "argumentCount": 1,
+      "argumentOffset": 528,
+      "localsCount": 5,
+      "localsOffset": 530,
+      "globalsCount": 0,
+      "globalsOffset": 808,
+      "unknown1": 2426,
+      "unknown2": 76,
+      "lineCount": 26,
+      "lineOffset": 540
+    },
+    {
+      "nameID": 13,
+      "vectorPos": 65535,
+      "compiledLen": 60,
+      "compiledOffset": 566,
+      "argumentCount": 1,
+      "argumentOffset": 626,
+      "localsCount": 1,
+      "localsOffset": 628,
+      "globalsCount": 0,
+      "globalsOffset": 808,
+      "unknown1": 3322,
+      "unknown2": 106,
+      "lineCount": 11,
+      "lineOffset": 630
+    },
+    {
+      "nameID": 14,
+      "vectorPos": 65535,
+      "compiledLen": 41,
+      "compiledOffset": 642,
+      "argumentCount": 2,
+      "argumentOffset": 684,
+      "localsCount": 1,
+      "localsOffset": 688,
+      "globalsCount": 0,
+      "globalsOffset": 808,
+      "unknown1": 3772,
+      "unknown2": 121,
+      "lineCount": 6,
+      "lineOffset": 690
+    },
+    {
+      "nameID": 15,
+      "vectorPos": 65535,
+      "compiledLen": 73,
+      "compiledOffset": 696,
+      "argumentCount": 3,
+      "argumentOffset": 770,
+      "localsCount": 2,
+      "localsOffset": 776,
+      "globalsCount": 0,
+      "globalsOffset": 808,
+      "unknown1": 4124,
+      "unknown2": 131,
+      "lineCount": 9,
+      "lineOffset": 780
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "DREF.ini"
+    },
+    {
+      "type": 1,
+      "offset": 14,
+      "value": "DREF"
+    },
+    {
+      "type": 1,
+      "offset": 24,
+      "value": "REF"
+    },
+    {
+      "type": 1,
+      "offset": 32,
+      "value": "DAVI199901"
+    },
+    {
+      "type": 1,
+      "offset": 48,
+      "value": "DATA\\"
+    },
+    {
+      "type": 1,
+      "offset": 58,
+      "value": "START"
+    },
+    {
+      "type": 1,
+      "offset": 68,
+      "value": "START"
+    },
+    {
+      "type": 1,
+      "offset": 78,
+      "value": "NOCD.ini"
+    },
+    {
+      "type": 1,
+      "offset": 92,
+      "value": "KOOP"
+    },
+    {
+      "type": 1,
+      "offset": 102,
+      "value": "DIE"
+    },
+    {
+      "type": 1,
+      "offset": 110,
+      "value": "CD"
+    },
+    {
+      "type": 1,
+      "offset": 118,
+      "value": "NOCD"
+    },
+    {
+      "type": 1,
+      "offset": 128,
+      "value": "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    },
+    {
+      "type": 1,
+      "offset": 160,
+      "value": ":"
+    },
+    {
+      "type": 1,
+      "offset": 166,
+      "value": "\\rcksetup\\"
+    },
+    {
+      "type": 1,
+      "offset": 182,
+      "value": "DATA\\"
+    },
+    {
+      "type": 1,
+      "offset": 192,
+      "value": "DATA\\"
+    },
+    {
+      "type": 1,
+      "offset": 202,
+      "value": ""
+    }
+  ]
+}

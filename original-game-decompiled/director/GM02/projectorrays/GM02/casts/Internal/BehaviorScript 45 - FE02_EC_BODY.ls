@@ -1,0 +1,119 @@
+property pSprite, pFS, pFR, pMem, pFH, pLocH, pChannels, pSND_WalkOut1, pSND_WalkOut2, pSND_WalkIn, pMemList, pA1_Channel, pBTN_Channels, pBTN_Channel
+global gAppSettings
+
+on beginSprite me
+  set pSprite to the spriteNum of me
+  set pMem to the memberNum of member "MIDX_FE02_EC"
+  set pLocH to 327
+  set myPath to getaProp(gAppSettings, #FE01_PATH_SNDFX)
+  set myVolume to getaProp(gAppSettings, #VOLUME_SNDFX)
+  set pSND_WalkIn to dsNewSound(myPath & "RCZF_01.wav", 0)
+  set pSND_WalkOut1 to dsNewSound(myPath & "RCZF_02.wav", 0)
+  set pSND_WalkOut2 to dsNewSound(myPath & "RCZF_03.wav", 0)
+  dsSetVolume(pSND_WalkIn, myVolume)
+  dsSetVolume(pSND_WalkOut1, myVolume)
+  dsSetVolume(pSND_WalkOut2, myVolume)
+  sendSprite(0, #addChannel, #EC, pSprite)
+end
+
+on endSprite me
+  dsDelSound(pSND_WalkIn)
+  dsDelSound(pSND_WalkOut1)
+  dsDelSound(pSND_WalkOut2)
+end
+
+on exitFrame me
+  if not pFS then
+    exit
+  else
+    if pFS = 1 then
+      if pFR = 1 then
+        dsPlay(pSND_WalkIn)
+        set the memberNum of sprite pSprite to pMem + 1
+        set the memberNum of sprite (pSprite + 1) to pMem + 2
+        set the locH of sprite pSprite to pLocH
+        set the locH of sprite (pSprite + 1) to pLocH
+      else
+        if pFR = 2 then
+          set the locH of sprite pSprite to -600
+          set the locH of sprite (pSprite + 1) to -600
+          set the memberNum of sprite (pSprite + 2) to pMem + 7
+          set the locH of sprite (pSprite + 2) to pLocH
+        else
+          if pFR = 3 then
+            set the memberNum of sprite (pSprite + 2) to pMem + 9
+            set the locH of sprite (pSprite + 3) to pLocH
+            set the locH of sprite (pSprite + 4) to pLocH
+            set the locH of sprite (pSprite + 5) to pLocH
+            sendSprite(pSprite + 3, #Start)
+            sendSprite(pSprite + 4, #Start)
+            sendSprite(pSprite + 5, #Start)
+            sendSprite(0, #EventDone)
+            set pFS to 0
+            exit
+          end if
+        end if
+      end if
+      set pFR to pFR + 1
+    else
+      if pFS = 2 then
+        if pFH > 0 then
+          set pFH to pFH - 1
+          exit
+        end if
+        if pFR = 1 then
+          dsPlay(pSND_WalkOut1)
+          set the locH of sprite (pSprite + 3) to -200
+          set the locH of sprite (pSprite + 4) to -200
+          set the locH of sprite (pSprite + 5) to -200
+          set the memberNum of sprite (pSprite + 2) to pMem + 8
+          set pFH to 4
+        else
+          if pFR = 2 then
+            dsPlay(pSND_WalkOut2)
+            set the memberNum of sprite pSprite to pMem + 3
+            set the memberNum of sprite (pSprite + 1) to pMem + 4
+            set the memberNum of sprite (pSprite + 2) to pMem + 5
+            set the locH of sprite pSprite to pLocH
+            set the locH of sprite (pSprite + 1) to pLocH
+          else
+            if pFR = 3 then
+              set the locH of sprite pSprite to -600
+              set the locH of sprite (pSprite + 1) to -600
+              set the memberNum of sprite (pSprite + 2) to pMem + 6
+            else
+              if pFR = 4 then
+                set the locH of sprite (pSprite + 2) to -600
+                set pFS to 0
+                sendSprite(0, #EventDone)
+              end if
+            end if
+          end if
+        end if
+        set pFR to pFR + 1
+      end if
+    end if
+  end if
+end
+
+on WalkIn me
+  set pFS to 1
+  set pFR to 1
+  set pFH to 0
+end
+
+on WalkOut me
+  sendSprite(pSprite + 3, #stop)
+  sendSprite(pSprite + 4, #stop)
+  sendSprite(pSprite + 5, #stop)
+  set pFS to 2
+  set pFR to 1
+  set pFH to 0
+end
+
+on halt me
+  sendSprite(pSprite + 3, #stop)
+  sendSprite(pSprite + 4, #stop)
+  sendSprite(pSprite + 5, #stop)
+  set pFS to 0
+end

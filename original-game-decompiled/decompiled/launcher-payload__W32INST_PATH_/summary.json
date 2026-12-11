@@ -1,0 +1,23 @@
+{
+ "program": "W32INST_PATH_",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "10000000",
+ "ghidra_version": "12.1.4",
+ "functions": 15,
+ "decompiled": 15,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 91,
+ "instructions": 1327,
+ "executable_bytes": 4096,
+ "executable_bytes_without_instructions": 101,
+ "gap_padding_bytes": 101,
+ "gap_defined_data_bytes": 0,
+ "gap_ambiguous_bytes": 0,
+ "instruction_bytes_outside_functions": 0,
+ "unreachable_after_noreturn_regions": 0,
+ "unreachable_after_noreturn_bytes": 0,
+ "error_bookmarks": 0
+}

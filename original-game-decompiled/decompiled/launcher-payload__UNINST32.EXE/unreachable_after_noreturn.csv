@@ -1,0 +1,3 @@
+region_start,region_end,bytes,parent_function,call_site,noreturn_target
+0040aad6,0040aad9,4,0040aab0,0040aad0,"__exit"
+0040ab06,0040ab06,1,0040aae0,0040ab00,"KERNEL32.DLL::ExitProcess"

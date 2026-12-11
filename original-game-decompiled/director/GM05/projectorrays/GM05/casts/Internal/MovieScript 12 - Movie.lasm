@@ -1,0 +1,21 @@
+global gCursor
+
+on prepareMovie
+  [  0] pushint8 200 ............................ <200>
+  [  3] pusharglistnoret 1 ...................... <200>
+  [  5] extcall 2 ............................... cursor(200)
+  [  7] pushcons 0 .............................. <"Class_Cursor">
+  [  9] pusharglist 1 ........................... <"Class_Cursor">
+  [ 11] extcall 5 ............................... <script "Class_Cursor">
+  [ 13] pusharglist 1 ........................... <script "Class_Cursor">
+  [ 15] extcall 4 ............................... <new(script "Class_Cursor")>
+  [ 17] setglobal 3 ............................. set gCursor to new(script "Class_Cursor")
+  [ 19] ret
+end
+
+on stopMovie
+  [  0] pusharglist 0 ........................... <>
+  [  2] extcall 6 ............................... <VOID>
+  [  4] setglobal 3 ............................. set gCursor to VOID
+  [  6] ret
+end

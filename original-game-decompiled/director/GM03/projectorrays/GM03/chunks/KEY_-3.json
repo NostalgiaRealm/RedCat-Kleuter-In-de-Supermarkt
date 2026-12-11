@@ -1,0 +1,5683 @@
+{
+  "entrySize": 12,
+  "entrySize2": 12,
+  "entryCount": 1135,
+  "usedCount": 422,
+  "entries": [
+    {
+      "sectionID": 23,
+      "castID": 17,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 21,
+      "castID": 20,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 27,
+      "castID": 25,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 33,
+      "castID": 30,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 36,
+      "castID": 34,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 103,
+      "castID": 43,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 42,
+      "castID": 55,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 389,
+      "castID": 113,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 132,
+      "castID": 130,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 154,
+      "castID": 152,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 169,
+      "castID": 168,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 172,
+      "castID": 171,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 586,
+      "castID": 173,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 176,
+      "castID": 175,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 179,
+      "castID": 178,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 182,
+      "castID": 181,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 185,
+      "castID": 184,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 204,
+      "castID": 202,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 200,
+      "castID": 203,
+      "fourCC": "CLUT"
+    },
+    {
+      "sectionID": 207,
+      "castID": 206,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 215,
+      "castID": 214,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 219,
+      "castID": 216,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 224,
+      "castID": 223,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 240,
+      "castID": 239,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 91,
+      "castID": 268,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 146,
+      "castID": 273,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 276,
+      "castID": 277,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 279,
+      "castID": 280,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 284,
+      "castID": 283,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 302,
+      "castID": 301,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 305,
+      "castID": 304,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 323,
+      "castID": 307,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 326,
+      "castID": 309,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 367,
+      "castID": 310,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 382,
+      "castID": 311,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 314,
+      "castID": 313,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 340,
+      "castID": 318,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 321,
+      "castID": 319,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 421,
+      "castID": 327,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 331,
+      "castID": 330,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 337,
+      "castID": 336,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 375,
+      "castID": 339,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 344,
+      "castID": 342,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 347,
+      "castID": 346,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 360,
+      "castID": 358,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 363,
+      "castID": 362,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 376,
+      "castID": 377,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 353,
+      "castID": 384,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 385,
+      "castID": 386,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 341,
+      "castID": 387,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 248,
+      "castID": 390,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 58,
+      "castID": 393,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 397,
+      "castID": 396,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 408,
+      "castID": 399,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 144,
+      "castID": 402,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 84,
+      "castID": 403,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 114,
+      "castID": 404,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 410,
+      "castID": 407,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 413,
+      "castID": 412,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 80,
+      "castID": 415,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 189,
+      "castID": 416,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 428,
+      "castID": 427,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 431,
+      "castID": 430,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 434,
+      "castID": 433,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 437,
+      "castID": 436,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 441,
+      "castID": 440,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 444,
+      "castID": 443,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 448,
+      "castID": 447,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 458,
+      "castID": 455,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 457,
+      "castID": 456,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 461,
+      "castID": 460,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 532,
+      "castID": 462,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 468,
+      "castID": 467,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 473,
+      "castID": 472,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 475,
+      "castID": 474,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 478,
+      "castID": 477,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 482,
+      "castID": 479,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 481,
+      "castID": 480,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 484,
+      "castID": 483,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 487,
+      "castID": 486,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 490,
+      "castID": 489,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 492,
+      "castID": 491,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 495,
+      "castID": 494,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 498,
+      "castID": 497,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 502,
+      "castID": 501,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 508,
+      "castID": 505,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 518,
+      "castID": 515,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 531,
+      "castID": 527,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 231,
+      "castID": 542,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 544,
+      "castID": 543,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 549,
+      "castID": 546,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 554,
+      "castID": 551,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 564,
+      "castID": 561,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 529,
+      "castID": 570,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 574,
+      "castID": 571,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 659,
+      "castID": 575,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 569,
+      "castID": 578,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 583,
+      "castID": 580,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 588,
+      "castID": 585,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 589,
+      "castID": 587,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 593,
+      "castID": 592,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 597,
+      "castID": 596,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 892,
+      "castID": 606,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 577,
+      "castID": 609,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 611,
+      "castID": 617,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 373,
+      "castID": 618,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 621,
+      "castID": 620,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 627,
+      "castID": 626,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 988,
+      "castID": 630,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 613,
+      "castID": 632,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 992,
+      "castID": 633,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 639,
+      "castID": 638,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 643,
+      "castID": 642,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 646,
+      "castID": 644,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 648,
+      "castID": 647,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 652,
+      "castID": 651,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1029,
+      "castID": 653,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 656,
+      "castID": 655,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 854,
+      "castID": 664,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 674,
+      "castID": 668,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 671,
+      "castID": 669,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 670,
+      "castID": 676,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 899,
+      "castID": 679,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 681,
+      "castID": 683,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 686,
+      "castID": 687,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 689,
+      "castID": 688,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 673,
+      "castID": 690,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 695,
+      "castID": 694,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 698,
+      "castID": 697,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 702,
+      "castID": 700,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 692,
+      "castID": 703,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 705,
+      "castID": 704,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1050,
+      "castID": 708,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 712,
+      "castID": 710,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 713,
+      "castID": 711,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 716,
+      "castID": 715,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 722,
+      "castID": 717,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 719,
+      "castID": 718,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 721,
+      "castID": 720,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 725,
+      "castID": 723,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 726,
+      "castID": 724,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 728,
+      "castID": 727,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 731,
+      "castID": 730,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 733,
+      "castID": 732,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 740,
+      "castID": 734,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 736,
+      "castID": 735,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 912,
+      "castID": 737,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 739,
+      "castID": 738,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 744,
+      "castID": 743,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 757,
+      "castID": 745,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 747,
+      "castID": 746,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 750,
+      "castID": 749,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 753,
+      "castID": 752,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 756,
+      "castID": 755,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 759,
+      "castID": 758,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 765,
+      "castID": 764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 751,
+      "castID": 766,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 768,
+      "castID": 767,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 771,
+      "castID": 770,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 790,
+      "castID": 772,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 776,
+      "castID": 773,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 678,
+      "castID": 779,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 787,
+      "castID": 783,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 798,
+      "castID": 794,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 806,
+      "castID": 805,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 817,
+      "castID": 813,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 635,
+      "castID": 820,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 826,
+      "castID": 821,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 835,
+      "castID": 833,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1038,
+      "castID": 836,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 841,
+      "castID": 838,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 565,
+      "castID": 848,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 573,
+      "castID": 851,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 579,
+      "castID": 853,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 598,
+      "castID": 864,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 599,
+      "castID": 876,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 884,
+      "castID": 882,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 889,
+      "castID": 888,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 685,
+      "castID": 891,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 920,
+      "castID": 916,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 935,
+      "castID": 934,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 939,
+      "castID": 937,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 943,
+      "castID": 942,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 946,
+      "castID": 945,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 960,
+      "castID": 957,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1020,
+      "castID": 964,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 693,
+      "castID": 976,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 984,
+      "castID": 980,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1033,
+      "castID": 999,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 909,
+      "castID": 1001,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1008,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 968,
+      "castID": 1012,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1034,
+      "castID": 1024,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 15,
+      "castID": 1024,
+      "fourCC": "CAS*"
+    },
+    {
+      "sectionID": 18,
+      "castID": 1024,
+      "fourCC": "Cinf"
+    },
+    {
+      "sectionID": 4,
+      "castID": 1024,
+      "fourCC": "DRCF"
+    },
+    {
+      "sectionID": 5,
+      "castID": 1024,
+      "fourCC": "FXmp"
+    },
+    {
+      "sectionID": 124,
+      "castID": 1024,
+      "fourCC": "Fmap"
+    },
+    {
+      "sectionID": 1115,
+      "castID": 1024,
+      "fourCC": "Lctx"
+    },
+    {
+      "sectionID": 7,
+      "castID": 1024,
+      "fourCC": "MCsL"
+    },
+    {
+      "sectionID": 8,
+      "castID": 1024,
+      "fourCC": "Sord"
+    },
+    {
+      "sectionID": 9,
+      "castID": 1024,
+      "fourCC": "VWFI"
+    },
+    {
+      "sectionID": 701,
+      "castID": 1024,
+      "fourCC": "VWLB"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 1004,
+      "castID": 1025,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1046,
+      "castID": 1027,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1327,
+      "castID": 1028,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1041,
+      "castID": 1031,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 610,
+      "castID": 1042,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 898,
+      "castID": 1048,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1054,
+      "castID": 1053,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1194,
+      "castID": 1193,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1197,
+      "castID": 1196,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1200,
+      "castID": 1199,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1203,
+      "castID": 1202,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1206,
+      "castID": 1205,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1210,
+      "castID": 1209,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1214,
+      "castID": 1213,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1218,
+      "castID": 1217,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1221,
+      "castID": 1220,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1224,
+      "castID": 1223,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1227,
+      "castID": 1226,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1231,
+      "castID": 1230,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1235,
+      "castID": 1234,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1239,
+      "castID": 1238,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1243,
+      "castID": 1242,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1246,
+      "castID": 1245,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1249,
+      "castID": 1248,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1252,
+      "castID": 1251,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1256,
+      "castID": 1255,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1260,
+      "castID": 1259,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1269,
+      "castID": 1268,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1273,
+      "castID": 1272,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1276,
+      "castID": 1275,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1279,
+      "castID": 1278,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1282,
+      "castID": 1281,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1286,
+      "castID": 1285,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1289,
+      "castID": 1288,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1293,
+      "castID": 1292,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1297,
+      "castID": 1296,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1300,
+      "castID": 1299,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1303,
+      "castID": 1302,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1307,
+      "castID": 1305,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1326,
+      "castID": 1309,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1312,
+      "castID": 1311,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1316,
+      "castID": 1315,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1320,
+      "castID": 1319,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1323,
+      "castID": 1322,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 562,
+      "castID": 1325,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1331,
+      "castID": 1330,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1334,
+      "castID": 1333,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1338,
+      "castID": 1337,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1342,
+      "castID": 1341,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1346,
+      "castID": 1345,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1350,
+      "castID": 1349,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1354,
+      "castID": 1353,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1358,
+      "castID": 1357,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1361,
+      "castID": 1360,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1365,
+      "castID": 1364,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1369,
+      "castID": 1368,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1373,
+      "castID": 1372,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1377,
+      "castID": 1376,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1381,
+      "castID": 1380,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1385,
+      "castID": 1384,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1388,
+      "castID": 1387,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1392,
+      "castID": 1391,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1396,
+      "castID": 1395,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1400,
+      "castID": 1399,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1403,
+      "castID": 1402,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1407,
+      "castID": 1406,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1411,
+      "castID": 1410,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1414,
+      "castID": 1413,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1418,
+      "castID": 1417,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1422,
+      "castID": 1421,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1426,
+      "castID": 1425,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1429,
+      "castID": 1428,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1433,
+      "castID": 1432,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1437,
+      "castID": 1436,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1440,
+      "castID": 1439,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1444,
+      "castID": 1443,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1448,
+      "castID": 1447,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1452,
+      "castID": 1451,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1456,
+      "castID": 1455,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1460,
+      "castID": 1459,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1464,
+      "castID": 1463,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1468,
+      "castID": 1465,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1467,
+      "castID": 1466,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1471,
+      "castID": 1470,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1475,
+      "castID": 1474,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1480,
+      "castID": 1476,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1479,
+      "castID": 1478,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1483,
+      "castID": 1482,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1487,
+      "castID": 1486,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1491,
+      "castID": 1490,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1495,
+      "castID": 1492,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1494,
+      "castID": 1493,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1498,
+      "castID": 1497,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1502,
+      "castID": 1501,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1506,
+      "castID": 1505,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1511,
+      "castID": 1507,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1510,
+      "castID": 1509,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1514,
+      "castID": 1513,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1518,
+      "castID": 1517,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1521,
+      "castID": 1520,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1526,
+      "castID": 1522,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1525,
+      "castID": 1524,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1529,
+      "castID": 1528,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1533,
+      "castID": 1532,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1537,
+      "castID": 1536,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1546,
+      "castID": 1538,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1541,
+      "castID": 1540,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1545,
+      "castID": 1544,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1548,
+      "castID": 1547,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1552,
+      "castID": 1551,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 863,
+      "castID": 1553,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1556,
+      "castID": 1555,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1560,
+      "castID": 1559,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1564,
+      "castID": 1563,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1569,
+      "castID": 1565,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1568,
+      "castID": 1567,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1572,
+      "castID": 1571,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1575,
+      "castID": 1574,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1579,
+      "castID": 1578,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1583,
+      "castID": 1582,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1587,
+      "castID": 1586,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1591,
+      "castID": 1590,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1595,
+      "castID": 1594,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1599,
+      "castID": 1598,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1602,
+      "castID": 1601,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1606,
+      "castID": 1605,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1610,
+      "castID": 1609,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1614,
+      "castID": 1613,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1618,
+      "castID": 1617,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1622,
+      "castID": 1621,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1626,
+      "castID": 1625,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1629,
+      "castID": 1628,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1633,
+      "castID": 1632,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1637,
+      "castID": 1636,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1641,
+      "castID": 1640,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1645,
+      "castID": 1644,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1649,
+      "castID": 1648,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1653,
+      "castID": 1652,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1656,
+      "castID": 1655,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1660,
+      "castID": 1659,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1664,
+      "castID": 1663,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1668,
+      "castID": 1667,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1672,
+      "castID": 1671,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1676,
+      "castID": 1675,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1680,
+      "castID": 1679,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1683,
+      "castID": 1682,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1687,
+      "castID": 1686,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1691,
+      "castID": 1690,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1695,
+      "castID": 1694,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1699,
+      "castID": 1698,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1703,
+      "castID": 1702,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1707,
+      "castID": 1706,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1710,
+      "castID": 1709,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1714,
+      "castID": 1713,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1718,
+      "castID": 1717,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1722,
+      "castID": 1721,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1726,
+      "castID": 1725,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1730,
+      "castID": 1729,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1734,
+      "castID": 1733,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1737,
+      "castID": 1736,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1741,
+      "castID": 1740,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1745,
+      "castID": 1744,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1749,
+      "castID": 1748,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1753,
+      "castID": 1752,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1757,
+      "castID": 1756,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1761,
+      "castID": 1760,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1764,
+      "castID": 1763,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1768,
+      "castID": 1767,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1677,
+      "castID": 1769,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1772,
+      "castID": 1771,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1776,
+      "castID": 1775,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1804,
+      "castID": 1777,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1780,
+      "castID": 1779,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1784,
+      "castID": 1783,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1788,
+      "castID": 1787,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1791,
+      "castID": 1790,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1795,
+      "castID": 1794,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 2208,
+      "castID": 1796,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1799,
+      "castID": 1798,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1803,
+      "castID": 1802,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1807,
+      "castID": 1806,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1812,
+      "castID": 1808,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1811,
+      "castID": 1810,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1815,
+      "castID": 1814,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1818,
+      "castID": 1817,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1822,
+      "castID": 1821,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1826,
+      "castID": 1825,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1830,
+      "castID": 1829,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1834,
+      "castID": 1833,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1838,
+      "castID": 1837,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1842,
+      "castID": 1841,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1845,
+      "castID": 1844,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1849,
+      "castID": 1848,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1853,
+      "castID": 1852,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1857,
+      "castID": 1856,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1861,
+      "castID": 1860,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1865,
+      "castID": 1864,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1869,
+      "castID": 1868,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1872,
+      "castID": 1871,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1876,
+      "castID": 1875,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1880,
+      "castID": 1879,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1884,
+      "castID": 1883,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1888,
+      "castID": 1887,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1892,
+      "castID": 1891,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1896,
+      "castID": 1895,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1899,
+      "castID": 1898,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1903,
+      "castID": 1902,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1907,
+      "castID": 1906,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1911,
+      "castID": 1910,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1915,
+      "castID": 1914,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1919,
+      "castID": 1918,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1949,
+      "castID": 1924,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1929,
+      "castID": 1935,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1940,
+      "castID": 1942,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1792,
+      "castID": 1944,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1762,
+      "castID": 1956,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1959,
+      "castID": 1958,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1937,
+      "castID": 1970,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1913,
+      "castID": 1970,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1913,
+      "castID": 1970,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1913,
+      "castID": 1970,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1913,
+      "castID": 1970,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1913,
+      "castID": 1970,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    }
+  ]
+}

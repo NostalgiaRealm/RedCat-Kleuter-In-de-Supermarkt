@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 115,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 3055234049,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 11,
+    "scriptSrcText": "",
+    "name": "MNU_BTN_NAV"
+  },
+  "member": {
+    "scriptType": 1
+  }
+}

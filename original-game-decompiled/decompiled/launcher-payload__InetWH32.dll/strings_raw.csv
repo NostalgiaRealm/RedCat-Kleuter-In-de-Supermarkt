@@ -1,0 +1,980 @@
+file_offset,encoding,value
+0x45,cp1252-or-ascii,´	Í!¸
+0x4b,cp1252-or-ascii,LÍ!This program cannot be run in DOS mode.
+0x178,cp1252-or-ascii,.text
+0x19f,cp1252-or-ascii,`.bss
+0x1c7,cp1252-or-ascii,À.rdata
+0x1ef,cp1252-or-ascii,@.data
+0x217,cp1252-or-ascii,À.idata
+0x23f,cp1252-or-ascii,À.edata
+0x267,cp1252-or-ascii,@.reloc
+0x28f,cp1252-or-ascii,B.rsrc
+0x462,cp1252-or-ascii,SVWUj
+0x4c6,cp1252-or-ascii,PQRÿ×h
+0x4d5,cp1252-or-ascii,SüRèã
+0x512,cp1252-or-ascii,ÀÇD$$
+0x543,cp1252-or-ascii,PSÿÖ
+0x54f,cp1252-or-ascii,KðPQèX
+0x56e,cp1252-or-ascii,Ã ÿD$$
+0x575,cp1252-or-ascii,D$$;
+0x57f,cp1252-or-ascii,r©3Û9\$
+0x58e,cp1252-or-ascii,D$ ¿
+0x5ad,cp1252-or-ascii,9\$ 
+0x5cf,cp1252-or-ascii,ÿÖ9\$ t;
+0x5d8,cp1252-or-ascii,D$ Pÿ
+0x5e7,cp1252-or-ascii,D$ j	PÿÕ
+0x602,cp1252-or-ascii,L$(Phð
+0x621,cp1252-or-ascii,]_^[
+0x6a0,cp1252-or-ascii,PQÿ×
+0x6df,cp1252-or-ascii,PQÿÖ
+0x724,cp1252-or-ascii,QRÿÖ
+0x735,cp1252-or-ascii,PQèt
+0x754,cp1252-or-ascii,rÿÿÿ
+0x763,cp1252-or-ascii,PQÿT$$
+0x76d,cp1252-or-ascii,Aÿÿÿ
+0x780,cp1252-or-ascii,]_^[
+0x795,cp1252-or-ascii,3À]_^[
+0x7a1,cp1252-or-ascii,ÃÌÌÌÌÌÌÌÌÌÌÌÌÌÌ
+0x7e2,cp1252-or-ascii,ÃÌÌÌÌÌÌÌÌÌÌÌÌÌ
+0x800,cp1252-or-ascii,Àt]Vÿ
+0x80b,cp1252-or-ascii,ÀtRÇD$
+0x86c,cp1252-or-ascii,ÌÌÌÌVW
+0x87e,cp1252-or-ascii,Àt1Vÿ
+0x890,cp1252-or-ascii,jôVÿ
+0x8bc,cp1252-or-ascii,ÌÌÌÌ
+0x93d,cp1252-or-ascii,Àu#j
+0x942,cp1252-or-ascii,Vè}@
+0x988,cp1252-or-ascii,ÀtSVÿ
+0x993,cp1252-or-ascii,ÀtHVÿ
+0x9c9,cp1252-or-ascii,PèI@
+0x9d9,cp1252-or-ascii,03Àë
+0x9fe,cp1252-or-ascii,Àt2Vÿ
+0xa10,cp1252-or-ascii,jôVÿ
+0xa22,cp1252-or-ascii,03À^Â
+0xa4a,cp1252-or-ascii,HSV3Û
+0xa58,cp1252-or-ascii,D$ Uj	h¸
+0xaa0,cp1252-or-ascii,T$ PSQSh¤
+0xaf1,cp1252-or-ascii,T$ PSQj
+0xb18,cp1252-or-ascii,;ëv9
+0xb52,cp1252-or-ascii,OëÏh
+0xb9d,cp1252-or-ascii,OëÏG¹ÿÿÿÿ+Àò®÷Ñ+ù
+0xbc3,cp1252-or-ascii,ó¤ëYh
+0xc0f,cp1252-or-ascii,OëÏGWèo
+0xc21,cp1252-or-ascii,ý¹ÿÿÿÿ+Àò®÷Ñ
+0xc35,cp1252-or-ascii,ßþÿÿSèZ
+0xc7a,cp1252-or-ascii,óª3ö
+0xc8d,cp1252-or-ascii,PSQVRh
+0xc9e,cp1252-or-ascii,Àu 9t$
+0xcbe,cp1252-or-ascii,Ft;=ê
+0xcd8,cp1252-or-ascii,PSèC
+0xd0a,cp1252-or-ascii,Ê;Æt
+0xd19,cp1252-or-ascii,Á(F;ðrïë
+0xd2d,cp1252-or-ascii,L$$;Ár
+0xd6d,cp1252-or-ascii,"T$,j"
+0xd7b,cp1252-or-ascii,D$ RjÿPj
+0xd8d,cp1252-or-ascii,Àu%¿
+0xd95,cp1252-or-ascii,¹ÿÿÿÿ+Àò®÷Ñ+ù
+0xdb6,cp1252-or-ascii,|$(¹ÿÿÿÿ+Àò®÷Ñ
+0xdcd,cp1252-or-ascii,|$(¹ÿÿÿÿ+Àò®÷Ñ+ù
+0xdf5,cp1252-or-ascii,¹ÿÿÿÿ+Àò®÷Ñ+ù
+0xe05,cp1252-or-ascii,÷¹ÿÿÿÿ
+0xe0e,cp1252-or-ascii,+Àò®O
+0xe41,cp1252-or-ascii,þÿÿÿ
+0xe4b,cp1252-or-ascii,ÁÿL$$
+0xe5b,cp1252-or-ascii,Ût	Sè5
+0xe71,cp1252-or-ascii,PÿÖh
+0xe82,cp1252-or-ascii,]_^[
+0xe8c,cp1252-or-ascii,ÃÌÌÌ
+0xeb0,cp1252-or-ascii,T$XPQhð
+0xee1,cp1252-or-ascii,QRPPPPPP
+0xeea,cp1252-or-ascii,D$xPj
+0xf2b,cp1252-or-ascii,ÌÌÌÌÌSV
+0xf4a,cp1252-or-ascii,øPÿÓ
+0xf4f,cp1252-or-ascii,Àu÷j
+0xf6d,cp1252-or-ascii,Àt	j	Wÿ
+0xf9b,cp1252-or-ascii,Vÿ×h
+0xfaa,cp1252-or-ascii,Vÿ×¸
+0xfb2,cp1252-or-ascii,_^[ÃÌÌÌÌÌÌÌÌÌÌ
+0x107f,cp1252-or-ascii,3Û½ø
+0x10b2,cp1252-or-ascii,QRè÷
+0x1127,cp1252-or-ascii,RPQè§
+0x114b,cp1252-or-ascii,QVÿ×
+0x1150,cp1252-or-ascii,"L$,QVÿ×h"
+0x1180,cp1252-or-ascii,PVÿÕ
+0x119e,cp1252-or-ascii,3À]_^[
+0x11be,cp1252-or-ascii,SVWUh
+0x1256,cp1252-or-ascii,Vèi7
+0x126c,cp1252-or-ascii,]_^[
+0x12ed,cp1252-or-ascii,ÇD$ 
+0x1330,cp1252-or-ascii,QRÿÓ
+0x1382,cp1252-or-ascii,Àu&j
+0x1387,cp1252-or-ascii,Vè86
+0x1399,cp1252-or-ascii,]_^[
+0x13ab,cp1252-or-ascii,3À]_Æ
+0x13ba,cp1252-or-ascii,ÃÌÌÌÌÌVj
+0x13f7,cp1252-or-ascii,3À^Â
+0x1415,cp1252-or-ascii,t}3À_^
+0x1426,cp1252-or-ascii,t$XPVÿ
+0x1440,cp1252-or-ascii,÷ØPQÿ
+0x145e,cp1252-or-ascii,ÿ×+D$ 
+0x1465,cp1252-or-ascii,+ÂÁø
+0x146d,cp1252-or-ascii,ÿ×+D$ 
+0x1474,cp1252-or-ascii,+ÂÁø
+0x147d,cp1252-or-ascii,àøPVÿ
+0x1495,cp1252-or-ascii,D$`%ÿÿ
+0x14a5,cp1252-or-ascii,t(=é
+0x14ac,cp1252-or-ascii,t83À_^
+0x14b9,cp1252-or-ascii,t$Xj
+0x14c5,cp1252-or-ascii,3À_^
+0x14d0,cp1252-or-ascii,t$Xj
+0x14dc,cp1252-or-ascii,3À_^
+0x14f7,cp1252-or-ascii,3Àó«
+0x14fc,cp1252-or-ascii,t$X¡
+0x151d,cp1252-or-ascii,"D$$QÇD$,"
+0x1529,cp1252-or-ascii,ÇD$@
+0x1559,cp1252-or-ascii,ÌÌÌÌÌÌÌ
+0x1611,cp1252-or-ascii,ÌÌÌÌÌÌÌÌÌÌÌÌÌÌÌèÛ
+0x1634,cp1252-or-ascii,ÃÌÌÌÌÌÌÌÌÌÌÌ
+0x1656,cp1252-or-ascii,QPèÓøÿÿ
+0x1676,cp1252-or-ascii,PQèCùÿÿ
+0x1685,cp1252-or-ascii,Pè5ýÿÿ
+0x169a,cp1252-or-ascii,Pèð÷ÿÿ
+0x16b8,cp1252-or-ascii,Pè¢þÿÿ
+0x16d6,cp1252-or-ascii,QPRè²÷ÿÿ
+0x16e7,cp1252-or-ascii,ÌÌÌÌÌÌÌÌÌ
+0x16f4,cp1252-or-ascii,PèFÿÿÿÂ
+0x171a,cp1252-or-ascii,ÀtOj
+0x173e,cp1252-or-ascii,øÿt*¸
+0x1764,cp1252-or-ascii,Ã3À^
+0x176b,cp1252-or-ascii,ÃVè'
+0x17b5,cp1252-or-ascii,ÌÌÌÌÌÌÌÌÌÌÌ
+0x181a,cp1252-or-ascii,"A,£8`"
+0x182b,cp1252-or-ascii,"A4£,`"
+0x183c,cp1252-or-ascii,A<£(`
+0x1851,cp1252-or-ascii,ÃÌÌÌÌÌÌÌÌÌÌÌÌÌÌ
+0x1872,cp1252-or-ascii,D$Th
+0x1881,cp1252-or-ascii,QRÿÖ
+0x18ba,cp1252-or-ascii,L$XPQj
+0x18ce,cp1252-or-ascii,ÃÌÿ%¤²
+0x18d9,cp1252-or-ascii,SVW3Û
+0x18f7,cp1252-or-ascii,WVè¸
+0x1959,cp1252-or-ascii,"l$$t,"
+0x1975,cp1252-or-ascii,SWUè9
+0x1997,cp1252-or-ascii,t^;|$
+0x19ba,cp1252-or-ascii,SWUèô
+0x19cf,cp1252-or-ascii,ÿtW+t$
+0x19e3,cp1252-or-ascii,Vÿt$
+0x1a0e,cp1252-or-ascii,VWUè 
+0x1a29,cp1252-or-ascii,]_^[
+0x1a36,cp1252-or-ascii,Pÿt$
+0x1a63,cp1252-or-ascii,Øj	èY
+0x1a8a,cp1252-or-ascii,Ã_^[ÃVW
+0x1a98,cp1252-or-ascii,Ðÿÿv
+0x1aa5,cp1252-or-ascii,çüWè?
+0x1ab3,cp1252-or-ascii,"öu""Wè "
+0x1ac0,cp1252-or-ascii,"øÿt_Wè"""
+0x1ae3,cp1252-or-ascii,$ü+Á+Ç
+0x1aee,cp1252-or-ascii,WVè2
+0x1b20,cp1252-or-ascii,_^Ã3ÀëùVW
+0x1b3c,cp1252-or-ascii,$ü+Á
+0x1b43,cp1252-or-ascii,;Çv èp
+0x1b67,cp1252-or-ascii,3À_^ÃQ
+0x1b87,cp1252-or-ascii,ëé+È
+0x1b97,cp1252-or-ascii,ÿàj	è¼
+0x1bcc,cp1252-or-ascii,áü;Èt
+0x1be9,cp1252-or-ascii,ÿt!¡ü
+0x1bfe,cp1252-or-ascii,$ü+Á
+0x1c31,cp1252-or-ascii,ÿt$ è÷ýÿÿ
+0x1c4a,cp1252-or-ascii,SèIÿÿÿ
+0x1c53,cp1252-or-ascii,3ÀéÊ
+0x1c5d,cp1252-or-ascii,Ðÿÿv
+0x1c62,cp1252-or-ascii,3Àé»
+0x1c6f,cp1252-or-ascii,çüèæ
+0x1c7f,cp1252-or-ascii,$ü+Ã
+0x1c92,cp1252-or-ascii,$ü+Ã
+0x1c9c,cp1252-or-ascii,;ørA
+0x1ca4,cp1252-or-ascii,WPVè
+0x1cb0,cp1252-or-ascii,Àt.WèÖýÿÿ
+0x1cd5,cp1252-or-ascii,ó¤èÞþÿÿ
+0x1cf8,cp1252-or-ascii,WVè(þÿÿ
+0x1d16,cp1252-or-ascii,j	è§
+0x1d24,cp1252-or-ascii,]_^[
+0x1d5e,cp1252-or-ascii,$ü+Ç
+0x1d86,cp1252-or-ascii,ÀÃSV
+0x1dd5,cp1252-or-ascii,¶>F3Û
+0x1e08,cp1252-or-ascii,¶>FëÍ
+0x1e17,cp1252-or-ascii,Ã]_^[ÃU
+0x1e46,cp1252-or-ascii,¶ÃöDB
+0x1e55,cp1252-or-ascii,]øÆEú
+0x1e66,cp1252-or-ascii,MøÆEù
+0x1e74,cp1252-or-ascii,UøQPRj
+0x1e8d,cp1252-or-ascii,·Eþ#E
+0x1e95,cp1252-or-ascii,å]ÃU
+0x1ea6,cp1252-or-ascii,ÇEìB
+0x1eb5,cp1252-or-ascii,EàÇEäÿÿÿ
+0x1ecb,cp1252-or-ascii,ðÿMäx
+0x1ed7,cp1252-or-ascii,ÿEàë
+0x1edd,cp1252-or-ascii,EàPj
+0x1f44,cp1252-or-ascii,Àu	èµ
+0x1f4c,cp1252-or-ascii,3Àëvè
+0x1f82,cp1252-or-ascii,Àu-¡¼
+0x1f8b,cp1252-or-ascii,À~ H
+0x1fcb,cp1252-or-ascii,ìVW¿
+0x2004,cp1252-or-ascii,ÿt ÿu
+0x200e,cp1252-or-ascii,èÞþÿÿ
+0x2020,cp1252-or-ascii,èÛãÿÿ
+0x2041,cp1252-or-ascii,u+ÿu
+0x204a,cp1252-or-ascii,è¢þÿÿ
+0x206f,cp1252-or-ascii,Ç_^]Â
+0x207a,cp1252-or-ascii,fÿÿÿ¡¼
+0x208d,cp1252-or-ascii,éRÿÿÿ3ÀëÚèC
+0x20f4,cp1252-or-ascii,Òt(J
+0x210a,cp1252-or-ascii,ÒtAJ
+0x2118,cp1252-or-ascii,ÀuØÆFþ
+0x212e,cp1252-or-ascii,Àuõj
+0x213c,cp1252-or-ascii,Ç]_^[Ã
+0x2149,cp1252-or-ascii,Àu§ëÑÆFÿ
+0x2188,cp1252-or-ascii,ÿ%Ì±
+0x21cd,cp1252-or-ascii,ÃW3À¿Ð
+0x21db,cp1252-or-ascii,ó«ª¿à
+0x21ed,cp1252-or-ascii,«««_ÃU
+0x21f8,cp1252-or-ascii,SVWj
+0x2208,cp1252-or-ascii,èGÿÿÿ
+0x2211,cp1252-or-ascii,ð95Ô
+0x2224,cp1252-or-ascii,3Àé¥
+0x2231,cp1252-or-ascii,ÿÿÿj
+0x225a,cp1252-or-ascii,À0ÿEü=è
+0x2267,cp1252-or-ascii,EäPVÿ
+0x227f,cp1252-or-ascii,3À¹@
+0x2294,cp1252-or-ascii,Mê8Eêt)
+0x22a6,cp1252-or-ascii,¶À;Âr
+0x22b7,cp1252-or-ascii,B;Âsð
+0x22df,cp1252-or-ascii,è«þÿÿ
+0x22f1,cp1252-or-ascii,3À¹@
+0x22f8,cp1252-or-ascii,3Òó«ª
+0x22fe,cp1252-or-ascii,EükÀ
+0x2322,cp1252-or-ascii,¶É;Èr
+0x2339,cp1252-or-ascii,;Øsñ
+0x2357,cp1252-or-ascii,è3þÿÿ
+0x2372,cp1252-or-ascii,¥¥¥èJ
+0x237d,cp1252-or-ascii,3ÀëO3À£Ô
+0x2394,cp1252-or-ascii,3À«««è&
+0x23a1,cp1252-or-ascii,3Àë+
+0x23b0,cp1252-or-ascii,þÿÿj
+0x23cb,cp1252-or-ascii,¸ÿÿÿÿ_^[
+0x23d4,cp1252-or-ascii,å]Ãjýè
+0x23e1,cp1252-or-ascii,ÃV¡4
+0x23ef,cp1252-or-ascii,ÿÖÿ5$
+0x23fe,cp1252-or-ascii,PÿÖ^ÃSVW
+0x242a,cp1252-or-ascii,PÿÖÿ3èe÷ÿÿ
+0x2445,cp1252-or-ascii,PÿÖ¡$
+0x244d,cp1252-or-ascii,PÿÖ¡4
+0x2455,cp1252-or-ascii,PÿÖ_^[ÃU
+0x2473,cp1252-or-ascii,è¹õÿÿ
+0x248d,cp1252-or-ascii,èÊÿÿÿ
+0x24a3,cp1252-or-ascii,ë	Vèîöÿÿ
+0x24c0,cp1252-or-ascii,_^]ÃU
+0x2500,cp1252-or-ascii,ÃSVW¾°q
+0x2512,cp1252-or-ascii,Ût#h
+0x2541,cp1252-or-ascii,rÌ¡¬q
+0x255f,cp1252-or-ascii,öuê_^[Ãj
+0x257e,cp1252-or-ascii,3Àë9
+0x25ac,cp1252-or-ascii,;ÁwõÇ
+0x25e3,cp1252-or-ascii,è®úÿÿ
+0x25eb,cp1252-or-ascii,ÃS3ÀVWU
+0x2619,cp1252-or-ascii,áü+Ë
+0x2678,cp1252-or-ascii,ãü+Ý
+0x26b8,cp1252-or-ascii,áü+Î
+0x26c6,cp1252-or-ascii,Â]_^[Ã
+0x26e8,cp1252-or-ascii,W¾ÿÿÿÿ
+0x26f1,cp1252-or-ascii,ðÿÿ3Ò¸¸q
+0x26ff,cp1252-or-ascii,+Xü;Ùs'
+0x270b,cp1252-or-ascii,9xøu
+0x2715,cp1252-or-ascii,B=¸t
+0x2739,cp1252-or-ascii,¸ÿÿÿÿ_^[ÃS¡
+0x2753,cp1252-or-ascii,ðÿÿ9
+0x2789,cp1252-or-ascii,ËSkÉ
+0x27b9,cp1252-or-ascii,¸ÿÿÿÿ_^[Ã3ÀëøSVWU
+0x27e6,cp1252-or-ascii,Ø;L$
+0x2802,cp1252-or-ascii,ðÿÿ÷õ
+0x280f,cp1252-or-ascii,ö+Ò÷õF
+0x2818,cp1252-or-ascii,¯õ;ñv
+0x2849,cp1252-or-ascii,ýÿÿV
+0x2860,cp1252-or-ascii,è|ýÿÿ3Àë
+0x2869,cp1252-or-ascii,¸ÿÿÿÿ]_^[ÃVh
+0x2882,cp1252-or-ascii,ÿ¶°q
+0x2892,cp1252-or-ascii,èJýÿÿ3À
+0x28b6,cp1252-or-ascii,ÀSVWUuJh4
+0x28e0,cp1252-or-ascii,"Vÿ×£,"
+0x28ff,cp1252-or-ascii,Àt9¸
+0x291f,cp1252-or-ascii,ÿt$$ÿt$$ÿt$$ÿt$$Qÿ
+0x2940,cp1252-or-ascii,Vÿ×£0
+0x2965,cp1252-or-ascii,ë 3Àé
+0x2976,cp1252-or-ascii,ux3Û3ö
+0x297d,cp1252-or-ascii,|$(;ûu
+0x2995,cp1252-or-ascii,ÿt$(ÿt$(PWÿ
+0x29a8,cp1252-or-ascii,ít:Uj
+0x29b9,cp1252-or-ascii,öt)UVÿt$(ÿt$(j
+0x29d3,cp1252-or-ascii,ÿt$$PVÿt$$ÿ
+0x29e4,cp1252-or-ascii,ØVè®ñÿÿ
+0x29ef,cp1252-or-ascii,Ã]_^[
+0x2a6e,cp1252-or-ascii,Àu	Vè
+0x2ad3,cp1252-or-ascii,SPWè-
+0x2adf,cp1252-or-ascii,è;ët
+0x2afa,cp1252-or-ascii,¸ÿÿÿÿ]_^[ÃU
+0x2b23,cp1252-or-ascii,ÀÇEÄ
+0x2b45,cp1252-or-ascii,}ø |
+0x2ba2,cp1252-or-ascii,ÇEèÿÿÿÿ3Û
+0x2bac,cp1252-or-ascii,]Èé`
+0x2bc7,cp1252-or-ascii,"ø-t"""
+0x2bcc,cp1252-or-ascii,ø0t%é>
+0x2bfe,cp1252-or-ascii,}ø*u$
+0x2c20,cp1252-or-ascii,EÐéì
+0x2c28,cp1252-or-ascii,MÐkÉ
+0x2c36,cp1252-or-ascii,EÐéÖ
+0x2c4a,cp1252-or-ascii,}ø*u#
+0x2c66,cp1252-or-ascii,ÇEèÿÿÿÿé¡
+0x2c73,cp1252-or-ascii,MèkÉ
+0x2cc3,cp1252-or-ascii,ëNÇEÄ
+0x2cda,cp1252-or-ascii,¶EøöDA
+0x2ce9,cp1252-or-ascii,EäPVQè\
+0x2d06,cp1252-or-ascii,EäPVQè?
+0x2d27,cp1252-or-ascii,Eä_^[
+0x2d31,cp1252-or-ascii,Ë ëÞ
+0x2d83,cp1252-or-ascii,¬ýÿÿPèV
+0x2db6,cp1252-or-ascii,¬ýÿÿ
+0x2ddf,cp1252-or-ascii,}èÿ¸ÿÿÿ
+0x2dfc,cp1252-or-ascii,Eì÷Ã
+0x2e17,cp1252-or-ascii,Eì3ÿ
+0x2e1c,cp1252-or-ascii,EÜ9}øÇEÈ
+0x2e3f,cp1252-or-ascii,EôPè
+0x2e57,cp1252-or-ascii,ø;}ø|ÑéL
+0x2e76,cp1252-or-ascii,Ét+öÇ
+0x2e86,cp1252-or-ascii,¿8Ñï
+0x2ea9,cp1252-or-ascii,¹ÿÿÿÿ
+0x2eb1,cp1252-or-ascii,Eì+Àò®÷Ñ
+0x2eba,cp1252-or-ascii,yÿéí
+0x2ec9,cp1252-or-ascii,Ë@ëe
+0x2eda,cp1252-or-ascii,MäöÃ t
+0x2f03,cp1252-or-ascii,ë-ÇEè
+0x2f1f,cp1252-or-ascii,ÆEö0ÇEÔ
+0x2f30,cp1252-or-ascii,E÷öÇ
+0x2f47,cp1252-or-ascii,UüëmÇEØ
+0x2f52,cp1252-or-ascii,ëÞÇEÌ'
+0x2f5b,cp1252-or-ascii,ë¶öÃ t*öÃ@
+0x2f7b,cp1252-or-ascii,Uüë9ès
+0x2f8a,cp1252-or-ascii,"ë""öÃ@"
+0x2faf,cp1252-or-ascii,EøÇEü
+0x2fb8,cp1252-or-ascii,öÃ@t&
+0x2fcf,cp1252-or-ascii,Mü÷Ø
+0x2fd7,cp1252-or-ascii,EÜ÷Ù
+0x2fed,cp1252-or-ascii,MàöÇ
+0x3000,cp1252-or-ascii,}	ÇEè
+0x3028,cp1252-or-ascii,EèÿMè
+0x3046,cp1252-or-ascii,U¸ÿu´ÿuàÿuÜè
+0x3056,cp1252-or-ascii,ÿu¸ÿu´ÿuàÿuÜ
+0x3083,cp1252-or-ascii,MøÿMì
+0x308d,cp1252-or-ascii,}«+}ìÿEìöÇ
+0x30ae,cp1252-or-ascii,GÿMì
+0x30c0,cp1252-or-ascii,}øgu
+0x30e3,cp1252-or-ascii,¬ýÿÿ
+0x30f1,cp1252-or-ascii,¾UøR
+0x30f6,cp1252-or-ascii,ûPQÿ
+0x3112,cp1252-or-ascii,¬ýÿÿPÿ
+0x3121,cp1252-or-ascii,}øgu
+0x312c,cp1252-or-ascii,¬ýÿÿPÿ
+0x313b,cp1252-or-ascii,½¬ýÿÿ-u
+0x3148,cp1252-or-ascii,­ýÿÿ
+0x3150,cp1252-or-ascii,}ì¹ÿÿÿÿ+Àò®÷Ñ
+0x315e,cp1252-or-ascii,yÿëL¿
+0x3171,cp1252-or-ascii,¬ýÿÿ
+0x3177,cp1252-or-ascii,¬ýÿÿ
+0x317c,cp1252-or-ascii,Eìë.
+0x3192,cp1252-or-ascii,EøÿMø
+0x31a2,cp1252-or-ascii,EøÿMø
+0x31a8,cp1252-or-ascii,Àuð+}ì
+0x31b4,cp1252-or-ascii,[ûÿÿöÃ@t&öÇ
+0x31c2,cp1252-or-ascii,ÆEö-ë
+0x31cd,cp1252-or-ascii,ÆEö+ë	öÃ
+0x31d8,cp1252-or-ascii,ÆEö ÇEÔ
+0x31e4,cp1252-or-ascii,EÐ+EÔ+ÇöÃ
+0x31f4,cp1252-or-ascii,EäPVÿuØj è
+0x3206,cp1252-or-ascii,EäPVÿuÔ
+0x320e,cp1252-or-ascii,EöPèª
+0x3224,cp1252-or-ascii,EäPVÿuØj0è]
+0x3267,cp1252-or-ascii,MäQVP
+0x326d,cp1252-or-ascii,MðQèK
+0x3279,cp1252-or-ascii,MøÿMø
+0x327f,cp1252-or-ascii,ÉuÉë
+0x3285,cp1252-or-ascii,EäPVWÿuìè.
+0x329a,cp1252-or-ascii,uúÿÿ
+0x329f,cp1252-or-ascii,EäPVÿuØj èâ
+0x32b0,cp1252-or-ascii,é^úÿÿÌ8
+0x336e,cp1252-or-ascii,Rÿt$
+0x3386,cp1252-or-ascii,ÿÿÿÿë
+0x33aa,cp1252-or-ascii,USVè
+0x33b8,cp1252-or-ascii,ÿuè]_^[ÃSV
+0x33dc,cp1252-or-ascii,ÆUFS
+0x33e3,cp1252-or-ascii,Pèfÿÿÿ
+0x33ef,cp1252-or-ascii,ÿuâ]_^[Ã
+0x3427,cp1252-or-ascii,AüÃ¡¤q
+0x3433,cp1252-or-ascii,ÿÐhä«
+0x3479,cp1252-or-ascii,ÃSVè
+0x34ae,cp1252-or-ascii,;5¨q
+0x34c1,cp1252-or-ascii,;5¨q
+0x34c7,cp1252-or-ascii,síhð«
+0x3502,cp1252-or-ascii,^[Ãj
+0x3507,cp1252-or-ascii,èPïÿÿ
+0x3512,cp1252-or-ascii,è­ïÿÿ
+0x3534,cp1252-or-ascii,;þwñ_^ÃVè¡îÿÿÿ
+0x354d,cp1252-or-ascii,øÿtGjpj
+0x3560,cp1252-or-ascii,öt5V¡Ì
+0x3571,cp1252-or-ascii,Àt$ÿ
+0x3584,cp1252-or-ascii,ÿÿÿÿÇFP
+0x3598,cp1252-or-ascii,3À^Ãèbîÿÿ¡Ì
+0x35b8,cp1252-or-ascii,ÿÿÿÿÃV¡Ì
+0x35cd,cp1252-or-ascii,öuLjpj
+0x35df,cp1252-or-ascii,öt0V¡Ì
+0x35fe,cp1252-or-ascii,ÿÿÿÿÇF
+0x3614,cp1252-or-ascii,è}êÿÿ
+0x364c,cp1252-or-ascii,Àt	PèDåÿÿ
+0x365c,cp1252-or-ascii,Àt	Pè4åÿÿ
+0x366c,cp1252-or-ascii,Àt	Pè$åÿÿ
+0x367c,cp1252-or-ascii,Àt	Pè
+0x368c,cp1252-or-ascii,Àt	Pè
+0x369c,cp1252-or-ascii,Àt	Pèôäÿÿ
+0x36a8,cp1252-or-ascii,Vèëäÿÿ
+0x36ca,cp1252-or-ascii,SVW3öU
+0x36dc,cp1252-or-ascii,ú¹ÿÿÿÿ+Àò®÷Ñ
+0x36f6,cp1252-or-ascii,Pè5ãÿÿ£¬
+0x3720,cp1252-or-ascii,û¹ÿÿÿÿ+Àò®÷Ñ
+0x3731,cp1252-or-ascii,;=t?Qèöâÿÿ
+0x3745,cp1252-or-ascii,j	èJéÿÿ
+0x3750,cp1252-or-ascii,û¹ÿÿÿÿ+Àò®÷Ñ+ù
+0x377b,cp1252-or-ascii,u¢ÇE
+0x3784,cp1252-or-ascii,]_^[
+0x37c1,cp1252-or-ascii,MüPQj
+0x37d3,cp1252-or-ascii,EüÁà
+0x37d9,cp1252-or-ascii,EøPèPâÿÿ
+0x37ec,cp1252-or-ascii,è¥èÿÿ
+0x3802,cp1252-or-ascii,PWVè
+0x3855,cp1252-or-ascii,">""tEÿ"
+0x3880,cp1252-or-ascii,ú t	
+0x3889,cp1252-or-ascii,ú	uÌ
+0x3895,cp1252-or-ascii,ÀtOÆ@ÿ
+0x38a0,cp1252-or-ascii,">""t3»"
+0x38d3,cp1252-or-ascii,">""uÒÿ"
+0x391d,cp1252-or-ascii,T$ ÿ
+0x3931,cp1252-or-ascii,>\tù
+0x3936,cp1252-or-ascii,">""u#÷Å"
+0x3958,cp1252-or-ascii,ÿ÷ßÑí
+0x3980,cp1252-or-ascii,ú t=
+0x3985,cp1252-or-ascii,ú	t8
+0x39bb,cp1252-or-ascii,Féaÿÿÿ
+0x39e2,cp1252-or-ascii,T$ ]_^[ÿ
+0x39f4,cp1252-or-ascii,E¸VWPÿ
+0x3a1c,cp1252-or-ascii,uì¿Ø
+0x3a4b,cp1252-or-ascii,UüÁé
+0x3a51,cp1252-or-ascii,Eì¿Ø
+0x3a5c,cp1252-or-ascii,ó¥3ÿ¾Ø
+0x3a6c,cp1252-or-ascii,>ÿuT¸öÿÿÿ
+0x3a83,cp1252-or-ascii,¸õÿÿÿ
+0x3a89,cp1252-or-ascii,ÐÿPÿ
+0x3a95,cp1252-or-ascii,øÿt2Æ
+0x3aa0,cp1252-or-ascii,PÿÓ%ÿ
+0x3adb,cp1252-or-ascii,å]Ãhü
+0x3af4,cp1252-or-ascii,ÿÐhÿ
+0x3b0b,cp1252-or-ascii,3É¸È£
+0x3b1a,cp1252-or-ascii,A=@¤
+0x3b3f,cp1252-or-ascii,úP¹ÿÿÿÿ+Àò®÷ÑI¡à
+0x3b52,cp1252-or-ascii,QRPÿ
+0x3b77,cp1252-or-ascii,ªâø2Àóª
+0x3b7f,cp1252-or-ascii,Â^_ÉÃU
+0x3b8a,cp1252-or-ascii,VW3ö
+0x3ba6,cp1252-or-ascii,Eè;Æ
+0x3bb6,cp1252-or-ascii,Eì;Æ
+0x3bc0,cp1252-or-ascii,è÷éÿÿ
+0x3bc6,cp1252-or-ascii,Eð;Æ
+0x3bd6,cp1252-or-ascii,PWèu
+0x3bf7,cp1252-or-ascii,uøë	
+0x3c72,cp1252-or-ascii,MøPÿ1RVèT
+0x3c85,cp1252-or-ascii,EøQV
+0x3c92,cp1252-or-ascii,áü$ü+ÈQÿuøé¼
+0x3ca5,cp1252-or-ascii,MüQh
+0x3cd1,cp1252-or-ascii,EøP¡
+0x3cd9,cp1252-or-ascii,HPèr
+0x3ce8,cp1252-or-ascii,èôèÿÿ
+0x3d14,cp1252-or-ascii,VQÿuøëB
+0x3d1c,cp1252-or-ascii,EüPÿ5ø
+0x3d55,cp1252-or-ascii,MüQPÿu
+0x3d6d,cp1252-or-ascii,$ü;Çv 
+0x3d7e,cp1252-or-ascii,$ü+Á
+0x3d93,cp1252-or-ascii,3Àë5
+0x3dc5,cp1252-or-ascii,uÝ¸ÿÿÿÿ_^
+0x3e12,cp1252-or-ascii,áü;Ët
+0x3e37,cp1252-or-ascii,2^[ÃÌU
+0x3e6a,cp1252-or-ascii,ó¥ÿ$
+0x3e93,cp1252-or-ascii,^_ÉÃ
+0x3ea1,cp1252-or-ascii,^_ÉÃ.
+0x3eaf,cp1252-or-ascii,^_ÉÃ
+0x3ed0,cp1252-or-ascii,ó¥ÿ$
+0x3ee1,cp1252-or-ascii,^_ÉÃ.
+0x3f03,cp1252-or-ascii,ó¥ÿ$
+0x3f2e,cp1252-or-ascii,^_ÉÃ
+0x3f40,cp1252-or-ascii,^_ÉÃ
+0x3f4e,cp1252-or-ascii,^_ÉÃ
+0x3f59,cp1252-or-ascii,v%÷Ú
+0x3f76,cp1252-or-ascii,ó¥ÿ$
+0x3f86,cp1252-or-ascii,^_ÉÃSVWj	èÈäÿÿ
+0x3fa0,cp1252-or-ascii,VèéÚÿÿ
+0x3fc3,cp1252-or-ascii,3ÀÁé
+0x3fc8,cp1252-or-ascii,ó«j	èóäÿÿ
+0x3fd5,cp1252-or-ascii,Ã_^[Ãj
+0x3fde,cp1252-or-ascii,jÿhh¤
+0x402c,cp1252-or-ascii,¸ÿÿÿÿë*
+0x4034,cp1252-or-ascii,~BWè äÿÿ
+0x4051,cp1252-or-ascii,ðWèläÿÿ
+0x405c,cp1252-or-ascii,Æ_^ÃU
+0x4069,cp1252-or-ascii,SVW3ö
+0x406f,cp1252-or-ascii,uø9u
+0x4076,cp1252-or-ascii,3ÀéP
+0x40a0,cp1252-or-ascii,t~ÇEô
+0x40bc,cp1252-or-ascii,ðûÿÿ
+0x40d8,cp1252-or-ascii,ðûÿÿ
+0x40e0,cp1252-or-ascii,Ã+Á=
+0x40ec,cp1252-or-ascii,ðûÿÿj
+0x40f6,cp1252-or-ascii,ðûÿÿ
+0x40fb,cp1252-or-ascii,EüPSQ
+0x4118,cp1252-or-ascii,Eø;Ã}
+0x414b,cp1252-or-ascii,Eøë	ÿ
+0x4181,cp1252-or-ascii,ÿuôè3
+0x418c,cp1252-or-ascii,¸ÿÿÿÿë:
+0x41a7,cp1252-or-ascii,"3Àë""è"
+0x41c1,cp1252-or-ascii,¸ÿÿÿÿë
+0x41c9,cp1252-or-ascii,Eø+Æ_^[
+0x41d1,cp1252-or-ascii,å]ÃVW
+0x41f8,cp1252-or-ascii,¸ÿÿÿÿë*
+0x4200,cp1252-or-ascii,~BWèTâÿÿ
+0x421d,cp1252-or-ascii,ðWè âÿÿ
+0x4228,cp1252-or-ascii,Æ_^ÃVWÿt$
+0x426b,cp1252-or-ascii,¸ÿÿÿÿë	
+0x427a,cp1252-or-ascii,Æ_^ÃVÿ
+0x42d5,cp1252-or-ascii,3Àë	
+0x42e0,cp1252-or-ascii,à@ÃVj
+0x42e6,cp1252-or-ascii,èqáÿÿf
+0x42f3,cp1252-or-ascii,Pÿt$
+0x4304,cp1252-or-ascii,è»áÿÿ
+0x430d,cp1252-or-ascii,Æ^ÃU
+0x431e,cp1252-or-ascii,3Àëb
+0x433d,cp1252-or-ascii,ëEÇEü
+0x4347,cp1252-or-ascii,EüPj
+0x435e,cp1252-or-ascii,ÿ5`¤
+0x437f,cp1252-or-ascii,¸ÿÿÿÿ
+0x4385,cp1252-or-ascii,å]ÃU
+0x439a,cp1252-or-ascii,3Ò÷ñ
+0x43b4,cp1252-or-ascii,ÑéÑÛÑêÑØ
+0x43bd,cp1252-or-ascii,Éuô÷ó
+0x43e1,cp1252-or-ascii,^[ÉÂ
+0x43f9,cp1252-or-ascii,3Ò÷ñ
+0x4403,cp1252-or-ascii,Â3ÒëE
+0x4413,cp1252-or-ascii,ÑéÑÛÑêÑØ
+0x441c,cp1252-or-ascii,Éuô÷ó
+0x4446,cp1252-or-ascii,÷Ú÷Ø
+0x445f,cp1252-or-ascii,¸ýÿÿÿëT¡ø
+0x4472,cp1252-or-ascii,$ü;Âv
+0x4478,cp1252-or-ascii,¸ÿÿÿÿë;¡
+0x4484,cp1252-or-ascii,$ü;Âw
+0x448a,cp1252-or-ascii,¸þÿÿÿë)
+0x449d,cp1252-or-ascii,áü;Êw
+0x44b0,cp1252-or-ascii,$ü+Â
+0x44b8,cp1252-or-ascii,À@^ÃVèv
+0x44f3,cp1252-or-ascii,ë8è5
+0x455f,cp1252-or-ascii,>ÿt0
+0x458d,cp1252-or-ascii,ÿÿÿÿë
+0x4595,cp1252-or-ascii,ÿÿÿÇ
+0x45a0,cp1252-or-ascii,ÿÿÿÇ
+0x45a9,cp1252-or-ascii,¸ÿÿÿÿ^Ã
+0x45ce,cp1252-or-ascii,è\ÿÿÿÇ
+0x45d9,cp1252-or-ascii,èZÿÿÿÇ
+0x45e4,cp1252-or-ascii,¸ÿÿÿÿÃV
+0x45fc,cp1252-or-ascii,¸ÿÿÿÿë!öF
+0x4622,cp1252-or-ascii,Ðÿ^ÃSV
+0x464b,cp1252-or-ascii,Û~(SPÿv
+0x4653,cp1252-or-ascii,è°ùÿÿ
+0x4670,cp1252-or-ascii, ¿ÿÿÿÿ
+0x4684,cp1252-or-ascii,_^[Ãj
+0x4696,cp1252-or-ascii,SVW»p¤
+0x46a7,cp1252-or-ascii,è°Ýÿÿ
+0x46b9,cp1252-or-ascii,rlöC
+0x46ee,cp1252-or-ascii,øÿt!Eë
+0x46fd,cp1252-or-ascii,Sèçþÿÿ
+0x470f,cp1252-or-ascii,ÿÿÿÿVè«Ýÿÿ
+0x473c,cp1252-or-ascii,]_^[
+0x4743,cp1252-or-ascii,Ãè?ÿÿÿ
+0x475a,cp1252-or-ascii,è7Ùÿÿ
+0x4771,cp1252-or-ascii,è¹ýÿÿÇ
+0x477c,cp1252-or-ascii,¸ÿÿÿÿë\
+0x4784,cp1252-or-ascii,~BWèÐÜÿÿ
+0x4796,cp1252-or-ascii,"t,Vè"
+0x47bd,cp1252-or-ascii,èvýÿÿ
+0x47c3,cp1252-or-ascii,0¾ÿÿÿÿèaýÿÿÇ
+0x47d4,cp1252-or-ascii,WèêÜÿÿ
+0x47de,cp1252-or-ascii,Æ_^ÃVW¾Ð¤
+0x47ed,cp1252-or-ascii,èjÜÿÿ
+0x47f5,cp1252-or-ascii,95p©
+0x4807,cp1252-or-ascii,øÿ¡p©
+0x4812,cp1252-or-ascii,Æ ;ðvåj
+0x481a,cp1252-or-ascii,è¥Üÿÿ
+0x4823,cp1252-or-ascii,Ç_^ÃSV
+0x482d,cp1252-or-ascii,W¿ÿÿÿÿöF
+0x4836,cp1252-or-ascii,@t	ÇF
+0x4863,cp1252-or-ascii,øSèZÜÿÿ
+0x486e,cp1252-or-ascii,Ç_^[ÃVW¿ÿÿÿÿ
+0x4882,cp1252-or-ascii,t:Vè
+0x488e,cp1252-or-ascii,øVèø
+0x48a7,cp1252-or-ascii,¿ÿÿÿÿë
+0x48b2,cp1252-or-ascii,Àt	PèÞÒÿÿ
+0x48c6,cp1252-or-ascii,Ç_^ÃVW
+0x48d8,cp1252-or-ascii,èRüÿÿÇ
+0x48e3,cp1252-or-ascii,èPüÿÿÇ
+0x48ee,cp1252-or-ascii,"¸ÿÿÿÿë"""
+0x48f6,cp1252-or-ascii,~BWè^Ûÿÿ
+0x490b,cp1252-or-ascii,ðWè²Ûÿÿ
+0x4916,cp1252-or-ascii,Æ_^ÃVW
+0x4938,cp1252-or-ascii,èsüÿÿ
+0x4944,cp1252-or-ascii,Wèfüÿÿ
+0x4962,cp1252-or-ascii,3öWè×ûÿÿ
+0x4971,cp1252-or-ascii,VèEûÿÿ
+0x497a,cp1252-or-ascii,¸ÿÿÿÿë	Æ
+0x4988,cp1252-or-ascii,3À_^ÃV
+0x499b,cp1252-or-ascii,t&ÿv
+0x49a0,cp1252-or-ascii,èôÑÿÿ
+0x49b1,cp1252-or-ascii,÷ûÿÿÇF
+0x49c3,cp1252-or-ascii,^Ãÿt$
+0x49da,cp1252-or-ascii,PèÜúÿÿ
+0x49e3,cp1252-or-ascii,¸ÿÿÿÿë*¨
+0x49ec,cp1252-or-ascii,t$öD$
+0x49f5,cp1252-or-ascii,è5ûÿÿÇ
+0x4a00,cp1252-or-ascii,è3ûÿÿÇ
+0x4a0b,cp1252-or-ascii,¸ÿÿÿÿë
+0x4a12,cp1252-or-ascii,3ÀÃÌÌÌU
+0x4a1a,cp1252-or-ascii,ìWVS
+0x4a39,cp1252-or-ascii,uC·A³Z¶ .
+0x4a50,cp1252-or-ascii,FG8ür
+0x4a5b,cp1252-or-ascii,æ8ør
+0x4a65,cp1252-or-ascii,Æ8Äu	Iu×3É8Äte¹ÿÿÿÿr^÷ÙëZ
+0x4a82,cp1252-or-ascii,èÕÙÿÿ
+0x4a8b,cp1252-or-ascii,Ë3À3Û
+0x4a9c,cp1252-or-ascii,FGQPSèÜ
+0x4ab3,cp1252-or-ascii,Y;Ãu	IuÕ3É;Ãt	¹
+0x4ace,cp1252-or-ascii,èñÙÿÿ
+0x4ad9,cp1252-or-ascii,Á[^_ÉÃÌU
+0x4ae2,cp1252-or-ascii,ìWVS
+0x4af6,cp1252-or-ascii,u;°ÿ
+0x4b04,cp1252-or-ascii,"'G8Ätò,A<"
+0x4b18,cp1252-or-ascii,"à,A<"
+0x4b25,cp1252-or-ascii,A8àtÒ
+0x4b2f,cp1252-or-ascii,¾ÀëJj
+0x4b35,cp1252-or-ascii,"è""Ùÿÿ"
+0x4b4d,cp1252-or-ascii,G8ØtòPSè)
+0x4b66,cp1252-or-ascii,8ÃtÚ
+0x4b73,cp1252-or-ascii,èLÙÿÿ
+0x4b7c,cp1252-or-ascii,Ã[^_ÉÃU
+0x4bbc,cp1252-or-ascii,Sè[Òÿÿ
+0x4be3,cp1252-or-ascii,¶ÊöDH
+0x4bf2,cp1252-or-ascii,UüÆEþ
+0x4c03,cp1252-or-ascii,]üÆEý
+0x4c11,cp1252-or-ascii,UüQPRh
+0x4c1b,cp1252-or-ascii,ÿ5P¤
+0x4c37,cp1252-or-ascii,¶Eøë
+0x4c41,cp1252-or-ascii,¶MøÁà
+0x4c76,cp1252-or-ascii,Ç_^Ã
+0x4c83,cp1252-or-ascii,ÀSVWUuIh
+0x4caa,cp1252-or-ascii,Vÿ×£
+0x4cb3,cp1252-or-ascii,ÀtAj
+0x4ccb,cp1252-or-ascii,Àt)¸
+0x4cd4,cp1252-or-ascii,"l$,£"
+0x4ce1,cp1252-or-ascii,t$(UVècÿÿÿ
+0x4cf5,cp1252-or-ascii,ë<hÀ«
+0x4cfc,cp1252-or-ascii,Vÿ×£
+0x4d30,cp1252-or-ascii,t$(£
+0x4d3d,cp1252-or-ascii,ÿt$4ÿt$4U
+0x4d47,cp1252-or-ascii,l$0VUÿt$4ÿ
+0x4d8a,cp1252-or-ascii,UVPSÿ
+0x4db2,cp1252-or-ascii,ÿt|ÿt$
+0x4db9,cp1252-or-ascii,WUVj
+0x4dca,cp1252-or-ascii,l$$j
+0x4dd5,cp1252-or-ascii,WUÿt$4ÿ
+0x4de4,cp1252-or-ascii,öt5÷Å
+0x4dff,cp1252-or-ascii,Pÿt$4ÿt$
+0x4e08,cp1252-or-ascii,WUÿt$4ÿ
+0x4e1c,cp1252-or-ascii,WèwÍÿÿ
+0x4e29,cp1252-or-ascii,èkÍÿÿ
+0x4e31,cp1252-or-ascii,3À]_^[
+0x4e46,cp1252-or-ascii,PèåËÿÿ
+0x4e54,cp1252-or-ascii,ÀtÅVÿt$
+0x4e68,cp1252-or-ascii,ÿt$4ÿÕ
+0x4e73,cp1252-or-ascii,D$4j
+0x4e7b,cp1252-or-ascii,Àu j
+0x4e88,cp1252-or-ascii,Vÿt$$h 
+0x4e98,cp1252-or-ascii,öéxÿÿÿP
+0x4ea5,cp1252-or-ascii,ÿt$<ÿt$(ÿt$$h 
+0x4ebf,cp1252-or-ascii,YÿÿÿWèÐÌÿÿ
+0x4ed0,cp1252-or-ascii,èÄÌÿÿ
+0x4ed9,cp1252-or-ascii,ÆéTÿÿÿ
+0x5021,cp1252-or-ascii, (8PX
+0x5029,cp1252-or-ascii,700WP
+0x5039,cp1252-or-ascii,``````
+0x5041,cp1252-or-ascii,ppxxxx
+0x5060,cp1252-or-ascii,Internet Wizard  Version 1.00 Copyright (C) 1995 Blue Sky Software Corp.
+0x5228,cp1252-or-ascii,Process32Next
+0x5238,cp1252-or-ascii,Process32First
+0x5248,cp1252-or-ascii,CreateToolhelp32Snapshot
+0x5264,cp1252-or-ascii,KERNEL32.DLL
+0x5274,cp1252-or-ascii,Netscape
+0x5280,cp1252-or-ascii,.exe
+0x5288,cp1252-or-ascii,unknown
+0x5290,cp1252-or-ascii,id process
+0x529c,cp1252-or-ascii,process
+0x52a4,cp1252-or-ascii,Counters
+0x52b0,cp1252-or-ascii,%s\%03x
+0x52b8,cp1252-or-ascii,software\microsoft\windows nt\currentversion\perflib
+0x52f0,cp1252-or-ascii,%s %s
+0x5324,cp1252-or-ascii,Browser
+0x532c,cp1252-or-ascii,\LocalServer32
+0x533c,cp1252-or-ascii,CLSID\
+0x5344,cp1252-or-ascii,\CLSID
+0x534c,cp1252-or-ascii,Programs (*.exe)
+0x535d,cp1252-or-ascii,*.exe
+0x5368,cp1252-or-ascii,Application Global Data
+0x5394,cp1252-or-ascii,|SYSTEM
+0x572c,cp1252-or-ascii,Á£Ú£ 
+0x575c,cp1252-or-ascii,Á£Ú£ 
+0x578c,cp1252-or-ascii,Ï¢ä¢
+0x5792,cp1252-or-ascii,å¢è¢[
+0x57b0,cp1252-or-ascii,@~¡þ
+0x57bc,cp1252-or-ascii,QÚ^Ú 
+0x57c2,cp1252-or-ascii,_ÚjÚ2
+0x57d9,cp1252-or-ascii,ÓØÞàù
+0x5d0c,cp1252-or-ascii,ÿÿÿÿ
+0x5d34,cp1252-or-ascii,kernel32.dll
+0x5d44,cp1252-or-ascii,GetStringTypeA
+0x5d58,cp1252-or-ascii,GetStringTypeW
+0x5d6c,cp1252-or-ascii,(null)
+0x5dcc,cp1252-or-ascii,ÿÿÿÿ
+0x5ed8,cp1252-or-ascii,ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ
+0x63d8,cp1252-or-ascii,R6002
+0x63df,cp1252-or-ascii,- floating point not loaded
+0x6400,cp1252-or-ascii,R6008
+0x6407,cp1252-or-ascii,- not enough space for arguments
+0x642c,cp1252-or-ascii,R6009
+0x6433,cp1252-or-ascii,- not enough space for environment
+0x645a,cp1252-or-ascii,abnormal program termination
+0x647c,cp1252-or-ascii,R6016
+0x6483,cp1252-or-ascii,- not enough space for thread data
+0x64a8,cp1252-or-ascii,R6017
+0x64af,cp1252-or-ascii,- unexpected multithread lock error
+0x64d8,cp1252-or-ascii,R6018
+0x64df,cp1252-or-ascii,- unexpected heap error
+0x64fc,cp1252-or-ascii,R6019
+0x6503,cp1252-or-ascii,- unable to open console device
+0x6528,cp1252-or-ascii,R6024
+0x652f,cp1252-or-ascii,- not enough space for _onexit/atexit table
+0x655c,cp1252-or-ascii,R6025
+0x6563,cp1252-or-ascii,- pure virtual function call
+0x6584,cp1252-or-ascii,DOMAIN error
+0x6594,cp1252-or-ascii,SING error
+0x65a4,cp1252-or-ascii,TLOSS error
+0x65b8,cp1252-or-ascii,runtime error 
+0x6d9c,cp1252-or-ascii,kernel32.dll
+0x6dac,cp1252-or-ascii,LCMapStringA
+0x6dc0,cp1252-or-ascii,LCMapStringW
+0x70ae,cp1252-or-ascii,GetVersionExA
+0x70be,cp1252-or-ascii,CloseHandle
+0x70cc,cp1252-or-ascii,lstrcatA
+0x70d8,cp1252-or-ascii,lstrcmpiA
+0x70e4,cp1252-or-ascii,GetProcAddress
+0x70f6,cp1252-or-ascii,GetModuleHandleA
+0x710a,cp1252-or-ascii,lstrlenA
+0x7116,cp1252-or-ascii,WideCharToMultiByte
+0x712c,cp1252-or-ascii,CreateProcessA
+0x713e,cp1252-or-ascii,lstrcpyA
+0x714a,cp1252-or-ascii,GetProfileStringA
+0x715c,cp1252-or-ascii,KERNEL32.dll
+0x716c,cp1252-or-ascii,EnumChildWindows
+0x7180,cp1252-or-ascii,IsIconic
+0x718c,cp1252-or-ascii,ShowWindow
+0x719a,cp1252-or-ascii,EnumWindows
+0x71a8,cp1252-or-ascii,LoadStringA
+0x71b6,cp1252-or-ascii,GetWindowThreadProcessId
+0x71d2,cp1252-or-ascii,IsWindowVisible
+0x71e4,cp1252-or-ascii,IsWindowEnabled
+0x71f6,cp1252-or-ascii,GetWindowLongA
+0x7208,cp1252-or-ascii,GetWindowTextA
+0x721a,cp1252-or-ascii,GetParent
+0x7226,cp1252-or-ascii,wsprintfA
+0x7232,cp1252-or-ascii,PostMessageA
+0x7242,cp1252-or-ascii,SendMessageA
+0x7252,cp1252-or-ascii,SetWindowPos
+0x7262,cp1252-or-ascii,DialogBoxParamA
+0x7274,cp1252-or-ascii,SetDlgItemTextA
+0x7286,cp1252-or-ascii,EndDialog
+0x7292,cp1252-or-ascii,MoveWindow
+0x72a0,cp1252-or-ascii,GetSystemMetrics
+0x72b4,cp1252-or-ascii,OffsetRect
+0x72c2,cp1252-or-ascii,GetWindowRect
+0x72d2,cp1252-or-ascii,MessageBoxA
+0x72de,cp1252-or-ascii,USER32.dll
+0x72ec,cp1252-or-ascii,GetOpenFileNameA
+0x72fe,cp1252-or-ascii,comdlg32.dll
+0x730e,cp1252-or-ascii,RegQueryValueExA
+0x7322,cp1252-or-ascii,RegOpenKeyExA
+0x7332,cp1252-or-ascii,RegCloseKey
+0x7340,cp1252-or-ascii,RegSetValueExA
+0x7352,cp1252-or-ascii,RegCreateKeyExA
+0x7362,cp1252-or-ascii,ADVAPI32.dll
+0x7372,cp1252-or-ascii,GetEnvironmentStrings
+0x738a,cp1252-or-ascii,GetCommandLineA
+0x739c,cp1252-or-ascii,GetVersion
+0x73aa,cp1252-or-ascii,GetACP
+0x73b4,cp1252-or-ascii,GetOEMCP
+0x73c0,cp1252-or-ascii,GetCPInfo
+0x73cc,cp1252-or-ascii,InitializeCriticalSection
+0x73e8,cp1252-or-ascii,DeleteCriticalSection
+0x7400,cp1252-or-ascii,EnterCriticalSection
+0x7418,cp1252-or-ascii,LeaveCriticalSection
+0x7430,cp1252-or-ascii,ExitProcess
+0x743e,cp1252-or-ascii,VirtualFree
+0x744c,cp1252-or-ascii,VirtualAlloc
+0x745c,cp1252-or-ascii,GetLastError
+0x746c,cp1252-or-ascii,MultiByteToWideChar
+0x7482,cp1252-or-ascii,GetCurrentThreadId
+0x7498,cp1252-or-ascii,TlsSetValue
+0x74a6,cp1252-or-ascii,TlsAlloc
+0x74b2,cp1252-or-ascii,TlsFree
+0x74bc,cp1252-or-ascii,TlsGetValue
+0x74ca,cp1252-or-ascii,GetModuleFileNameA
+0x74e0,cp1252-or-ascii,GetStdHandle
+0x74f0,cp1252-or-ascii,GetFileType
+0x74fe,cp1252-or-ascii,GetStartupInfoA
+0x7510,cp1252-or-ascii,WriteFile
+0x751c,cp1252-or-ascii,SetFilePointer
+0x752e,cp1252-or-ascii,SetStdHandle
+0x753e,cp1252-or-ascii,FlushFileBuffers
+0x7552,cp1252-or-ascii,GetFileAttributesA
+0x7682,cp1252-or-ascii,inetwh32.dll
+0x768f,cp1252-or-ascii,BrowserNameFromSystem
+0x76a5,cp1252-or-ascii,BrowserNameFromUser
+0x76b9,cp1252-or-ascii,FindActiveBrowser
+0x76cb,cp1252-or-ascii,INETWH_Initialize
+0x76dd,cp1252-or-ascii,Inet
+0x76e2,cp1252-or-ascii,Internet
+0x76eb,cp1252-or-ascii,LDLLHandler
+0x76f7,cp1252-or-ascii,LaunchBrowser
+0x7705,cp1252-or-ascii,StoreBrowserName
+0x7809,cp1252-or-ascii,0+080u0
+0x7811,cp1252-or-ascii,0Â0â0ê0&121g1
+0x7823,cp1252-or-ascii,1¾1Ë1Þ1
+0x782f,cp1252-or-ascii,2-232:2A2J2T2®2Â2
+0x7841,cp1252-or-ascii,3N3x3Ñ3×3û3
+0x784f,cp1252-or-ascii,4@4G4y4
+0x7859,cp1252-or-ascii,4È4Ü4ï4
+0x7869,cp1252-or-ascii,5®5¿5ù5
+0x7873,cp1252-or-ascii,6_6d6
+0x7879,cp1252-or-ascii,6¨6¯6ú6
+0x7881,cp1252-or-ascii,7&7A7V7q7
+0x788b,cp1252-or-ascii,7È7ã7þ7
+0x7897,cp1252-or-ascii,9ñ9m:¶:½:ò::;a;h;u;
+0x78ad,cp1252-or-ascii,;ß;ë;
+0x78b3,cp1252-or-ascii,<J<Q<d<
+0x78bd,cp1252-or-ascii,<Ê<Þ<ã<è<î<:=G=X=|=
+0x78d1,cp1252-or-ascii,=Ö=à=ö=
+0x78d9,cp1252-or-ascii,>H>}>
+0x78e1,cp1252-or-ascii,>§>¹>é>
+0x78eb,cp1252-or-ascii,?9?È?Ô?Ú?á?
+0x7900,cp1252-or-ascii,-0F0X0
+0x7907,cp1252-or-ascii,0Á0Ø0ç0
+0x7911,cp1252-or-ascii,1;1H1h1|1
+0x791b,cp1252-or-ascii,1¦1Î1Ý1ä1
+0x7929,cp1252-or-ascii,3 3'393C3U3È3Ñ3Ù3â3ê3ó3û3
+0x7949,cp1252-or-ascii,4&4.474?4M4l4}4
+0x7959,cp1252-or-ascii,4Ã4Ò4+526o6
+0x7965,cp1252-or-ascii,7å7í7
+0x796f,cp1252-or-ascii,8G9O9f9n9
+0x7979,cp1252-or-ascii,9¯9Ü9ñ93:A:
+0x7987,cp1252-or-ascii,;$;*;/;:;W;\;b;g;
+0x799d,cp1252-or-ascii,;à;ð;[<
+0x79a7,cp1252-or-ascii,<®<¸<ÿ<V=i=s=
+0x79b7,cp1252-or-ascii,=Ò=ß=ä=é=
+0x79c1,cp1252-or-ascii,>M>`>m>{>®>Ë>Û>í>
+0x79d3,cp1252-or-ascii,?*?0?N?S?`?n?
+0x79e5,cp1252-or-ascii,?§?ä?ë?ó?ú?
+0x79fb,cp1252-or-ascii,0A0I0Q0h0
+0x7a05,cp1252-or-ascii,0¼0Î0Ô0Ü0å0î0ø0
+0x7a17,cp1252-or-ascii,1=1D1v1
+0x7a23,cp1252-or-ascii,1¾1Ô1Ü1ô1ú182@2J2R2X2
+0x7a3b,cp1252-or-ascii,2¡2©2Ô2÷2
+0x7a45,cp1252-or-ascii,3D3X3a3{3
+0x7a53,cp1252-or-ascii,3Ó3Ù3á3ï3+4:4O4
+0x7a67,cp1252-or-ascii,4¡4§4±4¾4Ä4Ö4Ü4ä4ô4
+0x7a7d,cp1252-or-ascii,525<5D5T5o5
+0x7a8b,cp1252-or-ascii,5¡5Ë5ß5V6^6«6V7g7
+0x7a9d,cp1252-or-ascii,7Õ8R9Y9
+0x7aa5,cp1252-or-ascii,:¥:û<
+0x7aaf,cp1252-or-ascii,=µ>¹>½>Á>Å>É>Í>Ñ>Õ>Ù>Ý>á>å>é>í>ñ>õ>ù>ý>
+0x7aec,cp1252-or-ascii,+060;0H0M0
+0x7afb,cp1252-or-ascii,0§0°0Ã0Ê0Ï0Ü0á0þ0C1H1e1l1v1
+0x7b17,cp1252-or-ascii,1¢1®1´1¿1Æ1ä1ë1õ1
+0x7b29,cp1252-or-ascii,"2""272>2´2»2Æ2ý2"
+0x7b3b,cp1252-or-ascii,3£3¨3®3¹3
+0x7b47,cp1252-or-ascii,4l4´4
+0x7b4d,cp1252-or-ascii,5¯5û5
+0x7b53,cp1252-or-ascii,6T6a6g6w6
+0x7b5f,cp1252-or-ascii,6¯6½6Æ6Ñ6ì6
+0x7b6d,cp1252-or-ascii,7%747N7W7L8^8e8©8³8Á8Ç8Õ8	9
+0x7b89,cp1252-or-ascii,9!939<9N9f9
+0x7b97,cp1252-or-ascii,9¦9¸9o:t:x:|:
+0x7bb1,cp1252-or-ascii,;{;á;ë;ñ;ÿ;
+0x7bc5,cp1252-or-ascii,=2=8=Q=
+0x7bcd,cp1252-or-ascii,=Ü=H>Z>t>
+0x7bd7,cp1252-or-ascii,>Ï>Û>$?N?`?f?
+0x7bec,cp1252-or-ascii,T0X0g0
+0x7bf5,cp1252-or-ascii,0Ë0Ø0ý0H1P1Z1
+0x7c03,cp1252-or-ascii,1¶1¾1È1
+0x7c0b,cp1252-or-ascii,2µ2Å2!3K3k3
+0x7c17,cp1252-or-ascii,3©3³3å3÷3
+0x7c21,cp1252-or-ascii,4F4Ò4P5Z5
+0x7c2b,cp1252-or-ascii,5Ë5Ö516î6
+0x7c35,cp1252-or-ascii,7³7È7Þ7
+0x7c43,cp1252-or-ascii,8 8¦8®8½8Ø8ñ8ø8
+0x7c55,cp1252-or-ascii,949R9\9{9
+0x7c61,cp1252-or-ascii,9Á9Ý9
+0x7c78,cp1252-or-ascii, 1¤1´3È3
+0x7c81,cp1252-or-ascii,6$646ø:ü:t;
+0x7c98,cp1252-or-ascii,Ì3Ô3Ü3ä3ì3ô3ü3
+0x7cad,cp1252-or-ascii,"4$4,444<4p4x4p9x9|9"
+0x7cc7,cp1252-or-ascii,9à;ì;
+0x8704,cp1252-or-ascii,ÿÿÿÿ
+0x87c4,cp1252-or-ascii,ÿÿÿÿ
+0x8884,cp1252-or-ascii,ÿÿÿÿ
+0x88d0,cp1252-or-ascii,ÿÿÿÿ
+0xf54,utf-16le,jjjjj
+0x53aa,utf-16le,         (((((                  H
+0x5d78,utf-16le,(null)
+0x80d4,utf-16le,IEXPLORE.EXE
+0x80ee,utf-16le,NETSCAPE.EXE
+0x8108,utf-16le,MOSAIC.EXE
+0x811e,utf-16le,Mosaic.MosaicCCI4Software\Microsoft\Windows\CurrentVersion\App Paths\*Software\Blue Sky Software\Internet Wizard
+0x8200,utf-16le,Internet Wizard$Kan actieve programma's niet checkenEKan NetScape niet starten met behulp van de informatie in de RegistryNKan Internet Explorer niet starten met behulp van de informatie in de RegistryCKan Mosaic niet starten met behulp van de informatie in de Registry8Kan de gekozen bestandsnaam niet in de Registry plaatsen&Kan het gekozen programma niet starten
+0x84dc,utf-16le,Kan de DLL niet laden
+0x8508,utf-16le,Dit Help bestand is gemaakt met een andere versie van de Help Compiler dan de Internet Access Wizard vereist. Open de Internet Access wizard opnieuw.
+0x8636,utf-16le,NETSCAPE.EXE
+0x8650,utf-16le,Software\Classes\
+0x86a6,utf-16le,WinHelp Internet Access
+0x86d8,utf-16le,MS Sans Serif
+0x870a,utf-16le,- Iexplore.exe (Microsoft Internet Explorer)
+0x879e,utf-16le,Annuleren
+0x87ca,utf-16le,Kies een van de onderstaande Web browsers:
+0x883a,utf-16le,&Bladeren...
+0x888a,utf-16le,- Netscape.exe (Netscape)
+0x88d6,utf-16le,- Mosaic.exe (Mosaic)

@@ -1,0 +1,199 @@
+{
+  "totalLength": 1466,
+  "totalLength2": 1466,
+  "headerLength": 92,
+  "scriptNumber": 19,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 0,
+  "unk42": 0,
+  "castID": 65588,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 16,
+  "handlerVectorsOffset": 1434,
+  "handlerVectorsSize": 33153,
+  "propertiesCount": 18,
+  "propertiesOffset": 930,
+  "globalsCount": 1,
+  "globalsOffset": 966,
+  "handlersCount": 7,
+  "handlersOffset": 968,
+  "literalsCount": 7,
+  "literalsOffset": 1262,
+  "literalsDataCount": 116,
+  "literalsDataOffset": 1318,
+  "propertyNameIDs": [
+    15,
+    24,
+    214,
+    18,
+    25,
+    17,
+    361,
+    353,
+    294,
+    19,
+    355,
+    356,
+    357,
+    349,
+    350,
+    354,
+    351,
+    352
+  ],
+  "globalNameIDs": [
+    151
+  ],
+  "handlers": [
+    {
+      "nameID": 7,
+      "vectorPos": 65535,
+      "compiledLen": 111,
+      "compiledOffset": 92,
+      "argumentCount": 1,
+      "argumentOffset": 204,
+      "localsCount": 2,
+      "localsOffset": 206,
+      "globalsCount": 0,
+      "globalsOffset": 966,
+      "unknown1": 824,
+      "unknown2": 14,
+      "lineCount": 20,
+      "lineOffset": 210
+    },
+    {
+      "nameID": 12,
+      "vectorPos": 7,
+      "compiledLen": 16,
+      "compiledOffset": 230,
+      "argumentCount": 1,
+      "argumentOffset": 246,
+      "localsCount": 0,
+      "localsOffset": 248,
+      "globalsCount": 0,
+      "globalsOffset": 966,
+      "unknown1": 1560,
+      "unknown2": 38,
+      "lineCount": 5,
+      "lineOffset": 248
+    },
+    {
+      "nameID": 13,
+      "vectorPos": 8,
+      "compiledLen": 16,
+      "compiledOffset": 254,
+      "argumentCount": 1,
+      "argumentOffset": 270,
+      "localsCount": 0,
+      "localsOffset": 272,
+      "globalsCount": 0,
+      "globalsOffset": 966,
+      "unknown1": 1806,
+      "unknown2": 47,
+      "lineCount": 5,
+      "lineOffset": 272
+    },
+    {
+      "nameID": 14,
+      "vectorPos": 0,
+      "compiledLen": 34,
+      "compiledOffset": 278,
+      "argumentCount": 1,
+      "argumentOffset": 312,
+      "localsCount": 0,
+      "localsOffset": 314,
+      "globalsCount": 0,
+      "globalsOffset": 966,
+      "unknown1": 2052,
+      "unknown2": 56,
+      "lineCount": 12,
+      "lineOffset": 314
+    },
+    {
+      "nameID": 8,
+      "vectorPos": 15,
+      "compiledLen": 440,
+      "compiledOffset": 326,
+      "argumentCount": 1,
+      "argumentOffset": 766,
+      "localsCount": 1,
+      "localsOffset": 768,
+      "globalsCount": 0,
+      "globalsOffset": 966,
+      "unknown1": 2373,
+      "unknown2": 72,
+      "lineCount": 60,
+      "lineOffset": 770
+    },
+    {
+      "nameID": 272,
+      "vectorPos": 65535,
+      "compiledLen": 64,
+      "compiledOffset": 830,
+      "argumentCount": 4,
+      "argumentOffset": 894,
+      "localsCount": 0,
+      "localsOffset": 902,
+      "globalsCount": 0,
+      "globalsOffset": 966,
+      "unknown1": 4327,
+      "unknown2": 136,
+      "lineCount": 18,
+      "lineOffset": 902
+    },
+    {
+      "nameID": 277,
+      "vectorPos": 65535,
+      "compiledLen": 4,
+      "compiledOffset": 920,
+      "argumentCount": 1,
+      "argumentOffset": 924,
+      "localsCount": 0,
+      "localsOffset": 926,
+      "globalsCount": 0,
+      "globalsOffset": 966,
+      "unknown1": 4793,
+      "unknown2": 158,
+      "lineCount": 3,
+      "lineOffset": 926
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "MIDX_FE03_BALLON"
+    },
+    {
+      "type": 1,
+      "offset": 22,
+      "value": "MIDX_FE03_BALLON_NUM"
+    },
+    {
+      "type": 1,
+      "offset": 48,
+      "value": "BLOP_01.wav"
+    },
+    {
+      "type": 1,
+      "offset": 64,
+      "value": "BLKN_01.wav"
+    },
+    {
+      "type": 9,
+      "offset": 80,
+      "value": 0.20000000000000001
+    },
+    {
+      "type": 9,
+      "offset": 92,
+      "value": 0.20000000000000001
+    },
+    {
+      "type": 9,
+      "offset": 104,
+      "value": 2.0
+    }
+  ]
+}

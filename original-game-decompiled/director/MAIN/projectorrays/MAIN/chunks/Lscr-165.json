@@ -1,0 +1,209 @@
+{
+  "totalLength": 1874,
+  "totalLength2": 1874,
+  "headerLength": 92,
+  "scriptNumber": 6,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 2,
+  "unk42": 0,
+  "castID": 65550,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 0,
+  "handlerVectorsOffset": 0,
+  "handlerVectorsSize": 0,
+  "propertiesCount": 0,
+  "propertiesOffset": 978,
+  "globalsCount": 1,
+  "globalsOffset": 978,
+  "handlersCount": 1,
+  "handlersOffset": 980,
+  "literalsCount": 32,
+  "literalsOffset": 1022,
+  "literalsDataCount": 596,
+  "literalsDataOffset": 1278,
+  "propertyNameIDs": [],
+  "globalNameIDs": [
+    7
+  ],
+  "handlers": [
+    {
+      "nameID": 33,
+      "vectorPos": 65535,
+      "compiledLen": 782,
+      "compiledOffset": 92,
+      "argumentCount": 0,
+      "argumentOffset": 874,
+      "localsCount": 2,
+      "localsOffset": 874,
+      "globalsCount": 0,
+      "globalsOffset": 978,
+      "unknown1": 472,
+      "unknown2": 8,
+      "lineCount": 99,
+      "lineOffset": 878
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "DREF.ini"
+    },
+    {
+      "type": 1,
+      "offset": 14,
+      "value": "DATA2\\"
+    },
+    {
+      "type": 1,
+      "offset": 26,
+      "value": "DATA2\\"
+    },
+    {
+      "type": 1,
+      "offset": 38,
+      "value": "DATA2\\"
+    },
+    {
+      "type": 1,
+      "offset": 50,
+      "value": "DATA2\\"
+    },
+    {
+      "type": 1,
+      "offset": 62,
+      "value": "FE_00\\AUDIO\\VOICE\\"
+    },
+    {
+      "type": 1,
+      "offset": 86,
+      "value": "FE_00\\AUDIO\\SNDFX\\"
+    },
+    {
+      "type": 1,
+      "offset": 110,
+      "value": "MUSIC_MN.wav"
+    },
+    {
+      "type": 1,
+      "offset": 128,
+      "value": "DATA2\\"
+    },
+    {
+      "type": 1,
+      "offset": 140,
+      "value": "FE_00\\AUDIO\\VOICE\\"
+    },
+    {
+      "type": 1,
+      "offset": 164,
+      "value": "FE_00\\AUDIO\\SNDFX\\"
+    },
+    {
+      "type": 1,
+      "offset": 188,
+      "value": "MUSIC_MN.wav"
+    },
+    {
+      "type": 1,
+      "offset": 206,
+      "value": "DATA2\\"
+    },
+    {
+      "type": 1,
+      "offset": 218,
+      "value": "FE_01\\AUDIO\\VOICEM\\"
+    },
+    {
+      "type": 1,
+      "offset": 242,
+      "value": "FE_01\\AUDIO\\SNDFX\\"
+    },
+    {
+      "type": 1,
+      "offset": 266,
+      "value": "MUSIC_G1.wav"
+    },
+    {
+      "type": 1,
+      "offset": 284,
+      "value": "DATA2\\"
+    },
+    {
+      "type": 1,
+      "offset": 296,
+      "value": "FE_02\\AUDIO\\VOICEM\\"
+    },
+    {
+      "type": 1,
+      "offset": 320,
+      "value": "FE_02\\AUDIO\\SNDFX\\"
+    },
+    {
+      "type": 1,
+      "offset": 344,
+      "value": "MUSIC_G2.wav"
+    },
+    {
+      "type": 1,
+      "offset": 362,
+      "value": "DATA2\\"
+    },
+    {
+      "type": 1,
+      "offset": 374,
+      "value": "FE_03\\AUDIO\\VOICE\\"
+    },
+    {
+      "type": 1,
+      "offset": 398,
+      "value": "FE_03\\AUDIO\\SNDFX\\"
+    },
+    {
+      "type": 1,
+      "offset": 422,
+      "value": "MUSIC_G3.wav"
+    },
+    {
+      "type": 1,
+      "offset": 440,
+      "value": "DATA2\\"
+    },
+    {
+      "type": 1,
+      "offset": 452,
+      "value": "FE_04\\AUDIO\\VOICEM\\"
+    },
+    {
+      "type": 1,
+      "offset": 476,
+      "value": "FE_04\\AUDIO\\SNDFX\\"
+    },
+    {
+      "type": 1,
+      "offset": 500,
+      "value": "MUSIC_G4.wav"
+    },
+    {
+      "type": 1,
+      "offset": 518,
+      "value": "DATA2\\"
+    },
+    {
+      "type": 1,
+      "offset": 530,
+      "value": "FE_05\\AUDIO\\VOICE\\"
+    },
+    {
+      "type": 1,
+      "offset": 554,
+      "value": "FE_05\\AUDIO\\SNDFX\\"
+    },
+    {
+      "type": 1,
+      "offset": 578,
+      "value": "MUSIC_G5.wav"
+    }
+  ]
+}

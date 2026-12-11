@@ -1,0 +1,14 @@
+
+/* ==== FUN_10001160 @ 10001160 ==== 
+ * signature: undefined __fastcall FUN_10001160(undefined4 * param_1)
+ * body: 10001160-10001166
+ */
+
+void __fastcall FUN_10001160(undefined4 *param_1)
+
+{
+  *param_1 = &PTR_FUN_10006250;
+  return;
+}
+
+

@@ -1,0 +1,655 @@
+property pSprite, pChannels, pMem, pPosList, pFles_Mem, pMemList, pFS, pFR, pFirstDropSide, pAlfabetList, pFlesLetterList, pSND_GoIn_List, pSND_GoIn_Count, pSND_GoIn, pSND_GoOut_List, pSND_GoOut_Count, pSND_GoOut, pOtherCharList, pSoundFlag, pCallBackFlag
+global gAppSettings
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 323 .......................... <the spriteNum of me>
+  [  5] setprop 318 ............................. set pSprite to the spriteNum of me
+  [  8] getprop 318 ............................. <pSprite>
+  [ 11] getprop 318 ............................. <pSprite>
+  [ 14] pushint8 2 .............................. <2>
+  [ 16] add ..................................... <pSprite + 2>
+  [ 17] getprop 318 ............................. <pSprite>
+  [ 20] pushint8 5 .............................. <5>
+  [ 22] add ..................................... <pSprite + 5>
+  [ 23] getprop 318 ............................. <pSprite>
+  [ 26] pushint8 6 .............................. <6>
+  [ 28] add ..................................... <pSprite + 6>
+  [ 29] getprop 318 ............................. <pSprite>
+  [ 32] pushint8 1 .............................. <1>
+  [ 34] add ..................................... <pSprite + 1>
+  [ 35] pusharglist 5 ........................... <[pSprite, pSprite + 2, pSprite + 5, pSprite + 6, pSprite + 1]>
+  [ 37] pushlist ................................ <[pSprite, pSprite + 2, pSprite + 5, pSprite + 6, pSprite + 1]>
+  [ 38] setprop 338 ............................. set pChannels to [pSprite, pSprite + 2, pSprite + 5, pSprite + 6, pSprite + 1]
+  [ 41] pusharglist 0 ........................... <[]>
+  [ 43] pushlist ................................ <[]>
+  [ 44] setprop 391 ............................. set pPosList to []
+  [ 47] getprop 338 ............................. <pChannels>
+  [ 50] peek 0
+  [ 52] pusharglist 1
+  [ 54] extcall 89
+  [ 56] pushint8 1
+  [ 58] peek 0
+  [ 60] peek 2
+  [ 62] lteq
+  [ 63] jmpifz [ 94] ............................ repeat with myChannel in pChannels
+  [ 66] peek 2
+  [ 68] peek 1
+  [ 70] pusharglist 2
+  [ 72] extcall 103
+  [ 74] setlocal 0
+  [ 76] getprop 391 ............................. <pPosList>
+  [ 79] getlocal 0 .............................. <myChannel>
+  [ 81] pushint8 33 ............................. <33>
+  [ 83] get 6 ................................... <the loc of sprite myChannel>
+  [ 85] pusharglistnoret 2 ...................... <pPosList, the loc of sprite myChannel>
+  [ 87] extcall 119 ............................. add(pPosList, the loc of sprite myChannel)
+  [ 89] pushint8 1
+  [ 91] add
+  [ 92] endrepeat [ 58]
+  [ 94] pop 3
+  [ 96] getglobal 66 ............................ <gAppSettings>
+  [ 98] pushsymb 79 ............................. <#FE02_PATH_SNDFX>
+  [100] pusharglist 2 ........................... <gAppSettings, #FE02_PATH_SNDFX>
+  [102] extcall 65 .............................. <getaProp(gAppSettings, #FE02_PATH_SNDFX)>
+  [104] setlocal 8 .............................. set myPath to getaProp(gAppSettings, #FE02_PATH_SNDFX)
+  [106] getglobal 66 ............................ <gAppSettings>
+  [108] pushsymb 85 ............................. <#VOLUME_SNDFX>
+  [110] pusharglist 2 ........................... <gAppSettings, #VOLUME_SNDFX>
+  [112] extcall 65 .............................. <getaProp(gAppSettings, #VOLUME_SNDFX)>
+  [114] setlocal 16 ............................. set myVolume to getaProp(gAppSettings, #VOLUME_SNDFX)
+  [116] pusharglist 0 ........................... <[]>
+  [118] pushlist ................................ <[]>
+  [119] setprop 392 ............................. set pSND_GoIn_List to []
+  [122] getprop 392 ............................. <pSND_GoIn_List>
+  [125] getlocal 8 .............................. <myPath>
+  [127] pushcons 0 .............................. <"FCZF_01.wav">
+  [129] joinstr ................................. <myPath & "FCZF_01.wav">
+  [130] pushzero ................................ <0>
+  [131] pusharglist 2 ........................... <myPath & "FCZF_01.wav", 0>
+  [133] extcall 111 ............................. <dsNewSound(myPath & "FCZF_01.wav", 0)>
+  [135] pusharglistnoret 2 ...................... <pSND_GoIn_List, dsNewSound(myPath & "FCZF_01.wav", 0)>
+  [137] extcall 119 ............................. add(pSND_GoIn_List, dsNewSound(myPath & "FCZF_01.wav", 0))
+  [139] getprop 392 ............................. <pSND_GoIn_List>
+  [142] getlocal 8 .............................. <myPath>
+  [144] pushcons 8 .............................. <"FCZF_02.wav">
+  [146] joinstr ................................. <myPath & "FCZF_02.wav">
+  [147] pushzero ................................ <0>
+  [148] pusharglist 2 ........................... <myPath & "FCZF_02.wav", 0>
+  [150] extcall 111 ............................. <dsNewSound(myPath & "FCZF_02.wav", 0)>
+  [152] pusharglistnoret 2 ...................... <pSND_GoIn_List, dsNewSound(myPath & "FCZF_02.wav", 0)>
+  [154] extcall 119 ............................. add(pSND_GoIn_List, dsNewSound(myPath & "FCZF_02.wav", 0))
+  [156] getprop 392 ............................. <pSND_GoIn_List>
+  [159] getlocal 8 .............................. <myPath>
+  [161] pushcons 16 ............................. <"FCZF_03.wav">
+  [163] joinstr ................................. <myPath & "FCZF_03.wav">
+  [164] pushzero ................................ <0>
+  [165] pusharglist 2 ........................... <myPath & "FCZF_03.wav", 0>
+  [167] extcall 111 ............................. <dsNewSound(myPath & "FCZF_03.wav", 0)>
+  [169] pusharglistnoret 2 ...................... <pSND_GoIn_List, dsNewSound(myPath & "FCZF_03.wav", 0)>
+  [171] extcall 119 ............................. add(pSND_GoIn_List, dsNewSound(myPath & "FCZF_03.wav", 0))
+  [173] getprop 392 ............................. <pSND_GoIn_List>
+  [176] peek 0
+  [178] pusharglist 1
+  [180] extcall 89
+  [182] pushint8 1
+  [184] peek 0
+  [186] peek 2
+  [188] lteq
+  [189] jmpifz [215] ............................ repeat with myID in pSND_GoIn_List
+  [192] peek 2
+  [194] peek 1
+  [196] pusharglist 2
+  [198] extcall 103
+  [200] setlocal 24
+  [202] getlocal 24 ............................. <myID>
+  [204] getlocal 16 ............................. <myVolume>
+  [206] pusharglistnoret 2 ...................... <myID, myVolume>
+  [208] extcall 112 ............................. dsSetVolume(myID, myVolume)
+  [210] pushint8 1
+  [212] add
+  [213] endrepeat [184]
+  [215] pop 3
+  [217] getprop 392 ............................. <pSND_GoIn_List>
+  [220] pusharglist 1 ........................... <pSND_GoIn_List>
+  [222] extcall 89 .............................. <count(pSND_GoIn_List)>
+  [224] setprop 393 ............................. set pSND_GoIn_Count to count(pSND_GoIn_List)
+  [227] getprop 392 ............................. <pSND_GoIn_List>
+  [230] pushint8 1 .............................. <1>
+  [232] pusharglist 2 ........................... <pSND_GoIn_List, 1>
+  [234] extcall 103 ............................. <getAt(pSND_GoIn_List, 1)>
+  [236] setprop 394 ............................. set pSND_GoIn to getAt(pSND_GoIn_List, 1)
+  [239] pusharglist 0 ........................... <[]>
+  [241] pushlist ................................ <[]>
+  [242] setprop 395 ............................. set pSND_GoOut_List to []
+  [245] getprop 395 ............................. <pSND_GoOut_List>
+  [248] getlocal 8 .............................. <myPath>
+  [250] pushcons 24 ............................. <"RCZF_02.wav">
+  [252] joinstr ................................. <myPath & "RCZF_02.wav">
+  [253] pushzero ................................ <0>
+  [254] pusharglist 2 ........................... <myPath & "RCZF_02.wav", 0>
+  [256] extcall 111 ............................. <dsNewSound(myPath & "RCZF_02.wav", 0)>
+  [258] pusharglistnoret 2 ...................... <pSND_GoOut_List, dsNewSound(myPath & "RCZF_02.wav", 0)>
+  [260] extcall 119 ............................. add(pSND_GoOut_List, dsNewSound(myPath & "RCZF_02.wav", 0))
+  [262] getprop 395 ............................. <pSND_GoOut_List>
+  [265] getlocal 8 .............................. <myPath>
+  [267] pushcons 32 ............................. <"RCZF_03.wav">
+  [269] joinstr ................................. <myPath & "RCZF_03.wav">
+  [270] pushzero ................................ <0>
+  [271] pusharglist 2 ........................... <myPath & "RCZF_03.wav", 0>
+  [273] extcall 111 ............................. <dsNewSound(myPath & "RCZF_03.wav", 0)>
+  [275] pusharglistnoret 2 ...................... <pSND_GoOut_List, dsNewSound(myPath & "RCZF_03.wav", 0)>
+  [277] extcall 119 ............................. add(pSND_GoOut_List, dsNewSound(myPath & "RCZF_03.wav", 0))
+  [279] getprop 395 ............................. <pSND_GoOut_List>
+  [282] peek 0
+  [284] pusharglist 1
+  [286] extcall 89
+  [288] pushint8 1
+  [290] peek 0
+  [292] peek 2
+  [294] lteq
+  [295] jmpifz [321] ............................ repeat with myID in pSND_GoOut_List
+  [298] peek 2
+  [300] peek 1
+  [302] pusharglist 2
+  [304] extcall 103
+  [306] setlocal 24
+  [308] getlocal 24 ............................. <myID>
+  [310] getlocal 16 ............................. <myVolume>
+  [312] pusharglistnoret 2 ...................... <myID, myVolume>
+  [314] extcall 112 ............................. dsSetVolume(myID, myVolume)
+  [316] pushint8 1
+  [318] add
+  [319] endrepeat [290]
+  [321] pop 3
+  [323] getprop 395 ............................. <pSND_GoOut_List>
+  [326] pusharglist 1 ........................... <pSND_GoOut_List>
+  [328] extcall 89 .............................. <count(pSND_GoOut_List)>
+  [330] setprop 396 ............................. set pSND_GoOut_Count to count(pSND_GoOut_List)
+  [333] getprop 395 ............................. <pSND_GoOut_List>
+  [336] pushint8 1 .............................. <1>
+  [338] pusharglist 2 ........................... <pSND_GoOut_List, 1>
+  [340] extcall 103 ............................. <getAt(pSND_GoOut_List, 1)>
+  [342] setprop 397 ............................. set pSND_GoOut to getAt(pSND_GoOut_List, 1)
+  [345] pushzero ................................ <0>
+  [346] setprop 153 ............................. set pFS to 0
+  [348] getparam 0 .............................. <me>
+  [350] pusharglistnoret 1 ...................... <me>
+  [352] localcall 9 ............................. hide(me)
+  [354] pushzero ................................ <0>
+  [355] pushsymb 60 ............................. <#addChannel>
+  [357] pushsymb 267 ............................ <#FlesChar>
+  [360] getprop 318 ............................. <pSprite>
+  [363] pusharglistnoret 4 ...................... <0, #addChannel, #FlesChar, pSprite>
+  [365] extcall 187 ............................. sendSprite(0, #addChannel, #FlesChar, pSprite)
+  [367] ret
+end
+
+on exitFrame me
+  [  0] getprop 153 ............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [ 10] ............................ if not pFS then / else
+  [  6] ret ..................................... exit
+  [  7] jmp [514]
+  [ 10] getprop 153 ............................. <pFS>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] eq ...................................... <pFS = 1>
+  [ 15] jmpifz [230] ............................ if pFS = 1 then / else
+  [ 18] getprop 257 ............................. <pFR>
+  [ 21] pushint8 1 .............................. <1>
+  [ 23] eq ...................................... <pFR = 1>
+  [ 24] jmpifz [ 56] ............................ if pFR = 1 then / else
+  [ 27] getprop 318 ............................. <pSprite>
+  [ 30] getprop 391 ............................. <pPosList>
+  [ 33] pushint8 1 .............................. <1>
+  [ 35] pusharglist 2 ........................... <pPosList, 1>
+  [ 37] extcall 103 ............................. <getAt(pPosList, 1)>
+  [ 39] pushint8 33 ............................. <33>
+  [ 41] set 6 ................................... set the loc of sprite pSprite to getAt(pPosList, 1)
+  [ 43] getprop 318 ............................. <pSprite>
+  [ 46] getprop 319 ............................. <pMem>
+  [ 49] pushint8 35 ............................. <35>
+  [ 51] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 53] jmp [227]
+  [ 56] getprop 257 ............................. <pFR>
+  [ 59] pushint8 2 .............................. <2>
+  [ 61] eq ...................................... <pFR = 2>
+  [ 62] jmpifz [ 94] ............................ if pFR = 2 then / else
+  [ 65] getprop 352 ............................. <pSoundFlag>
+  [ 68] jmpifz [ 78] ............................ if pSoundFlag then
+  [ 71] getprop 394 ............................. <pSND_GoIn>
+  [ 74] pusharglistnoret 1 ...................... <pSND_GoIn>
+  [ 76] extcall 114 ............................. dsPlay(pSND_GoIn)
+  [ 78] getprop 318 ............................. <pSprite>
+  [ 81] getprop 319 ............................. <pMem>
+  [ 84] pushint8 3 .............................. <3>
+  [ 86] add ..................................... <pMem + 3>
+  [ 87] pushint8 35 ............................. <35>
+  [ 89] set 6 ................................... set the memberNum of sprite pSprite to pMem + 3
+  [ 91] jmp [227]
+  [ 94] getprop 257 ............................. <pFR>
+  [ 97] pushint8 3 .............................. <3>
+  [ 99] eq ...................................... <pFR = 3>
+  [100] jmpifz [227] ............................ if pFR = 3 then
+  [103] pushint8 1 .............................. <1>
+  [105] setlocal 0 .............................. set i to 1
+  [107] getprop 338 ............................. <pChannels>
+  [110] peek 0
+  [112] pusharglist 1
+  [114] extcall 89
+  [116] pushint8 1
+  [118] peek 0
+  [120] peek 2
+  [122] lteq
+  [123] jmpifz [178] ............................ repeat with myChannel in pChannels
+  [126] peek 2
+  [128] peek 1
+  [130] pusharglist 2
+  [132] extcall 103
+  [134] setlocal 8
+  [136] getlocal 8 .............................. <myChannel>
+  [138] getprop 391 ............................. <pPosList>
+  [141] getlocal 0 .............................. <i>
+  [143] pusharglist 2 ........................... <pPosList, i>
+  [145] extcall 103 ............................. <getAt(pPosList, i)>
+  [147] pushint8 33 ............................. <33>
+  [149] set 6 ................................... set the loc of sprite myChannel to getAt(pPosList, i)
+  [151] getlocal 8 .............................. <myChannel>
+  [153] getprop 324 ............................. <pMemList>
+  [156] getlocal 0 .............................. <i>
+  [158] pusharglist 2 ........................... <pMemList, i>
+  [160] extcall 103 ............................. <getAt(pMemList, i)>
+  [162] pushint8 35 ............................. <35>
+  [164] set 6 ................................... set the memberNum of sprite myChannel to getAt(pMemList, i)
+  [166] getlocal 0 .............................. <i>
+  [168] pushint8 1 .............................. <1>
+  [170] add ..................................... <i + 1>
+  [171] setlocal 0 .............................. set i to i + 1
+  [173] pushint8 1
+  [175] add
+  [176] endrepeat [118]
+  [178] pop 3
+  [180] getprop 338 ............................. <pChannels>
+  [183] pusharglist 1 ........................... <pChannels>
+  [185] extcall 235 ............................. <getLast(pChannels)>
+  [187] pushsymb 398 ............................ <#setMem>
+  [190] pusharglistnoret 2 ...................... <getLast(pChannels), #setMem>
+  [192] extcall 187 ............................. sendSprite(getLast(pChannels), #setMem)
+  [194] getprop 338 ............................. <pChannels>
+  [197] pushint8 2 .............................. <2>
+  [199] pusharglist 2 ........................... <pChannels, 2>
+  [201] extcall 103 ............................. <getAt(pChannels, 2)>
+  [203] pushsymb 335 ............................ <#Start>
+  [206] pusharglistnoret 2 ...................... <getAt(pChannels, 2), #Start>
+  [208] extcall 187 ............................. sendSprite(getAt(pChannels, 2), #Start)
+  [210] pushzero ................................ <0>
+  [211] setprop 153 ............................. set pFS to 0
+  [213] getprop 354 ............................. <pCallBackFlag>
+  [216] jmpifz [226] ............................ if pCallBackFlag then
+  [219] pushzero ................................ <0>
+  [220] pushsymb 13 ............................. <#EventDone>
+  [222] pusharglistnoret 2 ...................... <0, #EventDone>
+  [224] extcall 187 ............................. sendSprite(0, #EventDone)
+  [226] ret ..................................... exit
+  [227] jmp [514]
+  [230] getprop 153 ............................. <pFS>
+  [232] pushint8 2 .............................. <2>
+  [234] eq ...................................... <pFS = 2>
+  [235] jmpifz [514] ............................ if pFS = 2 then
+  [238] getprop 257 ............................. <pFR>
+  [241] pushint8 1 .............................. <1>
+  [243] eq ...................................... <pFR = 1>
+  [244] jmpifz [356] ............................ if pFR = 1 then / else
+  [247] getprop 352 ............................. <pSoundFlag>
+  [250] jmpifz [260] ............................ if pSoundFlag then
+  [253] getprop 397 ............................. <pSND_GoOut>
+  [256] pusharglistnoret 1 ...................... <pSND_GoOut>
+  [258] extcall 114 ............................. dsPlay(pSND_GoOut)
+  [260] getprop 338 ............................. <pChannels>
+  [263] pushint8 2 .............................. <2>
+  [265] pusharglist 2 ........................... <pChannels, 2>
+  [267] extcall 103 ............................. <getAt(pChannels, 2)>
+  [269] pushsymb 336 ............................ <#stop>
+  [272] pusharglistnoret 2 ...................... <getAt(pChannels, 2), #stop>
+  [274] extcall 187 ............................. sendSprite(getAt(pChannels, 2), #stop)
+  [276] getprop 318 ............................. <pSprite>
+  [279] getprop 319 ............................. <pMem>
+  [282] pushint8 4 .............................. <4>
+  [284] add ..................................... <pMem + 4>
+  [285] pushint8 35 ............................. <35>
+  [287] set 6 ................................... set the memberNum of sprite pSprite to pMem + 4
+  [289] getprop 338 ............................. <pChannels>
+  [292] pushint8 2 .............................. <2>
+  [294] pusharglist 2 ........................... <pChannels, 2>
+  [296] extcall 103 ............................. <getAt(pChannels, 2)>
+  [298] pushint8 100 ............................ <100>
+  [300] inv ..................................... <-100>
+  [301] pushint8 13 ............................. <13>
+  [303] set 6 ................................... set the locH of sprite getAt(pChannels, 2) to -100
+  [305] getprop 338 ............................. <pChannels>
+  [308] pushint8 3 .............................. <3>
+  [310] pusharglist 2 ........................... <pChannels, 3>
+  [312] extcall 103 ............................. <getAt(pChannels, 3)>
+  [314] pushint8 100 ............................ <100>
+  [316] inv ..................................... <-100>
+  [317] pushint8 13 ............................. <13>
+  [319] set 6 ................................... set the locH of sprite getAt(pChannels, 3) to -100
+  [321] getprop 338 ............................. <pChannels>
+  [324] pushint8 4 .............................. <4>
+  [326] pusharglist 2 ........................... <pChannels, 4>
+  [328] extcall 103 ............................. <getAt(pChannels, 4)>
+  [330] pushint8 100 ............................ <100>
+  [332] inv ..................................... <-100>
+  [333] pushint8 13 ............................. <13>
+  [335] set 6 ................................... set the locH of sprite getAt(pChannels, 4) to -100
+  [337] getprop 338 ............................. <pChannels>
+  [340] pushint8 5 .............................. <5>
+  [342] pusharglist 2 ........................... <pChannels, 5>
+  [344] extcall 103 ............................. <getAt(pChannels, 5)>
+  [346] pushint8 100 ............................ <100>
+  [348] inv ..................................... <-100>
+  [349] pushint8 13 ............................. <13>
+  [351] set 6 ................................... set the locH of sprite getAt(pChannels, 5) to -100
+  [353] jmp [514]
+  [356] getprop 257 ............................. <pFR>
+  [359] pushint8 2 .............................. <2>
+  [361] eq ...................................... <pFR = 2>
+  [362] jmpifz [419] ............................ if pFR = 2 then / else
+  [365] getprop 318 ............................. <pSprite>
+  [368] getprop 319 ............................. <pMem>
+  [371] pushint8 35 ............................. <35>
+  [373] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [375] getprop 338 ............................. <pChannels>
+  [378] pushint8 2 .............................. <2>
+  [380] pusharglist 2 ........................... <pChannels, 2>
+  [382] extcall 103 ............................. <getAt(pChannels, 2)>
+  [384] getprop 319 ............................. <pMem>
+  [387] pushint8 1 .............................. <1>
+  [389] add ..................................... <pMem + 1>
+  [390] pushint8 35 ............................. <35>
+  [392] set 6 ................................... set the memberNum of sprite getAt(pChannels, 2) to pMem + 1
+  [394] getprop 338 ............................. <pChannels>
+  [397] pushint8 2 .............................. <2>
+  [399] pusharglist 2 ........................... <pChannels, 2>
+  [401] extcall 103 ............................. <getAt(pChannels, 2)>
+  [403] getprop 391 ............................. <pPosList>
+  [406] pushint8 2 .............................. <2>
+  [408] pusharglist 2 ........................... <pPosList, 2>
+  [410] extcall 103 ............................. <getAt(pPosList, 2)>
+  [412] pushint8 33 ............................. <33>
+  [414] set 6 ................................... set the loc of sprite getAt(pChannels, 2) to getAt(pPosList, 2)
+  [416] jmp [514]
+  [419] getprop 257 ............................. <pFR>
+  [422] pushint8 3 .............................. <3>
+  [424] eq ...................................... <pFR = 3>
+  [425] jmpifz [460] ............................ if pFR = 3 then / else
+  [428] getprop 318 ............................. <pSprite>
+  [431] pushint8 100 ............................ <100>
+  [433] inv ..................................... <-100>
+  [434] pushint8 13 ............................. <13>
+  [436] set 6 ................................... set the locH of sprite pSprite to -100
+  [438] getprop 338 ............................. <pChannels>
+  [441] pushint8 2 .............................. <2>
+  [443] pusharglist 2 ........................... <pChannels, 2>
+  [445] extcall 103 ............................. <getAt(pChannels, 2)>
+  [447] getprop 319 ............................. <pMem>
+  [450] pushint8 2 .............................. <2>
+  [452] add ..................................... <pMem + 2>
+  [453] pushint8 35 ............................. <35>
+  [455] set 6 ................................... set the memberNum of sprite getAt(pChannels, 2) to pMem + 2
+  [457] jmp [514]
+  [460] getprop 257 ............................. <pFR>
+  [463] pushint8 4 .............................. <4>
+  [465] eq ...................................... <pFR = 4>
+  [466] jmpifz [488] ............................ if pFR = 4 then / else
+  [469] getprop 338 ............................. <pChannels>
+  [472] pushint8 2 .............................. <2>
+  [474] pusharglist 2 ........................... <pChannels, 2>
+  [476] extcall 103 ............................. <getAt(pChannels, 2)>
+  [478] pushint8 100 ............................ <100>
+  [480] inv ..................................... <-100>
+  [481] pushint8 13 ............................. <13>
+  [483] set 6 ................................... set the locH of sprite getAt(pChannels, 2) to -100
+  [485] jmp [514]
+  [488] getprop 257 ............................. <pFR>
+  [491] pushint8 5 .............................. <5>
+  [493] eq ...................................... <pFR = 5>
+  [494] jmpifz [514] ............................ if pFR = 5 then
+  [497] pushzero ................................ <0>
+  [498] setprop 153 ............................. set pFS to 0
+  [500] getprop 354 ............................. <pCallBackFlag>
+  [503] jmpifz [513] ............................ if pCallBackFlag then
+  [506] pushzero ................................ <0>
+  [507] pushsymb 13 ............................. <#EventDone>
+  [509] pusharglistnoret 2 ...................... <0, #EventDone>
+  [511] extcall 187 ............................. sendSprite(0, #EventDone)
+  [513] ret ..................................... exit
+  [514] getprop 257 ............................. <pFR>
+  [517] pushint8 1 .............................. <1>
+  [519] add ..................................... <pFR + 1>
+  [520] setprop 257 ............................. set pFR to pFR + 1
+  [523] ret
+end
+
+on halt me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 153 ............................. set pFS to 0
+  [  3] getprop 338 ............................. <pChannels>
+  [  6] pusharglist 1 ........................... <pChannels>
+  [  8] extcall 235 ............................. <getLast(pChannels)>
+  [ 10] pushsymb 336 ............................ <#stop>
+  [ 13] pusharglistnoret 2 ...................... <getLast(pChannels), #stop>
+  [ 15] extcall 187 ............................. sendSprite(getLast(pChannels), #stop)
+  [ 17] getprop 338 ............................. <pChannels>
+  [ 20] pushint8 2 .............................. <2>
+  [ 22] pusharglist 2 ........................... <pChannels, 2>
+  [ 24] extcall 103 ............................. <getAt(pChannels, 2)>
+  [ 26] pushsymb 336 ............................ <#stop>
+  [ 29] pusharglistnoret 2 ...................... <getAt(pChannels, 2), #stop>
+  [ 31] extcall 187 ............................. sendSprite(getAt(pChannels, 2), #stop)
+  [ 33] ret
+end
+
+on setSound me
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 352 ............................. set pSoundFlag to 1
+  [  5] ret
+end
+
+on setCallBack me
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 354 ............................. set pCallBackFlag to 1
+  [  5] ret
+end
+
+on GoIn me, wSoundFlag, wCallBackFlag
+  [  0] pushzero ................................ <0>
+  [  1] setprop 352 ............................. set pSoundFlag to 0
+  [  4] pushzero ................................ <0>
+  [  5] setprop 354 ............................. set pCallBackFlag to 0
+  [  8] getprop 392 ............................. <pSND_GoIn_List>
+  [ 11] getprop 393 ............................. <pSND_GoIn_Count>
+  [ 14] pusharglist 1 ........................... <pSND_GoIn_Count>
+  [ 16] extcall 219 ............................. <random(pSND_GoIn_Count)>
+  [ 18] pusharglist 2 ........................... <pSND_GoIn_List, random(pSND_GoIn_Count)>
+  [ 20] extcall 103 ............................. <getAt(pSND_GoIn_List, random(pSND_GoIn_Count))>
+  [ 22] setprop 394 ............................. set pSND_GoIn to getAt(pSND_GoIn_List, random(pSND_GoIn_Count))
+  [ 25] pushint8 1 .............................. <1>
+  [ 27] setprop 153 ............................. set pFS to 1
+  [ 29] pushint8 1 .............................. <1>
+  [ 31] setprop 257 ............................. set pFR to 1
+  [ 34] ret
+end
+
+on GoOut me, wSoundFlag, wCallBackFlag
+  [  0] pushzero ................................ <0>
+  [  1] setprop 352 ............................. set pSoundFlag to 0
+  [  4] pushzero ................................ <0>
+  [  5] setprop 354 ............................. set pCallBackFlag to 0
+  [  8] getprop 395 ............................. <pSND_GoOut_List>
+  [ 11] getprop 396 ............................. <pSND_GoOut_Count>
+  [ 14] pusharglist 1 ........................... <pSND_GoOut_Count>
+  [ 16] extcall 219 ............................. <random(pSND_GoOut_Count)>
+  [ 18] pusharglist 2 ........................... <pSND_GoOut_List, random(pSND_GoOut_Count)>
+  [ 20] extcall 103 ............................. <getAt(pSND_GoOut_List, random(pSND_GoOut_Count))>
+  [ 22] setprop 397 ............................. set pSND_GoOut to getAt(pSND_GoOut_List, random(pSND_GoOut_Count))
+  [ 25] pushint8 2 .............................. <2>
+  [ 27] setprop 153 ............................. set pFS to 2
+  [ 29] pushint8 1 .............................. <1>
+  [ 31] setprop 257 ............................. set pFR to 1
+  [ 34] getprop 338 ............................. <pChannels>
+  [ 37] pushint8 2 .............................. <2>
+  [ 39] pusharglist 2 ........................... <pChannels, 2>
+  [ 41] extcall 103 ............................. <getAt(pChannels, 2)>
+  [ 43] pushsymb 336 ............................ <#stop>
+  [ 46] pusharglistnoret 2 ...................... <getAt(pChannels, 2), #stop>
+  [ 48] extcall 187 ............................. sendSprite(getAt(pChannels, 2), #stop)
+  [ 50] ret
+end
+
+on HandsOpen me
+  [  0] getprop 338 ............................. <pChannels>
+  [  3] pushint8 3 .............................. <3>
+  [  5] pusharglist 2 ........................... <pChannels, 3>
+  [  7] extcall 103 ............................. <getAt(pChannels, 3)>
+  [  9] pushint8 35 ............................. <35>
+  [ 11] get 6 ................................... <the memberNum of sprite getAt(pChannels, 3)>
+  [ 13] setlocal 0 .............................. set myMem to the memberNum of sprite getAt(pChannels, 3)
+  [ 15] getprop 338 ............................. <pChannels>
+  [ 18] pushint8 3 .............................. <3>
+  [ 20] pusharglist 2 ........................... <pChannels, 3>
+  [ 22] extcall 103 ............................. <getAt(pChannels, 3)>
+  [ 24] getlocal 0 .............................. <myMem>
+  [ 26] pushint8 1 .............................. <1>
+  [ 28] add ..................................... <myMem + 1>
+  [ 29] pushint8 35 ............................. <35>
+  [ 31] set 6 ................................... set the memberNum of sprite getAt(pChannels, 3) to myMem + 1
+  [ 33] getprop 338 ............................. <pChannels>
+  [ 36] pushint8 4 .............................. <4>
+  [ 38] pusharglist 2 ........................... <pChannels, 4>
+  [ 40] extcall 103 ............................. <getAt(pChannels, 4)>
+  [ 42] getlocal 0 .............................. <myMem>
+  [ 44] pushint8 3 .............................. <3>
+  [ 46] add ..................................... <myMem + 3>
+  [ 47] pushint8 35 ............................. <35>
+  [ 49] set 6 ................................... set the memberNum of sprite getAt(pChannels, 4) to myMem + 3
+  [ 51] ret
+end
+
+on leave me
+  [  0] pushint8 4 .............................. <4>
+  [  2] setprop 153 ............................. set pFS to 4
+  [  4] pushint8 1 .............................. <1>
+  [  6] setprop 257 ............................. set pFR to 1
+  [  9] ret
+end
+
+on hide me
+  [  0] getprop 338 ............................. <pChannels>
+  [  3] peek 0
+  [  5] pusharglist 1
+  [  7] extcall 89
+  [  9] pushint8 1
+  [ 11] peek 0
+  [ 13] peek 2
+  [ 15] lteq
+  [ 16] jmpifz [ 43] ............................ repeat with myChannel in pChannels
+  [ 19] peek 2
+  [ 21] peek 1
+  [ 23] pusharglist 2
+  [ 25] extcall 103
+  [ 27] setlocal 0
+  [ 29] getlocal 0 .............................. <myChannel>
+  [ 31] pushint8 100 ............................ <100>
+  [ 33] inv ..................................... <-100>
+  [ 34] pushint8 13 ............................. <13>
+  [ 36] set 6 ................................... set the locH of sprite myChannel to -100
+  [ 38] pushint8 1
+  [ 40] add
+  [ 41] endrepeat [ 11]
+  [ 43] pop 3
+  [ 45] ret
+end
+
+on setData me, wLabel
+  [  0] getparam 8 .............................. <wLabel>
+  [  2] pushsymb 222 ............................ <#RC>
+  [  4] eq ...................................... <wLabel = #RC>
+  [  5] jmpifz [ 19] ............................ if wLabel = #RC then / else
+  [  8] pushcons 40 ............................. <"MIDX_FE02_FCRC">
+  [ 10] pusharglist 1 ........................... <"MIDX_FE02_FCRC">
+  [ 12] extcall 206 ............................. <member "MIDX_FE02_FCRC">
+  [ 14] setlocal 0 .............................. set myMem to member "MIDX_FE02_FCRC"
+  [ 16] jmp [ 54]
+  [ 19] getparam 8 .............................. <wLabel>
+  [ 21] pushsymb 217 ............................ <#BR>
+  [ 23] eq ...................................... <wLabel = #BR>
+  [ 24] jmpifz [ 38] ............................ if wLabel = #BR then / else
+  [ 27] pushcons 48 ............................. <"MIDX_FE02_FCBR">
+  [ 29] pusharglist 1 ........................... <"MIDX_FE02_FCBR">
+  [ 31] extcall 206 ............................. <member "MIDX_FE02_FCBR">
+  [ 33] setlocal 0 .............................. set myMem to member "MIDX_FE02_FCBR"
+  [ 35] jmp [ 54]
+  [ 38] getparam 8 .............................. <wLabel>
+  [ 40] pushsymb 218 ............................ <#MX>
+  [ 42] eq ...................................... <wLabel = #MX>
+  [ 43] jmpifz [ 54] ............................ if wLabel = #MX then
+  [ 46] pushcons 56 ............................. <"MIDX_FE02_FCMX">
+  [ 48] pusharglist 1 ........................... <"MIDX_FE02_FCMX">
+  [ 50] extcall 206 ............................. <member "MIDX_FE02_FCMX">
+  [ 52] setlocal 0 .............................. set myMem to member "MIDX_FE02_FCMX"
+  [ 54] getlocal 0 .............................. <myMem>
+  [ 56] getobjprop 207 .......................... <the memberNum of myMem>
+  [ 58] pushint8 1 .............................. <1>
+  [ 60] add ..................................... <the memberNum of myMem + 1>
+  [ 61] setprop 319 ............................. set pMem to the memberNum of myMem + 1
+  [ 64] getprop 319 ............................. <pMem>
+  [ 67] pushint8 5 .............................. <5>
+  [ 69] add ..................................... <pMem + 5>
+  [ 70] getprop 319 ............................. <pMem>
+  [ 73] pushint8 6 .............................. <6>
+  [ 75] add ..................................... <pMem + 6>
+  [ 76] getprop 319 ............................. <pMem>
+  [ 79] pushint8 9 .............................. <9>
+  [ 81] add ..................................... <pMem + 9>
+  [ 82] getprop 319 ............................. <pMem>
+  [ 85] pushint8 11 ............................. <11>
+  [ 87] add ..................................... <pMem + 11>
+  [ 88] getprop 319 ............................. <pMem>
+  [ 91] pushint8 15 ............................. <15>
+  [ 93] add ..................................... <pMem + 15>
+  [ 94] pusharglist 5 ........................... <[pMem + 5, pMem + 6, pMem + 9, pMem + 11, pMem + 15]>
+  [ 96] pushlist ................................ <[pMem + 5, pMem + 6, pMem + 9, pMem + 11, pMem + 15]>
+  [ 97] setprop 324 ............................. set pMemList to [pMem + 5, pMem + 6, pMem + 9, pMem + 11, pMem + 15]
+  [100] ret
+end
+
+on MX me
+  [  0] getprop 338 ............................. <pChannels>
+  [  3] pusharglist 1 ........................... <pChannels>
+  [  5] extcall 235 ............................. <getLast(pChannels)>
+  [  7] pushsymb 336 ............................ <#stop>
+  [ 10] pusharglistnoret 2 ...................... <getLast(pChannels), #stop>
+  [ 12] extcall 187 ............................. sendSprite(getLast(pChannels), #stop)
+  [ 14] ret
+end
+
+on M1 me
+  [  0] getprop 338 ............................. <pChannels>
+  [  3] pusharglist 1 ........................... <pChannels>
+  [  5] extcall 235 ............................. <getLast(pChannels)>
+  [  7] pushsymb 402 ............................ <#open>
+  [ 10] pusharglistnoret 2 ...................... <getLast(pChannels), #open>
+  [ 12] extcall 187 ............................. sendSprite(getLast(pChannels), #open)
+  [ 14] ret
+end
+
+on M2 me
+  [  0] getprop 338 ............................. <pChannels>
+  [  3] pusharglist 1 ........................... <pChannels>
+  [  5] extcall 235 ............................. <getLast(pChannels)>
+  [  7] pushsymb 403 ............................ <#Talk>
+  [ 10] pusharglistnoret 2 ...................... <getLast(pChannels), #Talk>
+  [ 12] extcall 187 ............................. sendSprite(getLast(pChannels), #Talk)
+  [ 14] ret
+end

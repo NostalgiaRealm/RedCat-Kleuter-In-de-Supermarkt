@@ -1,0 +1,23 @@
+global gCursor, gAppSettings
+
+on prepareMovie
+  [  0] getmovieprop 1 .......................... <the runMode>
+  [  2] pushcons 0 .............................. <"Projector">
+  [  4] eq ...................................... <the runMode = "Projector">
+  [  5] jmpifz [ 18] ............................ if the runMode = "Projector" then
+  [  8] pusharglistnoret 0 ...................... <>
+  [ 10] extcall 2 ............................... KeysBlock()
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] pushint8 8 .............................. <8>
+  [ 16] set 7 ................................... set the exitLock to 1
+  [ 18] pushcons 8 .............................. <"Class_Cursor">
+  [ 20] pusharglist 1 ........................... <"Class_Cursor">
+  [ 22] extcall 5 ............................... <script "Class_Cursor">
+  [ 24] pusharglist 1 ........................... <script "Class_Cursor">
+  [ 26] extcall 4 ............................... <new(script "Class_Cursor")>
+  [ 28] setglobal 3 ............................. set gCursor to new(script "Class_Cursor")
+  [ 30] pushint8 200 ............................ <200>
+  [ 33] pusharglistnoret 1 ...................... <200>
+  [ 35] extcall 6 ............................... cursor(200)
+  [ 37] ret
+end

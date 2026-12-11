@@ -1,0 +1,108 @@
+{
+  "entrySize": 12,
+  "entrySize2": 12,
+  "entryCount": 20,
+  "usedCount": 9,
+  "entries": [
+    {
+      "sectionID": 16,
+      "castID": 1024,
+      "fourCC": "CAS*"
+    },
+    {
+      "sectionID": 17,
+      "castID": 1024,
+      "fourCC": "Cinf"
+    },
+    {
+      "sectionID": 4,
+      "castID": 1024,
+      "fourCC": "DRCF"
+    },
+    {
+      "sectionID": 5,
+      "castID": 1024,
+      "fourCC": "FXmp"
+    },
+    {
+      "sectionID": 15,
+      "castID": 1024,
+      "fourCC": "Lctx"
+    },
+    {
+      "sectionID": 7,
+      "castID": 1024,
+      "fourCC": "MCsL"
+    },
+    {
+      "sectionID": 8,
+      "castID": 1024,
+      "fourCC": "Sord"
+    },
+    {
+      "sectionID": 9,
+      "castID": 1024,
+      "fourCC": "VWFI"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 18,
+      "castID": 1024,
+      "fourCC": "VWTL"
+    },
+    {
+      "sectionID": 6,
+      "castID": 1024,
+      "fourCC": "VWtc"
+    },
+    {
+      "sectionID": 6,
+      "castID": 1024,
+      "fourCC": "VWtc"
+    },
+    {
+      "sectionID": 11,
+      "castID": 1024,
+      "fourCC": "ccl "
+    },
+    {
+      "sectionID": 11,
+      "castID": 1024,
+      "fourCC": "ccl "
+    },
+    {
+      "sectionID": 11,
+      "castID": 1024,
+      "fourCC": "ccl "
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    }
+  ]
+}

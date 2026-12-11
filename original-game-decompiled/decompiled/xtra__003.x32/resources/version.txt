@@ -1,0 +1,9 @@
+CompanyName: Macromedia, Inc.
+FileDescription: FileIO Xtra
+FileVersion: 6.0r7
+InternalName: 
+LegalCopyright: Copyright Â© 1985-1997 Macromedia, Inc.
+LegalTrademarks: DirectorÂ® is a registered trademark of Macromedia
+OriginalFilename: 
+ProductName: Macromedia Director
+ProductVersion: 6.5

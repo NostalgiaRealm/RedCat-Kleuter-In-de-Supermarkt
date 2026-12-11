@@ -1,0 +1,7 @@
+on beginSprite me
+  [  0] pushzero ................................ <0>
+  [  1] pushsymb 61 ............................. <#InitFrame>
+  [  3] pusharglistnoret 2 ...................... <0, #InitFrame>
+  [  5] extcall 60 .............................. sendSprite(0, #InitFrame)
+  [  7] ret
+end

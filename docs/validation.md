@@ -1,0 +1,141 @@
+# Validation
+
+What was checked, how, and what was not. Four kinds of check are kept apart and none stands in
+for another:
+
+- **Build**: the recompiler's own report.
+- **Node runner** (`tools/run-headless.mjs`): the recompiled projector on virtual time with the
+  host in Node; scripted clicks, file/sound/input traces, screenshots. Gameplay paths and timing.
+- **Headless Chromium** (`tools/measure.mjs`, Playwright's Chromium 1208, software rendering):
+  the built site in a browser with a phone profile; frame times, memory, touch input, resize.
+- **Live site** (`tools/site-check.mjs`, `tools/measure.mjs --url https://…`): the public address.
+
+No real phone, tablet, Firefox or Safari was used.
+
+## Build
+
+- `npm run recompile`: 9,467 functions found, 9,433 lifted, 34 not lifted. All 34 are x87
+  helpers of the statically linked C runtime (`0x00512f64`–`0x005162d0`) with no caller in the
+  lifted code; none was reached in any run.
+- Reproducible: two runs give identical `rck1.wasm` (SHA-256 `51b04a95018df922…7456781c0`).
+
+## The path through the game (Node runner)
+
+| Step | Seen |
+|---|---|
+| Start | `MAIN.DXR` at 1.1 s; `DREF.ini` `[DREF] REF` read from `D:\RCKSETUP\DATA\` (the disc check passes) |
+| Logo film | MCI `avivideo` opens `Dxs3.avi`, plays 3.025 s → 10.892 s (7,867 ms = 118 frames × 66.667 ms), `MM_MCINOTIFY`, then `INTRO.DXR` |
+| Intro, natural end | intro sounds released and `MENU.DXR` loaded once at 97.17 s; menu music `MUSIC_MN` (loop), `RCZF_01`, then RedCat's `00RCUL01` |
+| Intro, click at 40 s | the same three releases, `MENU.DXR` once at 40.00 s, then the same three sounds in the same order and spacing (+85, +259, +517 ms after the load; natural run +84, +258, +516) |
+| Menu → each activity → menu | clicks on the five shelves load `GM05`, `GM01`, `GM04`, `GM02`, `GM03`; the back arrow (BTN_BACK) returns to `MENU.DXR` each time |
+| GM05 to its end | six words; after the sixth answer `GOVER_01` and back to `MENU.DXR` (313 s in the run below) |
+
+### "Welke letter ontbreekt" (GM05), answered wrong and right
+
+`--gm05-answer`: after each repeat of a word (`…B.WAV`) the runner clicks first a wrong letter,
+then the right first letter. One run, 1,500 virtual seconds:
+
+| Word | Narrator | Wrong click → | Right click → |
+|---|---|---|---|
+| 121 HUIS | Bulldog (BR) | `TS_02` (box turns into a cloud), `05BRFT02` "fout" line, word asked again | `TS_02`, `LB_SHOW`, `WIN`, `05BRGD03` "goed" line, `05BRATH2` |
+| 110 BOOT | RedCat (RC) | `05RCFT01`, repeat `05RC110B` | `05RCGD03` |
+| 143 ROK | Max (MX) | FT line | GD line |
+| 129 MES | BR | FT line | GD line |
+| 141 POT | RC, **recording missing** | `05RCFT01` | `WIN`, `05RCGD03`, `05RCATP2` |
+| 117 HAAR | MX | `05MXV1A1`…, repeat `05MX117B` | `05MXGD04`, `05MXATH2` |
+
+Then `GOVER_01` and the menu. Narrator, word and level choice come from the game's own
+`RandomIndexUnit` and `FE05_WL`; the cue IDs, folders (`WL`, `VG`, `AT`, `FT`, `GD`, `SZ`, `GO`) and
+order are the ones in `voice.cpd`.
+
+### The missing recordings
+
+287 entries of `FE_05\AUDIO\VOICE\voice.cpd` name RedCat word files that are not on the disc
+(`WL\05RC111B.wav` onward; `05RC110A/B` exist). What the retail program does, from its code:
+
+- **Lingo** (`FE05_FRAME`, `CP_Init` / `exitFrame`): `dsNewSound(path)` is called with the
+  listed file and its handle played; the line's cue points (`#end`) are passed by **counting score
+  frames** from the `voice.cpd` time list, not by the sound. Nothing checks the result of
+  `dsNewSound`.
+- **Native** (DSOUNDX `002.x32`, recompiled): `mmioOpen` of the missing file fails, the Xtra makes
+  no buffer, `dsPlay` on it plays nothing. No alert, no Lingo error.
+- **Run**: RC asks 141 POT at 256.939 s: `mmioOpen …\WL\05RC141A.WAV -> not found`, no sound, next
+  line `05RCV1A3` at 257.888 s (0.949 s). For a word that exists, MX 117 HAAR: `05MX117A` at
+  285.856 s, next line at 286.892 s (1.036 s). `voice.cpd` gives `#end` at frame 6 for
+  `05RC141A` and frame 7 for `05MX117A`; the difference is one 12 fps frame.
+  The word is shown, waited for and answered as usual (the run's clicks on 141 are judged
+  wrong/right with `FT`/`GD` lines).
+
+**Kept as is**: the word is played silently with its listed timing. Nothing is substituted
+(the upstream port fills these with GM02 recordings; this port does not). Confirmed: the Lingo
+and the recompiled Xtra code paths above. Inferred: that the retail program on Windows behaves
+the same — it runs the same code, but was not run on Windows here.
+
+### One action through every layer
+
+A tap on the letter **A** (wrong for HUIS), Node runner with a `--trace` build,
+`--trace msg,ds,input --lingo-calls 155.1,156.2`:
+
+| t (s) | Layer | What |
+|---|---|---|
+| 155.222 | input | `down` at scene (287,100), from the runner's input queue (the page's `pushInput` path) |
+| 155.222 | native | `WM_SETCURSOR`/`WM_LBUTTONDOWN` to the stage window; Director's event dispatch (`0x0040d92d` → `0x004c02b2` → … → `0x00490e3b`) enters the Lingo interpreter `0x004813f8` |
+| 155.223 | Lingo | sprite script `FE05_TS` (ctx `4f73b64`) handler 9 = `mouseDown`: `sendSprite(0, #select, pSprite)` |
+| 155.223 | Lingo | frame script `FE05_FRAME` (ctx `4f73bbe`) handler 28 = `select`: letter ≠ `pGameWord_Letter`, so `pFR = 3`, `pFS = #BC_AW1`; `#Disable` sent to every letter sprite (`FE05_TS` handler 6, repeated per sprite) |
+| 155.243 | Lingo → DSOUNDX | `FE05_TS` `exitFrame`: `dsPlay(pSND_2)` → `ds play TS_02.WAV` |
+| 155.3 | picture | the "A" box is replaced by the cloud member (`pWolk_MemList`); screenshot difference at (260,59)–(325,139) |
+| 155.505 | Lingo → DSOUNDX | `BC_AW1`: `CP_Init(me, "05BRFT0" & n)` → `ds play 05BRFT02.WAV` (Bulldog says it is wrong) |
+
+Handler numbers are 0-based positions in the scripts' handler lists
+(`original-game-decompiled/director/GM05/projectorrays/GM05/casts/Internal/*.ls`).
+
+## Browser (headless Chromium, phone profile)
+
+`node tools/measure.mjs` against the built site on the development server: viewport 800×360 CSS
+px, DPR 2, touch, `Emulation.setCPUThrottlingRate` 8, resolution "Automatisch" (canvas 1600×720),
+render scale 100 %. The logo and intro are skipped by taps, the menu's spoken lines with the
+**Overslaan** button, GM05 is opened by a tap.
+
+MEASURE_RESULTS
+
+### Click target after a resize
+
+In GM05 the viewport is changed to 1180×820 (scene 2187×1640 px at x 86) and the letter A is
+tapped at its 640×480 position: the game answers (a spoken line starts). The same tap path was used
+at 800×360 before. Mouse clicks in the browser pane hit the menu shelves and GM05 at the window's
+size of the moment.
+
+## Memory (Node runner)
+
+80 MB of Wasm memory (fixed). Per scene, highest values in one run through all activities:
+
+| Scene | heap top | heap in use (max) |
+|---|---:|---:|
+| MAIN | 0.74 MB | 0.73 MB |
+| INTRO | 6.02 MB | 5.78 MB |
+| MENU | 5.95 MB | 2.53 MB |
+| GM05 | 6.95 MB | 4.85 MB |
+| **GM01** | **9.98 MB** | 4.54 MB |
+| GM04 | 6.57 MB | 3.59 MB |
+| GM02 | 6.28 MB | 4.18 MB |
+| GM03 | 6.47 MB | 4.08 MB |
+
+Plus 14 MB of `VirtualAlloc` regions (the C runtime's and Director's own pools). Highest-load
+scene: GM01, about 24 MB of the 80 MB in use; headroom 32 MB at that moment between heap top and
+the page area. Seven menu → activity → menu cycles (all five, then GM05 and GM01 again): heap in
+use at menu idle 2.25 MB after every cycle, `VirtualAlloc` 13.94 MB after every cycle.
+
+**Fixed**: before, freed `VirtualAlloc` regions were kept apart and could not hold a larger
+reservation, so each menu↔GM05 cycle took 0.25 MB more of the page area. They are now merged and
+the one next to the page area is handed back: flat after the first cycle. The Wasm memory was
+lowered from 192 MB to 80 MB after these numbers.
+
+## Not checked
+
+- A real phone or tablet, Firefox, Safari. The FPS numbers are from headless Chromium with
+  software rendering on a desktop CPU; DevTools' CPU throttle applies to the page's main thread,
+  and whether it slows the game's worker thread was not established.
+- Hand play of GM01–GM04 to the end (they were opened and left via the back arrow only).
+- The retail program itself on Windows (behaviour is taken from its code and from the recompiled
+  code's runs).
+- The options screen of the menu (`MENU`'s options/stop dialogs) beyond loading.

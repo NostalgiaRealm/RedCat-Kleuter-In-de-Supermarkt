@@ -1,0 +1,74 @@
+{
+ "STUP_BLANK": {
+  "d6movie_scripts": 1,
+  "projectorrays_ls_files": 1,
+  "d6movie_handlers": 3,
+  "projectorrays_handlers": 3,
+  "projectorrays_rc": 0,
+  "match": true
+ },
+ "MAIN": {
+  "d6movie_scripts": 10,
+  "projectorrays_ls_files": 10,
+  "d6movie_handlers": 46,
+  "projectorrays_handlers": 46,
+  "projectorrays_rc": 0,
+  "match": true
+ },
+ "INTRO": {
+  "d6movie_scripts": 22,
+  "projectorrays_ls_files": 22,
+  "d6movie_handlers": 26,
+  "projectorrays_handlers": 26,
+  "projectorrays_rc": 0,
+  "match": true
+ },
+ "MENU": {
+  "d6movie_scripts": 25,
+  "projectorrays_ls_files": 25,
+  "d6movie_handlers": 205,
+  "projectorrays_handlers": 205,
+  "projectorrays_rc": 0,
+  "match": true
+ },
+ "GM01": {
+  "d6movie_scripts": 20,
+  "projectorrays_ls_files": 20,
+  "d6movie_handlers": 153,
+  "projectorrays_handlers": 153,
+  "projectorrays_rc": 0,
+  "match": true
+ },
+ "GM02": {
+  "d6movie_scripts": 27,
+  "projectorrays_ls_files": 27,
+  "d6movie_handlers": 196,
+  "projectorrays_handlers": 196,
+  "projectorrays_rc": 0,
+  "match": true
+ },
+ "GM03": {
+  "d6movie_scripts": 22,
+  "projectorrays_ls_files": 22,
+  "d6movie_handlers": 144,
+  "projectorrays_handlers": 144,
+  "projectorrays_rc": 0,
+  "match": true
+ },
+ "GM04": {
+  "d6movie_scripts": 20,
+  "projectorrays_ls_files": 20,
+  "d6movie_handlers": 141,
+  "projectorrays_handlers": 141,
+  "projectorrays_rc": 0,
+  "match": true
+ },
+ "GM05": {
+  "d6movie_scripts": 21,
+  "projectorrays_ls_files": 21,
+  "d6movie_handlers": 160,
+  "projectorrays_handlers": 160,
+  "projectorrays_rc": 0,
+  "match": true
+ }
+}

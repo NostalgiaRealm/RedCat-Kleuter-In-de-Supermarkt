@@ -1,0 +1,4 @@
+script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,1,,score,beginSprite,me,,92,0x2156,5
+1,1,,score,exitFrame,me,,104,0x2162,26
+1,1,,score,START,me,,140,0x2186,12

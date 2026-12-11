@@ -1,0 +1,304 @@
+{
+  "totalLength": 2174,
+  "totalLength2": 2174,
+  "headerLength": 92,
+  "scriptNumber": 12,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 0,
+  "unk42": 0,
+  "castID": 65572,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 16,
+  "handlerVectorsOffset": 2142,
+  "handlerVectorsSize": 32768,
+  "propertiesCount": 19,
+  "propertiesOffset": 1316,
+  "globalsCount": 1,
+  "globalsOffset": 1354,
+  "handlersCount": 11,
+  "handlersOffset": 1356,
+  "literalsCount": 15,
+  "literalsOffset": 1818,
+  "literalsDataCount": 204,
+  "literalsDataOffset": 1938,
+  "propertyNameIDs": [
+    84,
+    85,
+    193,
+    314,
+    68,
+    69,
+    304,
+    329,
+    332,
+    306,
+    307,
+    305,
+    325,
+    326,
+    320,
+    321,
+    322,
+    323,
+    324
+  ],
+  "globalNameIDs": [
+    128
+  ],
+  "handlers": [
+    {
+      "nameID": 70,
+      "vectorPos": 65535,
+      "compiledLen": 210,
+      "compiledOffset": 92,
+      "argumentCount": 1,
+      "argumentOffset": 302,
+      "localsCount": 2,
+      "localsOffset": 304,
+      "globalsCount": 0,
+      "globalsOffset": 1354,
+      "unknown1": 875,
+      "unknown2": 15,
+      "lineCount": 30,
+      "lineOffset": 308
+    },
+    {
+      "nameID": 90,
+      "vectorPos": 65535,
+      "compiledLen": 22,
+      "compiledOffset": 338,
+      "argumentCount": 1,
+      "argumentOffset": 360,
+      "localsCount": 0,
+      "localsOffset": 362,
+      "globalsCount": 0,
+      "globalsOffset": 1354,
+      "unknown1": 2038,
+      "unknown2": 49,
+      "lineCount": 5,
+      "lineOffset": 362
+    },
+    {
+      "nameID": 71,
+      "vectorPos": 15,
+      "compiledLen": 422,
+      "compiledOffset": 368,
+      "argumentCount": 1,
+      "argumentOffset": 790,
+      "localsCount": 0,
+      "localsOffset": 792,
+      "globalsCount": 0,
+      "globalsOffset": 1354,
+      "unknown1": 2308,
+      "unknown2": 58,
+      "lineCount": 63,
+      "lineOffset": 792
+    },
+    {
+      "nameID": 249,
+      "vectorPos": 65535,
+      "compiledLen": 12,
+      "compiledOffset": 856,
+      "argumentCount": 1,
+      "argumentOffset": 868,
+      "localsCount": 0,
+      "localsOffset": 870,
+      "globalsCount": 0,
+      "globalsOffset": 1354,
+      "unknown1": 4353,
+      "unknown2": 125,
+      "lineCount": 5,
+      "lineOffset": 870
+    },
+    {
+      "nameID": 269,
+      "vectorPos": 65535,
+      "compiledLen": 22,
+      "compiledOffset": 876,
+      "argumentCount": 1,
+      "argumentOffset": 898,
+      "localsCount": 0,
+      "localsOffset": 900,
+      "globalsCount": 0,
+      "globalsOffset": 1354,
+      "unknown1": 4581,
+      "unknown2": 134,
+      "lineCount": 7,
+      "lineOffset": 900
+    },
+    {
+      "nameID": 270,
+      "vectorPos": 65535,
+      "compiledLen": 24,
+      "compiledOffset": 908,
+      "argumentCount": 1,
+      "argumentOffset": 932,
+      "localsCount": 0,
+      "localsOffset": 934,
+      "globalsCount": 0,
+      "globalsOffset": 1354,
+      "unknown1": 4843,
+      "unknown2": 145,
+      "lineCount": 5,
+      "lineOffset": 934
+    },
+    {
+      "nameID": 239,
+      "vectorPos": 65535,
+      "compiledLen": 266,
+      "compiledOffset": 940,
+      "argumentCount": 2,
+      "argumentOffset": 1206,
+      "localsCount": 2,
+      "localsOffset": 1210,
+      "globalsCount": 0,
+      "globalsOffset": 1354,
+      "unknown1": 5112,
+      "unknown2": 154,
+      "lineCount": 37,
+      "lineOffset": 1214
+    },
+    {
+      "nameID": 25,
+      "vectorPos": 65535,
+      "compiledLen": 11,
+      "compiledOffset": 1252,
+      "argumentCount": 1,
+      "argumentOffset": 1264,
+      "localsCount": 0,
+      "localsOffset": 1266,
+      "globalsCount": 0,
+      "globalsOffset": 1354,
+      "unknown1": 6404,
+      "unknown2": 195,
+      "lineCount": 1,
+      "lineOffset": 1266
+    },
+    {
+      "nameID": 300,
+      "vectorPos": 65535,
+      "compiledLen": 11,
+      "compiledOffset": 1268,
+      "argumentCount": 1,
+      "argumentOffset": 1280,
+      "localsCount": 0,
+      "localsOffset": 1282,
+      "globalsCount": 0,
+      "globalsOffset": 1354,
+      "unknown1": 6616,
+      "unknown2": 200,
+      "lineCount": 1,
+      "lineOffset": 1282
+    },
+    {
+      "nameID": 301,
+      "vectorPos": 65535,
+      "compiledLen": 11,
+      "compiledOffset": 1284,
+      "argumentCount": 1,
+      "argumentOffset": 1296,
+      "localsCount": 0,
+      "localsOffset": 1298,
+      "globalsCount": 0,
+      "globalsOffset": 1354,
+      "unknown1": 6826,
+      "unknown2": 205,
+      "lineCount": 1,
+      "lineOffset": 1298
+    },
+    {
+      "nameID": 264,
+      "vectorPos": 65535,
+      "compiledLen": 11,
+      "compiledOffset": 1300,
+      "argumentCount": 1,
+      "argumentOffset": 1312,
+      "localsCount": 0,
+      "localsOffset": 1314,
+      "globalsCount": 0,
+      "globalsOffset": 1354,
+      "unknown1": 7036,
+      "unknown2": 210,
+      "lineCount": 1,
+      "lineOffset": 1314
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "BR"
+    },
+    {
+      "type": 1,
+      "offset": 8,
+      "value": "ZF_01.wav"
+    },
+    {
+      "type": 1,
+      "offset": 22,
+      "value": "ZF_02.wav"
+    },
+    {
+      "type": 1,
+      "offset": 36,
+      "value": "ZF_03.wav"
+    },
+    {
+      "type": 1,
+      "offset": 50,
+      "value": "BR"
+    },
+    {
+      "type": 1,
+      "offset": 58,
+      "value": "BR"
+    },
+    {
+      "type": 1,
+      "offset": 66,
+      "value": "MX"
+    },
+    {
+      "type": 1,
+      "offset": 74,
+      "value": "MX"
+    },
+    {
+      "type": 1,
+      "offset": 82,
+      "value": "ZF_01.wav"
+    },
+    {
+      "type": 1,
+      "offset": 96,
+      "value": "ZF_02.wav"
+    },
+    {
+      "type": 1,
+      "offset": 110,
+      "value": "ZF_03.wav"
+    },
+    {
+      "type": 1,
+      "offset": 124,
+      "value": "MIDX_FE01_BCBR1"
+    },
+    {
+      "type": 1,
+      "offset": 144,
+      "value": "MIDX_FE01_BCBR2"
+    },
+    {
+      "type": 1,
+      "offset": 164,
+      "value": "MIDX_FE01_BCMX1"
+    },
+    {
+      "type": 1,
+      "offset": 184,
+      "value": "MIDX_FE01_BCMX2"
+    }
+  ]
+}

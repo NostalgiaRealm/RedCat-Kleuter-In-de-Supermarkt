@@ -1,0 +1,60 @@
+{
+  "totalLength": 234,
+  "totalLength2": 234,
+  "headerLength": 92,
+  "scriptNumber": 0,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 2,
+  "unk42": 0,
+  "castID": 65539,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 0,
+  "handlerVectorsOffset": 0,
+  "handlerVectorsSize": 0,
+  "propertiesCount": 0,
+  "propertiesOffset": 140,
+  "globalsCount": 2,
+  "globalsOffset": 140,
+  "handlersCount": 1,
+  "handlersOffset": 144,
+  "literalsCount": 2,
+  "literalsOffset": 186,
+  "literalsDataCount": 32,
+  "literalsDataOffset": 202,
+  "propertyNameIDs": [],
+  "globalNameIDs": [
+    3,
+    7
+  ],
+  "handlers": [
+    {
+      "nameID": 0,
+      "vectorPos": 65535,
+      "compiledLen": 38,
+      "compiledOffset": 92,
+      "argumentCount": 0,
+      "argumentOffset": 130,
+      "localsCount": 0,
+      "localsOffset": 130,
+      "globalsCount": 0,
+      "globalsOffset": 140,
+      "unknown1": 479,
+      "unknown2": 8,
+      "lineCount": 9,
+      "lineOffset": 130
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "Projector"
+    },
+    {
+      "type": 1,
+      "offset": 14,
+      "value": "Class_Cursor"
+    }
+  ]
+}

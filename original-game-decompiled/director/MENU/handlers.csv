@@ -1,0 +1,206 @@
+script,member,memberName,scriptType,handler,args,locals,bytecodeOffsetInLscr,bytecodeFileOffset,bytecodeLength
+1,2,M_Movie,movie,prepareMovie,,,92,0xbd98,20
+1,2,M_Movie,movie,showNiveau,,myLevel,122,0xbdb6,81
+1,2,M_Movie,movie,stopMovie,,,222,0xbe1a,17
+2,4,FRAME_QUIT,score,beginSprite,me,,92,0xbf4e,5
+2,4,FRAME_QUIT,score,exitFrame,me,,102,0xbf58,26
+2,4,FRAME_QUIT,score,FS_QUIT,me,,136,0xbf7a,8
+3,6,SND_MODULE,parent,new,me,,92,0xc08a,7
+3,6,SND_MODULE,parent,init,me,,104,0xc096,119
+4,22,Class_Cursor,parent,new,me,,92,0xc1e6,19
+4,22,Class_Cursor,parent,setState_Default,me,,118,0xc200,9
+4,22,Class_Cursor,parent,setState_Active,me,,132,0xc20e,12
+4,22,Class_Cursor,parent,setState_Select,me,,148,0xc21e,12
+5,23,Init,score,beginSprite,me,,92,0xc33e,8
+6,24,RandomIndexUnit,parent,new,me,,92,0xc3d8,27
+6,24,RandomIndexUnit,parent,add,me wLabel wCount,myLST1 i,130,0xc3fe,93
+6,24,RandomIndexUnit,parent,get,me wLabel,myPos myIndex mySize myData,246,0xc472,135
+6,24,RandomIndexUnit,parent,shuffle,me wList,myLST1 myLST2 myC myIndex,412,0xc518,115
+7,25,FileIO_Handlers,movie,readTextFile,wFile,myFileIO myFileString,92,0xc6be,49
+8,28,BTN,score,beginSprite,me,,92,0xc7a6,45
+8,28,BTN,score,enable,me,,148,0xc7de,5
+8,28,BTN,score,Disable,me,,158,0xc7e8,4
+8,28,BTN,score,mouseEnter,me,,166,0xc7f0,27
+8,28,BTN,score,mouseLeave,me,,202,0xc814,24
+8,28,BTN,score,mouseDown,me,,234,0xc834,33
+9,32,MNU_FRAME,score,endSprite,me,,92,0xc9e2,7
+9,32,MNU_FRAME,score,beginSprite,me,myData myFile,104,0xc9ee,340
+9,32,MNU_FRAME,score,exitFrame,me,,500,0xcb7a,150
+9,32,MNU_FRAME,score,EventDone,me,,686,0xcc34,8
+9,32,MNU_FRAME,score,idle,me,myMH myMV myRH myRV,700,0xcc42,101
+9,32,MNU_FRAME,score,CP_Init,me wFile,myPos,822,0xccbc,143
+9,32,MNU_FRAME,score,CP_Passed,me wName,myCPList myProp,998,0xcd6c,71
+9,32,MNU_FRAME,score,InitFrame,me,,1090,0xcdc8,44
+9,32,MNU_FRAME,score,RCUL_WalkIn,me,,1146,0xce00,46
+9,32,MNU_FRAME,score,RCUL_Talk1,me,myFile,1204,0xce3a,24
+9,32,MNU_FRAME,score,RCUL_Talk2,me,myFile,1240,0xce5e,20
+9,32,MNU_FRAME,score,RCUL_Talk_Done,me,myChannel,1272,0xce7e,47
+9,32,MNU_FRAME,score,BTN_NAV,me wChannel,myChannel myIDX myFile,1332,0xceba,288
+9,32,MNU_FRAME,score,RCUL_WalkOut,me,,1686,0xd01c,20
+9,32,MNU_FRAME,score,RCUL_WalkOut_Done,me,,1716,0xd03a,9
+9,32,MNU_FRAME,score,BTN_ROLLOVER,me wSprite,myIDX myFile,1732,0xd04a,188
+9,32,MNU_FRAME,score,BTN_ROLLOFF,me wSprite,,1950,0xd124,40
+9,32,MNU_FRAME,score,GO_OPT,me,,2006,0xd15c,10
+9,32,MNU_FRAME,score,GO_END,me,,2024,0xd16e,14
+9,32,MNU_FRAME,score,addChannel,me wLabel wChannel,,2046,0xd184,32
+9,32,MNU_FRAME,score,fadeOut,me,myVolume,2088,0xd1ae,77
+10,33,FE01_FRAME,score,endSprite,me,,92,0xd874,11
+10,33,FE01_FRAME,score,beginSprite,me,myData myFile i,112,0xd888,566
+10,33,FE01_FRAME,score,exitFrame,me,,784,0xdb28,152
+10,33,FE01_FRAME,score,EventDone,me,,972,0xdbe4,8
+10,33,FE01_FRAME,score,idle,me,,986,0xdbf2,12
+10,33,FE01_FRAME,score,CP_Init,me wFile,myPos,1004,0xdc04,143
+10,33,FE01_FRAME,score,CP_Passed,me wName,myCPList myProp,1182,0xdcb6,77
+10,33,FE01_FRAME,score,InitFrame,me,,1284,0xdd1c,45
+10,33,FE01_FRAME,score,initGame,me,myRC i mySprite myChannel,1342,0xdd56,273
+10,33,FE01_FRAME,score,RCUL_WalkIn,me,,1668,0xde9c,38
+10,33,FE01_FRAME,score,RCUL_OFF,me,myFile,1716,0xdecc,24
+10,33,FE01_FRAME,score,RCUL_Talk1,me,myFile,1752,0xdef0,24
+10,33,FE01_FRAME,score,RCUL_Talk2,me,myFile,1788,0xdf14,24
+10,33,FE01_FRAME,score,RCUL_CheeseTurnIn,me,,1824,0xdf38,26
+10,33,FE01_FRAME,score,RCUL_Talk3,me,myFile,1860,0xdf5c,39
+10,33,FE01_FRAME,score,RCUL_CheeseTurnBack,me,,1914,0xdf92,26
+10,33,FE01_FRAME,score,RCUL_Talk4,me,myFile,1950,0xdfb6,24
+10,33,FE01_FRAME,score,RCUL_Talk5,me,myFile,1986,0xdfda,24
+10,33,FE01_FRAME,score,Game_Play,me,myChannel,2022,0xdffe,48
+10,33,FE01_FRAME,score,SelectCheese,me wChannel,myChannel myIndex1 myIndex2,2082,0xe03a,172
+10,33,FE01_FRAME,score,HideCheese1,me,,2294,0xe10e,37
+10,33,FE01_FRAME,score,HideCheese2,me,,2342,0xe13e,41
+10,33,FE01_FRAME,score,ShowBothCheese_Done,,,2398,0xe176,34
+10,33,FE01_FRAME,score,RC_Talk_Right,me,myIDX myFile,2444,0xe1a4,37
+10,33,FE01_FRAME,score,RC_Talk_Wrong,me,myIDX myFile,2498,0xe1da,37
+10,33,FE01_FRAME,score,SelectWrong_Done,me,myChannel,2552,0xe210,56
+10,33,FE01_FRAME,score,SelectRight_Done,me,myChannel,2622,0xe256,128
+10,33,FE01_FRAME,score,BC_WalkIn,me,,2776,0xe2f0,55
+10,33,FE01_FRAME,score,BC_Talk,me,myIDX myChar mySND_REF myFile,2848,0xe338,223
+10,33,FE01_FRAME,score,BC_WalkOut,me,,3100,0xe434,17
+10,33,FE01_FRAME,score,BTN_BACK,me,,3126,0xe44e,15
+10,33,FE01_FRAME,score,GO_MENU,me,,3150,0xe466,23
+10,33,FE01_FRAME,score,HOERA_INIT,me,,3182,0xe486,19
+10,33,FE01_FRAME,score,HOERA_INIT2,me,,3212,0xe4a4,20
+10,33,FE01_FRAME,score,HOERA_2,me,myFile,3242,0xe4c2,26
+10,33,FE01_FRAME,score,HOERA_3,me,,3280,0xe4e8,17
+10,33,FE01_FRAME,score,HOERA_4,me,,3306,0xe502,5
+10,33,FE01_FRAME,score,BTN_Help,me,,3318,0xe50e,1
+10,33,FE01_FRAME,score,BTN_RESET,me,,3326,0xe516,1
+10,33,FE01_FRAME,score,addChannel,me wLabel wChannel,,3334,0xe51e,141
+11,34,MNU_BTN_NAV,score,beginSprite,me,,92,0xf056,49
+11,34,MNU_BTN_NAV,score,exitFrame,me,,156,0xf096,56
+11,34,MNU_BTN_NAV,score,Disable,me,,226,0xf0dc,4
+11,34,MNU_BTN_NAV,score,enable,me,,234,0xf0e4,21
+11,34,MNU_BTN_NAV,score,mouseEnter,me,,260,0xf0fe,40
+11,34,MNU_BTN_NAV,score,mouseLeave,me,,312,0xf132,46
+11,34,MNU_BTN_NAV,score,mouseDown,me,,372,0xf16e,58
+12,35,MNU_RCUL_BODY,score,beginSprite,me,myPath myVolume myRE myChannel,92,0xf372,208
+12,35,MNU_RCUL_BODY,score,endSprite,me,,340,0xf46a,22
+12,35,MNU_RCUL_BODY,score,exitFrame,me,,370,0xf488,534
+12,35,MNU_RCUL_BODY,score,default,me,,984,0xf6ee,48
+12,35,MNU_RCUL_BODY,score,WalkIn,me,,1046,0xf72c,9
+12,35,MNU_RCUL_BODY,score,WalkOut,me,,1062,0xf73c,22
+12,35,MNU_RCUL_BODY,score,AX,me,,1094,0xf75c,13
+12,35,MNU_RCUL_BODY,score,A1,me,,1112,0xf76e,13
+12,35,MNU_RCUL_BODY,score,A2,me,,1130,0xf780,13
+12,35,MNU_RCUL_BODY,score,A3,me,,1148,0xf792,13
+12,35,MNU_RCUL_BODY,score,A4,me,,1166,0xf7a4,13
+12,35,MNU_RCUL_BODY,score,A5,me,,1184,0xf7b6,13
+12,35,MNU_RCUL_BODY,score,A6,me,,1202,0xf7c8,13
+12,35,MNU_RCUL_BODY,score,A7,me,,1220,0xf7da,13
+12,35,MNU_RCUL_BODY,score,A8,me,,1238,0xf7ec,13
+12,35,MNU_RCUL_BODY,score,BX,me,,1256,0xf7fe,13
+12,35,MNU_RCUL_BODY,score,B1,me,,1274,0xf810,13
+12,35,MNU_RCUL_BODY,score,B2,me,,1292,0xf822,13
+12,35,MNU_RCUL_BODY,score,B3,me,,1310,0xf834,13
+12,35,MNU_RCUL_BODY,score,B4,me,,1328,0xf846,13
+12,35,MNU_RCUL_BODY,score,MX,me,,1346,0xf858,11
+12,35,MNU_RCUL_BODY,score,M1,me,,1362,0xf868,11
+12,35,MNU_RCUL_BODY,score,M2,me,,1378,0xf878,11
+13,36,MNU_RCUL_MOND,score,beginSprite,me,,92,0xfd4c,51
+13,36,MNU_RCUL_MOND,score,exitFrame,me,,154,0xfd8a,114
+13,36,MNU_RCUL_MOND,score,stop,me,,294,0xfe16,12
+13,36,MNU_RCUL_MOND,score,open,me,,310,0xfe26,19
+13,36,MNU_RCUL_MOND,score,Talk,me,,334,0xfe3e,37
+14,37,MNU_RCUL_OOG,score,beginSprite,me,,92,0xffd4,77
+14,37,MNU_RCUL_OOG,score,exitFrame,me,,180,0x1002c,111
+14,37,MNU_RCUL_OOG,score,stop,me,,314,0x100b2,12
+14,37,MNU_RCUL_OOG,score,Start,me,,332,0x100c4,45
+15,42,OPT_FRAME,score,endSprite,me,,92,0x1023a,12
+15,42,OPT_FRAME,score,beginSprite,me,,112,0x1024e,119
+15,42,OPT_FRAME,score,InitFrame,me,myChannel myOnID i,270,0x102ec,159
+15,42,OPT_FRAME,score,exitFrame,me,,462,0x103ac,152
+15,42,OPT_FRAME,score,EventDone,me,,650,0x10468,8
+15,42,OPT_FRAME,score,idle,me,myMH myMV myRH myRV,664,0x10476,121
+15,42,OPT_FRAME,score,CP_Init,me wFile,myPos,810,0x10508,143
+15,42,OPT_FRAME,score,CP_Passed,me wName,myCPList myProp,988,0x105ba,77
+15,42,OPT_FRAME,score,BTN_NAV,me,,1090,0x10620,54
+15,42,OPT_FRAME,score,GO_MNU,me,,1158,0x10664,10
+15,42,OPT_FRAME,score,BTN_Help,me wSwitch,,1176,0x10676,80
+15,42,OPT_FRAME,score,BTN_NIVEAU,me,,1276,0x106da,1
+15,42,OPT_FRAME,score,BTN_PLV,me wSprite,myID,1284,0x106e2,90
+15,42,OPT_FRAME,score,addChannel,me wLabel wChannel,,1396,0x10752,72
+15,42,OPT_FRAME,score,startIdleThreading,me wInstance,,1486,0x107ac,10
+15,42,OPT_FRAME,score,stopIdleThreading,me wInstance,,1502,0x107bc,11
+16,43,OPT_BTN_PLV,score,beginSprite,me,,92,0x10be8,31
+16,43,OPT_BTN_PLV,score,Disable,me,,136,0x10c14,15
+16,43,OPT_BTN_PLV,score,enable,me,,158,0x10c2a,13
+16,43,OPT_BTN_PLV,score,mouseEnter,me,,178,0x10c3e,27
+16,43,OPT_BTN_PLV,score,mouseLeave,me,,214,0x10c62,24
+16,43,OPT_BTN_PLV,score,mouseDown,me,,246,0x10c82,40
+17,44,OPT_BTN_HLP,score,beginSprite,me,myMem myMemList,92,0x10e2c,111
+17,44,OPT_BTN_HLP,score,switch,me,myMemList,226,0x10eb2,79
+17,44,OPT_BTN_HLP,score,mouseEnter,me,,322,0x10f12,18
+17,44,OPT_BTN_HLP,score,mouseLeave,me,,346,0x10f2a,18
+17,44,OPT_BTN_HLP,score,mouseDown,me,,370,0x10f42,17
+18,45,OPT_SLD_MUSIC,score,beginSprite,me,myIDX,92,0x110ae,189
+18,45,OPT_SLD_MUSIC,score,update,me,myMouseH mySlider_Pos myIDX,322,0x11194,77
+18,45,OPT_SLD_MUSIC,score,mouseEnter,me,,420,0x111f6,20
+18,45,OPT_SLD_MUSIC,score,mouseLeave,me,,446,0x11210,24
+18,45,OPT_SLD_MUSIC,score,mouseUp,me,,478,0x11230,48
+18,45,OPT_SLD_MUSIC,score,mouseUpOutSide,me,,538,0x1126c,48
+18,45,OPT_SLD_MUSIC,score,mouseDown,me,,598,0x112a8,16
+19,46,OPT_SLD_VOICE,score,beginSprite,me,myFile myIDX,92,0x11478,233
+19,46,OPT_SLD_VOICE,score,update,me,myMouseH mySlider_Pos myIDX,368,0x1158c,78
+19,46,OPT_SLD_VOICE,score,mouseEnter,me,,466,0x115ee,20
+19,46,OPT_SLD_VOICE,score,mouseLeave,me,,492,0x11608,24
+19,46,OPT_SLD_VOICE,score,mouseUp,me,,524,0x11628,56
+19,46,OPT_SLD_VOICE,score,mouseUpOutSide,me,,592,0x1166c,56
+19,46,OPT_SLD_VOICE,score,mouseDown,me,,660,0x116b0,32
+20,47,OPT_SLD_SNDFX,score,beginSprite,me,myFile myIDX,92,0x118a8,239
+20,47,OPT_SLD_SNDFX,score,update,me,myMouseH mySlider_Pos myIDX,374,0x119c2,78
+20,47,OPT_SLD_SNDFX,score,mouseEnter,me,,472,0x11a24,20
+20,47,OPT_SLD_SNDFX,score,mouseLeave,me,,498,0x11a3e,24
+20,47,OPT_SLD_SNDFX,score,mouseUp,me,,530,0x11a5e,56
+20,47,OPT_SLD_SNDFX,score,mouseUpOutSide,me,,598,0x11aa2,56
+20,47,OPT_SLD_SNDFX,score,mouseDown,me,,666,0x11ae6,23
+21,48,OPT_BTN_NAV,score,beginSprite,me,,92,0x11cd4,30
+21,48,OPT_BTN_NAV,score,Disable,me,,132,0x11cfc,4
+21,48,OPT_BTN_NAV,score,mouseEnter,me,,140,0x11d04,27
+21,48,OPT_BTN_NAV,score,mouseLeave,me,,176,0x11d28,24
+21,48,OPT_BTN_NAV,score,mouseDown,me,,208,0x11d48,36
+22,49,OPT_RCUL_BODY,score,beginSprite,me,,92,0x11ec6,62
+22,49,OPT_RCUL_BODY,score,init,me,,168,0x11f12,11
+22,49,OPT_RCUL_BODY,score,default,me,,186,0x11f24,35
+22,49,OPT_RCUL_BODY,score,AX,me,,232,0x11f52,13
+22,49,OPT_RCUL_BODY,score,A1,me,,250,0x11f64,13
+22,49,OPT_RCUL_BODY,score,A2,me,,268,0x11f76,13
+22,49,OPT_RCUL_BODY,score,A3,me,,286,0x11f88,13
+22,49,OPT_RCUL_BODY,score,MX,me,,304,0x11f9a,11
+22,49,OPT_RCUL_BODY,score,M1,me,,320,0x11faa,11
+22,49,OPT_RCUL_BODY,score,M2,me,,336,0x11fba,11
+23,50,OPT_RCUL_MOND,score,beginSprite,me,,92,0x121f4,51
+23,50,OPT_RCUL_MOND,score,exitFrame,me,,154,0x12232,114
+23,50,OPT_RCUL_MOND,score,stop,me,,294,0x122be,12
+23,50,OPT_RCUL_MOND,score,open,me,,310,0x122ce,19
+23,50,OPT_RCUL_MOND,score,Talk,me,,334,0x122e6,37
+24,51,OPT_RCUL_OOG,score,beginSprite,me,,92,0x1247c,77
+24,51,OPT_RCUL_OOG,score,exitFrame,me,,180,0x124d4,111
+24,51,OPT_RCUL_OOG,score,stop,me,,314,0x1255a,12
+24,51,OPT_RCUL_OOG,score,Start,me,,332,0x1256c,45
+25,62,FRAME_END,score,beginSprite,me,,92,0x126e2,184
+25,62,FRAME_END,score,endSprite,,,306,0x127b8,5
+25,62,FRAME_END,score,exitFrame,me,,316,0x127c2,42
+25,62,FRAME_END,score,idle,me,myMH myMV myRH myRV,370,0x127f8,101
+25,62,FRAME_END,score,InitFrame,me,,492,0x12872,1
+25,62,FRAME_END,score,BTN_CLICK,me wChannel,myChannel,500,0x1287a,144
+25,62,FRAME_END,score,addChannel,me wLabel wChannel,,674,0x12928,17
+25,62,FRAME_END,score,FS_QUIT,me,FS,704,0x12946,35
+25,62,FRAME_END,score,FS_back,me,FS,756,0x1297a,40

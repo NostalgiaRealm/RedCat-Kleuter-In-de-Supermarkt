@@ -1,0 +1,1075 @@
+movie,script,member,memberName,scriptType,handler,bytecodeFileOffset,bytecodeLength,reach,callers,symbolRefs
+STUP_BLANK,1,1,,score,beginSprite,0x2156,5,event attached,,
+STUP_BLANK,1,1,,score,exitFrame,0x2162,26,event attached,,
+STUP_BLANK,1,1,,score,START,0x2186,12,symbol attached,,1.beginSprite
+MAIN,1,3,,movie,prepareMovie,0x4696,38,event,,
+MAIN,2,4,CheckScript,score,beginSprite,0x4788,80,event attached,,
+MAIN,2,4,CheckScript,score,exitFrame,0x47ec,42,event attached,,
+MAIN,2,4,CheckScript,score,FS_START,0x4822,11,symbol attached,,4.FS_CHECK 7.beginSprite
+MAIN,2,4,CheckScript,score,FS_CHECK,0x4832,76,symbol attached,,4.beginSprite
+MAIN,2,4,CheckScript,score,Check4CD,0x4892,170,called attached,4.FS_CHECK,
+MAIN,2,4,CheckScript,score,Check4MaxInstall,0x4962,60,called attached,4.FS_CHECK,
+MAIN,2,4,CheckScript,score,checkdrefCode,0x49ae,41,called attached,4.Check4CD 4.Check4MaxInstall,
+MAIN,2,4,CheckScript,score,fileExist,0x49e4,73,called attached,4.Check4CD 4.Check4MaxInstall,
+MAIN,3,5,Button,score,new,0x4d8a,41,event called not-attached,3.prepareMovie,
+MAIN,3,5,Button,score,display,0x4dce,24,not-attached,,
+MAIN,3,5,Button,score,hide,0x4dee,27,not-attached,,
+MAIN,3,5,Button,score,mouseDown,0x4e12,27,event not-attached,,
+MAIN,3,5,Button,score,mouseUp,0x4e38,31,event not-attached,,
+MAIN,3,5,Button,score,mouseEnter,0x4e62,33,event not-attached,,
+MAIN,3,5,Button,score,mouseLeave,0x4e8e,20,event not-attached,,
+MAIN,3,5,Button,score,mouseUpOutSide,0x4eaa,11,not-attached,,
+MAIN,4,6,,score,beginSprite,0x5094,52,event attached,,
+MAIN,4,6,,score,idle,0x50d6,101,event attached,,
+MAIN,4,6,,score,exitFrame,0x5150,42,event attached,,
+MAIN,4,6,,score,BTN_CLICK,0x5186,83,symbol attached,,8.mouseDown
+MAIN,4,6,,score,addChannel,0x51ec,17,symbol attached,,8.beginSprite
+MAIN,4,6,,score,FS_QUIT,0x520c,8,symbol attached,,6.BTN_CLICK
+MAIN,4,6,,score,FS_VERIFY,0x521c,20,symbol attached,,6.BTN_CLICK
+MAIN,5,7,,score,beginSprite,0x5408,5,event not-attached,,
+MAIN,5,7,,score,exitFrame,0x5412,42,event not-attached,,
+MAIN,5,7,,score,FS_START,0x5444,12,symbol not-attached,,4.FS_CHECK 7.beginSprite
+MAIN,6,8,BTN,score,beginSprite,0x556c,45,event attached,,
+MAIN,6,8,BTN,score,enable,0x55a4,5,attached,,
+MAIN,6,8,BTN,score,Disable,0x55ae,4,symbol attached,,6.BTN_CLICK
+MAIN,6,8,BTN,score,mouseEnter,0x55b6,27,event attached,,
+MAIN,6,8,BTN,score,mouseLeave,0x55da,24,event attached,,
+MAIN,6,8,BTN,score,mouseDown,0x55fa,33,event attached,,
+MAIN,7,14,APPSETTINGS,movie,initAppSettings,0x57a8,782,called,4.FS_START,
+MAIN,8,43,Class_Cursor,parent,new,0x5f02,19,event called constructor,3.prepareMovie,
+MAIN,8,43,Class_Cursor,parent,setState_Default,0x5f1c,9,called,8.mouseDown 8.mouseLeave,
+MAIN,8,43,Class_Cursor,parent,setState_Active,0x5f2a,12,called,8.mouseEnter,
+MAIN,8,43,Class_Cursor,parent,setState_Select,0x5f3a,12,UNREFERENCED,,
+MAIN,9,52,ZZZ,score,beginSprite,0x605a,4,event not-attached,,
+MAIN,9,52,ZZZ,score,idle,0x6062,22,event not-attached,,
+MAIN,9,52,ZZZ,score,exitFrame,0x607e,9,event not-attached,,
+MAIN,10,74,Video Frame,score,beginSprite,0x618e,26,event attached,,
+MAIN,10,74,Video Frame,score,exitFrame,0x61b2,26,event attached,,
+MAIN,10,74,Video Frame,score,idle,0x61d6,29,event attached,,
+MAIN,10,74,Video Frame,score,FS_Init,0x61fe,68,symbol attached,,74.beginSprite
+MAIN,10,74,Video Frame,score,FS_PlayVideo,0x6250,24,symbol attached,,74.FS_Init
+INTRO,1,121,MOVIE,movie,prepareMovie,0xb778,147,event,,
+INTRO,1,121,MOVIE,movie,stopMovie,0xb824,5,event,,
+INTRO,2,122,,score,beginSprite,0xb95e,292,event attached,,
+INTRO,2,122,,score,exitFrame,0xbaa4,39,event attached,,
+INTRO,2,122,,score,idle,0xbad6,26,event attached,,
+INTRO,3,123,,score,beginSprite,0xbc12,8,event attached,,
+INTRO,3,123,,score,exitFrame,0xbc20,42,event attached,,
+INTRO,4,131,Bintr_001,score,play,0xbd44,83,called not-attached,122.exitFrame,
+INTRO,5,132,Bintr_002,score,play,0xbe62,83,called not-attached,122.exitFrame,
+INTRO,6,133,Bintr_003,score,play,0xbf80,83,called not-attached,122.exitFrame,
+INTRO,7,134,Mintr_01,score,play,0xc09e,83,called not-attached,122.exitFrame,
+INTRO,8,135,Mintr_02,score,play,0xc1bc,83,called not-attached,122.exitFrame,
+INTRO,9,136,Mintr_03,score,play,0xc2da,83,called not-attached,122.exitFrame,
+INTRO,10,137,Mintr_04,score,play,0xc3f8,83,called not-attached,122.exitFrame,
+INTRO,11,138,Rintr_01,score,play,0xc516,83,called not-attached,122.exitFrame,
+INTRO,12,139,Rintr_02,score,play,0xc634,83,called not-attached,122.exitFrame,
+INTRO,13,140,Rintr_03,score,play,0xc752,83,called not-attached,122.exitFrame,
+INTRO,14,141,Rintr_04,score,play,0xc870,83,called not-attached,122.exitFrame,
+INTRO,15,142,Rintr_05,score,play,0xc98e,83,called not-attached,122.exitFrame,
+INTRO,16,143,Rintr_06,score,play,0xcaac,83,called not-attached,122.exitFrame,
+INTRO,17,144,BRZF_01,score,play,0xcbca,83,called not-attached,122.exitFrame,
+INTRO,18,145,BRZF_02,score,play,0xcce6,83,called not-attached,122.exitFrame,
+INTRO,19,146,BRZF_03,score,play,0xce02,83,called not-attached,122.exitFrame,
+INTRO,20,147,MXZF_01,score,play,0xcf1e,83,called not-attached,122.exitFrame,
+INTRO,21,148,RCZF_02,score,play,0xd03a,83,called not-attached,122.exitFrame,
+INTRO,22,149,RCZF_03,score,play,0xd156,83,called not-attached,122.exitFrame,
+MENU,1,2,M_Movie,movie,prepareMovie,0xbd98,20,event,,
+MENU,1,2,M_Movie,movie,showNiveau,0xbdb6,81,UNREFERENCED,,
+MENU,1,2,M_Movie,movie,stopMovie,0xbe1a,17,event,,
+MENU,2,4,FRAME_QUIT,score,beginSprite,0xbf4e,5,event attached,,
+MENU,2,4,FRAME_QUIT,score,exitFrame,0xbf58,26,event attached,,
+MENU,2,4,FRAME_QUIT,score,FS_QUIT,0xbf7a,8,symbol attached,,4.beginSprite 62.BTN_CLICK
+MENU,3,6,SND_MODULE,parent,new,0xc08a,7,event called constructor,2.prepareMovie 25.readTextFile 32.beginSprite 33.beginSprite,
+MENU,3,6,SND_MODULE,parent,init,0xc096,119,symbol,,42.InitFrame
+MENU,4,22,Class_Cursor,parent,new,0xc1e6,19,event called constructor,2.prepareMovie 25.readTextFile 32.beginSprite 33.beginSprite,
+MENU,4,22,Class_Cursor,parent,setState_Default,0xc200,9,called,28.mouseDown 28.mouseLeave 34.mouseDown 34.mouseLeave 43.mouseDown 43.mouseLeave 44.mouseLeave 45.mouseLeave 45.mouseUp 45.mouseUpOutSide 46.mouseLeave 46.mouseUp 46.mouseUpOutSide 47.mouseLeave 47.mouseUp 47.mouseUpOutSide 48.mouseDown 48.mouseLeave,
+MENU,4,22,Class_Cursor,parent,setState_Active,0xc20e,12,called,28.mouseEnter 34.mouseEnter 43.mouseEnter 44.mouseEnter 45.mouseEnter 46.mouseEnter 47.mouseEnter 48.mouseEnter,
+MENU,4,22,Class_Cursor,parent,setState_Select,0xc21e,12,UNREFERENCED,,
+MENU,5,23,Init,score,beginSprite,0xc33e,8,event attached,,
+MENU,6,24,RandomIndexUnit,parent,new,0xc3d8,27,event called constructor,2.prepareMovie 25.readTextFile 32.beginSprite 33.beginSprite,
+MENU,6,24,RandomIndexUnit,parent,add,0xc3fe,93,called,24.add 24.shuffle 32.addChannel 32.beginSprite 33.addChannel 33.beginSprite 33.initGame 42.addChannel 42.startIdleThreading 62.addChannel,
+MENU,6,24,RandomIndexUnit,parent,get,0xc472,135,called,32.BTN_ROLLOVER 33.BC_WalkIn 33.RC_Talk_Right 33.RC_Talk_Wrong,
+MENU,6,24,RandomIndexUnit,parent,shuffle,0xc518,115,called,24.add 24.get,
+MENU,7,25,FileIO_Handlers,movie,readTextFile,0xc6be,49,called,32.beginSprite 33.beginSprite,
+MENU,8,28,BTN,score,beginSprite,0xc7a6,45,event attached,,
+MENU,8,28,BTN,score,enable,0xc7de,5,symbol attached,,32.RCUL_Talk_Done 33.Game_Play 33.SelectRight_Done 33.SelectWrong_Done 42.BTN_PLV
+MENU,8,28,BTN,score,Disable,0xc7e8,4,symbol attached,,32.BTN_NAV 33.SelectCheese 42.InitFrame 62.BTN_CLICK
+MENU,8,28,BTN,score,mouseEnter,0xc7f0,27,event called attached,34.enable,
+MENU,8,28,BTN,score,mouseLeave,0xc814,24,event attached,,
+MENU,8,28,BTN,score,mouseDown,0xc834,33,event attached,,
+MENU,9,32,MNU_FRAME,score,endSprite,0xc9e2,7,event attached,,
+MENU,9,32,MNU_FRAME,score,beginSprite,0xc9ee,340,event attached,,
+MENU,9,32,MNU_FRAME,score,exitFrame,0xcb7a,150,event attached,,
+MENU,9,32,MNU_FRAME,score,EventDone,0xcc34,8,symbol attached,,35.exitFrame
+MENU,9,32,MNU_FRAME,score,idle,0xcc42,101,event attached,,
+MENU,9,32,MNU_FRAME,score,CP_Init,0xccbc,143,called attached,32.BTN_NAV 32.BTN_ROLLOVER 32.RCUL_Talk1 32.RCUL_Talk2 33.BC_Talk 33.HOERA_2 33.RCUL_OFF 33.RCUL_Talk1 33.RCUL_Talk2 33.RCUL_Talk3 33.RCUL_Talk4 33.RCUL_Talk5 33.RC_Talk_Right 33.RC_Talk_Wrong,
+MENU,9,32,MNU_FRAME,score,CP_Passed,0xcd6c,71,called symbol attached,32.exitFrame,33.exitFrame 42.exitFrame
+MENU,9,32,MNU_FRAME,score,InitFrame,0xcdc8,44,symbol attached,,23.beginSprite
+MENU,9,32,MNU_FRAME,score,RCUL_WalkIn,0xce00,46,symbol attached,,32.InitFrame 33.initGame
+MENU,9,32,MNU_FRAME,score,RCUL_Talk1,0xce3a,24,symbol attached,,32.RCUL_WalkIn 33.RCUL_WalkIn
+MENU,9,32,MNU_FRAME,score,RCUL_Talk2,0xce5e,20,symbol attached,,32.RCUL_Talk1 33.RCUL_Talk1
+MENU,9,32,MNU_FRAME,score,RCUL_Talk_Done,0xce7e,47,symbol attached,,32.InitFrame 32.RCUL_Talk2 32.RCUL_WalkIn
+MENU,9,32,MNU_FRAME,score,BTN_NAV,0xceba,288,symbol attached,,32.addChannel 34.beginSprite 34.mouseDown 48.beginSprite 48.mouseDown
+MENU,9,32,MNU_FRAME,score,RCUL_WalkOut,0xd01c,20,symbol attached,,32.BTN_NAV
+MENU,9,32,MNU_FRAME,score,RCUL_WalkOut_Done,0xd03a,9,symbol attached,,32.RCUL_WalkOut
+MENU,9,32,MNU_FRAME,score,BTN_ROLLOVER,0xd04a,188,symbol attached,,34.exitFrame
+MENU,9,32,MNU_FRAME,score,BTN_ROLLOFF,0xd124,40,symbol attached,,34.mouseDown 34.mouseLeave
+MENU,9,32,MNU_FRAME,score,GO_OPT,0xd15c,10,symbol attached,,32.BTN_NAV
+MENU,9,32,MNU_FRAME,score,GO_END,0xd16e,14,symbol attached,,32.BTN_NAV
+MENU,9,32,MNU_FRAME,score,addChannel,0xd184,32,symbol attached,,28.beginSprite 34.beginSprite 35.beginSprite 43.beginSprite 44.beginSprite 45.beginSprite 46.beginSprite 47.beginSprite 48.beginSprite 49.beginSprite
+MENU,9,32,MNU_FRAME,score,fadeOut,0xd1ae,77,symbol attached,,32.RCUL_WalkOut_Done
+MENU,10,33,FE01_FRAME,score,endSprite,0xd874,11,event not-attached,,
+MENU,10,33,FE01_FRAME,score,beginSprite,0xd888,566,event not-attached,,
+MENU,10,33,FE01_FRAME,score,exitFrame,0xdb28,152,event not-attached,,
+MENU,10,33,FE01_FRAME,score,EventDone,0xdbe4,8,symbol not-attached,,35.exitFrame
+MENU,10,33,FE01_FRAME,score,idle,0xdbf2,12,event not-attached,,
+MENU,10,33,FE01_FRAME,score,CP_Init,0xdc04,143,called not-attached,32.BTN_NAV 32.BTN_ROLLOVER 32.RCUL_Talk1 32.RCUL_Talk2 33.BC_Talk 33.HOERA_2 33.RCUL_OFF 33.RCUL_Talk1 33.RCUL_Talk2 33.RCUL_Talk3 33.RCUL_Talk4 33.RCUL_Talk5 33.RC_Talk_Right 33.RC_Talk_Wrong,
+MENU,10,33,FE01_FRAME,score,CP_Passed,0xdcb6,77,called symbol not-attached,32.exitFrame,33.exitFrame 42.exitFrame
+MENU,10,33,FE01_FRAME,score,InitFrame,0xdd1c,45,symbol not-attached,,23.beginSprite
+MENU,10,33,FE01_FRAME,score,initGame,0xdd56,273,called not-attached,33.InitFrame,
+MENU,10,33,FE01_FRAME,score,RCUL_WalkIn,0xde9c,38,symbol not-attached,,32.InitFrame 33.initGame
+MENU,10,33,FE01_FRAME,score,RCUL_OFF,0xdecc,24,symbol not-attached,,33.RCUL_WalkIn
+MENU,10,33,FE01_FRAME,score,RCUL_Talk1,0xdef0,24,symbol not-attached,,32.RCUL_WalkIn 33.RCUL_WalkIn
+MENU,10,33,FE01_FRAME,score,RCUL_Talk2,0xdf14,24,symbol not-attached,,32.RCUL_Talk1 33.RCUL_Talk1
+MENU,10,33,FE01_FRAME,score,RCUL_CheeseTurnIn,0xdf38,26,symbol not-attached,,33.RCUL_Talk2
+MENU,10,33,FE01_FRAME,score,RCUL_Talk3,0xdf5c,39,symbol not-attached,,33.RCUL_CheeseTurnIn
+MENU,10,33,FE01_FRAME,score,RCUL_CheeseTurnBack,0xdf92,26,symbol not-attached,,33.RCUL_Talk3
+MENU,10,33,FE01_FRAME,score,RCUL_Talk4,0xdfb6,24,symbol not-attached,,33.RCUL_CheeseTurnBack
+MENU,10,33,FE01_FRAME,score,RCUL_Talk5,0xdfda,24,symbol not-attached,,33.RCUL_Talk4
+MENU,10,33,FE01_FRAME,score,Game_Play,0xdffe,48,symbol not-attached,,33.RCUL_OFF 33.RCUL_Talk5
+MENU,10,33,FE01_FRAME,score,SelectCheese,0xe03a,172,not-attached,,
+MENU,10,33,FE01_FRAME,score,HideCheese1,0xe10e,37,symbol not-attached,,33.BC_WalkOut 33.RC_Talk_Wrong
+MENU,10,33,FE01_FRAME,score,HideCheese2,0xe13e,41,symbol not-attached,,33.HideCheese1
+MENU,10,33,FE01_FRAME,score,ShowBothCheese_Done,0xe176,34,symbol not-attached,,33.SelectCheese
+MENU,10,33,FE01_FRAME,score,RC_Talk_Right,0xe1a4,37,symbol not-attached,,33.ShowBothCheese_Done
+MENU,10,33,FE01_FRAME,score,RC_Talk_Wrong,0xe1da,37,symbol not-attached,,33.ShowBothCheese_Done
+MENU,10,33,FE01_FRAME,score,SelectWrong_Done,0xe210,56,symbol not-attached,,33.HideCheese2
+MENU,10,33,FE01_FRAME,score,SelectRight_Done,0xe256,128,symbol not-attached,,33.HideCheese2
+MENU,10,33,FE01_FRAME,score,BC_WalkIn,0xe2f0,55,symbol not-attached,,33.RC_Talk_Right
+MENU,10,33,FE01_FRAME,score,BC_Talk,0xe338,223,symbol not-attached,,33.BC_WalkIn
+MENU,10,33,FE01_FRAME,score,BC_WalkOut,0xe434,17,symbol not-attached,,33.BC_Talk
+MENU,10,33,FE01_FRAME,score,BTN_BACK,0xe44e,15,not-attached,,
+MENU,10,33,FE01_FRAME,score,GO_MENU,0xe466,23,symbol not-attached,,33.BTN_BACK 33.HOERA_4
+MENU,10,33,FE01_FRAME,score,HOERA_INIT,0xe486,19,called not-attached,33.SelectRight_Done,
+MENU,10,33,FE01_FRAME,score,HOERA_INIT2,0xe4a4,20,symbol not-attached,,33.HOERA_INIT
+MENU,10,33,FE01_FRAME,score,HOERA_2,0xe4c2,26,symbol not-attached,,33.HOERA_INIT2
+MENU,10,33,FE01_FRAME,score,HOERA_3,0xe4e8,17,symbol not-attached,,33.HOERA_2
+MENU,10,33,FE01_FRAME,score,HOERA_4,0xe502,5,symbol not-attached,,33.HOERA_3
+MENU,10,33,FE01_FRAME,score,BTN_Help,0xe50e,1,symbol not-attached,,44.mouseDown
+MENU,10,33,FE01_FRAME,score,BTN_RESET,0xe516,1,not-attached,,
+MENU,10,33,FE01_FRAME,score,addChannel,0xe51e,141,symbol not-attached,,28.beginSprite 34.beginSprite 35.beginSprite 43.beginSprite 44.beginSprite 45.beginSprite 46.beginSprite 47.beginSprite 48.beginSprite 49.beginSprite
+MENU,11,34,MNU_BTN_NAV,score,beginSprite,0xf056,49,event attached,,
+MENU,11,34,MNU_BTN_NAV,score,exitFrame,0xf096,56,event attached,,
+MENU,11,34,MNU_BTN_NAV,score,Disable,0xf0dc,4,symbol attached,,32.BTN_NAV 33.SelectCheese 42.InitFrame 62.BTN_CLICK
+MENU,11,34,MNU_BTN_NAV,score,enable,0xf0e4,21,symbol attached,,32.RCUL_Talk_Done 33.Game_Play 33.SelectRight_Done 33.SelectWrong_Done 42.BTN_PLV
+MENU,11,34,MNU_BTN_NAV,score,mouseEnter,0xf0fe,40,event called attached,34.enable,
+MENU,11,34,MNU_BTN_NAV,score,mouseLeave,0xf132,46,event attached,,
+MENU,11,34,MNU_BTN_NAV,score,mouseDown,0xf16e,58,event attached,,
+MENU,12,35,MNU_RCUL_BODY,score,beginSprite,0xf372,208,event attached,,
+MENU,12,35,MNU_RCUL_BODY,score,endSprite,0xf46a,22,event attached,,
+MENU,12,35,MNU_RCUL_BODY,score,exitFrame,0xf488,534,event attached,,
+MENU,12,35,MNU_RCUL_BODY,score,default,0xf6ee,48,symbol attached,,32.BTN_NAV 32.BTN_ROLLOFF 32.InitFrame
+MENU,12,35,MNU_RCUL_BODY,score,WalkIn,0xf72c,9,symbol attached,,32.RCUL_WalkIn 33.BC_WalkIn 33.HOERA_INIT2 33.RCUL_WalkIn
+MENU,12,35,MNU_RCUL_BODY,score,WalkOut,0xf73c,22,symbol attached,,32.RCUL_WalkOut 33.BC_WalkOut 33.HOERA_3 33.HOERA_INIT
+MENU,12,35,MNU_RCUL_BODY,score,AX,0xf75c,13,symbol attached,,33.beginSprite
+MENU,12,35,MNU_RCUL_BODY,score,A1,0xf76e,13,symbol attached,,33.beginSprite
+MENU,12,35,MNU_RCUL_BODY,score,A2,0xf780,13,symbol attached,,33.beginSprite
+MENU,12,35,MNU_RCUL_BODY,score,A3,0xf792,13,symbol attached,,33.beginSprite
+MENU,12,35,MNU_RCUL_BODY,score,A4,0xf7a4,13,symbol attached,,33.beginSprite
+MENU,12,35,MNU_RCUL_BODY,score,A5,0xf7b6,13,symbol attached,,33.beginSprite
+MENU,12,35,MNU_RCUL_BODY,score,A6,0xf7c8,13,symbol attached,,33.beginSprite
+MENU,12,35,MNU_RCUL_BODY,score,A7,0xf7da,13,attached,,
+MENU,12,35,MNU_RCUL_BODY,score,A8,0xf7ec,13,attached,,
+MENU,12,35,MNU_RCUL_BODY,score,BX,0xf7fe,13,symbol attached,,33.beginSprite
+MENU,12,35,MNU_RCUL_BODY,score,B1,0xf810,13,symbol attached,,33.beginSprite
+MENU,12,35,MNU_RCUL_BODY,score,B2,0xf822,13,attached,,
+MENU,12,35,MNU_RCUL_BODY,score,B3,0xf834,13,attached,,
+MENU,12,35,MNU_RCUL_BODY,score,B4,0xf846,13,attached,,
+MENU,12,35,MNU_RCUL_BODY,score,MX,0xf858,11,symbol attached,,33.BC_Talk 33.beginSprite
+MENU,12,35,MNU_RCUL_BODY,score,M1,0xf868,11,symbol attached,,33.beginSprite
+MENU,12,35,MNU_RCUL_BODY,score,M2,0xf878,11,symbol attached,,33.beginSprite
+MENU,13,36,MNU_RCUL_MOND,score,beginSprite,0xfd4c,51,event attached,,
+MENU,13,36,MNU_RCUL_MOND,score,exitFrame,0xfd8a,114,event attached,,
+MENU,13,36,MNU_RCUL_MOND,score,stop,0xfe16,12,symbol attached,,35.MX 35.WalkOut 35.default 49.MX 49.default
+MENU,13,36,MNU_RCUL_MOND,score,open,0xfe26,19,symbol attached,,35.M1 49.M1
+MENU,13,36,MNU_RCUL_MOND,score,Talk,0xfe3e,37,symbol attached,,35.M2 49.M2
+MENU,14,37,MNU_RCUL_OOG,score,beginSprite,0xffd4,77,event attached,,
+MENU,14,37,MNU_RCUL_OOG,score,exitFrame,0x1002c,111,event attached,,
+MENU,14,37,MNU_RCUL_OOG,score,stop,0x100b2,12,symbol attached,,35.MX 35.WalkOut 35.default 49.MX 49.default
+MENU,14,37,MNU_RCUL_OOG,score,Start,0x100c4,45,symbol attached,,35.default 35.exitFrame 49.init
+MENU,15,42,OPT_FRAME,score,endSprite,0x1023a,12,event attached,,
+MENU,15,42,OPT_FRAME,score,beginSprite,0x1024e,119,event attached,,
+MENU,15,42,OPT_FRAME,score,InitFrame,0x102ec,159,symbol attached,,23.beginSprite
+MENU,15,42,OPT_FRAME,score,exitFrame,0x103ac,152,event attached,,
+MENU,15,42,OPT_FRAME,score,EventDone,0x10468,8,symbol attached,,35.exitFrame
+MENU,15,42,OPT_FRAME,score,idle,0x10476,121,event attached,,
+MENU,15,42,OPT_FRAME,score,CP_Init,0x10508,143,called attached,32.BTN_NAV 32.BTN_ROLLOVER 32.RCUL_Talk1 32.RCUL_Talk2 33.BC_Talk 33.HOERA_2 33.RCUL_OFF 33.RCUL_Talk1 33.RCUL_Talk2 33.RCUL_Talk3 33.RCUL_Talk4 33.RCUL_Talk5 33.RC_Talk_Right 33.RC_Talk_Wrong,
+MENU,15,42,OPT_FRAME,score,CP_Passed,0x105ba,77,called symbol attached,32.exitFrame,33.exitFrame 42.exitFrame
+MENU,15,42,OPT_FRAME,score,BTN_NAV,0x10620,54,symbol attached,,32.addChannel 34.beginSprite 34.mouseDown 48.beginSprite 48.mouseDown
+MENU,15,42,OPT_FRAME,score,GO_MNU,0x10664,10,symbol attached,,42.BTN_NAV
+MENU,15,42,OPT_FRAME,score,BTN_Help,0x10676,80,symbol attached,,44.mouseDown
+MENU,15,42,OPT_FRAME,score,BTN_NIVEAU,0x106da,1,attached,,
+MENU,15,42,OPT_FRAME,score,BTN_PLV,0x106e2,90,symbol attached,,42.addChannel 43.beginSprite 43.mouseDown
+MENU,15,42,OPT_FRAME,score,addChannel,0x10752,72,symbol attached,,28.beginSprite 34.beginSprite 35.beginSprite 43.beginSprite 44.beginSprite 45.beginSprite 46.beginSprite 47.beginSprite 48.beginSprite 49.beginSprite
+MENU,15,42,OPT_FRAME,score,startIdleThreading,0x107ac,10,symbol attached,,45.mouseDown 46.mouseDown 47.mouseDown
+MENU,15,42,OPT_FRAME,score,stopIdleThreading,0x107bc,11,symbol attached,,45.mouseUp 45.mouseUpOutSide 46.mouseUp 46.mouseUpOutSide 47.mouseUp 47.mouseUpOutSide
+MENU,16,43,OPT_BTN_PLV,score,beginSprite,0x10be8,31,event attached,,
+MENU,16,43,OPT_BTN_PLV,score,Disable,0x10c14,15,symbol attached,,32.BTN_NAV 33.SelectCheese 42.InitFrame 62.BTN_CLICK
+MENU,16,43,OPT_BTN_PLV,score,enable,0x10c2a,13,symbol attached,,32.RCUL_Talk_Done 33.Game_Play 33.SelectRight_Done 33.SelectWrong_Done 42.BTN_PLV
+MENU,16,43,OPT_BTN_PLV,score,mouseEnter,0x10c3e,27,event called attached,34.enable,
+MENU,16,43,OPT_BTN_PLV,score,mouseLeave,0x10c62,24,event attached,,
+MENU,16,43,OPT_BTN_PLV,score,mouseDown,0x10c82,40,event attached,,
+MENU,17,44,OPT_BTN_HLP,score,beginSprite,0x10e2c,111,event attached,,
+MENU,17,44,OPT_BTN_HLP,score,switch,0x10eb2,79,called symbol attached,44.mouseDown,42.InitFrame
+MENU,17,44,OPT_BTN_HLP,score,mouseEnter,0x10f12,18,event called attached,34.enable,
+MENU,17,44,OPT_BTN_HLP,score,mouseLeave,0x10f2a,18,event attached,,
+MENU,17,44,OPT_BTN_HLP,score,mouseDown,0x10f42,17,event attached,,
+MENU,18,45,OPT_SLD_MUSIC,score,beginSprite,0x110ae,189,event attached,,
+MENU,18,45,OPT_SLD_MUSIC,score,update,0x11194,77,called symbol attached,33.idle,42.idle
+MENU,18,45,OPT_SLD_MUSIC,score,mouseEnter,0x111f6,20,event called attached,34.enable,
+MENU,18,45,OPT_SLD_MUSIC,score,mouseLeave,0x11210,24,event attached,,
+MENU,18,45,OPT_SLD_MUSIC,score,mouseUp,0x11230,48,event attached,,
+MENU,18,45,OPT_SLD_MUSIC,score,mouseUpOutSide,0x1126c,48,attached,,
+MENU,18,45,OPT_SLD_MUSIC,score,mouseDown,0x112a8,16,event attached,,
+MENU,19,46,OPT_SLD_VOICE,score,beginSprite,0x11478,233,event not-attached,,
+MENU,19,46,OPT_SLD_VOICE,score,update,0x1158c,78,called symbol not-attached,33.idle,42.idle
+MENU,19,46,OPT_SLD_VOICE,score,mouseEnter,0x115ee,20,event called not-attached,34.enable,
+MENU,19,46,OPT_SLD_VOICE,score,mouseLeave,0x11608,24,event not-attached,,
+MENU,19,46,OPT_SLD_VOICE,score,mouseUp,0x11628,56,event not-attached,,
+MENU,19,46,OPT_SLD_VOICE,score,mouseUpOutSide,0x1166c,56,not-attached,,
+MENU,19,46,OPT_SLD_VOICE,score,mouseDown,0x116b0,32,event not-attached,,
+MENU,20,47,OPT_SLD_SNDFX,score,beginSprite,0x118a8,239,event attached,,
+MENU,20,47,OPT_SLD_SNDFX,score,update,0x119c2,78,called symbol attached,33.idle,42.idle
+MENU,20,47,OPT_SLD_SNDFX,score,mouseEnter,0x11a24,20,event called attached,34.enable,
+MENU,20,47,OPT_SLD_SNDFX,score,mouseLeave,0x11a3e,24,event attached,,
+MENU,20,47,OPT_SLD_SNDFX,score,mouseUp,0x11a5e,56,event attached,,
+MENU,20,47,OPT_SLD_SNDFX,score,mouseUpOutSide,0x11aa2,56,attached,,
+MENU,20,47,OPT_SLD_SNDFX,score,mouseDown,0x11ae6,23,event attached,,
+MENU,21,48,OPT_BTN_NAV,score,beginSprite,0x11cd4,30,event attached,,
+MENU,21,48,OPT_BTN_NAV,score,Disable,0x11cfc,4,symbol attached,,32.BTN_NAV 33.SelectCheese 42.InitFrame 62.BTN_CLICK
+MENU,21,48,OPT_BTN_NAV,score,mouseEnter,0x11d04,27,event called attached,34.enable,
+MENU,21,48,OPT_BTN_NAV,score,mouseLeave,0x11d28,24,event attached,,
+MENU,21,48,OPT_BTN_NAV,score,mouseDown,0x11d48,36,event attached,,
+MENU,22,49,OPT_RCUL_BODY,score,beginSprite,0x11ec6,62,event attached,,
+MENU,22,49,OPT_RCUL_BODY,score,init,0x11f12,11,symbol attached,,42.InitFrame
+MENU,22,49,OPT_RCUL_BODY,score,default,0x11f24,35,symbol attached,,32.BTN_NAV 32.BTN_ROLLOFF 32.InitFrame
+MENU,22,49,OPT_RCUL_BODY,score,AX,0x11f52,13,symbol attached,,33.beginSprite
+MENU,22,49,OPT_RCUL_BODY,score,A1,0x11f64,13,symbol attached,,33.beginSprite
+MENU,22,49,OPT_RCUL_BODY,score,A2,0x11f76,13,symbol attached,,33.beginSprite
+MENU,22,49,OPT_RCUL_BODY,score,A3,0x11f88,13,symbol attached,,33.beginSprite
+MENU,22,49,OPT_RCUL_BODY,score,MX,0x11f9a,11,symbol attached,,33.BC_Talk 33.beginSprite
+MENU,22,49,OPT_RCUL_BODY,score,M1,0x11faa,11,symbol attached,,33.beginSprite
+MENU,22,49,OPT_RCUL_BODY,score,M2,0x11fba,11,symbol attached,,33.beginSprite
+MENU,23,50,OPT_RCUL_MOND,score,beginSprite,0x121f4,51,event attached,,
+MENU,23,50,OPT_RCUL_MOND,score,exitFrame,0x12232,114,event attached,,
+MENU,23,50,OPT_RCUL_MOND,score,stop,0x122be,12,symbol attached,,35.MX 35.WalkOut 35.default 49.MX 49.default
+MENU,23,50,OPT_RCUL_MOND,score,open,0x122ce,19,symbol attached,,35.M1 49.M1
+MENU,23,50,OPT_RCUL_MOND,score,Talk,0x122e6,37,symbol attached,,35.M2 49.M2
+MENU,24,51,OPT_RCUL_OOG,score,beginSprite,0x1247c,77,event not-attached,,
+MENU,24,51,OPT_RCUL_OOG,score,exitFrame,0x124d4,111,event not-attached,,
+MENU,24,51,OPT_RCUL_OOG,score,stop,0x1255a,12,symbol not-attached,,35.MX 35.WalkOut 35.default 49.MX 49.default
+MENU,24,51,OPT_RCUL_OOG,score,Start,0x1256c,45,symbol not-attached,,35.default 35.exitFrame 49.init
+MENU,25,62,FRAME_END,score,beginSprite,0x126e2,184,event attached,,
+MENU,25,62,FRAME_END,score,endSprite,0x127b8,5,event attached,,
+MENU,25,62,FRAME_END,score,exitFrame,0x127c2,42,event attached,,
+MENU,25,62,FRAME_END,score,idle,0x127f8,101,event attached,,
+MENU,25,62,FRAME_END,score,InitFrame,0x12872,1,symbol attached,,23.beginSprite
+MENU,25,62,FRAME_END,score,BTN_CLICK,0x1287a,144,symbol attached,,28.mouseDown
+MENU,25,62,FRAME_END,score,addChannel,0x12928,17,symbol attached,,28.beginSprite 34.beginSprite 35.beginSprite 43.beginSprite 44.beginSprite 45.beginSprite 46.beginSprite 47.beginSprite 48.beginSprite 49.beginSprite
+MENU,25,62,FRAME_END,score,FS_QUIT,0x12946,35,symbol attached,,4.beginSprite 62.BTN_CLICK
+MENU,25,62,FRAME_END,score,FS_back,0x1297a,40,symbol attached,,62.BTN_CLICK
+GM01,1,2,Movie,movie,prepareMovie,0x14a4e,20,event,,
+GM01,1,2,Movie,movie,stopMovie,0x14a68,7,event,,
+GM01,2,22,Handlers,movie,getScriptName,0x14b62,86,UNREFERENCED,,
+GM01,2,22,Handlers,movie,showBehaviors,0x14bc6,80,UNREFERENCED,,
+GM01,2,22,Handlers,movie,makeRandomList_1,0x14c26,126,UNREFERENCED,,
+GM01,2,22,Handlers,movie,ShuffleList,0x14cbe,164,UNREFERENCED,,
+GM01,3,23,FileIO_Handlers,movie,readTextFile,0x14ee0,49,called,32.beginSprite,
+GM01,4,24,List_Handlers,movie,ShuffleList,0x14fc8,204,UNREFERENCED,,
+GM01,5,25,RandomIndexUnit,parent,new,0x1514e,27,event called constructor,2.prepareMovie 23.readTextFile 32.beginSprite,
+GM01,5,25,RandomIndexUnit,parent,add,0x15174,93,called,22.ShuffleList 22.makeRandomList_1 24.ShuffleList 25.add 25.shuffle 32.addChannel 32.beginSprite 32.initGame 33.beginSprite 39.setData,
+GM01,5,25,RandomIndexUnit,parent,get,0x151e8,135,called,32.BC_WalkIn 32.RC_Talk_Right 32.RC_Talk_Wrong,
+GM01,5,25,RandomIndexUnit,parent,shuffle,0x1528e,115,called,25.add 25.get,
+GM01,6,26,Class_Cursor,parent,new,0x15434,19,event called constructor,2.prepareMovie 23.readTextFile 32.beginSprite,
+GM01,6,26,Class_Cursor,parent,setState_Default,0x1544e,9,called,27.mouseDown 27.mouseLeave 40.Disable 40.mouseDown 40.mouseLeave,
+GM01,6,26,Class_Cursor,parent,setState_Active,0x1545c,12,called,27.mouseEnter 40.enable 40.mouseEnter,
+GM01,6,26,Class_Cursor,parent,setState_Select,0x1546c,12,UNREFERENCED,,
+GM01,7,27,BTN_BACK,score,beginSprite,0x1558c,45,event attached,,
+GM01,7,27,BTN_BACK,score,exitFrame,0x155c4,92,event attached,,
+GM01,7,27,BTN_BACK,score,startflash,0x15634,9,symbol attached,,32.SelectCheese 33.S1
+GM01,7,27,BTN_BACK,score,stopFlash,0x15644,12,symbol attached,,32.SelectRight_Done 33.SX 33.halt
+GM01,7,27,BTN_BACK,score,enable,0x15656,5,symbol attached,,32.Game_Play 32.SelectRight_Done 32.SelectWrong_Done
+GM01,7,27,BTN_BACK,score,mouseEnter,0x15662,27,event attached,,
+GM01,7,27,BTN_BACK,score,mouseLeave,0x15686,24,event attached,,
+GM01,7,27,BTN_BACK,score,mouseDown,0x156a6,31,event attached,,
+GM01,8,28,Init,score,beginSprite,0x158b4,8,event attached,,
+GM01,9,32,FE01_FRAME,score,endSprite,0x1594e,11,event attached,,
+GM01,9,32,FE01_FRAME,score,beginSprite,0x1595e,551,event attached,,
+GM01,9,32,FE01_FRAME,score,exitFrame,0x15bf4,150,event attached,,
+GM01,9,32,FE01_FRAME,score,EventDone,0x15cae,8,symbol attached,,33.exitFrame 36.exitFrame 40.exitFrame 42.exitFrame
+GM01,9,32,FE01_FRAME,score,idle,0x15cbc,101,event attached,,
+GM01,9,32,FE01_FRAME,score,CP_Init,0x15d36,143,called attached,32.BC_Talk 32.HOERA_2 32.RCUL_OFF 32.RCUL_Talk1 32.RCUL_Talk2 32.RCUL_Talk3 32.RCUL_Talk4 32.RCUL_Talk5 32.RC_Talk_Right 32.RC_Talk_Wrong,
+GM01,9,32,FE01_FRAME,score,CP_Passed,0x15de8,71,called attached,32.exitFrame,
+GM01,9,32,FE01_FRAME,score,InitFrame,0x15e44,35,symbol attached,,28.beginSprite
+GM01,9,32,FE01_FRAME,score,initGame,0x15e70,260,called attached,32.InitFrame,
+GM01,9,32,FE01_FRAME,score,RCUL_WalkIn,0x15fa2,38,symbol attached,,32.initGame
+GM01,9,32,FE01_FRAME,score,RCUL_OFF,0x15fd2,24,symbol attached,,32.RCUL_WalkIn
+GM01,9,32,FE01_FRAME,score,RCUL_Talk1,0x15ff6,24,symbol attached,,32.RCUL_WalkIn
+GM01,9,32,FE01_FRAME,score,RCUL_Talk2,0x1601a,20,symbol attached,,32.RCUL_Talk1
+GM01,9,32,FE01_FRAME,score,RCUL_CheeseTurnIn,0x1603a,24,symbol attached,,32.RCUL_Talk2
+GM01,9,32,FE01_FRAME,score,RCUL_Talk3,0x1605c,35,symbol attached,,32.RCUL_CheeseTurnIn
+GM01,9,32,FE01_FRAME,score,RCUL_CheeseTurnBack,0x1608c,24,symbol attached,,32.RCUL_Talk3
+GM01,9,32,FE01_FRAME,score,RCUL_Talk4,0x160ae,20,symbol attached,,32.RCUL_CheeseTurnBack
+GM01,9,32,FE01_FRAME,score,RCUL_Talk5,0x160ce,20,symbol attached,,32.RCUL_Talk4
+GM01,9,32,FE01_FRAME,score,Game_Play,0x160ee,47,symbol attached,,32.RCUL_OFF 32.RCUL_Talk5
+GM01,9,32,FE01_FRAME,score,SelectCheese,0x1612a,157,symbol attached,,40.mouseDown
+GM01,9,32,FE01_FRAME,score,HideCheese1,0x161ee,33,symbol attached,,32.BC_WalkOut 32.RC_Talk_Wrong
+GM01,9,32,FE01_FRAME,score,HideCheese2,0x1621a,37,symbol attached,,32.HideCheese1
+GM01,9,32,FE01_FRAME,score,ShowBothCheese_Done,0x1624c,33,symbol attached,,32.SelectCheese
+GM01,9,32,FE01_FRAME,score,RC_Talk_Right,0x16278,37,symbol attached,,32.ShowBothCheese_Done
+GM01,9,32,FE01_FRAME,score,RC_Talk_Wrong,0x162ae,38,symbol attached,,32.ShowBothCheese_Done
+GM01,9,32,FE01_FRAME,score,SelectWrong_Done,0x162e4,53,symbol attached,,32.HideCheese2
+GM01,9,32,FE01_FRAME,score,SelectRight_Done,0x16328,112,symbol attached,,32.HideCheese2
+GM01,9,32,FE01_FRAME,score,BC_WalkIn,0x163b0,54,symbol attached,,32.RC_Talk_Right
+GM01,9,32,FE01_FRAME,score,BC_Talk,0x163f2,103,symbol attached,,32.BC_WalkIn
+GM01,9,32,FE01_FRAME,score,BC_WalkOut,0x16472,18,symbol attached,,32.BC_Talk
+GM01,9,32,FE01_FRAME,score,BTN_BACK,0x1648c,163,symbol attached,,27.beginSprite 27.mouseDown 32.addChannel
+GM01,9,32,FE01_FRAME,score,GO_MENU,0x1654a,9,symbol attached,,32.BTN_BACK 32.HOERA_4
+GM01,9,32,FE01_FRAME,score,fadeOut,0x1655a,61,symbol attached,,32.GO_MENU
+GM01,9,32,FE01_FRAME,score,HOERA_INIT,0x165aa,20,called attached,32.SelectRight_Done,
+GM01,9,32,FE01_FRAME,score,HOERA_INIT2,0x165c8,20,symbol attached,,32.HOERA_INIT
+GM01,9,32,FE01_FRAME,score,HOERA_2,0x165e6,26,symbol attached,,32.HOERA_INIT2
+GM01,9,32,FE01_FRAME,score,HOERA_3,0x1660c,18,symbol attached,,32.HOERA_2
+GM01,9,32,FE01_FRAME,score,HOERA_4,0x16626,5,symbol attached,,32.HOERA_3
+GM01,9,32,FE01_FRAME,score,addChannel,0x16632,119,symbol attached,,27.beginSprite 33.beginSprite 36.beginSprite 39.beginSprite 40.beginSprite 41.beginSprite 42.beginSprite
+GM01,10,33,FE01_RCUL_BODY,score,beginSprite,0x170fa,276,event attached,,
+GM01,10,33,FE01_RCUL_BODY,score,endSprite,0x17240,22,event attached,,
+GM01,10,33,FE01_RCUL_BODY,score,exitFrame,0x1725e,560,event attached,,
+GM01,10,33,FE01_RCUL_BODY,score,default,0x174da,155,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,WalkIn,0x1758c,9,symbol attached,,32.BC_WalkIn 32.HOERA_INIT2 32.RCUL_WalkIn
+GM01,10,33,FE01_RCUL_BODY,score,WalkOut,0x1759c,24,symbol attached,,32.BC_WalkOut 32.HOERA_3 32.HOERA_INIT
+GM01,10,33,FE01_RCUL_BODY,score,halt,0x175bc,37,symbol attached,,32.BTN_BACK
+GM01,10,33,FE01_RCUL_BODY,score,AX,0x175e8,13,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,A1,0x175fa,13,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,A2,0x1760c,13,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,A3,0x1761e,13,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,A4,0x17630,13,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,A5,0x17642,13,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,A6,0x17654,13,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,B1,0x17666,12,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,BX,0x17678,18,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,S1,0x1768e,10,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,SX,0x1769c,10,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,MX,0x176aa,13,symbol attached,,32.BC_Talk
+GM01,10,33,FE01_RCUL_BODY,score,M1,0x176bc,13,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,M2,0x176ce,13,attached,,
+GM01,10,33,FE01_RCUL_BODY,score,setBTN_Channel,0x176e0,6,symbol attached,,32.InitFrame
+GM01,11,34,FE01_RCUL_MOND,score,beginSprite,0x17b8e,51,event attached,,
+GM01,11,34,FE01_RCUL_MOND,score,exitFrame,0x17bcc,114,event attached,,
+GM01,11,34,FE01_RCUL_MOND,score,stop,0x17c58,12,symbol attached,,33.MX 33.WalkOut 33.halt 36.MX 36.WalkOut 36.halt 42.WalkOut 42.halt
+GM01,11,34,FE01_RCUL_MOND,score,open,0x17c68,19,symbol attached,,33.M1 36.M1
+GM01,11,34,FE01_RCUL_MOND,score,Talk,0x17c80,37,symbol attached,,33.M2 36.M2
+GM01,12,35,FE01_RCUL_OOG,score,beginSprite,0x17e16,77,event attached,,
+GM01,12,35,FE01_RCUL_OOG,score,exitFrame,0x17e6e,111,event attached,,
+GM01,12,35,FE01_RCUL_OOG,score,stop,0x17ef4,12,symbol attached,,33.MX 33.WalkOut 33.halt 36.MX 36.WalkOut 36.halt 42.WalkOut 42.halt
+GM01,12,35,FE01_RCUL_OOG,score,Start,0x17f06,45,symbol attached,,33.default 33.exitFrame 36.exitFrame 42.exitFrame
+GM01,13,36,FE01_BC_BODY,score,beginSprite,0x1807c,210,event attached,,
+GM01,13,36,FE01_BC_BODY,score,endSprite,0x18172,22,event attached,,
+GM01,13,36,FE01_BC_BODY,score,exitFrame,0x18190,422,event attached,,
+GM01,13,36,FE01_BC_BODY,score,WalkIn,0x18378,12,symbol attached,,32.BC_WalkIn 32.HOERA_INIT2 32.RCUL_WalkIn
+GM01,13,36,FE01_BC_BODY,score,WalkOut,0x1838c,22,symbol attached,,32.BC_WalkOut 32.HOERA_3 32.HOERA_INIT
+GM01,13,36,FE01_BC_BODY,score,halt,0x183ac,24,symbol attached,,32.BTN_BACK
+GM01,13,36,FE01_BC_BODY,score,setData,0x183cc,266,symbol attached,,32.BC_WalkIn 32.InitFrame
+GM01,13,36,FE01_BC_BODY,score,c,0x18504,11,attached,,
+GM01,13,36,FE01_BC_BODY,score,M1,0x18514,11,attached,,
+GM01,13,36,FE01_BC_BODY,score,M2,0x18524,11,attached,,
+GM01,13,36,FE01_BC_BODY,score,MX,0x18534,11,symbol attached,,32.BC_Talk
+GM01,14,37,FE01_BC_MOND,score,beginSprite,0x18902,43,event attached,,
+GM01,14,37,FE01_BC_MOND,score,exitFrame,0x18936,109,event attached,,
+GM01,14,37,FE01_BC_MOND,score,setMem,0x189bc,9,symbol attached,,36.exitFrame
+GM01,14,37,FE01_BC_MOND,score,stop,0x189ca,12,symbol attached,,33.MX 33.WalkOut 33.halt 36.MX 36.WalkOut 36.halt 42.WalkOut 42.halt
+GM01,14,37,FE01_BC_MOND,score,open,0x189da,19,symbol attached,,33.M1 36.M1
+GM01,14,37,FE01_BC_MOND,score,Talk,0x189f2,36,symbol attached,,33.M2 36.M2
+GM01,15,38,FE01_BC_OOG,score,beginSprite,0x18bae,59,event attached,,
+GM01,15,38,FE01_BC_OOG,score,exitFrame,0x18bf2,106,event attached,,
+GM01,15,38,FE01_BC_OOG,score,stop,0x18c72,12,symbol attached,,33.MX 33.WalkOut 33.halt 36.MX 36.WalkOut 36.halt 42.WalkOut 42.halt
+GM01,15,38,FE01_BC_OOG,score,Start,0x18c82,52,symbol attached,,33.default 33.exitFrame 36.exitFrame 42.exitFrame
+GM01,16,39,FE01_BC_CONT,score,beginSprite,0x18dfc,27,event attached,,
+GM01,16,39,FE01_BC_CONT,score,update,0x18e20,133,symbol attached,,36.c
+GM01,16,39,FE01_BC_CONT,score,hide,0x18ec6,33,called symbol attached,39.update,32.HideCheese1 32.HideCheese2 32.RCUL_CheeseTurnBack 36.exitFrame
+GM01,16,39,FE01_BC_CONT,score,setAnim,0x18ef2,28,symbol attached,,32.BC_Talk
+GM01,16,39,FE01_BC_CONT,score,setLoc,0x18f18,5,symbol attached,,32.BC_Talk
+GM01,16,39,FE01_BC_CONT,score,setData,0x18f26,569,symbol attached,,32.BC_WalkIn 32.InitFrame
+GM01,17,40,FE01_KS,score,beginSprite,0x19312,177,event attached,,
+GM01,17,40,FE01_KS,score,endSprite,0x193e2,22,event attached,,
+GM01,17,40,FE01_KS,score,exitFrame,0x19400,417,event attached,,
+GM01,17,40,FE01_KS,score,enable,0x195dc,32,symbol attached,,32.Game_Play 32.SelectRight_Done 32.SelectWrong_Done
+GM01,17,40,FE01_KS,score,Disable,0x19602,29,symbol attached,,32.SelectCheese
+GM01,17,40,FE01_KS,score,mouseEnter,0x19626,16,event attached,,
+GM01,17,40,FE01_KS,score,mouseLeave,0x1963a,16,event attached,,
+GM01,17,40,FE01_KS,score,mouseDown,0x1964e,28,event attached,,
+GM01,17,40,FE01_KS,score,show,0x19670,10,symbol attached,,32.RCUL_CheeseTurnIn 32.SelectCheese
+GM01,17,40,FE01_KS,score,hide,0x1967e,10,called symbol attached,39.update,32.HideCheese1 32.HideCheese2 32.RCUL_CheeseTurnBack 36.exitFrame
+GM01,17,40,FE01_KS,score,remove,0x1968c,10,symbol attached,,32.HideCheese1 32.HideCheese2
+GM01,17,40,FE01_KS,score,place,0x1969a,25,symbol attached,,32.initGame
+GM01,17,40,FE01_KS,score,reset,0x196b8,113,symbol attached,,32.initGame
+GM01,17,40,FE01_KS,score,halt,0x19738,4,symbol attached,,32.BTN_BACK
+GM01,17,40,FE01_KS,score,callBackOn,0x19740,6,symbol attached,,32.RCUL_CheeseTurnBack 32.RCUL_CheeseTurnIn 32.SelectCheese
+GM01,18,41,FE01_SCORE,score,beginSprite,0x19aac,30,event attached,,
+GM01,18,41,FE01_SCORE,score,exitFrame,0x19ad6,67,event attached,,
+GM01,18,41,FE01_SCORE,score,startflash,0x19b2a,9,symbol attached,,32.SelectCheese 33.S1
+GM01,18,41,FE01_SCORE,score,stopFlash,0x19b3a,15,symbol attached,,32.SelectRight_Done 33.SX 33.halt
+GM01,18,41,FE01_SCORE,score,setOFF,0x19b50,9,attached,,
+GM01,18,41,FE01_SCORE,score,halt,0x19b60,4,symbol attached,,32.BTN_BACK
+GM01,19,42,FE01_EC_BODY,score,beginSprite,0x19cf2,122,event attached,,
+GM01,19,42,FE01_EC_BODY,score,endSprite,0x19d86,22,event attached,,
+GM01,19,42,FE01_EC_BODY,score,exitFrame,0x19da4,520,event attached,,
+GM01,19,42,FE01_EC_BODY,score,WalkIn,0x19fec,12,symbol attached,,32.BC_WalkIn 32.HOERA_INIT2 32.RCUL_WalkIn
+GM01,19,42,FE01_EC_BODY,score,WalkOut,0x19ffe,48,symbol attached,,32.BC_WalkOut 32.HOERA_3 32.HOERA_INIT
+GM01,19,42,FE01_EC_BODY,score,halt,0x1a03a,40,symbol attached,,32.BTN_BACK
+GM01,20,43,FE01_EC_OOG,score,beginSprite,0x1a26c,77,event attached,,
+GM01,20,43,FE01_EC_OOG,score,exitFrame,0x1a2c4,111,event attached,,
+GM01,20,43,FE01_EC_OOG,score,stop,0x1a34a,12,symbol attached,,33.MX 33.WalkOut 33.halt 36.MX 36.WalkOut 36.halt 42.WalkOut 42.halt
+GM01,20,43,FE01_EC_OOG,score,Start,0x1a35c,45,symbol attached,,33.default 33.exitFrame 36.exitFrame 42.exitFrame
+GM02,1,2,Movie,movie,prepareMovie,0x21178,20,event,,
+GM02,1,2,Movie,movie,stopMovie,0x21192,7,event,,
+GM02,2,4,FE02_FRAME,score,endSprite,0x2128c,11,event attached,,
+GM02,2,4,FE02_FRAME,score,beginSprite,0x2129c,738,event attached,,
+GM02,2,4,FE02_FRAME,score,idle,0x21600,101,event attached,,
+GM02,2,4,FE02_FRAME,score,CP_Init,0x2167c,143,called attached,4.BC_TalkLetter 4.BC_TalkSZ 4.BC_TalkW1 4.BC_TalkW2 4.FC_TalkResult 4.HOERA_2 4.RCUL_OFF 4.RCUL_Speak1 4.RCUL_Speak2 4.RCUL_Speak3 4.RCUL_Speak4,
+GM02,2,4,FE02_FRAME,score,CP_Passed,0x2172e,71,called attached,4.exitFrame,
+GM02,2,4,FE02_FRAME,score,exitFrame,0x2178a,148,event attached,,
+GM02,2,4,FE02_FRAME,score,EventDone,0x21842,8,symbol attached,,161.exitFrame 241.exitFrame 321.exitFrame 45.exitFrame 51.exitFrame 91.exitFrame
+GM02,2,4,FE02_FRAME,score,InitFrame,0x21850,25,symbol attached,,10.beginSprite
+GM02,2,4,FE02_FRAME,score,LB_NewWord,0x21872,165,symbol attached,,4.InitFrame 4.endGame
+GM02,2,4,FE02_FRAME,score,LB_NewWordDone,0x21940,9,symbol attached,,4.LB_NewWord
+GM02,2,4,FE02_FRAME,score,FC_GoIn,0x21950,605,symbol attached,,4.FC_GoOut_Done 4.LB_NewWordDone
+GM02,2,4,FE02_FRAME,score,FC_GoIn_Done,0x21bf8,79,symbol attached,,4.FC_GoIn
+GM02,2,4,FE02_FRAME,score,RCUL_WalkIn,0x21c5c,16,symbol attached,,4.FC_GoIn_Done
+GM02,2,4,FE02_FRAME,score,RCUL_WalkIn_Done,0x21c74,31,symbol attached,,4.RCUL_WalkIn
+GM02,2,4,FE02_FRAME,score,RCUL_OFF,0x21c9e,24,symbol attached,,4.RCUL_WalkIn_Done
+GM02,2,4,FE02_FRAME,score,RCUL_Speak1,0x21cc2,24,symbol attached,,4.RCUL_WalkIn_Done
+GM02,2,4,FE02_FRAME,score,RCUL_Speak2,0x21ce6,20,symbol attached,,4.RCUL_Speak1
+GM02,2,4,FE02_FRAME,score,RCUL_Speak3,0x21d06,20,symbol attached,,4.RCUL_Speak2
+GM02,2,4,FE02_FRAME,score,RCUL_Speak4,0x21d26,20,symbol attached,,4.RCUL_Speak3
+GM02,2,4,FE02_FRAME,score,RCUL_Speak4_Done,0x21d46,5,symbol attached,,4.RCUL_Speak4
+GM02,2,4,FE02_FRAME,score,RCUL_WalkOut,0x21d52,16,symbol attached,,4.RCUL_OFF 4.RCUL_Speak4_Done
+GM02,2,4,FE02_FRAME,score,RCUL_WalkOutDone,0x21d6a,52,symbol attached,,4.RCUL_WalkOut
+GM02,2,4,FE02_FRAME,score,FL_Fall,0x21dac,120,symbol attached,,4.FC_GoIn_Done 4.RCUL_WalkOutDone
+GM02,2,4,FE02_FRAME,score,FL_Fall_Done,0x21e38,77,symbol attached,,4.FL_Fall
+GM02,2,4,FE02_FRAME,score,FL_Plof_Done,0x21e96,9,symbol attached,,4.FL_Fall_Done 4.FL_Plof_Selected_Right 4.FL_Plof_Selected_Wrong
+GM02,2,4,FE02_FRAME,score,FL_Select,0x21ea8,179,symbol attached,,51.mouseDown
+GM02,2,4,FE02_FRAME,score,SNDFX_WINLOOSE,0x21f82,30,symbol attached,,4.FL_Select
+GM02,2,4,FE02_FRAME,score,FC_TalkResult,0x21faa,150,symbol attached,,4.SNDFX_WINLOOSE
+GM02,2,4,FE02_FRAME,score,FC_TalkResult_Done,0x22066,18,symbol attached,,4.FC_TalkResult
+GM02,2,4,FE02_FRAME,score,FL_Plof_Selected_Wrong,0x2207e,32,symbol attached,,4.FC_TalkResult_Done
+GM02,2,4,FE02_FRAME,score,FL_Plof_Selected_Right,0x220a8,42,symbol attached,,4.FC_TalkResult_Done
+GM02,2,4,FE02_FRAME,score,FC_GoOut,0x220de,77,symbol attached,,4.FL_Plof_Done
+GM02,2,4,FE02_FRAME,score,FC_GoOut_Done,0x2213a,29,symbol attached,,4.FC_GoOut
+GM02,2,4,FE02_FRAME,score,BC_GoIn,0x22164,82,symbol attached,,4.FC_GoOut_Done
+GM02,2,4,FE02_FRAME,score,BC_TalkSZ,0x221c8,46,symbol attached,,4.BC_GoIn
+GM02,2,4,FE02_FRAME,score,BC_TalkW1,0x22206,41,symbol attached,,4.BC_TalkSZ
+GM02,2,4,FE02_FRAME,score,BC_TalkW1_Done,0x2223e,35,symbol attached,,4.BC_TalkW1
+GM02,2,4,FE02_FRAME,score,BC_TalkLetter,0x2226e,154,symbol attached,,4.BC_TalkLetter_Done 4.BC_TalkW1_Done
+GM02,2,4,FE02_FRAME,score,BC_TalkLetter_Done,0x22322,26,symbol attached,,4.BC_TalkLetter
+GM02,2,4,FE02_FRAME,score,BC_TalkLastLetter_Done,0x22346,26,symbol attached,,4.BC_TalkLetter
+GM02,2,4,FE02_FRAME,score,BC_TalkW2,0x2236a,52,symbol attached,,4.BC_TalkLastLetter_Done
+GM02,2,4,FE02_FRAME,score,BC_TalkW2_Done,0x223ac,17,symbol attached,,4.BC_TalkW2
+GM02,2,4,FE02_FRAME,score,BC_PlayAnim,0x223c6,9,symbol attached,,4.BC_TalkW2_Done
+GM02,2,4,FE02_FRAME,score,BC_GoOut,0x223d6,16,symbol attached,,4.BC_PlayAnim
+GM02,2,4,FE02_FRAME,score,LB_Remove,0x223ee,17,symbol attached,,4.BC_GoOut
+GM02,2,4,FE02_FRAME,score,endGame,0x22408,51,symbol attached,,4.LB_Remove
+GM02,2,4,FE02_FRAME,score,HOERA_INIT,0x2244c,17,called attached,4.endGame,
+GM02,2,4,FE02_FRAME,score,HOERA_2,0x22466,26,symbol attached,,4.HOERA_INIT
+GM02,2,4,FE02_FRAME,score,HOERA_3,0x2248c,17,symbol attached,,4.HOERA_2
+GM02,2,4,FE02_FRAME,score,HOERA_4,0x224a6,5,symbol attached,,4.HOERA_3
+GM02,2,4,FE02_FRAME,score,BTN_BACK,0x224b2,215,symbol attached,,31.beginSprite 31.mouseDown 4.addChannel
+GM02,2,4,FE02_FRAME,score,GO_MENU,0x225a8,95,symbol attached,,4.BTN_BACK 4.HOERA_4
+GM02,2,4,FE02_FRAME,score,fadeOut,0x22614,64,symbol attached,,4.GO_MENU
+GM02,2,4,FE02_FRAME,score,addChannel,0x22666,174,symbol attached,,161.beginSprite 162.beginSprite 241.beginSprite 31.beginSprite 321.beginSprite 45.beginSprite 51.beginSprite 580.beginSprite 91.beginSprite
+GM02,3,5,ContentHandlers,movie,getWordDataList,0x233dc,2776,called,4.beginSprite,
+GM02,4,10,Init,score,beginSprite,0x24968,8,event attached,,
+GM02,5,11,Handlers,movie,getLetterList,0x24a02,60,called,4.LB_NewWord,
+GM02,5,11,Handlers,movie,getLetterListNotInWord,0x24a50,90,called,4.LB_NewWord,
+GM02,5,11,Handlers,movie,ShuffleList,0x24aba,210,called,4.FC_GoIn 4.LB_NewWord 4.beginSprite,
+GM02,6,12,RandomIndexUnit,parent,new,0x24c9a,32,event called constructor,15.readTextFile 2.prepareMovie 4.beginSprite,
+GM02,6,12,RandomIndexUnit,parent,add,0x24cc4,99,called,11.ShuffleList 11.getLetterList 11.getLetterListNotInWord 12.add 12.shuffle 14.ShuffleList 161.beginSprite 4.FC_GoIn 4.LB_NewWord 4.addChannel 4.beginSprite 5.getWordDataList 51.beginSprite 91.beginSprite 91.setWord,
+GM02,6,12,RandomIndexUnit,parent,get,0x24d3e,148,called,4.BC_GoIn 4.BC_TalkSZ 4.FC_TalkResult,
+GM02,6,12,RandomIndexUnit,parent,shuffle,0x24df0,116,called,12.add 12.get,
+GM02,7,13,devcode,movie,setIMGMEMNAMES,0x24f96,64,UNREFERENCED,,
+GM02,8,14,List_Handlers,movie,ShuffleList,0x25084,210,called,4.FC_GoIn 4.LB_NewWord 4.beginSprite,
+GM02,9,15,FileIO_Handlers,movie,readTextFile,0x25210,54,called,4.beginSprite,
+GM02,10,18,FrameRate_System2,score,beginSprite,0x252fc,8,event not-attached,,
+GM02,10,18,FrameRate_System2,score,exitFrame,0x25308,24,event not-attached,,
+GM02,11,19,FrameRate_System1,score,beginSprite,0x25416,11,event not-attached,,
+GM02,11,19,FrameRate_System1,score,exitFrame,0x25426,48,event not-attached,,
+GM02,12,21,Class_Cursor,parent,new,0x25554,23,event called constructor,15.readTextFile 2.prepareMovie 4.beginSprite,
+GM02,12,21,Class_Cursor,parent,setState_Default,0x25572,11,called,31.mouseDown 31.mouseLeave 51.mouseDown 51.mouseLeave,
+GM02,12,21,Class_Cursor,parent,setState_Active,0x25582,14,called,31.mouseEnter 51.enable 51.mouseEnter,
+GM02,12,21,Class_Cursor,parent,setState_Select,0x25594,14,UNREFERENCED,,
+GM02,13,31,BTN_BACK,score,beginSprite,0x256b6,54,event attached,,
+GM02,13,31,BTN_BACK,score,exitFrame,0x256f6,104,event attached,,
+GM02,13,31,BTN_BACK,score,startflash,0x25772,10,symbol attached,,321.S1 4.FC_TalkResult
+GM02,13,31,BTN_BACK,score,stopFlash,0x25782,14,symbol attached,,321.SX 321.halt 4.endGame
+GM02,13,31,BTN_BACK,score,enable,0x25796,6,symbol attached,,4.FC_GoIn_Done 4.RCUL_WalkOutDone
+GM02,13,31,BTN_BACK,score,mouseEnter,0x257a2,31,event attached,,
+GM02,13,31,BTN_BACK,score,mouseLeave,0x257ca,28,event attached,,
+GM02,13,31,BTN_BACK,score,mouseDown,0x257ee,35,event attached,,
+GM02,14,45,FE02_EC_BODY,score,beginSprite,0x25a02,126,event attached,,
+GM02,14,45,FE02_EC_BODY,score,endSprite,0x25a9a,22,event attached,,
+GM02,14,45,FE02_EC_BODY,score,exitFrame,0x25ab8,568,event attached,,
+GM02,14,45,FE02_EC_BODY,score,WalkIn,0x25d30,13,symbol attached,,4.BC_GoIn 4.HOERA_INIT 4.RCUL_WalkIn
+GM02,14,45,FE02_EC_BODY,score,WalkOut,0x25d44,52,symbol attached,,4.BC_GoOut 4.HOERA_3 4.RCUL_WalkOut
+GM02,14,45,FE02_EC_BODY,score,halt,0x25d84,43,symbol attached,,4.BTN_BACK
+GM02,15,46,FE02_EC_OOG,score,beginSprite,0x25fba,81,event attached,,
+GM02,15,46,FE02_EC_OOG,score,exitFrame,0x26016,113,event attached,,
+GM02,15,46,FE02_EC_OOG,score,stop,0x2609e,14,symbol attached,,161.GoOut 161.MX 161.exitFrame 161.halt 241.MX 241.WalkOut 241.halt 321.MX 321.WalkOut 321.halt 45.WalkOut 45.halt
+GM02,15,46,FE02_EC_OOG,score,Start,0x260b2,45,symbol attached,,161.exitFrame 241.exitFrame 321.exitFrame 45.exitFrame
+GM02,16,51,Fles_Behavior,score,beginSprite,0x26228,245,event attached,,
+GM02,16,51,Fles_Behavior,score,exitFrame,0x26348,196,event attached,,
+GM02,16,51,Fles_Behavior,score,mouseEnter,0x26432,18,event attached,,
+GM02,16,51,Fles_Behavior,score,mouseLeave,0x26448,18,event attached,,
+GM02,16,51,Fles_Behavior,score,mouseDown,0x2645e,38,event attached,,
+GM02,16,51,Fles_Behavior,score,setSound,0x2648c,6,symbol attached,,4.FC_GoIn 4.FC_GoOut 4.FL_Fall 4.FL_Fall_Done 4.FL_Plof_Selected_Right 4.FL_Plof_Selected_Wrong 4.FL_Select
+GM02,16,51,Fles_Behavior,score,setCallBack,0x26496,6,symbol attached,,4.FC_GoIn 4.FC_GoOut 4.FL_Fall 4.FL_Fall_Done 4.FL_Plof_Selected_Right 4.FL_Plof_Selected_Wrong 4.FL_Select
+GM02,16,51,Fles_Behavior,score,halt,0x264a0,4,symbol attached,,4.BTN_BACK
+GM02,16,51,Fles_Behavior,score,Fall,0x264a8,23,symbol attached,,4.FL_Fall
+GM02,16,51,Fles_Behavior,score,Plof,0x264cc,39,symbol attached,,4.FL_Fall_Done 4.FL_Plof_Selected_Right 4.FL_Plof_Selected_Wrong 4.FL_Select
+GM02,16,51,Fles_Behavior,score,display,0x26502,21,symbol attached,,4.FC_GoIn_Done 4.LB_NewWord
+GM02,16,51,Fles_Behavior,score,setData,0x2651e,24,symbol attached,,4.BC_GoIn 4.FC_GoIn
+GM02,16,51,Fles_Behavior,score,enable,0x2653e,26,symbol attached,,4.FC_GoIn_Done 4.RCUL_WalkOutDone
+GM02,17,91,LetterBak_Main,score,beginSprite,0x2689a,338,event attached,,
+GM02,17,91,LetterBak_Main,score,exitFrame,0x26a28,429,event attached,,
+GM02,17,91,LetterBak_Main,score,display,0x26c10,10,symbol attached,,4.FC_GoIn_Done 4.LB_NewWord
+GM02,17,91,LetterBak_Main,score,setWord,0x26c20,73,symbol attached,,4.LB_NewWord
+GM02,17,91,LetterBak_Main,score,halt,0x26c80,4,symbol attached,,4.BTN_BACK
+GM02,17,91,LetterBak_Main,score,remove,0x26c8a,10,symbol attached,,4.LB_Remove
+GM02,17,91,LetterBak_Main,score,hide,0x26c9a,68,called attached,161.beginSprite 91.beginSprite,
+GM02,17,91,LetterBak_Main,score,placeFles,0x26cec,123,symbol attached,,4.FL_Plof_Selected_Right
+GM02,17,91,LetterBak_Main,score,hilite,0x26d84,189,symbol attached,,241.c
+GM02,18,161,FC_BODY,score,beginSprite,0x270c6,368,event attached,,
+GM02,18,161,FC_BODY,score,exitFrame,0x27266,524,event attached,,
+GM02,18,161,FC_BODY,score,halt,0x274b0,34,symbol attached,,4.BTN_BACK
+GM02,18,161,FC_BODY,score,setSound,0x274d8,6,symbol attached,,4.FC_GoIn 4.FC_GoOut 4.FL_Fall 4.FL_Fall_Done 4.FL_Plof_Selected_Right 4.FL_Plof_Selected_Wrong 4.FL_Select
+GM02,18,161,FC_BODY,score,setCallBack,0x274e2,6,symbol attached,,4.FC_GoIn 4.FC_GoOut 4.FL_Fall 4.FL_Fall_Done 4.FL_Plof_Selected_Right 4.FL_Plof_Selected_Wrong 4.FL_Select
+GM02,18,161,FC_BODY,score,GoIn,0x274ec,35,symbol attached,,4.FC_GoIn
+GM02,18,161,FC_BODY,score,GoOut,0x27520,51,symbol attached,,4.FC_GoOut
+GM02,18,161,FC_BODY,score,HandsOpen,0x27564,52,symbol attached,,4.FL_Fall
+GM02,18,161,FC_BODY,score,leave,0x275a2,10,attached,,
+GM02,18,161,FC_BODY,score,hide,0x275b2,46,called attached,161.beginSprite 91.beginSprite,
+GM02,18,161,FC_BODY,score,setData,0x275ea,101,symbol attached,,4.BC_GoIn 4.FC_GoIn
+GM02,18,161,FC_BODY,score,MX,0x27662,15,symbol attached,,161.setData 241.setData 4.BC_GoIn 4.BC_TalkLastLetter_Done 4.BC_TalkLetter_Done 4.BC_TalkW1_Done 4.BC_TalkW2_Done 4.FC_GoIn
+GM02,18,161,FC_BODY,score,M1,0x27676,15,symbol attached,,4.BC_TalkLetter 4.BC_TalkW1 4.BC_TalkW2
+GM02,18,161,FC_BODY,score,M2,0x2768a,15,attached,,
+GM02,19,162,FC_MOND,score,beginSprite,0x27a64,58,event attached,,
+GM02,19,162,FC_MOND,score,exitFrame,0x27aa8,120,event attached,,
+GM02,19,162,FC_MOND,score,setMem,0x27b3a,11,symbol attached,,161.exitFrame 241.exitFrame
+GM02,19,162,FC_MOND,score,stop,0x27b4a,14,symbol attached,,161.GoOut 161.MX 161.exitFrame 161.halt 241.MX 241.WalkOut 241.halt 321.MX 321.WalkOut 321.halt 45.WalkOut 45.halt
+GM02,19,162,FC_MOND,score,open,0x27b5c,21,symbol attached,,161.M1 241.M1 321.M1
+GM02,19,162,FC_MOND,score,Talk,0x27b76,37,symbol attached,,161.M2 241.M2 321.M2
+GM02,20,163,FC_OOG,score,beginSprite,0x27d36,103,event attached,,
+GM02,20,163,FC_OOG,score,exitFrame,0x27da6,130,event attached,,
+GM02,20,163,FC_OOG,score,Start,0x27e44,36,symbol attached,,161.exitFrame 241.exitFrame 321.exitFrame 45.exitFrame
+GM02,20,163,FC_OOG,score,stop,0x27e72,15,symbol attached,,161.GoOut 161.MX 161.exitFrame 161.halt 241.MX 241.WalkOut 241.halt 321.MX 321.WalkOut 321.halt 45.WalkOut 45.halt
+GM02,21,241,BC_BODY,score,beginSprite,0x27fc6,61,event attached,,
+GM02,21,241,BC_BODY,score,exitFrame,0x28010,668,event attached,,
+GM02,21,241,BC_BODY,score,WalkIn,0x28304,13,symbol attached,,4.BC_GoIn 4.HOERA_INIT 4.RCUL_WalkIn
+GM02,21,241,BC_BODY,score,WalkOut,0x28318,27,symbol attached,,4.BC_GoOut 4.HOERA_3 4.RCUL_WalkOut
+GM02,21,241,BC_BODY,score,halt,0x2833a,34,symbol attached,,4.BTN_BACK
+GM02,21,241,BC_BODY,score,setData,0x28362,230,symbol attached,,4.BC_GoIn 4.FC_GoIn
+GM02,21,241,BC_BODY,score,setLB_Channel,0x2846e,5,symbol attached,,4.InitFrame
+GM02,21,241,BC_BODY,score,c,0x2847c,10,symbol attached,,4.BC_TalkLastLetter_Done 4.BC_TalkLetter 4.BC_TalkLetter_Done 4.BC_TalkW2
+GM02,21,241,BC_BODY,score,MX,0x2848a,17,symbol attached,,161.setData 241.setData 4.BC_GoIn 4.BC_TalkLastLetter_Done 4.BC_TalkLetter_Done 4.BC_TalkW1_Done 4.BC_TalkW2_Done 4.FC_GoIn
+GM02,21,241,BC_BODY,score,M1,0x284a0,17,symbol attached,,4.BC_TalkLetter 4.BC_TalkW1 4.BC_TalkW2
+GM02,21,241,BC_BODY,score,M2,0x284b6,17,attached,,
+GM02,22,242,BC_MOND,score,beginSprite,0x287d4,45,event attached,,
+GM02,22,242,BC_MOND,score,exitFrame,0x2880a,116,event attached,,
+GM02,22,242,BC_MOND,score,setMem,0x28896,11,symbol attached,,161.exitFrame 241.exitFrame
+GM02,22,242,BC_MOND,score,stop,0x288a6,14,symbol attached,,161.GoOut 161.MX 161.exitFrame 161.halt 241.MX 241.WalkOut 241.halt 321.MX 321.WalkOut 321.halt 45.WalkOut 45.halt
+GM02,22,242,BC_MOND,score,open,0x288b8,21,symbol attached,,161.M1 241.M1 321.M1
+GM02,22,242,BC_MOND,score,Talk,0x288d2,37,symbol attached,,161.M2 241.M2 321.M2
+GM02,23,243,BC_OOG,score,beginSprite,0x28a90,61,event attached,,
+GM02,23,243,BC_OOG,score,exitFrame,0x28ad6,113,event attached,,
+GM02,23,243,BC_OOG,score,stop,0x28b5e,14,symbol attached,,161.GoOut 161.MX 161.exitFrame 161.halt 241.MX 241.WalkOut 241.halt 321.MX 321.WalkOut 321.halt 45.WalkOut 45.halt
+GM02,23,243,BC_OOG,score,Start,0x28b70,55,symbol attached,,161.exitFrame 241.exitFrame 321.exitFrame 45.exitFrame
+GM02,24,321,RCUL_BODY,score,beginSprite,0x28cee,182,event attached,,
+GM02,24,321,RCUL_BODY,score,endSprite,0x28dc4,22,event attached,,
+GM02,24,321,RCUL_BODY,score,exitFrame,0x28de2,464,event attached,,
+GM02,24,321,RCUL_BODY,score,WalkIn,0x28ff0,10,symbol attached,,4.BC_GoIn 4.HOERA_INIT 4.RCUL_WalkIn
+GM02,24,321,RCUL_BODY,score,WalkOut,0x28ffe,23,symbol attached,,4.BC_GoOut 4.HOERA_3 4.RCUL_WalkOut
+GM02,24,321,RCUL_BODY,score,halt,0x2901c,40,symbol attached,,4.BTN_BACK
+GM02,24,321,RCUL_BODY,score,A1,0x2904a,17,attached,,
+GM02,24,321,RCUL_BODY,score,A2,0x29060,17,attached,,
+GM02,24,321,RCUL_BODY,score,A3,0x29076,17,attached,,
+GM02,24,321,RCUL_BODY,score,A4,0x2908c,17,attached,,
+GM02,24,321,RCUL_BODY,score,A5,0x290a2,17,attached,,
+GM02,24,321,RCUL_BODY,score,A6,0x290b8,17,attached,,
+GM02,24,321,RCUL_BODY,score,A7,0x290ce,17,attached,,
+GM02,24,321,RCUL_BODY,score,AX,0x290e4,17,attached,,
+GM02,24,321,RCUL_BODY,score,SX,0x290fa,11,attached,,
+GM02,24,321,RCUL_BODY,score,S1,0x2910a,10,attached,,
+GM02,24,321,RCUL_BODY,score,MX,0x29118,14,symbol attached,,161.setData 241.setData 4.BC_GoIn 4.BC_TalkLastLetter_Done 4.BC_TalkLetter_Done 4.BC_TalkW1_Done 4.BC_TalkW2_Done 4.FC_GoIn
+GM02,24,321,RCUL_BODY,score,M1,0x2912a,14,symbol attached,,4.BC_TalkLetter 4.BC_TalkW1 4.BC_TalkW2
+GM02,24,321,RCUL_BODY,score,M2,0x2913c,14,attached,,
+GM02,24,321,RCUL_BODY,score,setBTN_Channel,0x2914e,6,symbol attached,,4.InitFrame
+GM02,25,322,RCUL_MOND,score,beginSprite,0x295a2,55,event attached,,
+GM02,25,322,RCUL_MOND,score,exitFrame,0x295e2,116,event attached,,
+GM02,25,322,RCUL_MOND,score,stop,0x2966e,14,symbol attached,,161.GoOut 161.MX 161.exitFrame 161.halt 241.MX 241.WalkOut 241.halt 321.MX 321.WalkOut 321.halt 45.WalkOut 45.halt
+GM02,25,322,RCUL_MOND,score,open,0x29680,21,symbol attached,,161.M1 241.M1 321.M1
+GM02,25,322,RCUL_MOND,score,Talk,0x2969a,37,symbol attached,,161.M2 241.M2 321.M2
+GM02,26,323,RCUL_OOG,score,beginSprite,0x2982e,93,event attached,,
+GM02,26,323,RCUL_OOG,score,exitFrame,0x29894,113,event attached,,
+GM02,26,323,RCUL_OOG,score,stop,0x2991c,14,symbol attached,,161.GoOut 161.MX 161.exitFrame 161.halt 241.MX 241.WalkOut 241.halt 321.MX 321.WalkOut 321.halt 45.WalkOut 45.halt
+GM02,26,323,RCUL_OOG,score,Start,0x2992e,45,symbol attached,,161.exitFrame 241.exitFrame 321.exitFrame 45.exitFrame
+GM02,27,580,FE02_SCORE,score,beginSprite,0x29aa2,35,event attached,,
+GM02,27,580,FE02_SCORE,score,exitFrame,0x29ad2,76,event attached,,
+GM02,27,580,FE02_SCORE,score,startflash,0x29b2e,10,symbol attached,,321.S1 4.FC_TalkResult
+GM02,27,580,FE02_SCORE,score,stopFlash,0x29b3e,17,symbol attached,,321.SX 321.halt 4.endGame
+GM02,27,580,FE02_SCORE,score,setOFF,0x29b56,11,attached,,
+GM02,27,580,FE02_SCORE,score,halt,0x29b68,4,symbol attached,,4.BTN_BACK
+GM03,1,2,Movie,movie,prepareMovie,0x212b4,20,event,,
+GM03,1,2,Movie,movie,stopMovie,0x212ce,7,event,,
+GM03,2,11,BTN_BACK,score,beginSprite,0x213c8,45,event attached,,
+GM03,2,11,BTN_BACK,score,exitFrame,0x21400,92,event attached,,
+GM03,2,11,BTN_BACK,score,startflash,0x21470,9,symbol attached,,42.KasKey_Select 45.KS 45.S1
+GM03,2,11,BTN_BACK,score,stopFlash,0x21480,12,symbol attached,,42.RCLB_TalkRight_Done 45.KX 45.SX 45.halt
+GM03,2,11,BTN_BACK,score,enable,0x21492,5,symbol attached,,42.enable_Kassa
+GM03,2,11,BTN_BACK,score,mouseEnter,0x2149e,27,event attached,,
+GM03,2,11,BTN_BACK,score,mouseLeave,0x214c2,24,event attached,,
+GM03,2,11,BTN_BACK,score,mouseDown,0x214e2,31,event attached,,
+GM03,3,12,Class_Cursor,parent,new,0x216f0,19,event called constructor,16.readTextFile 2.prepareMovie 42.beginSprite,
+GM03,3,12,Class_Cursor,parent,setState_Default,0x2170a,9,called,11.mouseDown 11.mouseLeave 44.Disable 44.mouseLeave 52.mouseDown 52.mouseLeave,
+GM03,3,12,Class_Cursor,parent,setState_Active,0x21718,12,called,11.mouseEnter 44.enable 44.mouseEnter 52.mouseEnter,
+GM03,3,12,Class_Cursor,parent,setState_Select,0x21728,12,UNREFERENCED,,
+GM03,4,13,Init,score,beginSprite,0x21848,8,event attached,,
+GM03,5,14,circulerFunctions,movie,ShuffleList,0x218e2,164,called,42.LBD_New,
+GM03,5,14,circulerFunctions,movie,getNextPoint,0x219aa,341,called,52.exitFrame,
+GM03,6,15,,movie,setregP,0x21bfc,45,UNREFERENCED,,
+GM03,7,16,FileIO_Handlers,movie,readTextFile,0x21cc8,49,called,42.beginSprite,
+GM03,8,17,List_Handlers,movie,ShuffleList,0x21db0,204,called,42.LBD_New,
+GM03,9,18,RandomIndexUnit,parent,new,0x21f36,27,event called constructor,16.readTextFile 2.prepareMovie 42.beginSprite,
+GM03,9,18,RandomIndexUnit,parent,add,0x21f5c,93,called,14.ShuffleList 17.ShuffleList 18.add 18.shuffle 42.addChannel 42.addGrid_BLN 42.beginSprite 43.beginSprite 43.display,
+GM03,9,18,RandomIndexUnit,parent,get,0x21fd0,135,called,42.RCLB_TalkRight1 42.RCLB_TalkRight2 42.RCLB_TalkWrong 42.RCLB_Talk_ToLate,
+GM03,9,18,RandomIndexUnit,parent,shuffle,0x22076,115,called,18.add 18.get,
+GM03,10,42,FE03_FRAME,score,endSprite,0x2221c,11,event attached,,
+GM03,10,42,FE03_FRAME,score,beginSprite,0x2222c,578,event attached,,
+GM03,10,42,FE03_FRAME,score,idle,0x224de,101,event attached,,
+GM03,10,42,FE03_FRAME,score,CP_Init,0x22558,143,called attached,42.HOERA_2 42.RCLB_TalkRight1 42.RCLB_TalkRight2 42.RCLB_TalkRight3 42.RCLB_TalkWrong 42.RCLB_Talk_ToLate 42.RCUL_UL1 42.RCUL_UL2 42.RCUL_UL3 42.RCUL_UL4 42.RCUL_ULOFF,
+GM03,10,42,FE03_FRAME,score,CP_Passed,0x2260a,71,called attached,42.exitFrame,
+GM03,10,42,FE03_FRAME,score,exitFrame,0x22666,150,event attached,,
+GM03,10,42,FE03_FRAME,score,EventDone,0x22720,8,symbol attached,,45.exitFrame 49.exitFrame 53.exitFrame
+GM03,10,42,FE03_FRAME,score,InitFrame,0x2272e,71,symbol attached,,13.beginSprite
+GM03,10,42,FE03_FRAME,score,RCUL_WalkIn,0x22782,20,symbol attached,,42.InitFrame
+GM03,10,42,FE03_FRAME,score,RCUL_WalkIn_Done,0x227a0,21,symbol attached,,42.RCUL_WalkIn
+GM03,10,42,FE03_FRAME,score,RCUL_ULOFF,0x227be,57,symbol attached,,42.RCUL_WalkIn_Done
+GM03,10,42,FE03_FRAME,score,RCUL_UL1,0x22806,24,symbol attached,,42.RCUL_WalkIn_Done
+GM03,10,42,FE03_FRAME,score,RCUL_UL2,0x2282a,35,symbol attached,,42.RCUL_UL1
+GM03,10,42,FE03_FRAME,score,RCUL_UL3,0x2285a,20,symbol attached,,42.RCUL_UL2
+GM03,10,42,FE03_FRAME,score,RCUL_UL4,0x2287a,23,symbol attached,,42.RCUL_UL3
+GM03,10,42,FE03_FRAME,score,RCUL_END,0x2289e,29,symbol attached,,42.RCUL_UL4 42.RCUL_ULOFF
+GM03,10,42,FE03_FRAME,score,StartGame,0x228c6,58,symbol attached,,42.RCUL_END
+GM03,10,42,FE03_FRAME,score,LBD_New,0x22910,111,symbol attached,,42.RCLB_TalkRight_Done 42.RCLB_TalkWrong_Done 42.RCLB_Talk_ToLate 42.StartGame
+GM03,10,42,FE03_FRAME,score,enable_Kassa,0x22998,44,symbol attached,,49.exitFrame
+GM03,10,42,FE03_FRAME,score,LBD_TimesUp,0x229ce,68,symbol attached,,42.LBD_New
+GM03,10,42,FE03_FRAME,score,LBD_TimesUp_Done,0x22a22,11,symbol attached,,42.LBD_TimesUp
+GM03,10,42,FE03_FRAME,score,RCLB_Talk_ToLate,0x22a36,36,symbol attached,,42.LBD_TimesUp_Done
+GM03,10,42,FE03_FRAME,score,KasKey_Select,0x22a6a,106,symbol attached,,44.mouseDown
+GM03,10,42,FE03_FRAME,score,KasKey_Release,0x22aee,107,symbol attached,,42.KasKey_Select
+GM03,10,42,FE03_FRAME,score,SNDFX_WINLOOSE,0x22b70,35,symbol attached,,42.KasKey_Release
+GM03,10,42,FE03_FRAME,score,RCLB_TalkRight1,0x22ba0,37,symbol attached,,42.SNDFX_WINLOOSE
+GM03,10,42,FE03_FRAME,score,RCLB_TalkRight2,0x22bd6,92,symbol attached,,42.RCLB_TalkRight1
+GM03,10,42,FE03_FRAME,score,RCLB_TalkRight3,0x22c4e,27,symbol attached,,42.RCLB_TalkRight2
+GM03,10,42,FE03_FRAME,score,RCLB_TalkWrong,0x22c76,36,symbol attached,,42.SNDFX_WINLOOSE
+GM03,10,42,FE03_FRAME,score,RCLB_TalkRight_Done,0x22caa,117,symbol attached,,42.RCLB_TalkRight2 42.RCLB_TalkRight3
+GM03,10,42,FE03_FRAME,score,RCLB_TalkWrong_Done,0x22d38,5,symbol attached,,42.RCLB_TalkWrong
+GM03,10,42,FE03_FRAME,score,HOERA_INIT,0x22d44,17,called attached,42.RCLB_TalkRight_Done,
+GM03,10,42,FE03_FRAME,score,HOERA_INIT2,0x22d5e,18,symbol attached,,42.HOERA_INIT
+GM03,10,42,FE03_FRAME,score,HOERA_2,0x22d78,25,symbol attached,,42.HOERA_INIT2
+GM03,10,42,FE03_FRAME,score,HOERA_3,0x22d9e,18,symbol attached,,42.HOERA_2
+GM03,10,42,FE03_FRAME,score,HOERA_4,0x22db8,5,symbol attached,,42.HOERA_3
+GM03,10,42,FE03_FRAME,score,BTN_BACK,0x22dc4,230,symbol attached,,11.beginSprite 11.mouseDown 42.addChannel
+GM03,10,42,FE03_FRAME,score,GO_MENU,0x22ed0,9,symbol attached,,42.BTN_BACK 42.HOERA_4
+GM03,10,42,FE03_FRAME,score,fadeOut,0x22ee0,60,symbol attached,,42.GO_MENU
+GM03,10,42,FE03_FRAME,score,addChannel,0x22f2e,179,symbol attached,,11.beginSprite 43.beginSprite 44.beginSprite 45.beginSprite 48.beginSprite 49.beginSprite 51.beginSprite 52.beginSprite 53.beginSprite
+GM03,10,42,FE03_FRAME,score,addGrid_BLN,0x22ff4,9,symbol attached,,50.beginSprite
+GM03,11,43,FE03_KASSA,score,beginSprite,0x23a68,111,event attached,,
+GM03,11,43,FE03_KASSA,score,exitFrame,0x23af4,106,event attached,,
+GM03,11,43,FE03_KASSA,score,display,0x23b70,138,symbol attached,,42.InitFrame
+GM03,11,43,FE03_KASSA,score,startflash,0x23c1a,10,symbol attached,,42.KasKey_Select 45.KS 45.S1
+GM03,11,43,FE03_KASSA,score,stopFlash,0x23c2c,65,symbol attached,,42.RCLB_TalkRight_Done 45.KX 45.SX 45.halt
+GM03,12,44,FE03_KASSA_BTN,score,beginSprite,0x23e08,22,event attached,,
+GM03,12,44,FE03_KASSA_BTN,score,mouseEnter,0x23e26,16,event attached,,
+GM03,12,44,FE03_KASSA_BTN,score,mouseLeave,0x23e3e,16,event attached,,
+GM03,12,44,FE03_KASSA_BTN,score,mouseDown,0x23e56,31,event attached,,
+GM03,12,44,FE03_KASSA_BTN,score,reset,0x23e80,9,symbol attached,,42.KasKey_Release
+GM03,12,44,FE03_KASSA_BTN,score,enable,0x23e90,31,symbol attached,,42.enable_Kassa
+GM03,12,44,FE03_KASSA_BTN,score,Disable,0x23eb8,22,symbol attached,,42.KasKey_Select 42.LBD_TimesUp
+GM03,13,45,FE03_RCUL_BODY,score,beginSprite,0x24076,198,event attached,,
+GM03,13,45,FE03_RCUL_BODY,score,exitFrame,0x24160,412,event attached,,
+GM03,13,45,FE03_RCUL_BODY,score,init,0x24334,10,symbol attached,,42.InitFrame
+GM03,13,45,FE03_RCUL_BODY,score,WalkIn,0x24348,10,symbol attached,,42.HOERA_INIT2 42.RCUL_WalkIn
+GM03,13,45,FE03_RCUL_BODY,score,WalkOut,0x24358,23,symbol attached,,42.HOERA_3 42.HOERA_INIT
+GM03,13,45,FE03_RCUL_BODY,score,halt,0x2437a,42,symbol attached,,42.BTN_BACK
+GM03,13,45,FE03_RCUL_BODY,score,setDefault,0x243ac,109,symbol attached,,42.RCUL_END
+GM03,13,45,FE03_RCUL_BODY,score,A1,0x2442c,13,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,A2,0x2443e,13,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,A3,0x24450,13,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,A4,0x24462,13,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,A5,0x24474,13,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,A6,0x24486,13,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,A7,0x24498,13,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,AX,0x244aa,13,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,S1,0x244bc,10,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,SX,0x244ca,10,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,MX,0x244d8,11,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,M1,0x244e8,11,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,M2,0x244f8,11,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,KS,0x24508,9,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,KX,0x24516,9,attached,,
+GM03,13,45,FE03_RCUL_BODY,score,setBTN_Channel,0x24524,6,symbol attached,,42.InitFrame
+GM03,14,46,FE03_RCUL_MOND,score,beginSprite,0x24a06,51,event attached,,
+GM03,14,46,FE03_RCUL_MOND,score,exitFrame,0x24a44,118,event attached,,
+GM03,14,46,FE03_RCUL_MOND,score,stop,0x24ad4,12,symbol attached,,42.BTN_BACK 42.RCLB_TalkRight_Done 45.MX 45.WalkOut 45.halt 45.setDefault 53.WalkOut 53.halt
+GM03,14,46,FE03_RCUL_MOND,score,open,0x24ae4,19,symbol attached,,45.M1
+GM03,14,46,FE03_RCUL_MOND,score,Talk,0x24afc,37,symbol attached,,45.M2
+GM03,15,47,FE03_RCUL_OOG,score,beginSprite,0x24c92,77,event attached,,
+GM03,15,47,FE03_RCUL_OOG,score,exitFrame,0x24cea,115,event attached,,
+GM03,15,47,FE03_RCUL_OOG,score,stop,0x24d7a,12,symbol attached,,42.BTN_BACK 42.RCLB_TalkRight_Done 45.MX 45.WalkOut 45.halt 45.setDefault 53.WalkOut 53.halt
+GM03,15,47,FE03_RCUL_OOG,score,Start,0x24d8a,46,symbol attached,,42.StartGame 45.exitFrame 45.setDefault 53.exitFrame
+GM03,16,48,FE03_VLEK,score,beginSprite,0x24efe,22,event attached,,
+GM03,16,48,FE03_VLEK,score,exitFrame,0x24f1c,60,event attached,,
+GM03,16,48,FE03_VLEK,score,Start,0x24f6a,5,symbol attached,,42.StartGame 45.exitFrame 45.setDefault 53.exitFrame
+GM03,16,48,FE03_VLEK,score,stop,0x24f76,4,symbol attached,,42.BTN_BACK 42.RCLB_TalkRight_Done 45.MX 45.WalkOut 45.halt 45.setDefault 53.WalkOut 53.halt
+GM03,17,49,FE03_LBD,score,beginSprite,0x250b0,125,event attached,,
+GM03,17,49,FE03_LBD,score,exitFrame,0x2514c,201,event attached,,
+GM03,17,49,FE03_LBD,score,display,0x2523e,10,symbol attached,,42.InitFrame
+GM03,17,49,FE03_LBD,score,Plof,0x2524e,15,symbol attached,,42.KasKey_Release 42.LBD_TimesUp 42.RCUL_END
+GM03,17,49,FE03_LBD,score,halt,0x25268,4,symbol attached,,42.BTN_BACK
+GM03,17,49,FE03_LBD,score,roll,0x25270,32,symbol attached,,42.LBD_New
+GM03,17,49,FE03_LBD,score,setMem,0x25298,13,symbol attached,,42.InitFrame 42.LBD_New
+GM03,18,50,FE03_BLN_GRID,score,beginSprite,0x254be,30,event attached,,
+GM03,19,51,FE03_SCORE,score,beginSprite,0x25574,30,event attached,,
+GM03,19,51,FE03_SCORE,score,exitFrame,0x2559e,67,event attached,,
+GM03,19,51,FE03_SCORE,score,startflash,0x255f2,9,symbol attached,,42.KasKey_Select 45.KS 45.S1
+GM03,19,51,FE03_SCORE,score,stopFlash,0x25602,15,symbol attached,,42.RCLB_TalkRight_Done 45.KX 45.SX 45.halt
+GM03,19,51,FE03_SCORE,score,setOFF,0x25618,9,attached,,
+GM03,19,51,FE03_SCORE,score,halt,0x25628,4,symbol attached,,42.BTN_BACK
+GM03,20,52,FE03_BLN,score,beginSprite,0x257ba,111,event attached,,
+GM03,20,52,FE03_BLN,score,mouseEnter,0x25844,16,event attached,,
+GM03,20,52,FE03_BLN,score,mouseLeave,0x2585c,16,event attached,,
+GM03,20,52,FE03_BLN,score,mouseDown,0x25874,34,event attached,,
+GM03,20,52,FE03_BLN,score,exitFrame,0x258a4,440,event attached,,
+GM03,20,52,FE03_BLN,score,blowUp,0x25a9c,64,symbol attached,,42.KasKey_Release
+GM03,20,52,FE03_BLN,score,halt,0x25af6,4,symbol attached,,42.BTN_BACK
+GM03,21,53,FE03_EC_BODY,score,beginSprite,0x25d7c,122,event attached,,
+GM03,21,53,FE03_EC_BODY,score,endSprite,0x25e10,22,event attached,,
+GM03,21,53,FE03_EC_BODY,score,exitFrame,0x25e2e,520,event attached,,
+GM03,21,53,FE03_EC_BODY,score,WalkIn,0x26076,12,symbol attached,,42.HOERA_INIT2 42.RCUL_WalkIn
+GM03,21,53,FE03_EC_BODY,score,WalkOut,0x26088,48,symbol attached,,42.HOERA_3 42.HOERA_INIT
+GM03,21,53,FE03_EC_BODY,score,halt,0x260c4,40,symbol attached,,42.BTN_BACK
+GM03,22,54,FE03_EC_OOG,score,beginSprite,0x262f6,77,event attached,,
+GM03,22,54,FE03_EC_OOG,score,exitFrame,0x2634e,111,event attached,,
+GM03,22,54,FE03_EC_OOG,score,stop,0x263d4,12,symbol attached,,42.BTN_BACK 42.RCLB_TalkRight_Done 45.MX 45.WalkOut 45.halt 45.setDefault 53.WalkOut 53.halt
+GM03,22,54,FE03_EC_OOG,score,Start,0x263e6,45,symbol attached,,42.StartGame 45.exitFrame 45.setDefault 53.exitFrame
+GM04,1,2,Movie,movie,prepareMovie,0x1199c,20,event,,
+GM04,1,2,Movie,movie,stopMovie,0x119b6,7,event,,
+GM04,2,11,FileIO_Handlers,movie,readTextFile,0x11ab0,49,called,71.beginSprite,
+GM04,3,12,List_Handlers,movie,ShuffleList,0x11b98,204,called,71.LC_WalkIn_Done 71.initGame,
+GM04,4,13,RandomIndexUnit,parent,new,0x11d1e,27,event called constructor,11.readTextFile 2.prepareMovie 71.beginSprite,
+GM04,4,13,RandomIndexUnit,parent,add,0x11d44,93,called,12.ShuffleList 13.add 13.shuffle 71.InitFrame 71.LC_WalkIn_Done 71.addChannel 71.beginSprite 74.setData,
+GM04,4,13,RandomIndexUnit,parent,get,0x11db8,135,called,71.LC_TalkRight 71.LC_TalkWrong 71.LC_Talk_SZ 71.LC_WalkIn 71.LC_WalkIn_Done,
+GM04,4,13,RandomIndexUnit,parent,shuffle,0x11e5e,115,called,13.add 13.get,
+GM04,5,14,Init,score,beginSprite,0x12004,8,event attached,,
+GM04,6,15,Class_Cursor,parent,new,0x1209e,19,event called constructor,11.readTextFile 2.prepareMovie 71.beginSprite,
+GM04,6,15,Class_Cursor,parent,setState_Default,0x120b8,9,called,16.mouseDown 16.mouseLeave 72.Disable 72.mouseLeave,
+GM04,6,15,Class_Cursor,parent,setState_Active,0x120c6,12,called,16.mouseEnter 72.enable 72.mouseEnter,
+GM04,6,15,Class_Cursor,parent,setState_Select,0x120d6,12,UNREFERENCED,,
+GM04,7,16,BTN_BACK,score,beginSprite,0x121f6,45,event attached,,
+GM04,7,16,BTN_BACK,score,exitFrame,0x1222e,92,event attached,,
+GM04,7,16,BTN_BACK,score,startflash,0x1229e,9,symbol attached,,71.select 75.S1
+GM04,7,16,BTN_BACK,score,stopFlash,0x122ae,12,symbol attached,,71.LC_WalkOut_Done 75.SX 75.halt
+GM04,7,16,BTN_BACK,score,enable,0x122c0,5,symbol attached,,71.LC_Talk
+GM04,7,16,BTN_BACK,score,mouseEnter,0x122cc,27,event attached,,
+GM04,7,16,BTN_BACK,score,mouseLeave,0x122f0,24,event attached,,
+GM04,7,16,BTN_BACK,score,mouseDown,0x12310,31,event attached,,
+GM04,8,71,FE04_FRAME,score,endSprite,0x12520,11,event attached,,
+GM04,8,71,FE04_FRAME,score,beginSprite,0x12530,814,event attached,,
+GM04,8,71,FE04_FRAME,score,CP_Init,0x128da,147,called attached,71.HOERA_2 71.LC_Talk 71.LC_TalkRight 71.LC_TalkWrong 71.LC_Talk_SZ 71.RCUL_OFF 71.RCUL_UL1 71.RCUL_UL2 71.RCUL_UL3 71.RCUL_UL4,
+GM04,8,71,FE04_FRAME,score,CP_Passed,0x1298e,71,called attached,71.exitFrame,
+GM04,8,71,FE04_FRAME,score,exitFrame,0x129ea,150,event attached,,
+GM04,8,71,FE04_FRAME,score,EventDone,0x12aa4,8,symbol attached,,75.exitFrame 78.exitFrame 82.exitFrame
+GM04,8,71,FE04_FRAME,score,idle,0x12ab2,101,event attached,,
+GM04,8,71,FE04_FRAME,score,InitFrame,0x12b2c,103,symbol attached,,14.beginSprite
+GM04,8,71,FE04_FRAME,score,initGame,0x12baa,110,called attached,71.InitFrame,
+GM04,8,71,FE04_FRAME,score,RCUL_WalkIn,0x12c2e,33,symbol attached,,71.initGame
+GM04,8,71,FE04_FRAME,score,RCUL_OFF,0x12c5a,29,symbol attached,,71.RCUL_WalkIn
+GM04,8,71,FE04_FRAME,score,RCUL_UL1,0x12c86,29,symbol attached,,71.RCUL_WalkIn
+GM04,8,71,FE04_FRAME,score,RCUL_UL2,0x12cb2,25,symbol attached,,71.RCUL_UL1
+GM04,8,71,FE04_FRAME,score,RCUL_UL3,0x12cd8,25,symbol attached,,71.RCUL_UL2
+GM04,8,71,FE04_FRAME,score,RCUL_UL4,0x12cfe,25,symbol attached,,71.RCUL_UL3
+GM04,8,71,FE04_FRAME,score,RCUL_WalkOut,0x12d24,20,symbol attached,,71.RCUL_OFF 71.RCUL_UL4
+GM04,8,71,FE04_FRAME,score,LC_WalkIn,0x12d42,107,symbol attached,,71.LC_WalkOut_Done 71.RCUL_WalkOut
+GM04,8,71,FE04_FRAME,score,LC_WalkIn_Done,0x12dc6,516,symbol attached,,71.LC_WalkIn
+GM04,8,71,FE04_FRAME,score,LC_Talk_SZ,0x13012,59,symbol attached,,71.LC_WalkIn_Done
+GM04,8,71,FE04_FRAME,score,LC_Talk,0x1305e,106,symbol attached,,71.LC_TalkWrong_Done 71.LC_Talk_SZ
+GM04,8,71,FE04_FRAME,score,select,0x130de,205,symbol attached,,72.mouseDown
+GM04,8,71,FE04_FRAME,score,SNDFX_WINLOOSE,0x131ce,31,symbol attached,,71.select
+GM04,8,71,FE04_FRAME,score,LC_TalkRight,0x131fa,54,symbol attached,,71.SNDFX_WINLOOSE
+GM04,8,71,FE04_FRAME,score,LC_TalkWrong,0x13240,54,symbol attached,,71.SNDFX_WINLOOSE
+GM04,8,71,FE04_FRAME,score,LC_TalkWrong_Done,0x13286,49,symbol attached,,71.LC_TalkWrong
+GM04,8,71,FE04_FRAME,score,LC_WalkOut,0x132c4,18,symbol attached,,71.LC_TalkRight
+GM04,8,71,FE04_FRAME,score,LC_WalkOut_Done,0x132de,53,symbol attached,,71.LC_WalkOut
+GM04,8,71,FE04_FRAME,score,HOERA_INIT,0x13324,17,called attached,71.LC_WalkOut_Done,
+GM04,8,71,FE04_FRAME,score,HOERA_2,0x1333e,26,symbol attached,,71.HOERA_INIT
+GM04,8,71,FE04_FRAME,score,HOERA_3,0x13364,18,symbol attached,,71.HOERA_2
+GM04,8,71,FE04_FRAME,score,HOERA_4,0x1337e,5,symbol attached,,71.HOERA_3
+GM04,8,71,FE04_FRAME,score,BTN_BACK,0x1338a,119,symbol attached,,16.beginSprite 16.mouseDown 71.addChannel
+GM04,8,71,FE04_FRAME,score,GO_MENU,0x13418,9,symbol attached,,71.BTN_BACK 71.HOERA_4
+GM04,8,71,FE04_FRAME,score,fadeOut,0x13428,61,symbol attached,,71.GO_MENU
+GM04,8,71,FE04_FRAME,score,addChannel,0x13478,137,symbol attached,,16.beginSprite 72.beginSprite 73.beginSprite 74.beginSprite 75.beginSprite 78.beginSprite 81.beginSprite 82.beginSprite
+GM04,9,72,FE04_LL,score,beginSprite,0x140a2,39,event attached,,
+GM04,9,72,FE04_LL,score,set,0x140d2,15,symbol attached,,71.initGame
+GM04,9,72,FE04_LL,score,place,0x140e8,10,symbol attached,,71.LC_TalkWrong_Done 71.initGame
+GM04,9,72,FE04_LL,score,hide,0x140f6,11,called symbol attached,74.update,71.select
+GM04,9,72,FE04_LL,score,enable,0x14106,23,symbol attached,,71.LC_Talk
+GM04,9,72,FE04_LL,score,Disable,0x14122,22,symbol attached,,71.select
+GM04,9,72,FE04_LL,score,mouseDown,0x1413c,17,event attached,,
+GM04,9,72,FE04_LL,score,mouseEnter,0x14152,16,event attached,,
+GM04,9,72,FE04_LL,score,mouseLeave,0x14166,16,event attached,,
+GM04,10,73,FE04_PLOFWOLK,score,beginSprite,0x14372,82,event attached,,
+GM04,10,73,FE04_PLOFWOLK,score,exitFrame,0x143da,103,event attached,,
+GM04,10,73,FE04_PLOFWOLK,score,Plof,0x14456,13,symbol attached,,71.LC_TalkWrong_Done 71.select
+GM04,11,74,FE04_BC_CONT,score,beginSprite,0x14596,27,event not-attached,,
+GM04,11,74,FE04_BC_CONT,score,update,0x145ba,133,not-attached,,
+GM04,11,74,FE04_BC_CONT,score,hide,0x14660,33,called symbol not-attached,74.update,71.select
+GM04,11,74,FE04_BC_CONT,score,setAnim,0x1468c,28,not-attached,,
+GM04,11,74,FE04_BC_CONT,score,setLoc,0x146b2,5,not-attached,,
+GM04,11,74,FE04_BC_CONT,score,setData,0x146c0,570,symbol not-attached,,71.LC_WalkIn
+GM04,12,75,FE04_RCUL_BODY,score,beginSprite,0x14aa8,176,event attached,,
+GM04,12,75,FE04_RCUL_BODY,score,endSprite,0x14b76,22,event attached,,
+GM04,12,75,FE04_RCUL_BODY,score,exitFrame,0x14b94,424,event attached,,
+GM04,12,75,FE04_RCUL_BODY,score,WalkIn,0x14d74,9,symbol attached,,71.HOERA_INIT 71.LC_WalkIn 71.RCUL_WalkIn
+GM04,12,75,FE04_RCUL_BODY,score,WalkOut,0x14d84,21,symbol attached,,71.HOERA_3 71.LC_WalkOut 71.RCUL_WalkOut
+GM04,12,75,FE04_RCUL_BODY,score,halt,0x14da2,37,symbol attached,,71.BTN_BACK
+GM04,12,75,FE04_RCUL_BODY,score,A1,0x14dce,15,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,A2,0x14de2,15,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,A3,0x14df6,15,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,A4,0x14e0a,15,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,A5,0x14e1e,15,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,A6,0x14e32,15,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,A7,0x14e46,15,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,AX,0x14e5a,15,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,S1,0x14e6e,10,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,SX,0x14e7c,10,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,MX,0x14e8a,13,symbol attached,,71.LC_WalkIn 78.setData
+GM04,12,75,FE04_RCUL_BODY,score,M1,0x14e9c,13,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,M2,0x14eae,13,attached,,
+GM04,12,75,FE04_RCUL_BODY,score,setBTN_Channel,0x14ec0,6,symbol attached,,71.InitFrame
+GM04,13,76,FE04_RCUL_MOND,score,beginSprite,0x15314,51,event attached,,
+GM04,13,76,FE04_RCUL_MOND,score,exitFrame,0x15350,109,event attached,,
+GM04,13,76,FE04_RCUL_MOND,score,stop,0x153d6,12,symbol attached,,75.MX 75.WalkOut 75.halt 78.MX 78.WalkOut 78.halt 82.WalkOut 82.halt
+GM04,13,76,FE04_RCUL_MOND,score,open,0x153e6,19,symbol attached,,75.M1 78.M1
+GM04,13,76,FE04_RCUL_MOND,score,Talk,0x153fe,36,symbol attached,,75.M2 78.M2
+GM04,14,77,FE04_RCUL_OOG,score,beginSprite,0x15590,89,event attached,,
+GM04,14,77,FE04_RCUL_OOG,score,exitFrame,0x155f2,106,event attached,,
+GM04,14,77,FE04_RCUL_OOG,score,stop,0x15672,12,symbol attached,,75.MX 75.WalkOut 75.halt 78.MX 78.WalkOut 78.halt 82.WalkOut 82.halt
+GM04,14,77,FE04_RCUL_OOG,score,Start,0x15682,44,symbol attached,,75.exitFrame 78.exitFrame 82.exitFrame
+GM04,15,78,LC_BODY,score,beginSprite,0x157f4,112,event attached,,
+GM04,15,78,LC_BODY,score,exitFrame,0x15878,472,event attached,,
+GM04,15,78,LC_BODY,score,WalkIn,0x15a96,12,symbol attached,,71.HOERA_INIT 71.LC_WalkIn 71.RCUL_WalkIn
+GM04,15,78,LC_BODY,score,WalkOut,0x15aa8,22,symbol attached,,71.HOERA_3 71.LC_WalkOut 71.RCUL_WalkOut
+GM04,15,78,LC_BODY,score,halt,0x15ac4,24,symbol attached,,71.BTN_BACK
+GM04,15,78,LC_BODY,score,setData,0x15ae2,219,symbol attached,,71.LC_WalkIn
+GM04,15,78,LC_BODY,score,M1,0x15be0,11,attached,,
+GM04,15,78,LC_BODY,score,M2,0x15bf0,11,attached,,
+GM04,15,78,LC_BODY,score,MX,0x15c00,11,symbol attached,,71.LC_WalkIn 78.setData
+GM04,15,78,LC_BODY,score,handsFree,0x15c10,5,symbol attached,,71.LC_TalkWrong_Done
+GM04,15,78,LC_BODY,score,handsUp,0x15c1a,13,symbol attached,,71.LC_Talk
+GM04,15,78,LC_BODY,score,holdLollie,0x15c2c,32,symbol attached,,71.select
+GM04,16,79,LC_MOND,score,beginSprite,0x15f8e,43,event attached,,
+GM04,16,79,LC_MOND,score,exitFrame,0x15fc2,109,event attached,,
+GM04,16,79,LC_MOND,score,setMem,0x16048,9,symbol attached,,78.exitFrame
+GM04,16,79,LC_MOND,score,stop,0x16056,12,symbol attached,,75.MX 75.WalkOut 75.halt 78.MX 78.WalkOut 78.halt 82.WalkOut 82.halt
+GM04,16,79,LC_MOND,score,open,0x16066,19,symbol attached,,75.M1 78.M1
+GM04,16,79,LC_MOND,score,Talk,0x1607e,36,symbol attached,,75.M2 78.M2
+GM04,17,80,LC_OOG,score,beginSprite,0x1623a,59,event attached,,
+GM04,17,80,LC_OOG,score,exitFrame,0x1627e,106,event attached,,
+GM04,17,80,LC_OOG,score,stop,0x162fe,12,symbol attached,,75.MX 75.WalkOut 75.halt 78.MX 78.WalkOut 78.halt 82.WalkOut 82.halt
+GM04,17,80,LC_OOG,score,Start,0x1630e,52,symbol attached,,75.exitFrame 78.exitFrame 82.exitFrame
+GM04,18,81,FE04_SCORE,score,beginSprite,0x16488,30,event attached,,
+GM04,18,81,FE04_SCORE,score,exitFrame,0x164b2,67,event attached,,
+GM04,18,81,FE04_SCORE,score,startflash,0x16506,9,symbol attached,,71.select 75.S1
+GM04,18,81,FE04_SCORE,score,stopFlash,0x16516,15,symbol attached,,71.LC_WalkOut_Done 75.SX 75.halt
+GM04,18,81,FE04_SCORE,score,setOFF,0x1652c,9,attached,,
+GM04,18,81,FE04_SCORE,score,halt,0x1653c,4,symbol attached,,71.BTN_BACK
+GM04,19,82,FE04_EC_BODY,score,beginSprite,0x166ce,124,event attached,,
+GM04,19,82,FE04_EC_BODY,score,endSprite,0x16764,22,event attached,,
+GM04,19,82,FE04_EC_BODY,score,exitFrame,0x16782,520,event attached,,
+GM04,19,82,FE04_EC_BODY,score,WalkIn,0x169ca,12,symbol attached,,71.HOERA_INIT 71.LC_WalkIn 71.RCUL_WalkIn
+GM04,19,82,FE04_EC_BODY,score,WalkOut,0x169dc,48,symbol attached,,71.HOERA_3 71.LC_WalkOut 71.RCUL_WalkOut
+GM04,19,82,FE04_EC_BODY,score,halt,0x16a18,40,symbol attached,,71.BTN_BACK
+GM04,20,83,FE04_EC_OOG,score,beginSprite,0x16c4a,77,event attached,,
+GM04,20,83,FE04_EC_OOG,score,exitFrame,0x16ca2,111,event attached,,
+GM04,20,83,FE04_EC_OOG,score,stop,0x16d28,12,symbol attached,,75.MX 75.WalkOut 75.halt 78.MX 78.WalkOut 78.halt 82.WalkOut 82.halt
+GM04,20,83,FE04_EC_OOG,score,Start,0x16d3a,45,symbol attached,,75.exitFrame 78.exitFrame 82.exitFrame
+GM05,1,12,Movie,movie,prepareMovie,0x1fe4e,20,event,,
+GM05,1,12,Movie,movie,stopMovie,0x1fe68,7,event,,
+GM05,2,13,Handlers,movie,getLetterList,0x1ff62,59,UNREFERENCED,,
+GM05,2,13,Handlers,movie,getLetterListNotInWord,0x1ffb0,88,UNREFERENCED,,
+GM05,2,13,Handlers,movie,ShuffleList,0x20018,204,called,22.RenderNewWord 22.beginSprite,
+GM05,3,14,RandomIndexUnit,parent,new,0x201f2,27,event called constructor,12.prepareMovie 16.readTextFile 22.beginSprite,
+GM05,3,14,RandomIndexUnit,parent,add,0x20218,93,called,13.ShuffleList 13.getLetterList 13.getLetterListNotInWord 14.add 14.shuffle 15.ShuffleList 22.BC_Q_INIT 22.BC_SZ_Init 22.RenderNewWord 22.addChannel 22.beginSprite 23.getWordDataList 24.beginSprite,
+GM05,3,14,RandomIndexUnit,parent,get,0x2028c,135,called,22.BC_AR2 22.BC_AW1 22.BC_GoIn 22.BC_Q_INIT 22.BC_SZ_Init,
+GM05,3,14,RandomIndexUnit,parent,shuffle,0x20332,115,called,14.add 14.get,
+GM05,4,15,List_Handlers,movie,ShuffleList,0x204d8,204,called,22.RenderNewWord 22.beginSprite,
+GM05,5,16,FileIO_Handlers,movie,readTextFile,0x2065e,49,called,22.beginSprite,
+GM05,6,17,Init,score,beginSprite,0x20746,8,event attached,,
+GM05,7,18,Class_Cursor,parent,new,0x207e0,19,event called constructor,12.prepareMovie 16.readTextFile 22.beginSprite,
+GM05,7,18,Class_Cursor,parent,setState_Default,0x207fa,9,called,19.mouseDown 19.mouseLeave 31.Disable 31.mouseDown 31.mouseLeave,
+GM05,7,18,Class_Cursor,parent,setState_Active,0x20808,12,called,19.mouseEnter 31.enable 31.mouseEnter,
+GM05,7,18,Class_Cursor,parent,setState_Select,0x20818,12,UNREFERENCED,,
+GM05,8,19,BTN_BACK,score,beginSprite,0x20938,45,event attached,,
+GM05,8,19,BTN_BACK,score,exitFrame,0x20970,92,event attached,,
+GM05,8,19,BTN_BACK,score,startflash,0x209e0,9,symbol attached,,22.BC_AR1B 24.S1
+GM05,8,19,BTN_BACK,score,stopFlash,0x209f0,12,symbol attached,,22.endGame 24.SX 24.halt
+GM05,8,19,BTN_BACK,score,enable,0x20a02,5,symbol attached,,22.BC_Q_DONE
+GM05,8,19,BTN_BACK,score,mouseEnter,0x20a0e,27,event attached,,
+GM05,8,19,BTN_BACK,score,mouseLeave,0x20a32,24,event attached,,
+GM05,8,19,BTN_BACK,score,mouseDown,0x20a52,31,event attached,,
+GM05,9,22,FE05_FRAME,score,endSprite,0x20c60,11,event attached,,
+GM05,9,22,FE05_FRAME,score,beginSprite,0x20c70,817,event attached,,
+GM05,9,22,FE05_FRAME,score,idle,0x2102a,101,event attached,,
+GM05,9,22,FE05_FRAME,score,CP_Init,0x210a4,143,called attached,22.BC_AR2 22.BC_AR3 22.BC_AW1 22.BC_Q1 22.BC_SZ1 22.HOERA_2 22.RCUL_OFF 22.RCUL_ON,
+GM05,9,22,FE05_FRAME,score,CP_Passed,0x21154,71,called attached,22.exitFrame,
+GM05,9,22,FE05_FRAME,score,exitFrame,0x211b0,148,event attached,,
+GM05,9,22,FE05_FRAME,score,EventDone,0x21268,8,symbol attached,,24.exitFrame 27.exitFrame 30.exitFrame 32.exitFrame
+GM05,9,22,FE05_FRAME,score,InitFrame,0x21276,86,symbol attached,,17.beginSprite
+GM05,9,22,FE05_FRAME,score,RenderNewWord,0x212e4,200,called attached,22.InitFrame 22.PlayAgain,
+GM05,9,22,FE05_FRAME,score,DisplayNewWord,0x213d0,110,called attached,22.InitFrame 22.PlayAgain,
+GM05,9,22,FE05_FRAME,score,PlayAgain,0x21456,74,symbol attached,,22.endGame
+GM05,9,22,FE05_FRAME,score,RCUL_WalkIn,0x214b6,17,symbol attached,,22.InitFrame
+GM05,9,22,FE05_FRAME,score,RCUL_WalkIn_Done,0x214d2,51,symbol attached,,22.RCUL_WalkIn
+GM05,9,22,FE05_FRAME,score,RCUL_OFF,0x21512,24,symbol attached,,22.RCUL_WalkIn_Done
+GM05,9,22,FE05_FRAME,score,RCUL_ON,0x21538,54,symbol attached,,22.RCUL_ON 22.RCUL_WalkIn_Done
+GM05,9,22,FE05_FRAME,score,RCUL_WalkOut,0x2157e,17,symbol attached,,22.RCUL_OFF 22.RCUL_ON
+GM05,9,22,FE05_FRAME,score,RCUL_WalkOutDone,0x21598,5,symbol attached,,22.RCUL_WalkOut
+GM05,9,22,FE05_FRAME,score,StartGame,0x215a4,5,symbol attached,,22.PlayAgain 22.RCUL_WalkOutDone
+GM05,9,22,FE05_FRAME,score,BC_GoIn,0x215b0,107,symbol attached,,22.StartGame
+GM05,9,22,FE05_FRAME,score,BC_SZ_Init,0x21634,153,symbol attached,,22.BC_GoIn
+GM05,9,22,FE05_FRAME,score,BC_SZ1,0x216e2,45,symbol attached,,22.BC_SZ3 22.BC_SZ_Init
+GM05,9,22,FE05_FRAME,score,BC_SZ2,0x2171e,31,symbol attached,,22.BC_SZ1
+GM05,9,22,FE05_FRAME,score,BC_SZ3,0x21746,19,symbol attached,,22.BC_SZ2
+GM05,9,22,FE05_FRAME,score,BC_Q_INIT,0x21762,418,symbol attached,,22.BC_AW2 22.BC_SZ1
+GM05,9,22,FE05_FRAME,score,BC_Q1,0x2192c,45,symbol attached,,22.BC_Q3 22.BC_Q_INIT
+GM05,9,22,FE05_FRAME,score,BC_Q2,0x21968,31,symbol attached,,22.BC_Q1
+GM05,9,22,FE05_FRAME,score,BC_Q3,0x21992,19,symbol attached,,22.BC_Q2
+GM05,9,22,FE05_FRAME,score,BC_Q_DONE,0x219b0,47,symbol attached,,22.BC_Q1
+GM05,9,22,FE05_FRAME,score,select,0x219ec,97,symbol attached,,31.mouseDown
+GM05,9,22,FE05_FRAME,score,BC_AW1,0x21a66,52,symbol attached,,22.select
+GM05,9,22,FE05_FRAME,score,BC_AW2,0x21aaa,9,symbol attached,,22.BC_AW1
+GM05,9,22,FE05_FRAME,score,BC_AR1,0x21aba,28,symbol attached,,22.select
+GM05,9,22,FE05_FRAME,score,BC_AR1B,0x21ae0,29,symbol attached,,22.BC_AR1
+GM05,9,22,FE05_FRAME,score,BC_AR2,0x21b08,52,symbol attached,,22.BC_AR1B
+GM05,9,22,FE05_FRAME,score,BC_AR3,0x21b4c,39,symbol attached,,22.BC_AR2
+GM05,9,22,FE05_FRAME,score,BC_AR4,0x21b80,43,symbol attached,,22.BC_AR3
+GM05,9,22,FE05_FRAME,score,BC_AR5,0x21bb6,19,symbol attached,,22.BC_AR4
+GM05,9,22,FE05_FRAME,score,BC_A_Done,0x21bd2,28,symbol attached,,22.BC_AR5
+GM05,9,22,FE05_FRAME,score,BC_GoOut,0x21bf8,14,attached,,
+GM05,9,22,FE05_FRAME,score,LB_Remove,0x21c0e,59,symbol attached,,22.BC_A_Done
+GM05,9,22,FE05_FRAME,score,endGame,0x21c58,47,symbol attached,,22.LB_Remove
+GM05,9,22,FE05_FRAME,score,HOERA_INIT,0x21c96,21,called attached,22.endGame,
+GM05,9,22,FE05_FRAME,score,HOERA_2,0x21cb6,26,symbol attached,,22.HOERA_INIT
+GM05,9,22,FE05_FRAME,score,HOERA_3,0x21cdc,18,symbol attached,,22.HOERA_2
+GM05,9,22,FE05_FRAME,score,HOERA_4,0x21cf6,5,symbol attached,,22.HOERA_3
+GM05,9,22,FE05_FRAME,score,BTN_BACK,0x21d02,163,symbol attached,,19.beginSprite 19.mouseDown 22.addChannel
+GM05,9,22,FE05_FRAME,score,GO_MENU,0x21dc2,89,symbol attached,,22.BTN_BACK 22.HOERA_4
+GM05,9,22,FE05_FRAME,score,fadeOut,0x21e28,61,symbol attached,,22.GO_MENU
+GM05,9,22,FE05_FRAME,score,addChannel,0x21e78,124,symbol attached,,19.beginSprite 24.beginSprite 27.beginSprite 30.beginSprite 31.beginSprite 32.beginSprite 34.beginSprite
+GM05,10,23,FE05_WL,movie,getWordDataList,0x22ca4,3495,called,22.beginSprite,
+GM05,11,24,FE05_RCUL_BODY,score,beginSprite,0x24500,281,event attached,,
+GM05,11,24,FE05_RCUL_BODY,score,endSprite,0x2464e,22,event attached,,
+GM05,11,24,FE05_RCUL_BODY,score,exitFrame,0x2466c,560,event attached,,
+GM05,11,24,FE05_RCUL_BODY,score,default,0x248e8,155,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,WalkIn,0x2499a,9,symbol attached,,22.BC_GoIn 22.HOERA_INIT 22.RCUL_WalkIn
+GM05,11,24,FE05_RCUL_BODY,score,WalkOut,0x249aa,24,symbol attached,,22.BC_A_Done 22.BC_GoOut 22.HOERA_3 22.RCUL_WalkOut
+GM05,11,24,FE05_RCUL_BODY,score,halt,0x249ca,37,symbol attached,,22.BTN_BACK
+GM05,11,24,FE05_RCUL_BODY,score,AX,0x249f6,13,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,A1,0x24a08,13,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,A2,0x24a1a,13,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,A3,0x24a2c,13,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,A4,0x24a3e,13,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,A5,0x24a50,13,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,A6,0x24a62,13,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,S1,0x24a74,10,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,SX,0x24a82,10,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,B1,0x24a90,12,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,BX,0x24aa2,18,attached,,
+GM05,11,24,FE05_RCUL_BODY,score,MX,0x24ab8,13,symbol attached,,22.BC_AR5 22.BC_A_Done 22.BC_GoIn 22.BC_Q3 22.BC_SZ3 27.setData
+GM05,11,24,FE05_RCUL_BODY,score,M1,0x24aca,13,symbol attached,,22.BC_AR4 22.BC_Q_INIT 22.BC_SZ_Init
+GM05,11,24,FE05_RCUL_BODY,score,M2,0x24adc,13,symbol attached,,22.BC_Q_INIT 22.BC_SZ_Init
+GM05,11,24,FE05_RCUL_BODY,score,setBTN_Channel,0x24aee,6,symbol attached,,22.InitFrame
+GM05,12,25,FE05_RCUL_MOND,score,beginSprite,0x24f9a,51,event attached,,
+GM05,12,25,FE05_RCUL_MOND,score,exitFrame,0x24fd8,114,event attached,,
+GM05,12,25,FE05_RCUL_MOND,score,stop,0x25064,12,symbol attached,,24.MX 24.WalkOut 24.halt 27.MX 27.WalkOut 27.halt 32.WalkOut 32.halt
+GM05,12,25,FE05_RCUL_MOND,score,open,0x25074,19,symbol attached,,24.M1 27.M1
+GM05,12,25,FE05_RCUL_MOND,score,Talk,0x2508c,37,symbol attached,,24.M2 27.M2
+GM05,13,26,FE05_RCUL_OOG,score,beginSprite,0x25222,77,event attached,,
+GM05,13,26,FE05_RCUL_OOG,score,exitFrame,0x2527a,111,event attached,,
+GM05,13,26,FE05_RCUL_OOG,score,stop,0x25300,12,symbol attached,,24.MX 24.WalkOut 24.halt 27.MX 27.WalkOut 27.halt 32.WalkOut 32.halt
+GM05,13,26,FE05_RCUL_OOG,score,Start,0x25312,45,symbol attached,,24.default 24.exitFrame 27.exitFrame 32.exitFrame
+GM05,14,27,FE05_BC_BODY,score,beginSprite,0x25488,57,event attached,,
+GM05,14,27,FE05_BC_BODY,score,exitFrame,0x254ce,643,event attached,,
+GM05,14,27,FE05_BC_BODY,score,WalkIn,0x257aa,12,symbol attached,,22.BC_GoIn 22.HOERA_INIT 22.RCUL_WalkIn
+GM05,14,27,FE05_BC_BODY,score,WalkOut,0x257bc,26,symbol attached,,22.BC_A_Done 22.BC_GoOut 22.HOERA_3 22.RCUL_WalkOut
+GM05,14,27,FE05_BC_BODY,score,setData,0x257dc,235,symbol attached,,22.BC_GoIn
+GM05,14,27,FE05_BC_BODY,score,halt,0x258ee,34,symbol attached,,22.BTN_BACK
+GM05,14,27,FE05_BC_BODY,score,setBordMem,0x25916,12,symbol attached,,22.BC_AR4
+GM05,14,27,FE05_BC_BODY,score,c,0x25928,10,attached,,
+GM05,14,27,FE05_BC_BODY,score,MX,0x25936,17,symbol attached,,22.BC_AR5 22.BC_A_Done 22.BC_GoIn 22.BC_Q3 22.BC_SZ3 27.setData
+GM05,14,27,FE05_BC_BODY,score,M1,0x2594c,17,symbol attached,,22.BC_AR4 22.BC_Q_INIT 22.BC_SZ_Init
+GM05,14,27,FE05_BC_BODY,score,M2,0x25962,17,symbol attached,,22.BC_Q_INIT 22.BC_SZ_Init
+GM05,15,28,FE05_BC_MOND,score,beginSprite,0x25c7e,43,event attached,,
+GM05,15,28,FE05_BC_MOND,score,exitFrame,0x25cb2,109,event attached,,
+GM05,15,28,FE05_BC_MOND,score,setMem,0x25d38,9,symbol attached,,27.exitFrame
+GM05,15,28,FE05_BC_MOND,score,stop,0x25d46,12,symbol attached,,24.MX 24.WalkOut 24.halt 27.MX 27.WalkOut 27.halt 32.WalkOut 32.halt
+GM05,15,28,FE05_BC_MOND,score,open,0x25d56,19,symbol attached,,24.M1 27.M1
+GM05,15,28,FE05_BC_MOND,score,Talk,0x25d6e,36,symbol attached,,24.M2 27.M2
+GM05,16,29,FE05_BC_OOG,score,beginSprite,0x25f2a,59,event attached,,
+GM05,16,29,FE05_BC_OOG,score,exitFrame,0x25f6e,106,event attached,,
+GM05,16,29,FE05_BC_OOG,score,stop,0x25fee,12,symbol attached,,24.MX 24.WalkOut 24.halt 27.MX 27.WalkOut 27.halt 32.WalkOut 32.halt
+GM05,16,29,FE05_BC_OOG,score,Start,0x25ffe,52,symbol attached,,24.default 24.exitFrame 27.exitFrame 32.exitFrame
+GM05,17,30,FE05_LB,score,beginSprite,0x26178,134,event attached,,
+GM05,17,30,FE05_LB,score,exitFrame,0x2621c,238,event attached,,
+GM05,17,30,FE05_LB,score,halt,0x26330,4,symbol attached,,22.BTN_BACK
+GM05,17,30,FE05_LB,score,setCallBack,0x2633a,6,attached,,
+GM05,17,30,FE05_LB,score,reset,0x26346,66,symbol attached,,22.DisplayNewWord
+GM05,17,30,FE05_LB,score,hideLetter,0x2639a,25,symbol attached,,22.DisplayNewWord
+GM05,17,30,FE05_LB,score,showLetter,0x263ba,9,symbol attached,,22.BC_AR1
+GM05,17,30,FE05_LB,score,Plof,0x263ca,45,symbol attached,,22.LB_Remove
+GM05,18,31,FE05_TS,score,beginSprite,0x2663e,170,event attached,,
+GM05,18,31,FE05_TS,score,exitFrame,0x2670c,118,event attached,,
+GM05,18,31,FE05_TS,score,Plof,0x2679c,9,symbol attached,,22.LB_Remove
+GM05,18,31,FE05_TS,score,init,0x267ac,65,symbol attached,,22.InitFrame 22.PlayAgain
+GM05,18,31,FE05_TS,score,resetPos,0x267fc,31,attached,,
+GM05,18,31,FE05_TS,score,enable,0x26824,23,symbol attached,,22.BC_Q_DONE
+GM05,18,31,FE05_TS,score,Disable,0x26842,22,symbol attached,,22.select
+GM05,18,31,FE05_TS,score,mouseEnter,0x2685e,16,event attached,,
+GM05,18,31,FE05_TS,score,mouseLeave,0x26872,16,event attached,,
+GM05,18,31,FE05_TS,score,mouseDown,0x26886,36,event attached,,
+GM05,19,32,FE05_EC_BODY,score,beginSprite,0x26b74,124,event attached,,
+GM05,19,32,FE05_EC_BODY,score,endSprite,0x26c0a,22,event attached,,
+GM05,19,32,FE05_EC_BODY,score,exitFrame,0x26c28,520,event attached,,
+GM05,19,32,FE05_EC_BODY,score,WalkIn,0x26e70,12,symbol attached,,22.BC_GoIn 22.HOERA_INIT 22.RCUL_WalkIn
+GM05,19,32,FE05_EC_BODY,score,WalkOut,0x26e82,48,symbol attached,,22.BC_A_Done 22.BC_GoOut 22.HOERA_3 22.RCUL_WalkOut
+GM05,19,32,FE05_EC_BODY,score,halt,0x26ebe,40,symbol attached,,22.BTN_BACK
+GM05,20,33,FE05_EC_OOG,score,beginSprite,0x270f0,77,event attached,,
+GM05,20,33,FE05_EC_OOG,score,exitFrame,0x27148,111,event attached,,
+GM05,20,33,FE05_EC_OOG,score,stop,0x271ce,12,symbol attached,,24.MX 24.WalkOut 24.halt 27.MX 27.WalkOut 27.halt 32.WalkOut 32.halt
+GM05,20,33,FE05_EC_OOG,score,Start,0x271e0,45,symbol attached,,24.default 24.exitFrame 27.exitFrame 32.exitFrame
+GM05,21,34,FE05_SCORE,score,beginSprite,0x27356,30,event attached,,
+GM05,21,34,FE05_SCORE,score,exitFrame,0x27380,67,event attached,,
+GM05,21,34,FE05_SCORE,score,startflash,0x273d4,9,symbol attached,,22.BC_AR1B 24.S1
+GM05,21,34,FE05_SCORE,score,stopFlash,0x273e4,15,symbol attached,,22.endGame 24.SX 24.halt
+GM05,21,34,FE05_SCORE,score,setOFF,0x273fa,9,attached,,
+GM05,21,34,FE05_SCORE,score,halt,0x2740a,4,symbol attached,,22.BTN_BACK

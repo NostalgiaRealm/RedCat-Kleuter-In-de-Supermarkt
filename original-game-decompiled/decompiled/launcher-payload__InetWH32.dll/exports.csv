@@ -1,0 +1,11 @@
+address,name
+10001bc0,BrowserNameFromSystem
+10001fc0,BrowserNameFromUser
+10001050,FindActiveBrowser
+10002220,INETWH_Initialize
+100022f0,Inet
+10002240,Internet
+10002380,LDLLHandler
+10001a90,LaunchBrowser
+10002160,StoreBrowserName
+10002bc9,entry

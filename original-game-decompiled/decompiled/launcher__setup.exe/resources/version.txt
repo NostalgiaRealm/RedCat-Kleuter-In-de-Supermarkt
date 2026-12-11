@@ -1,0 +1,4 @@
+CompanyName: 
+FileDescription: Redcat Junior 1
+FileVersion: 
+LegalCopyright: 

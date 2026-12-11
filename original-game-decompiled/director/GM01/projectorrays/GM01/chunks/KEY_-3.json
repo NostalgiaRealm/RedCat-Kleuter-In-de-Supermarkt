@@ -1,0 +1,3793 @@
+{
+  "entrySize": 12,
+  "entrySize2": 12,
+  "entryCount": 757,
+  "usedCount": 204,
+  "entries": [
+    {
+      "sectionID": 46,
+      "castID": 45,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 49,
+      "castID": 48,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 53,
+      "castID": 52,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 57,
+      "castID": 56,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 73,
+      "castID": 64,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 816,
+      "castID": 71,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 451,
+      "castID": 74,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 224,
+      "castID": 79,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 149,
+      "castID": 88,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 142,
+      "castID": 147,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 171,
+      "castID": 170,
+      "fourCC": "CLUT"
+    },
+    {
+      "sectionID": 331,
+      "castID": 173,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 825,
+      "castID": 196,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 237,
+      "castID": 216,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 227,
+      "castID": 226,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 233,
+      "castID": 230,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 213,
+      "castID": 231,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 240,
+      "castID": 236,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 242,
+      "castID": 239,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 380,
+      "castID": 241,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 248,
+      "castID": 246,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 252,
+      "castID": 251,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 262,
+      "castID": 259,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 266,
+      "castID": 265,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 268,
+      "castID": 267,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 274,
+      "castID": 271,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 273,
+      "castID": 272,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 276,
+      "castID": 275,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 280,
+      "castID": 279,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 284,
+      "castID": 283,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 288,
+      "castID": 287,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 291,
+      "castID": 290,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 294,
+      "castID": 293,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 297,
+      "castID": 296,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 300,
+      "castID": 299,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 304,
+      "castID": 302,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 307,
+      "castID": 306,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 311,
+      "castID": 310,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 327,
+      "castID": 326,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 334,
+      "castID": 330,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 333,
+      "castID": 332,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 525,
+      "castID": 338,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 344,
+      "castID": 341,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 324,
+      "castID": 347,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 454,
+      "castID": 374,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 381,
+      "castID": 392,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 247,
+      "castID": 396,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 456,
+      "castID": 417,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 421,
+      "castID": 422,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 428,
+      "castID": 430,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 438,
+      "castID": 436,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 465,
+      "castID": 447,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 473,
+      "castID": 449,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 455,
+      "castID": 453,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 460,
+      "castID": 459,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 466,
+      "castID": 464,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 468,
+      "castID": 467,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 470,
+      "castID": 469,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 479,
+      "castID": 477,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 582,
+      "castID": 478,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 439,
+      "castID": 481,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 505,
+      "castID": 486,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 487,
+      "castID": 495,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 497,
+      "castID": 496,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 650,
+      "castID": 507,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 522,
+      "castID": 509,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 117,
+      "castID": 511,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 515,
+      "castID": 513,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 518,
+      "castID": 514,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 528,
+      "castID": 523,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 527,
+      "castID": 526,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 529,
+      "castID": 530,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 498,
+      "castID": 531,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 503,
+      "castID": 538,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 540,
+      "castID": 539,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 546,
+      "castID": 542,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 544,
+      "castID": 543,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 551,
+      "castID": 550,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 559,
+      "castID": 555,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 329,
+      "castID": 561,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 556,
+      "castID": 562,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 563,
+      "castID": 568,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 499,
+      "castID": 581,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 597,
+      "castID": 596,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 600,
+      "castID": 599,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 602,
+      "castID": 601,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 604,
+      "castID": 603,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 609,
+      "castID": 606,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 608,
+      "castID": 607,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 612,
+      "castID": 610,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 619,
+      "castID": 613,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 616,
+      "castID": 617,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 621,
+      "castID": 618,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 622,
+      "castID": 623,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 625,
+      "castID": 624,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 626,
+      "castID": 627,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 630,
+      "castID": 629,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 632,
+      "castID": 633,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 732,
+      "castID": 634,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 636,
+      "castID": 635,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 665,
+      "castID": 637,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 643,
+      "castID": 640,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 642,
+      "castID": 641,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 646,
+      "castID": 645,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 614,
+      "castID": 647,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 508,
+      "castID": 649,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 652,
+      "castID": 651,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 492,
+      "castID": 653,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 656,
+      "castID": 655,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 658,
+      "castID": 657,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 661,
+      "castID": 660,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 663,
+      "castID": 662,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 667,
+      "castID": 666,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 639,
+      "castID": 668,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 670,
+      "castID": 669,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 675,
+      "castID": 672,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 674,
+      "castID": 673,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 716,
+      "castID": 715,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 724,
+      "castID": 721,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 400,
+      "castID": 727,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 687,
+      "castID": 729,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 736,
+      "castID": 733,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 95,
+      "castID": 734,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 371,
+      "castID": 735,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 253,
+      "castID": 738,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 748,
+      "castID": 745,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 759,
+      "castID": 755,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 868,
+      "castID": 867,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 871,
+      "castID": 870,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 874,
+      "castID": 873,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 877,
+      "castID": 876,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 880,
+      "castID": 879,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 883,
+      "castID": 882,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 886,
+      "castID": 885,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 889,
+      "castID": 888,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 256,
+      "castID": 890,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 893,
+      "castID": 892,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 897,
+      "castID": 896,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 900,
+      "castID": 899,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 903,
+      "castID": 902,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 906,
+      "castID": 905,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 909,
+      "castID": 908,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 913,
+      "castID": 912,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 916,
+      "castID": 915,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 919,
+      "castID": 918,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 923,
+      "castID": 922,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 926,
+      "castID": 925,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 15,
+      "castID": 1024,
+      "fourCC": "CAS*"
+    },
+    {
+      "sectionID": 18,
+      "castID": 1024,
+      "fourCC": "Cinf"
+    },
+    {
+      "sectionID": 4,
+      "castID": 1024,
+      "fourCC": "DRCF"
+    },
+    {
+      "sectionID": 5,
+      "castID": 1024,
+      "fourCC": "FXmp"
+    },
+    {
+      "sectionID": 107,
+      "castID": 1024,
+      "fourCC": "Fmap"
+    },
+    {
+      "sectionID": 131,
+      "castID": 1024,
+      "fourCC": "Lctx"
+    },
+    {
+      "sectionID": 7,
+      "castID": 1024,
+      "fourCC": "MCsL"
+    },
+    {
+      "sectionID": 8,
+      "castID": 1024,
+      "fourCC": "Sord"
+    },
+    {
+      "sectionID": 9,
+      "castID": 1024,
+      "fourCC": "VWFI"
+    },
+    {
+      "sectionID": 575,
+      "castID": 1024,
+      "fourCC": "VWLB"
+    },
+    {
+      "sectionID": 10,
+      "castID": 1024,
+      "fourCC": "VWSC"
+    },
+    {
+      "sectionID": 1026,
+      "castID": 1025,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1029,
+      "castID": 1028,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1032,
+      "castID": 1031,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1035,
+      "castID": 1034,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1038,
+      "castID": 1037,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1041,
+      "castID": 1040,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1045,
+      "castID": 1042,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1044,
+      "castID": 1043,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1047,
+      "castID": 1046,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1050,
+      "castID": 1049,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1053,
+      "castID": 1052,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1057,
+      "castID": 1054,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1056,
+      "castID": 1055,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1059,
+      "castID": 1058,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1062,
+      "castID": 1061,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1065,
+      "castID": 1064,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1069,
+      "castID": 1066,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1068,
+      "castID": 1067,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1071,
+      "castID": 1070,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1074,
+      "castID": 1073,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1077,
+      "castID": 1076,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1082,
+      "castID": 1078,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1150,
+      "castID": 1152,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1637,
+      "castID": 1200,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1397,
+      "castID": 1396,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1608,
+      "castID": 1607,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1612,
+      "castID": 1611,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1616,
+      "castID": 1615,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1619,
+      "castID": 1618,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1623,
+      "castID": 1622,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1627,
+      "castID": 1626,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1633,
+      "castID": 1632,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 12,
+      "castID": 1635,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1630,
+      "castID": 1636,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1640,
+      "castID": 1639,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 78,
+      "castID": 1642,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1646,
+      "castID": 1645,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1649,
+      "castID": 1648,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1652,
+      "castID": 1651,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1655,
+      "castID": 1654,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1659,
+      "castID": 1658,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1663,
+      "castID": 1662,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1665,
+      "castID": 1664,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1668,
+      "castID": 1667,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 118,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 118,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 118,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 118,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 118,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 675,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 675,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 675,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 675,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 675,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 899,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 899,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 899,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 899,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 899,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 899,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 615,
+      "castID": 1764,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1755,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1755,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1755,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1755,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1755,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1755,
+      "castID": 1764,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 889,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 889,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 889,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 889,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 889,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 889,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1671,
+      "castID": 1670,
+      "fourCC": "BITD"
+    },
+    {
+      "sectionID": 1672,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1672,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1672,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1672,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1672,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 1672,
+      "castID": 1670,
+      "fourCC": "ediM"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    },
+    {
+      "sectionID": 0,
+      "castID": 0,
+      "fourCC": "\x00\x00\x00\x00"
+    }
+  ]
+}

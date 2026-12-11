@@ -1,0 +1,137 @@
+{
+  "unknown0": 0,
+  "unknown1": 0,
+  "entryCount": 20,
+  "entryCount2": 20,
+  "entriesOffset": 96,
+  "unknown2": 12,
+  "unknown3": 0,
+  "unknown4": 20036632,
+  "unknown5": -1,
+  "lnamSectionID": 126,
+  "validCount": 20,
+  "flags": 13,
+  "freePointer": -1,
+  "sectionMap": [
+    {
+      "unknown0": 19667764,
+      "sectionID": 33,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667754,
+      "sectionID": 431,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667744,
+      "sectionID": 429,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667734,
+      "sectionID": 409,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667724,
+      "sectionID": 403,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667714,
+      "sectionID": 28,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667704,
+      "sectionID": 29,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667694,
+      "sectionID": 30,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667684,
+      "sectionID": 31,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667674,
+      "sectionID": 32,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667664,
+      "sectionID": 109,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667654,
+      "sectionID": 110,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667644,
+      "sectionID": 111,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667634,
+      "sectionID": 113,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667624,
+      "sectionID": 115,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667614,
+      "sectionID": 119,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667604,
+      "sectionID": 121,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667594,
+      "sectionID": 122,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667584,
+      "sectionID": 123,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667574,
+      "sectionID": 125,
+      "unknown1": 4,
+      "unknown2": 0
+    }
+  ]
+}

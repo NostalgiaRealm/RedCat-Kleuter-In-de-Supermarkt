@@ -1,0 +1,192 @@
+property pFS, pFH, pBTN_Channels, pCRS_L, pCRS_T, pCRS_R, pCRS_B
+global gAppSettings
+
+on beginSprite me
+  [  0] getglobal 7 ............................. <gAppSettings>
+  [  2] pushsymb 17 ............................. <#CURSOR_LEFT>
+  [  4] pusharglist 2 ........................... <gAppSettings, #CURSOR_LEFT>
+  [  6] extcall 83 .............................. <getaProp(gAppSettings, #CURSOR_LEFT)>
+  [  8] setprop 82 .............................. set pCRS_L to getaProp(gAppSettings, #CURSOR_LEFT)
+  [ 10] getglobal 7 ............................. <gAppSettings>
+  [ 12] pushsymb 18 ............................. <#CURSOR_TOP>
+  [ 14] pusharglist 2 ........................... <gAppSettings, #CURSOR_TOP>
+  [ 16] extcall 83 .............................. <getaProp(gAppSettings, #CURSOR_TOP)>
+  [ 18] setprop 84 .............................. set pCRS_T to getaProp(gAppSettings, #CURSOR_TOP)
+  [ 20] getglobal 7 ............................. <gAppSettings>
+  [ 22] pushsymb 19 ............................. <#CURSOR_RIGHT>
+  [ 24] pusharglist 2 ........................... <gAppSettings, #CURSOR_RIGHT>
+  [ 26] extcall 83 .............................. <getaProp(gAppSettings, #CURSOR_RIGHT)>
+  [ 28] setprop 85 .............................. set pCRS_R to getaProp(gAppSettings, #CURSOR_RIGHT)
+  [ 30] getglobal 7 ............................. <gAppSettings>
+  [ 32] pushsymb 20 ............................. <#CURSOR_BOTTOM>
+  [ 34] pusharglist 2 ........................... <gAppSettings, #CURSOR_BOTTOM>
+  [ 36] extcall 83 .............................. <getaProp(gAppSettings, #CURSOR_BOTTOM)>
+  [ 38] setprop 86 .............................. set pCRS_B to getaProp(gAppSettings, #CURSOR_BOTTOM)
+  [ 40] pushzero ................................ <0>
+  [ 41] setprop 27 .............................. set pFS to 0
+  [ 43] pushzero ................................ <0>
+  [ 44] setprop 28 .............................. set pFH to 0
+  [ 46] pusharglist 0 ........................... <[]>
+  [ 48] pushlist ................................ <[]>
+  [ 49] setprop 87 .............................. set pBTN_Channels to []
+  [ 51] ret
+end
+
+on idle me
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 88 ........................... <the mouseH>
+  [  4] setlocal 0 .............................. set myMH to the mouseH
+  [  6] pusharglist 0 ........................... <>
+  [  8] thebuiltin 89 ........................... <the mouseV>
+  [ 10] setlocal 8 .............................. set myMV to the mouseV
+  [ 12] getprop 85 .............................. <pCRS_R>
+  [ 14] getprop 82 .............................. <pCRS_L>
+  [ 16] getlocal 0 .............................. <myMH>
+  [ 18] pusharglist 2 ........................... <pCRS_L, myMH>
+  [ 20] extcall 91 .............................. <max(pCRS_L, myMH)>
+  [ 22] pusharglist 2 ........................... <pCRS_R, max(pCRS_L, myMH)>
+  [ 24] extcall 90 .............................. <min(pCRS_R, max(pCRS_L, myMH))>
+  [ 26] setlocal 16 ............................. set myRH to min(pCRS_R, max(pCRS_L, myMH))
+  [ 28] getprop 86 .............................. <pCRS_B>
+  [ 30] getprop 84 .............................. <pCRS_T>
+  [ 32] getlocal 8 .............................. <myMV>
+  [ 34] pusharglist 2 ........................... <pCRS_T, myMV>
+  [ 36] extcall 91 .............................. <max(pCRS_T, myMV)>
+  [ 38] pusharglist 2 ........................... <pCRS_B, max(pCRS_T, myMV)>
+  [ 40] extcall 90 .............................. <min(pCRS_B, max(pCRS_T, myMV))>
+  [ 42] setlocal 24 ............................. set myRV to min(pCRS_B, max(pCRS_T, myMV))
+  [ 44] getlocal 0 .............................. <myMH>
+  [ 46] getlocal 16 ............................. <myRH>
+  [ 48] nteq .................................... <myMH <> myRH>
+  [ 49] getlocal 8 .............................. <myMV>
+  [ 51] getlocal 24 ............................. <myRV>
+  [ 53] nteq .................................... <myMV <> myRV>
+  [ 54] or ...................................... <(myMH <> myRH) or (myMV <> myRV)>
+  [ 55] jmpifz [ 76] ............................ if (myMH <> myRH) or (myMV <> myRV) then
+  [ 58] pusharglist 0 ........................... <>
+  [ 60] thebuiltin 93 ........................... <the stageLeft>
+  [ 62] getlocal 16 ............................. <myRH>
+  [ 64] add ..................................... <the stageLeft + myRH>
+  [ 65] pusharglist 0 ........................... <>
+  [ 67] thebuiltin 94 ........................... <the stageTop>
+  [ 69] getlocal 24 ............................. <myRV>
+  [ 71] add ..................................... <the stageTop + myRV>
+  [ 72] pusharglistnoret 2 ...................... <the stageLeft + myRH, the stageTop + myRV>
+  [ 74] extcall 92 .............................. SetCursorPos(the stageLeft + myRH, the stageTop + myRV)
+  [ 76] pushint8 119 ............................ <119>
+  [ 78] pusharglist 0 ........................... <>
+  [ 80] thebuiltin 88 ........................... <the mouseH>
+  [ 82] pushint8 13 ............................. <13>
+  [ 84] set 6 ................................... set the locH of sprite 119 to the mouseH
+  [ 86] pushint8 119 ............................ <119>
+  [ 88] pusharglist 0 ........................... <>
+  [ 90] thebuiltin 89 ........................... <the mouseV>
+  [ 92] pushint8 14 ............................. <14>
+  [ 94] set 6 ................................... set the locV of sprite 119 to the mouseV
+  [ 96] pusharglistnoret 0 ...................... <>
+  [ 98] extcall 76 .............................. updateStage()
+  [100] ret
+end
+
+on exitFrame me
+  [  0] getprop 27 .............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [  9] ............................ if not pFS then / else
+  [  6] jmp [ 33]
+  [  9] getprop 28 .............................. <pFH>
+  [ 11] not ..................................... <not pFH>
+  [ 12] jmpifz [ 26] ............................ if not pFH then / else
+  [ 15] getprop 27 .............................. <pFS>
+  [ 17] getparam 0 .............................. <me>
+  [ 19] pusharglistnoret 2 ...................... <pFS, me>
+  [ 21] extcall 30 .............................. call(pFS, me)
+  [ 23] jmp [ 33]
+  [ 26] getprop 28 .............................. <pFH>
+  [ 28] pushint8 1 .............................. <1>
+  [ 30] sub ..................................... <pFH - 1>
+  [ 31] setprop 28 .............................. set pFH to pFH - 1
+  [ 33] pusharglist 0 ........................... <>
+  [ 35] thebuiltin 31 ........................... <the frame>
+  [ 37] pusharglistnoret 1 ...................... <the frame>
+  [ 39] extcall 32 .............................. go(the frame)
+  [ 41] ret
+end
+
+on BTN_CLICK me, wChannel
+  [  0] getprop 87 .............................. <pBTN_Channels>
+  [  2] peek 0
+  [  4] pusharglist 1
+  [  6] extcall 41
+  [  8] pushint8 1
+  [ 10] peek 0
+  [ 12] peek 2
+  [ 14] lteq
+  [ 15] jmpifz [ 41] ............................ repeat with myChannel in pBTN_Channels
+  [ 18] peek 2
+  [ 20] peek 1
+  [ 22] pusharglist 2
+  [ 24] extcall 42
+  [ 26] setlocal 0
+  [ 28] getlocal 0 .............................. <myChannel>
+  [ 30] pushsymb 100 ............................ <#Disable>
+  [ 32] pusharglistnoret 2 ...................... <myChannel, #Disable>
+  [ 34] extcall 99 .............................. sendSprite(myChannel, #Disable)
+  [ 36] pushint8 1
+  [ 38] add
+  [ 39] endrepeat [ 10]
+  [ 41] pop 3
+  [ 43] getprop 87 .............................. <pBTN_Channels>
+  [ 45] getparam 8 .............................. <wChannel>
+  [ 47] pusharglist 2 ........................... <pBTN_Channels, wChannel>
+  [ 49] extcall 101 ............................. <getPos(pBTN_Channels, wChannel)>
+  [ 51] pushint8 1 .............................. <1>
+  [ 53] eq ...................................... <getPos(pBTN_Channels, wChannel) = 1>
+  [ 54] jmpifz [ 64] ............................ if getPos(pBTN_Channels, wChannel) = 1 then / else
+  [ 57] pushsymb 80 ............................. <#FS_QUIT>
+  [ 59] setprop 27 .............................. set pFS to #FS_QUIT
+  [ 61] jmp [ 82]
+  [ 64] getprop 87 .............................. <pBTN_Channels>
+  [ 66] getparam 8 .............................. <wChannel>
+  [ 68] pusharglist 2 ........................... <pBTN_Channels, wChannel>
+  [ 70] extcall 101 ............................. <getPos(pBTN_Channels, wChannel)>
+  [ 72] pushint8 2 .............................. <2>
+  [ 74] eq ...................................... <getPos(pBTN_Channels, wChannel) = 2>
+  [ 75] jmpifz [ 82] ............................ if getPos(pBTN_Channels, wChannel) = 2 then
+  [ 78] pushsymb 81 ............................. <#FS_VERIFY>
+  [ 80] setprop 27 .............................. set pFS to #FS_VERIFY
+  [ 82] ret
+end
+
+on addChannel me, wLabel, wChannel
+  [  0] getparam 8 .............................. <wLabel>
+  [  2] pushsymb 104 ............................ <#BTN>
+  [  4] eq ...................................... <wLabel = #BTN>
+  [  5] jmpifz [ 16] ............................ if wLabel = #BTN then
+  [  8] getprop 87 .............................. <pBTN_Channels>
+  [ 10] getparam 16 ............................. <wChannel>
+  [ 12] pusharglistnoret 2 ...................... <pBTN_Channels, wChannel>
+  [ 14] extcall 40 .............................. add(pBTN_Channels, wChannel)
+  [ 16] ret
+end
+
+on FS_QUIT me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 27 .............................. set pFS to 0
+  [  3] pusharglistnoret 0 ...................... <>
+  [  5] extcall 36 .............................. quit()
+  [  7] ret
+end
+
+on FS_VERIFY me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 27 .............................. set pFS to 0
+  [  3] pushint8 119 ............................ <119>
+  [  5] pushint8 200 ............................ <200>
+  [  8] inv ..................................... <-200>
+  [  9] pushint8 13 ............................. <13>
+  [ 11] set 6 ................................... set the locH of sprite 119 to -200
+  [ 13] pushcons 0 .............................. <"VERIFY">
+  [ 15] pusharglistnoret 1 ...................... <"VERIFY">
+  [ 17] extcall 32 .............................. go("VERIFY")
+  [ 19] ret
+end

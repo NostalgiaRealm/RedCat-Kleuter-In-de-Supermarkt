@@ -1,0 +1,103 @@
+1	Stopped by user
+2	Out of memory
+3	Out of memory for string
+4	Handler not defined
+5	Handler not found in object
+6	Cannot divide by zero
+7	Integer expected
+8	Number expected
+9	Floating point number expected
+10	String expected
+11	Symbol expected
+12	Object expected
+13	List expected
+14	Rect expected
+15	Point expected
+16	Cast member expected
+17	Media expected
+18	Picture expected
+19	Wrong type
+20	Zero parameters expected
+21	One parameter expected
+22	Two parameters expected
+23	Three parameters expected
+24	Four parameters expected
+25	Wrong number of parameters
+26	Method not defined
+27	Command not defined
+28	Function not defined
+29	This command not allowed in a method
+30	Message expected
+31	Too many parameters to an XObject
+32	Fault in 
+33	No XCOD resource for XObject
+34	XLib file not found
+35	Cast member not found
+36	Cast member name expected
+37	Not a text cast member
+38	Text style wrong
+39	Menu not defined
+40	Menu item not defined
+41	Frame not defined
+42	Sprite number wrong
+43	Accel option wrong
+44	Palette not defined
+45	Sound not defined
+46	Sound option wrong
+47	XCMD name expected
+48	Label expected
+49	Movie name expected
+50	Variable not defined
+51	Script wrong
+52	Digital video sprite expected
+53	Index too big
+54	Window not found
+55	Property not found
+56	Cannot perform TELL
+57	Cannot set this property
+58	At least 2 parameters expected
+59	Index is not positive
+60	Index out of range
+61	Value out of range
+62	List must contain integer
+63	List cannot be empty
+64	Integer or list expected
+65	Cast Member not a bitmap or not black and white
+66	XObject entry not found
+67	Script cast member not found
+68	XObject callback not supported
+69	Property or value missing
+70	More than 16 xobject parameters
+71	Factory name expected
+72	Movie cast not found 
+73	Too many parameters to Lingo Xtra
+74	Lingo Xtra handler requires instance
+75	Xtra not found
+76	Xtra name expected
+77	Xtra handler name expected
+78	Comma expected in Xtra interface
+79	Digital video cast member expected
+80	Digital video cast member not found
+81	Bitmap cast member not found
+82	Bitmap cast member expected
+83	Sound cast member not found
+84	Sound cast member expected
+85	Button cast member not found
+86	Button cast member expected
+87	Shape cast member not found
+88	Shape cast member expected
+89	Movie cast member not found
+90	Movie cast member expected
+91	Script cast member not found
+92	Script cast member expected
+93	Transition cast member expected
+94	Only field cast members can be used to create menus
+95	Too many symbols
+96	File can not be closed since xtras are in use
+97	Error
+98	File read error
+99	File error
+100	Script syntax error
+101	Script runtime error
+102	Use of unsupported Lingo command
+103	Incorrect preference file extension

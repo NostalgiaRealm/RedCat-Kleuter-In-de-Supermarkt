@@ -1,0 +1,81 @@
+{
+ "MNU/OPT (FE_00)": {
+  "voice_cpd": "DATA\\Fe_00\\Audio\\VOICE\\voice.cpd",
+  "cues": 53,
+  "distinct_cue_names": 51,
+  "duplicate_cue_names": [
+   "MS2R_02",
+   "MS5R_01"
+  ],
+  "missing_files": 0,
+  "wavs_in_folder_tree": 53,
+  "wavs_not_referenced_by_cpd": 0
+ },
+ "FE01 Gatenkaas": {
+  "voice_cpd": "DATA\\FE_01\\Audio\\VoiceM\\voice.cpd",
+  "cues": 50,
+  "distinct_cue_names": 50,
+  "duplicate_cue_names": [],
+  "missing_files": 0,
+  "wavs_in_folder_tree": 50,
+  "wavs_not_referenced_by_cpd": 0
+ },
+ "FE02 Flessenpret": {
+  "voice_cpd": "DATA\\FE_02\\Audio\\VoiceM\\voice.cpd",
+  "cues": 1149,
+  "distinct_cue_names": 1149,
+  "duplicate_cue_names": [],
+  "missing_files": 0,
+  "wavs_in_folder_tree": 1149,
+  "wavs_not_referenced_by_cpd": 0
+ },
+ "FE03 Kassakraken": {
+  "voice_cpd": "DATA\\Fe_03\\Audio\\VOICE\\voice.cpd",
+  "cues": 76,
+  "distinct_cue_names": 76,
+  "duplicate_cue_names": [],
+  "missing_files": 0,
+  "wavs_in_folder_tree": 76,
+  "wavs_not_referenced_by_cpd": 0
+ },
+ "FE04 Snoeptroep": {
+  "voice_cpd": "DATA\\Fe_04\\Audio\\VoiceM\\voice.cpd",
+  "cues": 157,
+  "distinct_cue_names": 157,
+  "duplicate_cue_names": [],
+  "missing_files": 0,
+  "wavs_in_folder_tree": 157,
+  "wavs_not_referenced_by_cpd": 0
+ },
+ "FE05 Welke letter ontbreekt": {
+  "voice_cpd": "DATA\\FE_05\\AUDIO\\VOICE\\voice.cpd",
+  "cues": 1187,
+  "distinct_cue_names": 1187,
+  "duplicate_cue_names": [],
+  "missing_files": 287,
+  "wavs_in_folder_tree": 900,
+  "wavs_not_referenced_by_cpd": 0
+ },
+ "_totals": {
+  "wav_files": 2511,
+  "referenced": 2493,
+  "cue_rows": 2672,
+  "missing_cue_files": 287,
+  "wav_literals": 127,
+  "missing_literals": [],
+  "codecs": [
+   [
+    1,
+    1,
+    22050,
+    16
+   ],
+   [
+    1,
+    2,
+    44100,
+    16
+   ]
+  ]
+ }
+}

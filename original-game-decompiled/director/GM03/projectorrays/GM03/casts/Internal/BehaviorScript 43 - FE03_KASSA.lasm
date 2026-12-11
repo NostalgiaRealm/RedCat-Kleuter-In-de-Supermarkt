@@ -1,0 +1,229 @@
+property pFS, pFrame, pLocH, pMemList, pChannels, pBTN_Channels, pBTN_UP_MemList, pBTN_DN_MemList, pBTN_Count, pBTN_Index
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 16 ........................... <the spriteNum of me>
+  [  4] setlocal 0 .............................. set mySprite to the spriteNum of me
+  [  6] pushcons 0 .............................. <"MIDX_FE03_KASSA_BTN">
+  [  8] pusharglist 1 ........................... <"MIDX_FE03_KASSA_BTN">
+  [ 10] extcall 78 .............................. <member "MIDX_FE03_KASSA_BTN">
+  [ 12] getobjprop 209 .......................... <the memberNum of member "MIDX_FE03_KASSA_BTN">
+  [ 14] setlocal 8 .............................. set myMem to the memberNum of member "MIDX_FE03_KASSA_BTN"
+  [ 16] getlocal 0 .............................. <mySprite>
+  [ 18] pushint8 1 .............................. <1>
+  [ 20] add ..................................... <mySprite + 1>
+  [ 21] pushint8 13 ............................. <13>
+  [ 23] get 6 ................................... <the locH of sprite (mySprite + 1)>
+  [ 25] setprop 294 ............................. set pLocH to the locH of sprite (mySprite + 1)
+  [ 28] pusharglist 0 ........................... <[]>
+  [ 30] pushlist ................................ <[]>
+  [ 31] setprop 295 ............................. set pChannels to []
+  [ 34] pushint8 1 .............................. <1>
+  [ 36] setlocal 16
+  [ 38] getlocal 16
+  [ 40] pushint8 9 .............................. <9>
+  [ 42] lteq
+  [ 43] jmpifz [ 81] ............................ repeat with i = 1 to 9
+  [ 46] getlocal 0 .............................. <mySprite>
+  [ 48] getlocal 16 ............................. <i>
+  [ 50] add ..................................... <mySprite + i>
+  [ 51] setlocal 24 ............................. set myChannel to mySprite + i
+  [ 53] getprop 295 ............................. <pChannels>
+  [ 56] getlocal 24 ............................. <myChannel>
+  [ 58] pusharglistnoret 2 ...................... <pChannels, myChannel>
+  [ 60] extcall 46 .............................. add(pChannels, myChannel)
+  [ 62] getlocal 24 ............................. <myChannel>
+  [ 64] pushint8 200 ............................ <200>
+  [ 67] inv ..................................... <-200>
+  [ 68] pushint8 13 ............................. <13>
+  [ 70] set 6 ................................... set the locH of sprite myChannel to -200
+  [ 72] pushint8 1
+  [ 74] getlocal 16
+  [ 76] add
+  [ 77] setlocal 16
+  [ 79] endrepeat [ 38]
+  [ 81] pushint8 31 ............................. <31>
+  [ 83] pushint8 19 ............................. <19>
+  [ 85] pushint8 1 .............................. <1>
+  [ 87] pusharglist 3 ........................... <[31, 19, 1]>
+  [ 89] pushlist ................................ <[31, 19, 1]>
+  [ 90] getlocal 8 .............................. <myMem>
+  [ 92] add ..................................... <[31, 19, 1] + myMem>
+  [ 93] setprop 18 .............................. set pMemList to [31, 19, 1] + myMem
+  [ 95] pushzero ................................ <0>
+  [ 96] setprop 24 .............................. set pFS to 0
+  [ 98] pushzero ................................ <0>
+  [ 99] pushsymb 21 ............................. <#addChannel>
+  [101] pushsymb 281 ............................ <#Kassa>
+  [104] getlocal 0 .............................. <mySprite>
+  [106] pusharglistnoret 4 ...................... <0, #addChannel, #Kassa, mySprite>
+  [108] extcall 20 .............................. sendSprite(0, #addChannel, #Kassa, mySprite)
+  [110] ret
+end
+
+on exitFrame me
+  [  0] getprop 24 .............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [ 10] ............................ if not pFS then / else
+  [  6] ret ..................................... exit
+  [  7] jmp [105]
+  [ 10] getprop 24 .............................. <pFS>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] eq ...................................... <pFS = 1>
+  [ 15] jmpifz [105] ............................ if pFS = 1 then
+  [ 18] getprop 297 ............................. <pFrame>
+  [ 21] pushint8 1 .............................. <1>
+  [ 23] eq ...................................... <pFrame = 1>
+  [ 24] jmpifz [ 68] ............................ if pFrame = 1 then / else
+  [ 27] pushint8 2 .............................. <2>
+  [ 29] setprop 297 ............................. set pFrame to 2
+  [ 32] getprop 299 ............................. <pBTN_Count>
+  [ 35] pusharglist 1 ........................... <pBTN_Count>
+  [ 37] extcall 42 .............................. <random(pBTN_Count)>
+  [ 39] setprop 298 ............................. set pBTN_Index to random(pBTN_Count)
+  [ 42] getprop 207 ............................. <pBTN_Channels>
+  [ 44] getprop 298 ............................. <pBTN_Index>
+  [ 47] pusharglist 2 ........................... <pBTN_Channels, pBTN_Index>
+  [ 49] extcall 28 .............................. <getAt(pBTN_Channels, pBTN_Index)>
+  [ 51] getprop 300 ............................. <pBTN_DN_MemList>
+  [ 54] getprop 298 ............................. <pBTN_Index>
+  [ 57] pusharglist 2 ........................... <pBTN_DN_MemList, pBTN_Index>
+  [ 59] extcall 28 .............................. <getAt(pBTN_DN_MemList, pBTN_Index)>
+  [ 61] pushint8 35 ............................. <35>
+  [ 63] set 6 ................................... set the memberNum of sprite getAt(pBTN_Channels, pBTN_Index) to getAt(pBTN_DN_MemList, pBTN_Index)
+  [ 65] jmp [105]
+  [ 68] getprop 297 ............................. <pFrame>
+  [ 71] pushint8 2 .............................. <2>
+  [ 73] eq ...................................... <pFrame = 2>
+  [ 74] jmpifz [105] ............................ if pFrame = 2 then
+  [ 77] pushint8 1 .............................. <1>
+  [ 79] setprop 297 ............................. set pFrame to 1
+  [ 82] getprop 207 ............................. <pBTN_Channels>
+  [ 84] getprop 298 ............................. <pBTN_Index>
+  [ 87] pusharglist 2 ........................... <pBTN_Channels, pBTN_Index>
+  [ 89] extcall 28 .............................. <getAt(pBTN_Channels, pBTN_Index)>
+  [ 91] getprop 301 ............................. <pBTN_UP_MemList>
+  [ 94] getprop 298 ............................. <pBTN_Index>
+  [ 97] pusharglist 2 ........................... <pBTN_UP_MemList, pBTN_Index>
+  [ 99] extcall 28 .............................. <getAt(pBTN_UP_MemList, pBTN_Index)>
+  [101] pushint8 35 ............................. <35>
+  [103] set 6 ................................... set the memberNum of sprite getAt(pBTN_Channels, pBTN_Index) to getAt(pBTN_UP_MemList, pBTN_Index)
+  [105] ret
+end
+
+on display me, wLevel
+  [  0] pusharglist 0 ........................... <[]>
+  [  2] pushlist ................................ <[]>
+  [  3] setprop 207 ............................. set pBTN_Channels to []
+  [  5] pusharglist 0 ........................... <[]>
+  [  7] pushlist ................................ <[]>
+  [  8] setprop 301 ............................. set pBTN_UP_MemList to []
+  [ 11] pusharglist 0 ........................... <[]>
+  [ 13] pushlist ................................ <[]>
+  [ 14] setprop 300 ............................. set pBTN_DN_MemList to []
+  [ 17] getparam 8 .............................. <wLevel>
+  [ 19] pushint8 3 .............................. <3>
+  [ 21] mul ..................................... <wLevel * 3>
+  [ 22] setlocal 0 .............................. set myC to wLevel * 3
+  [ 24] pushint8 1 .............................. <1>
+  [ 26] setlocal 8
+  [ 28] getlocal 8
+  [ 30] getlocal 0 .............................. <myC>
+  [ 32] lteq
+  [ 33] jmpifz [109] ............................ repeat with i = 1 to myC
+  [ 36] getprop 295 ............................. <pChannels>
+  [ 39] getlocal 8 .............................. <i>
+  [ 41] pusharglist 2 ........................... <pChannels, i>
+  [ 43] extcall 28 .............................. <getAt(pChannels, i)>
+  [ 45] setlocal 16 ............................. set myChannel to getAt(pChannels, i)
+  [ 47] getprop 18 .............................. <pMemList>
+  [ 49] getparam 8 .............................. <wLevel>
+  [ 51] pusharglist 2 ........................... <pMemList, wLevel>
+  [ 53] extcall 28 .............................. <getAt(pMemList, wLevel)>
+  [ 55] getlocal 8 .............................. <i>
+  [ 57] pushint8 1 .............................. <1>
+  [ 59] sub ..................................... <i - 1>
+  [ 60] pushint8 2 .............................. <2>
+  [ 62] mul ..................................... <(i - 1) * 2>
+  [ 63] add ..................................... <getAt(pMemList, wLevel) + ((i - 1) * 2)>
+  [ 64] setlocal 24 ............................. set myMem to getAt(pMemList, wLevel) + ((i - 1) * 2)
+  [ 66] getprop 207 ............................. <pBTN_Channels>
+  [ 68] getlocal 16 ............................. <myChannel>
+  [ 70] pusharglistnoret 2 ...................... <pBTN_Channels, myChannel>
+  [ 72] extcall 46 .............................. add(pBTN_Channels, myChannel)
+  [ 74] getlocal 16 ............................. <myChannel>
+  [ 76] getprop 294 ............................. <pLocH>
+  [ 79] pushint8 13 ............................. <13>
+  [ 81] set 6 ................................... set the locH of sprite myChannel to pLocH
+  [ 83] getlocal 16 ............................. <myChannel>
+  [ 85] getlocal 24 ............................. <myMem>
+  [ 87] pushint8 35 ............................. <35>
+  [ 89] set 6 ................................... set the memberNum of sprite myChannel to myMem
+  [ 91] getprop 301 ............................. <pBTN_UP_MemList>
+  [ 94] getlocal 24 ............................. <myMem>
+  [ 96] pusharglistnoret 2 ...................... <pBTN_UP_MemList, myMem>
+  [ 98] extcall 46 .............................. add(pBTN_UP_MemList, myMem)
+  [100] pushint8 1
+  [102] getlocal 8
+  [104] add
+  [105] setlocal 8
+  [107] endrepeat [ 28]
+  [109] getprop 301 ............................. <pBTN_UP_MemList>
+  [112] pusharglist 1 ........................... <pBTN_UP_MemList>
+  [114] extcall 39 .............................. <duplicate(pBTN_UP_MemList)>
+  [116] setprop 300 ............................. set pBTN_DN_MemList to duplicate(pBTN_UP_MemList)
+  [119] getprop 300 ............................. <pBTN_DN_MemList>
+  [122] pushint8 1 .............................. <1>
+  [124] add ..................................... <pBTN_DN_MemList + 1>
+  [125] setprop 300 ............................. set pBTN_DN_MemList to pBTN_DN_MemList + 1
+  [128] getprop 207 ............................. <pBTN_Channels>
+  [130] pusharglist 1 ........................... <pBTN_Channels>
+  [132] extcall 41 .............................. <count(pBTN_Channels)>
+  [134] setprop 299 ............................. set pBTN_Count to count(pBTN_Channels)
+  [137] ret
+end
+
+on startflash me
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 24 .............................. set pFS to 1
+  [  4] pushint8 1 .............................. <1>
+  [  6] setprop 297 ............................. set pFrame to 1
+  [  9] ret
+end
+
+on stopFlash me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 24 .............................. set pFS to 0
+  [  3] pushint8 1 .............................. <1>
+  [  5] setlocal 0 .............................. set i to 1
+  [  7] getprop 207 ............................. <pBTN_Channels>
+  [  9] peek 0
+  [ 11] pusharglist 1
+  [ 13] extcall 41
+  [ 15] pushint8 1
+  [ 17] peek 0
+  [ 19] peek 2
+  [ 21] lteq
+  [ 22] jmpifz [ 62] ............................ repeat with myChannel in pBTN_Channels
+  [ 25] peek 2
+  [ 27] peek 1
+  [ 29] pusharglist 2
+  [ 31] extcall 28
+  [ 33] setlocal 8
+  [ 35] getlocal 8 .............................. <myChannel>
+  [ 37] getprop 301 ............................. <pBTN_UP_MemList>
+  [ 40] getlocal 0 .............................. <i>
+  [ 42] pusharglist 2 ........................... <pBTN_UP_MemList, i>
+  [ 44] extcall 28 .............................. <getAt(pBTN_UP_MemList, i)>
+  [ 46] pushint8 35 ............................. <35>
+  [ 48] set 6 ................................... set the memberNum of sprite myChannel to getAt(pBTN_UP_MemList, i)
+  [ 50] getlocal 0 .............................. <i>
+  [ 52] pushint8 1 .............................. <1>
+  [ 54] add ..................................... <i + 1>
+  [ 55] setlocal 0 .............................. set i to i + 1
+  [ 57] pushint8 1
+  [ 59] add
+  [ 60] endrepeat [ 17]
+  [ 62] pop 3
+  [ 64] ret
+end

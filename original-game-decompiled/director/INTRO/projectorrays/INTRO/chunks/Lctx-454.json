@@ -1,0 +1,149 @@
+{
+  "unknown0": 0,
+  "unknown1": 0,
+  "entryCount": 22,
+  "entryCount2": 22,
+  "entriesOffset": 96,
+  "unknown2": 12,
+  "unknown3": 0,
+  "unknown4": 20036632,
+  "unknown5": -1,
+  "lnamSectionID": 457,
+  "validCount": 22,
+  "flags": 5,
+  "freePointer": -1,
+  "sectionMap": [
+    {
+      "unknown0": 19667574,
+      "sectionID": 460,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667584,
+      "sectionID": 462,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667594,
+      "sectionID": 468,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667604,
+      "sectionID": 469,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667614,
+      "sectionID": 470,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667624,
+      "sectionID": 473,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667634,
+      "sectionID": 474,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667644,
+      "sectionID": 475,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667654,
+      "sectionID": 478,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667664,
+      "sectionID": 592,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667674,
+      "sectionID": 646,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667684,
+      "sectionID": 648,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667694,
+      "sectionID": 649,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667704,
+      "sectionID": 650,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667714,
+      "sectionID": 651,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667724,
+      "sectionID": 652,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667734,
+      "sectionID": 653,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19661884,
+      "sectionID": 654,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19664484,
+      "sectionID": 655,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667794,
+      "sectionID": 656,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19661844,
+      "sectionID": 657,
+      "unknown1": 4,
+      "unknown2": 0
+    },
+    {
+      "unknown0": 19667784,
+      "sectionID": 658,
+      "unknown1": 4,
+      "unknown2": 0
+    }
+  ]
+}

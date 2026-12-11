@@ -1,0 +1,2 @@
+1	Sorry, you can't have more than 255 score scripts.
+2	Sorry, you can't have more than 32,767 characters total in scripts.

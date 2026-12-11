@@ -1,0 +1,156 @@
+property pLabel, pFS, pFR, pSprite, pMem, pLoc, pMemList, pEnable, pPlace_Flag
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 323 .......................... <the spriteNum of me>
+  [  5] setprop 318 ............................. set pSprite to the spriteNum of me
+  [  8] getprop 318 ............................. <pSprite>
+  [ 11] pushint8 35 ............................. <35>
+  [ 13] get 6 ................................... <the memberNum of sprite pSprite>
+  [ 15] setprop 319 ............................. set pMem to the memberNum of sprite pSprite
+  [ 18] getprop 319 ............................. <pMem>
+  [ 21] pushint8 1 .............................. <1>
+  [ 23] add ..................................... <pMem + 1>
+  [ 24] getprop 319 ............................. <pMem>
+  [ 27] pushint8 2 .............................. <2>
+  [ 29] add ..................................... <pMem + 2>
+  [ 30] pusharglist 2 ........................... <[pMem + 1, pMem + 2]>
+  [ 32] pushlist ................................ <[pMem + 1, pMem + 2]>
+  [ 33] setprop 324 ............................. set pMemList to [pMem + 1, pMem + 2]
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] setprop 325 ............................. set pEnable to 1
+  [ 41] pushzero ................................ <0>
+  [ 42] pushsymb 60 ............................. <#addChannel>
+  [ 44] pushsymb 57 ............................. <#BTN_BACK>
+  [ 46] getprop 318 ............................. <pSprite>
+  [ 49] pusharglistnoret 4 ...................... <0, #addChannel, #BTN_BACK, pSprite>
+  [ 51] extcall 187 ............................. sendSprite(0, #addChannel, #BTN_BACK, pSprite)
+  [ 53] ret
+end
+
+on exitFrame me
+  [  0] getprop 153 ............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [ 10] ............................ if not pFS then / else
+  [  6] ret ..................................... exit
+  [  7] jmp [103]
+  [ 10] getprop 153 ............................. <pFS>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] eq ...................................... <pFS = 1>
+  [ 15] jmpifz [103] ............................ if pFS = 1 then
+  [ 18] getprop 257 ............................. <pFR>
+  [ 21] pushint8 1 .............................. <1>
+  [ 23] eq ...................................... <pFR = 1>
+  [ 24] jmpifz [ 73] ............................ if pFR = 1 then / else
+  [ 27] getprop 326 ............................. <pPlace_Flag>
+  [ 30] not ..................................... <not pPlace_Flag>
+  [ 31] jmpifz [ 49] ............................ if not pPlace_Flag then
+  [ 34] pushint8 1 .............................. <1>
+  [ 36] setprop 326 ............................. set pPlace_Flag to 1
+  [ 39] getprop 318 ............................. <pSprite>
+  [ 42] getprop 327 ............................. <pLoc>
+  [ 45] pushint8 33 ............................. <33>
+  [ 47] set 6 ................................... set the loc of sprite pSprite to pLoc
+  [ 49] getprop 318 ............................. <pSprite>
+  [ 52] getprop 324 ............................. <pMemList>
+  [ 55] pushint8 1 .............................. <1>
+  [ 57] pusharglist 2 ........................... <pMemList, 1>
+  [ 59] extcall 103 ............................. <getAt(pMemList, 1)>
+  [ 61] pushint8 35 ............................. <35>
+  [ 63] set 6 ................................... set the memberNum of sprite pSprite to getAt(pMemList, 1)
+  [ 65] pushint8 2 .............................. <2>
+  [ 67] setprop 257 ............................. set pFR to 2
+  [ 70] jmp [103]
+  [ 73] getprop 257 ............................. <pFR>
+  [ 76] pushint8 2 .............................. <2>
+  [ 78] eq ...................................... <pFR = 2>
+  [ 79] jmpifz [103] ............................ if pFR = 2 then
+  [ 82] getprop 318 ............................. <pSprite>
+  [ 85] getprop 324 ............................. <pMemList>
+  [ 88] pushint8 2 .............................. <2>
+  [ 90] pusharglist 2 ........................... <pMemList, 2>
+  [ 92] extcall 103 ............................. <getAt(pMemList, 2)>
+  [ 94] pushint8 35 ............................. <35>
+  [ 96] set 6 ................................... set the memberNum of sprite pSprite to getAt(pMemList, 2)
+  [ 98] pushint8 1 .............................. <1>
+  [100] setprop 257 ............................. set pFR to 1
+  [103] ret
+end
+
+on startflash me
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 257 ............................. set pFR to 1
+  [  5] pushint8 1 .............................. <1>
+  [  7] setprop 153 ............................. set pFS to 1
+  [  9] ret
+end
+
+on stopFlash me
+  [  0] getprop 318 ............................. <pSprite>
+  [  3] getprop 319 ............................. <pMem>
+  [  6] pushint8 35 ............................. <35>
+  [  8] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 10] pushzero ................................ <0>
+  [ 11] setprop 153 ............................. set pFS to 0
+  [ 13] ret
+end
+
+on enable me
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 325 ............................. set pEnable to 1
+  [  5] ret
+end
+
+on mouseEnter me
+  [  0] getprop 325 ............................. <pEnable>
+  [  3] not ..................................... <not pEnable>
+  [  4] jmpifz [  8] ............................ if not pEnable then
+  [  7] ret ..................................... exit
+  [  8] pushsymb 3 .............................. <#gCursor>
+  [ 10] pusharglistnoret 1 ...................... <gCursor>
+  [ 12] pushvarref 316 .......................... <setState_Active>
+  [ 15] objcallv4 1 ............................. setState_Active(gCursor)
+  [ 17] getprop 318 ............................. <pSprite>
+  [ 20] getprop 319 ............................. <pMem>
+  [ 23] pushint8 1 .............................. <1>
+  [ 25] add ..................................... <pMem + 1>
+  [ 26] pushint8 35 ............................. <35>
+  [ 28] set 6 ................................... set the memberNum of sprite pSprite to pMem + 1
+  [ 30] ret
+end
+
+on mouseLeave me
+  [  0] getprop 325 ............................. <pEnable>
+  [  3] not ..................................... <not pEnable>
+  [  4] jmpifz [  8] ............................ if not pEnable then
+  [  7] ret ..................................... exit
+  [  8] pushsymb 3 .............................. <#gCursor>
+  [ 10] pusharglistnoret 1 ...................... <gCursor>
+  [ 12] pushvarref 315 .......................... <setState_Default>
+  [ 15] objcallv4 1 ............................. setState_Default(gCursor)
+  [ 17] getprop 318 ............................. <pSprite>
+  [ 20] getprop 319 ............................. <pMem>
+  [ 23] pushint8 35 ............................. <35>
+  [ 25] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 27] ret
+end
+
+on mouseDown me
+  [  0] getprop 325 ............................. <pEnable>
+  [  3] not ..................................... <not pEnable>
+  [  4] jmpifz [  8] ............................ if not pEnable then
+  [  7] ret ..................................... exit
+  [  8] pushsymb 3 .............................. <#gCursor>
+  [ 10] pusharglistnoret 1 ...................... <gCursor>
+  [ 12] pushvarref 315 .......................... <setState_Default>
+  [ 15] objcallv4 1 ............................. setState_Default(gCursor)
+  [ 17] getprop 318 ............................. <pSprite>
+  [ 20] getprop 319 ............................. <pMem>
+  [ 23] pushint8 35 ............................. <35>
+  [ 25] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 27] pushzero ................................ <0>
+  [ 28] pushsymb 57 ............................. <#BTN_BACK>
+  [ 30] pusharglistnoret 2 ...................... <0, #BTN_BACK>
+  [ 32] extcall 187 ............................. sendSprite(0, #BTN_BACK)
+  [ 34] ret
+end

@@ -1,0 +1,55 @@
+{
+ "movie": "STUP_BLANK",
+ "file": "STUP_BLANK.dir",
+ "codec": "MV93",
+ "config": {
+  "length": 84,
+  "fileVersion": 5692,
+  "stage": {
+   "top": 60,
+   "left": 80,
+   "bottom": 540,
+   "right": 720,
+   "width": 640,
+   "height": 480
+  },
+  "minMember": 1,
+  "maxMember": 1,
+  "stageColor": 255,
+  "bitDepth": 24,
+  "directorVersion": 1223,
+  "frameRate": 15,
+  "platform": 2,
+  "protection": 20493,
+  "checksum": 1641557922
+ },
+ "castLists": [
+  {
+   "name": "Internal",
+   "filePath": "",
+   "preload": 0
+  }
+ ],
+ "xtraStrings": [],
+ "chunkCounts": {
+  "CAS*": 1,
+  "CASt": 1,
+  "Cinf": 1,
+  "DRCF": 1,
+  "FXmp": 1,
+  "KEY*": 1,
+  "Lctx": 1,
+  "Lnam": 1,
+  "Lscr": 1,
+  "MCsL": 1,
+  "RIFX": 1,
+  "Sord": 1,
+  "VWFI": 1,
+  "VWSC": 1,
+  "imap": 1,
+  "mmap": 1
+ },
+ "members": 1,
+ "scripts": 1,
+ "handlers": 3
+}

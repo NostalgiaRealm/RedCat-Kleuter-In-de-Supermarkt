@@ -1,0 +1,175 @@
+section,start,end,size,kind,function
+.text,0x10001000,0x10001075,118,function,FUN_10001000
+.text,0x10001076,0x1000107a,5,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1000107b,0x100010a4,42,function,FUN_10001000
+.text,0x100010a5,0x100010a9,5,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100010aa,0x100010bd,20,function,FUN_10001000
+.text,0x100010be,0x100010cd,16,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100010ce,0x100010de,17,function,FUN_10001000
+.text,0x100010df,0x100010f9,27,function,MyLoadLibrary32
+.text,0x100010fa,0x10001114,27,function,ThunkFreeLibrary32
+.text,0x10001115,0x1000112f,27,function,ThunkGetXMethResource32
+.text,0x10001130,0x1000114e,31,function,ThunkGetXMethSize32
+.text,0x1000114f,0x1000116d,31,function,ThunkGetXMethHandle32
+.text,0x1000116e,0x10001188,27,function,ThunkGetXMethData32
+.text,0x10001189,0x100011a3,27,function,ThunkFreeXMethHandle32
+.text,0x100011a4,0x100011c2,31,function,ThunkGetXObjectProcAddress32
+.text,0x100011c3,0x10001215,83,function,ThunkCallFixed32
+.text,0x10001216,0x1000125d,72,function,ThunkCallGeneral32
+.text,0x1000125e,0x1000128e,49,function,xxobj_Dispose32
+.text,0x1000128f,0x100012c7,57,function,xmem_New32
+.text,0x100012c8,0x100012f8,49,function,xmem_Dispose32
+.text,0x100012f9,0x10001331,57,function,xmem_SetSize32
+.text,0x10001332,0x10001366,53,function,xmem_GetSize32
+.text,0x10001367,0x1000139b,53,function,xmem_Lock32
+.text,0x1000139c,0x100013cc,49,function,xmem_Unlock32
+.text,0x100013cd,0x10001401,53,function,xmem_Clone32
+.text,0x10001402,0x1000143e,61,function,xmem_AppendPtr32
+.text,0x1000143f,0x10001477,57,function,xmem_Equal32
+.text,0x10001478,0x100014b0,57,function,xmem_Copy32
+.text,0x100014b1,0x100014e5,53,function,xmem_ZeroPtr32
+.text,0x100014e6,0x1000151a,53,function,xstring_New32
+.text,0x1000151b,0x1000154b,49,function,xShowMsg32
+.text,0x1000154c,0x10001577,44,function,xgetStageWindow32
+.text,0x10001578,0x100015b4,61,function,xfileDlg_SaveAs32
+.text,0x100015b5,0x100015f1,61,function,xfileDlg_Open32
+.text,0x100015f2,0x1000162a,57,function,xConvertMACToDosPath32
+.text,0x1000162b,0x1000165f,53,function,xGetLingoGlobal32
+.text,0x10001660,0x10001694,53,function,xSetLingoGlobal32
+.text,0x10001695,0x100016c9,53,function,xConvertSymbolToStr32
+.text,0x100016ca,0x100016fe,53,function,xConvertStrToSymbol32
+.text,0x100016ff,0x10001737,57,function,xSendPerform32
+.text,0x10001738,0x1000176c,53,function,xFindFactory32
+.text,0x1000176d,0x100017a9,61,function,xmem_ReverseBytes32
+.text,0x100017aa,0x100017ab,2,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100017ac,0x100017bc,17,function,FUN_100017ac
+.text,0x100017bd,0x100017d4,24,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100017d5,0x100017f2,30,function,FUN_100017d5
+.text,0x100017f3,0x10001809,23,function,FUN_100017f3
+.text,0x1000180a,0x10001823,26,function,FUN_1000180a
+.text,0x10001824,0x10001845,34,function,FUN_10001824
+.text,0x10001846,0x10001863,30,function,FUN_10001846
+.text,0x10001864,0x10001883,32,function,FUN_10001864
+.text,0x10001884,0x1000189a,23,function,FUN_10001884
+.text,0x1000189b,0x100018c3,41,function,FUN_1000189b
+.text,0x100018c4,0x100018c7,4,function,FUN_100018c4
+.text,0x100018c8,0x100018f1,42,function,FUN_100018c8
+.text,0x100018f2,0x1000196b,122,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1000196c,0x1000197c,17,function,FUN_1000196c
+.text,0x1000197d,0x1000197f,3,function,FUN_1000197d
+.text,0x10001980,0x10001984,5,function,FUN_10001980
+.text,0x10001985,0x10001987,3,function,FUN_10001985
+.text,0x10001988,0x1000198c,5,function,FUN_10001988
+.text,0x1000198d,0x1000198f,3,function,FUN_1000198d
+.text,0x10001990,0x10001994,5,function,FUN_10001990
+.text,0x10001995,0x10001997,3,function,FUN_10001995
+.text,0x10001998,0x1000199c,5,function,FUN_10001998
+.text,0x1000199d,0x100019a4,8,function,FUN_1000199d
+.text,0x100019a5,0x100019a7,3,function,FUN_100019a5
+.text,0x100019a8,0x100019ac,5,function,FUN_100019a8
+.text,0x100019ad,0x100019b4,8,function,FUN_100019ad
+.text,0x100019b5,0x10001a03,79,function,FUN_100019b5
+.text,0x10001a04,0x10001a3a,55,function,FUN_10001a04
+.text,0x10001a3b,0x10001a57,29,function,FUN_10001a3b
+.text,0x10001a58,0x10001a8e,55,function,FUN_10001a58
+.text,0x10001a8f,0x10001acd,63,function,FUN_10001a8f
+.text,0x10001ace,0x10001b03,54,function,FUN_10001ace
+.text,0x10001b04,0x10001b3a,55,function,FUN_10001b04
+.text,0x10001b3b,0x10001b8b,81,function,FUN_10001b3b
+.text,0x10001b8c,0x10001be5,90,function,FUN_10001b8c
+.text,0x10001be6,0x10001c3f,90,function,FUN_10001be6
+.text,0x10001c40,0x10001c53,20,function,FUN_10001c40
+.text,0x10001c54,0x10001c85,50,function,FUN_10001c54
+.text,0x10001c86,0x10001cbc,55,function,FUN_10001c86
+.text,0x10001cbd,0x10001cf2,54,function,FUN_10001cbd
+.text,0x10001cf3,0x10001d41,79,function,FUN_10001cf3
+.text,0x10001d42,0x10001d5b,26,function,FUN_10001d42
+.text,0x10001d5c,0x10001d99,62,function,FUN_10001d5c
+.text,0x10001d9a,0x10001db5,28,function,FUN_10001d9a
+.text,0x10001db6,0x10001dcc,23,function,FUN_10001db6
+.text,0x10001dcd,0x10001de8,28,function,FUN_10001dcd
+.text,0x10001de9,0x10001e04,28,function,FUN_10001de9
+.text,0x10001e05,0x10001e23,31,function,FUN_10001e05
+.text,0x10001e24,0x10001e3a,23,function,FUN_10001e24
+.text,0x10001e3b,0x10001e5b,33,function,FUN_10001e3b
+.text,0x10001e5c,0x10001e72,23,function,FUN_10001e5c
+.text,0x10001e73,0x10001e73,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10001e74,0x10001e79,6,function,OutputDebugStringA
+.text,0x10001e7a,0x10001f51,216,function,FUN_10001e7a
+.text,0x10001f52,0x1000201e,205,function,entry
+.text,0x1000201f,0x1000203e,32,function,FUN_1000201f
+.text,0x1000203f,0x1000206e,48,function,__cinit
+.text,0x1000206f,0x1000207f,17,function,FUN_1000206f
+.text,0x10002080,0x10002090,17,function,FUN_10002080
+.text,0x10002091,0x1000209f,15,function,FUN_10002091
+.text,0x100020a0,0x100020ae,15,function,FUN_100020a0
+.text,0x100020af,0x10002139,139,function,FUN_100020af
+.text,0x1000213a,0x10002144,11,function,FUN_1000213a
+.text,0x10002145,0x1000214f,11,function,FUN_10002145
+.text,0x10002150,0x1000216f,32,function,__initterm
+.text,0x10002170,0x100021d0,97,function,FUN_10002170
+.text,0x100021d1,0x100021f1,33,function,FUN_100021d1
+.text,0x100021f2,0x10002254,99,function,FUN_100021f2
+.text,0x10002255,0x100022f5,161,function,__freeptd
+.text,0x100022f6,0x100022fb,6,function,GetCurrentThreadId
+.text,0x100022fc,0x10002301,6,function,GetCurrentThread
+.text,0x10002302,0x10002328,39,function,FUN_10002302
+.text,0x10002329,0x1000238d,101,function,FUN_10002329
+.text,0x1000238e,0x100023e3,86,function,FUN_1000238e
+.text,0x100023e4,0x10002408,37,function,FUN_100023e4
+.text,0x10002409,0x100024d3,203,function,FUN_10002409
+.text,0x100024d4,0x10002569,150,function,FUN_100024d4
+.text,0x1000256a,0x10002733,458,function,FUN_1000256a
+.text,0x10002734,0x1000276e,59,function,FUN_10002734
+.text,0x1000276f,0x100027ad,63,function,FUN_1000276f
+.text,0x100027ae,0x100027d1,36,function,FUN_100027ae
+.text,0x100027d2,0x100029b6,485,function,FUN_100027d2
+.text,0x100029b7,0x100029bc,6,function,FUN_100029b7
+.text,0x100029bd,0x100029c7,11,function,FUN_100029bd
+.text,0x100029c8,0x10002ab9,242,function,FUN_100029c8
+.text,0x10002aba,0x10002adf,38,function,FUN_10002aba
+.text,0x10002ae0,0x10002b3b,92,function,FUN_10002ae0
+.text,0x10002b3c,0x10002b6c,49,function,FUN_10002b3c
+.text,0x10002b6d,0x10002b8d,33,function,FUN_10002b6d
+.text,0x10002b8e,0x10002be6,89,function,FUN_10002b8e
+.text,0x10002be7,0x10002c4e,104,function,FUN_10002be7
+.text,0x10002c4f,0x10002c64,22,function,FUN_10002c4f
+.text,0x10002c65,0x10002c7e,26,function,FUN_10002c65
+.text,0x10002c7f,0x10002c80,2,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10002c81,0x10002dc6,326,function,FUN_10002c81
+.text,0x10002dc7,0x10002df4,46,function,FUN_10002dc7
+.text,0x10002df5,0x10002e44,80,function,FUN_10002df5
+.text,0x10002e45,0x10002e65,33,function,FUN_10002e45
+.text,0x10002e66,0x10002ecd,104,function,FUN_10002e66
+.text,0x10002ece,0x10002ee0,19,function,FUN_10002ece
+.text,0x10002ee1,0x10002f2b,75,function,FUN_10002ee1
+.text,0x10002f2c,0x10002fc3,152,function,FUN_10002f2c
+.text,0x10002fc4,0x10003008,69,function,FUN_10002fc4
+.text,0x10003009,0x10003013,11,function,FUN_10003009
+.text,0x10003014,0x10003103,240,function,FUN_10003014
+.text,0x10003104,0x10003169,102,function,FUN_10003104
+.text,0x1000316a,0x100031ed,132,function,FUN_1000316a
+.text,0x100031ee,0x1000329a,173,function,FUN_100031ee
+.text,0x1000329b,0x100032d4,58,function,FUN_1000329b
+.text,0x100032d5,0x1000331e,74,function,FUN_100032d5
+.text,0x1000331f,0x1000356c,590,function,FUN_1000331f
+.text,0x1000356d,0x100035d5,105,function,FUN_1000356d
+.text,0x100035d6,0x1000363f,106,function,FUN_100035d6
+.text,0x10003640,0x10003645,6,function,SMapLS_IP_EBP_12
+.text,0x10003646,0x1000364b,6,function,SMapLS_IP_EBP_8
+.text,0x1000364c,0x10003651,6,function,MapSL
+.text,0x10003652,0x10003657,6,function,SUnMapLS_IP_EBP_12
+.text,0x10003658,0x1000365d,6,function,ThunkConnect32
+.text,0x1000365e,0x10003663,6,function,SUnMapLS_IP_EBP_8
+.text,0x10003664,0x10003669,6,function,UnMapSLFixArray
+.text,0x1000366a,0x1000366f,6,function,K32Thk1632Prolog
+.text,0x10003670,0x10003675,6,function,K32Thk1632Epilog
+.text,0x10003676,0x1000367b,6,function,MapSLFix
+.text,0x1000367c,0x100037ff,388,non-function (tail),
+.bss,0x10004000,0x10004473,1140,data section (writable),
+.rdata,0x10005000,0x100051ff,512,data section,
+.data,0x10006000,0x100073ff,5120,data section (writable),
+.idata,0x10008000,0x100085ff,1536,data section (writable),
+.edata,0x10009000,0x100095ff,1536,data section,
+.rsrc,0x1000a000,0x1000a1ff,512,data section,
+.reloc,0x1000b000,0x1000b3ff,1024,data section,

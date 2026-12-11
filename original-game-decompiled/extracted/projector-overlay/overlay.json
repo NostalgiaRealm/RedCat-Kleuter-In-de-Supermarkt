@@ -1,0 +1,227 @@
+{
+ "source": "RCK1.exe",
+ "source_sha256": "3c5025b9e0e6a54b903620eec9e3e6bb7946f57480e331b0fa3a6ef80e11118c",
+ "source_size": 1513169,
+ "overlay_offset": 1258496,
+ "appl_offset": 1498419,
+ "appl_len": 14746,
+ "header_fields": {
+  "f2": 34,
+  "f3": 20,
+  "f4": 0,
+  "stage": [
+   640,
+   480
+  ],
+  "count": 5,
+  "f7": 2
+ },
+ "table": [
+  {
+   "index": 0,
+   "header_offset": "0x133420",
+   "offset": 1261128,
+   "length": 548,
+   "name": "asifont",
+   "ext": "map",
+   "filename": "asifont.map"
+  },
+  {
+   "index": 1,
+   "header_offset": "0x133628",
+   "offset": 1261676,
+   "length": 11597,
+   "name": "asiport",
+   "ext": "rsr",
+   "filename": "asiport.rsr"
+  },
+  {
+   "index": 2,
+   "header_offset": "0x133830",
+   "offset": 1273273,
+   "length": 138106,
+   "name": "projectr",
+   "ext": "rsr",
+   "filename": "projectr.rsr"
+  },
+  {
+   "index": 3,
+   "header_offset": "0x133a38",
+   "offset": 1411379,
+   "length": 63488,
+   "name": "xobglu16",
+   "ext": "dll",
+   "filename": "xobglu16.dll"
+  },
+  {
+   "index": 4,
+   "header_offset": "0x133c40",
+   "offset": 1474867,
+   "length": 23552,
+   "name": "xobglu32",
+   "ext": "dll",
+   "filename": "xobglu32.dll"
+  }
+ ],
+ "appl_mmap": [
+  {
+   "index": 0,
+   "fourcc": "RIFX",
+   "len": 14738,
+   "offset": 1498419
+  },
+  {
+   "index": 1,
+   "fourcc": "imap",
+   "len": 24,
+   "offset": 1498431
+  },
+  {
+   "index": 2,
+   "fourcc": "mmap",
+   "len": 144,
+   "offset": 1498463
+  },
+  {
+   "index": 3,
+   "fourcc": "List",
+   "len": 28,
+   "offset": 1498615
+  },
+  {
+   "index": 4,
+   "fourcc": "Dict",
+   "len": 98,
+   "offset": 1498651
+  },
+  {
+   "index": 5,
+   "fourcc": "File",
+   "len": 14400,
+   "offset": 1498757
+  }
+ ],
+ "parts": [
+  {
+   "file": "pj95_header.bin",
+   "size": 2632,
+   "sha256": "9a16346dd2f98ad16ec356724aacab140a3778b503086cbc6e0817af7e67f432",
+   "file_offset": 1258496,
+   "note": "PJ95 header and embedded-file table"
+  },
+  {
+   "file": "asifont.map",
+   "size": 548,
+   "sha256": "c7d15cdb999f81d2fbe6599ef33b695928b607009749a02825b2d3732f07779b",
+   "file_offset": 1261128,
+   "table": {
+    "index": 0,
+    "header_offset": "0x133420",
+    "offset": 1261128,
+    "length": 548,
+    "name": "asifont",
+    "ext": "map",
+    "filename": "asifont.map"
+   }
+  },
+  {
+   "file": "asiport.rsr",
+   "size": 11597,
+   "sha256": "5f970e1a23c3334de1b31176f09f9049f2e78015a1d31cdfd4ad63845390f5a4",
+   "file_offset": 1261676,
+   "table": {
+    "index": 1,
+    "header_offset": "0x133628",
+    "offset": 1261676,
+    "length": 11597,
+    "name": "asiport",
+    "ext": "rsr",
+    "filename": "asiport.rsr"
+   }
+  },
+  {
+   "file": "projectr.rsr",
+   "size": 138106,
+   "sha256": "3df88b29f6d435303350bca3c0683049943514a6739f26efc3b319467ac00425",
+   "file_offset": 1273273,
+   "table": {
+    "index": 2,
+    "header_offset": "0x133830",
+    "offset": 1273273,
+    "length": 138106,
+    "name": "projectr",
+    "ext": "rsr",
+    "filename": "projectr.rsr"
+   }
+  },
+  {
+   "file": "xobglu16.dll",
+   "size": 63488,
+   "sha256": "894919a6b437c29f31938cf85e6b5442930f2182d99dc134dd303959599a52cd",
+   "file_offset": 1411379,
+   "table": {
+    "index": 3,
+    "header_offset": "0x133a38",
+    "offset": 1411379,
+    "length": 63488,
+    "name": "xobglu16",
+    "ext": "dll",
+    "filename": "xobglu16.dll"
+   }
+  },
+  {
+   "file": "xobglu32.dll",
+   "size": 23552,
+   "sha256": "42d6b465ba221beaf0b950ed3558c72488a77687622242ae80d8ff40a86e7115",
+   "file_offset": 1474867,
+   "table": {
+    "index": 4,
+    "header_offset": "0x133c40",
+    "offset": 1474867,
+    "length": 23552,
+    "name": "xobglu32",
+    "ext": "dll",
+    "filename": "xobglu32.dll"
+   }
+  },
+  {
+   "file": "appl_map.XFIR",
+   "size": 14746,
+   "sha256": "de49a9d23b3bfa4a3032d188179fd80fe4efbdfb3b95ae733c08bc47d68c74a8",
+   "file_offset": 1498419,
+   "note": "whole APPL RIFX container (imap, mmap, List, Dict, File) as stored"
+  },
+  {
+   "file": "appl_Dict.bin",
+   "size": 98,
+   "sha256": "570b71cce7ae53e94913f94e6610adf22f4adc3e6054ea340582b854e8dd058d",
+   "file_offset": 1498659,
+   "note": "APPL Dict: names of embedded files",
+   "strings": [
+    " D:\\RCKSETUP_23_10\\STUP_BLANK.dir"
+   ]
+  },
+  {
+   "file": "STUP_BLANK.dir.raw",
+   "size": 14400,
+   "sha256": "4877cd4c1a67f0a967116cb53eb6bf8ad254c6bb5b617c0b4efcd8689a6cab99",
+   "file_offset": 1498757,
+   "note": "embedded movie exactly as stored; its imap/mmap offsets are absolute offsets into RCK1.exe"
+  },
+  {
+   "file": "STUP_BLANK.dir",
+   "size": 14400,
+   "sha256": "28de277e943c6192934194e90d5b971ee361af6d0b404cf39ab0972e3ac2bb3b",
+   "file_offset": 1498757,
+   "note": "DERIVED: same bytes with the imap/mmap offsets rebased to 0 so standalone tools can read it"
+  },
+  {
+   "file": "RCK1_pe_image.exe",
+   "size": 1258496,
+   "sha256": "5976ae158bd3903acfba8e2f5b91685b5be7da421a3754a3513095e375fdf885",
+   "file_offset": 0,
+   "note": "PE image without overlay (what the loader maps)"
+  }
+ ],
+ "tail_after_appl": 4
+}

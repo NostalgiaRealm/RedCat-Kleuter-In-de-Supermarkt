@@ -1,0 +1,993 @@
+1258496 PE32 0x400000  Projector Skeleton Projectr.skl 0 453 | extracted/projector-overlay/RCK1_pe_image.exe
+63488 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | extracted/projector-overlay/xobglu16.dll
+23552 PE32 0x10000000 XOBGLU32.dll   37 38 | extracted/projector-overlay/xobglu32.dll
+129024 PE32 0x400000 UNWISE32.EXE   3 194 | extracted/setup.exe__wise/SHARED_DIR/UNINST32.EXE
+35328 PE32 0x10000000 inetwh32.dll   9 69 | extracted/setup.exe__wise/SYSTEMROOTDIR/System/InetWH32.dll
+9728 PE32 0x10000000 W32INST.DLL   4 46 | extracted/setup.exe__wise/TEMP/W32INST_PATH_
+160256 PE32 0x10000000 WISE0132.dll   46 289 | extracted/setup.exe__wise/_unnamed/stream_002_0000c914.exe
+77824 PE32 0x400000  Davilex CD-ROM AutoRun program AutoRun.exe 0 53 | original/disc/Autorun.exe
+5072632 PE32 0x1000000  DirectX cabpack for core i:\release\current\cabs\bits\dx61core.exe 0 121 | original/disc/Helpdesk/Drivers (DirectX)/dx61core.exe
+3766040 PE32 0x1000000  Win32-decompressieprogramma voor CAB-bestand WEXTRACT.EXE             0 121 | original/disc/Helpdesk/Drivers (DirectX)/dx6dut.exe
+3761432 PE32 0x1000000  Win32 Cabinet Self-Extractor                                            WEXTRACT.EXE             0 121 | original/disc/Helpdesk/Drivers (DirectX)/dx6eng.exe
+4678944 PE32 0x1000000  Win32 Cabinet Self-Extractor                                            WEXTRACT.EXE             0 121 | original/disc/Helpdesk/Drivers (DirectX)/enduser.exe
+823808 PE32 0x400000  PackageForTheWeb Stub STUB32.EXE 0 132 | original/disc/Helpdesk/Drivers (MultiMedia)/Indeo.exe
+4179224 PE32 0x1000000  Windows Media Component Setup Application WEXTRACT.EXE             0 121 | original/disc/Helpdesk/Drivers (MultiMedia)/mpfull.exe
+4292648 PE32 0x1000000  Windows Media Component Setup Application WEXTRACT.EXE             0 121 | original/disc/Helpdesk/Drivers (MultiMedia)/mpfull_dutch.exe
+2398672 PE32 0x1000000  Windows Media Component Setup Application WEXTRACT.EXE             0 121 | original/disc/Helpdesk/Drivers (MultiMedia)/mpie4ful.exe
+764416 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Avance Logic/ALS 007/ALS 007.exe
+753152 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Avance Logic/ALS 100+/ALS 100+.exe ; original/disc/Helpdesk/Drivers (Sound)/Avance Logic/ALS 120/ALS 120.exe
+771584 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Avance Logic/ALS 100/ALS 100.exe
+766976 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Avance Logic/ALS 200/ALS 200.exe
+2874368 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Avance Logic/ALS 300/ALS 300.exe
+147456 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Aztech/Aztech 2320 PnP/Aztech 2320 PnP.exe
+136192 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Aztech/Aztech 2320/Aztech 2320.exe
+324096 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Creative Labs/SBW16-SB32-AWE32-AWE64/Sbw 16-SB32-AWE32-AWE64.exe
+104448 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/ESS Technologies/ESS 1688/ESS 1688.exe
+105472 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/ESS Technologies/ESS 1868/ESS 1868.exe
+691712 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/ESS Technologies/ESS 1888/ESS 1888.exe
+126976 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Logitech/Logitech SoundWave/Logitech SoundWave.exe
+930816 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Opti/Opti 92C 178-264/OPTI 92C178-264.exe
+643620 MZ ('Invalid e_lfanew value, probably not a PE file')     0 0 | original/disc/Helpdesk/Drivers (Sound)/Opti/Opti 930 (4.00.23)/930w95.exe
+190464 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Opti/Opti 931/Opti931.exe
+496128 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Philips/Philips PCA 721 AF/Pca721af.exe
+1140736 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Philips/Philips PM S210/Pm-s210.exe
+147456 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/SRS/Srs16 PnP/Srs16 PnP.exe
+198656 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Sound Vision/Sound Vision Gold PnP/Sound Vision Gold PnP.exe
+2374144 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Trust/Trust SE Deluxe/Trust SE Deluxe.exe
+1036288 PE32 0x400000 VW95SE.SFX   0 85 | original/disc/Helpdesk/Drivers (Sound)/Yamaha/Yamaha OPL3 SAx/Yamaha OPL3 SAx.exe
+1513169 PE32 0x400000  Projector Skeleton Projectr.skl 0 453 | original/disc/RCKSETUP/LOCAL/RCK1.exe
+40448 PE32 0x10000000 DirectOS.x32   5 84 | original/disc/RCKSETUP/LOCAL/XTRAS/001.x32
+80896 PE32 0x10000000 DIRECTSOUND.x32   5 68 | original/disc/RCKSETUP/LOCAL/XTRAS/002.x32
+88576 PE32 0x10000000 FILEIO.x32 FileIO Xtra  5 73 | original/disc/RCKSETUP/LOCAL/XTRAS/003.x32
+2384 PE32 0x10000 DXAPI.SYS Microsoft DirectX API Driver dxapi.sys 2 0 | original/disc/dxsetup/directx/DXAPI.sys
+610064 PE32 0x56660000 d3dim.dll Microsoft Direct3D d3dim.dll 15 74 | original/disc/dxsetup/directx/d3dim.dll
+87312 PE32 0x5a000000 d3dpmesh.dll Direct3D Progressive Mesh DLL d3dpmesh.dll 1 56 | original/disc/dxsetup/directx/d3dpmesh.dll
+590096 PE32 0x400000 d3dramp.dll Microsoft Direct3D d3dramp.dll 2 0 | original/disc/dxsetup/directx/d3dramp.dll
+437008 PE32 0x64780000 d3drm.dll Direct3D Retained Mode DLL d3drm.dll 23 119 | original/disc/dxsetup/directx/d3drm.dll
+107792 PE32 0x5c500000 d3dxof.dll DirectX Files DLL d3dxof.dll 3 78 | original/disc/dxsetup/directx/d3dxof.dll
+38672 PE32 0x1000000  Microsoft DirectX Helper ddhelp.exe 0 101 | original/disc/dxsetup/directx/ddhelp.exe
+310544 PE32 0xbaaa0000 DDRAW.dll Microsoft DirectDraw ddraw.dll 33 197 | original/disc/dxsetup/directx/ddraw.dll
+30389 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/ddraw.vxd
+28000 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/ddraw16.dll
+24848 PE32 0x65000000 DDRAWEX.DLL Microsoft DirectDrawEx ddrawex.dll 4 37 | original/disc/dxsetup/directx/ddrawex.dll
+175616 PE32 0x70000000 DINPUT.dll Microsoft DirectInput DINPUT.DLL 6 109 | original/disc/dxsetup/directx/dinput.dll
+16986 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/dinput.vxd
+27920 PE32 0x77200000 dmband.dll Microsoft DirectMusic Band dmband.dll 4 32 | original/disc/dxsetup/directx/dmband.dll
+48912 PE32 0x77280000 dmcompos.dll Microsoft DirectMusic Composer dmcompos.dll 4 35 | original/disc/dxsetup/directx/dmcompos.dll
+79120 PE32 0x77300000 dmime.dll Microsoft DirectMusic Interactive Music Engine dmime.dll 4 44 | original/disc/dxsetup/directx/dmime.dll
+22800 PE32 0x77380000 dmloader.DLL Microsoft DirectMusic Loader dmloader.dll 4 58 | original/disc/dxsetup/directx/dmloader.dll
+82192 PE32 0x77400000 dmstyle.dll Microsoft DirectMusic Style Engine dmstyle.dll 4 40 | original/disc/dxsetup/directx/dmstyle.dll
+51472 PE32 0x77480000 dmsynth.DLL Microsoft DirectMusic Software Synthesizer dmsynth.dll 4 43 | original/disc/dxsetup/directx/dmsynth.dll
+46352 PE32 0x77180000 dmusic.dll Microsoft DirectMusic Core Services dmusic.dll 4 69 | original/disc/dxsetup/directx/dmusic.dll
+11328 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/dmusic16.dll
+16144 PE32 0x60300000 dmusic32.dll Microsoft DirectMusic Legacy Port dmusic32.dll 2 42 | original/disc/dxsetup/directx/dmusic32.dll
+39936 PE32 0x60000000 DPLAY.dll Microsoft DirectPlay dplay.dll 2 23 | original/disc/dxsetup/directx/dplay.dll
+29968 PE32 0x1000000  Microsoft DirectPlay Server  dplaysvr.exe 0 62 | original/disc/dxsetup/directx/dplaysvr.exe
+215824 PE32 0x5e080000 DPLAYX.dll Microsoft DirectPlay dplayx.dll 9 101 | original/disc/dxsetup/directx/dplayx.dll
+77072 PE32 0x5df80000 DPMODEMX.dll Modem and Serial Connection For DirectPlay dpmodemx.dll 1 75 | original/disc/dxsetup/directx/dpmodemx.dll
+41472 PE32 0x61000000 DPSERIAL.dll Microsoft DirectPlay Modem Service Provider dpserial.dll 1 88 | original/disc/dxsetup/directx/dpserial.dll
+24064 PE32 0x10000000 DPWSOCK.dll Microsoft DirectPlay Network Service Provider dplay.dll 1 37 | original/disc/dxsetup/directx/dpwsock.dll
+65808 PE32 0x5df00000 DPWSOCKX.dll Internet TCP/IP and IPX Connection For DirectPlay dpwsockx.dll 3 99 | original/disc/dxsetup/directx/dpwsockx.dll
+26778 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/azt16.vxd
+42592 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/azt16c.drv
+44224 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/azt16w.drv
+228907 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/cwbaudio.drv
+14521 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/cwbmidi.vxd
+44432 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/es1488.drv
+20124 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/es1488.vxd
+57095 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/es1688.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/es1688.vxd
+58359 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/es1788.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/es1788.vxd
+37344 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/es488.drv
+19611 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/es488.vxd
+47536 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/es688.drv
+22683 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/es688.vxd
+20391 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/esfm.drv
+17856 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/essfm.drv
+9952 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/essmport.drv
+9895 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/f3midi.drv
+48939 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/f3wavmix.drv
+5344 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/mmmixer.dll
+7760 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/msjstick.drv
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/msmpu401.drv
+17904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/msopl.drv
+41184 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/mssblst.drv
+21158 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/mssblst.vxd
+41499 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/mssndsys.drv
+31468 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/mssndsys.vxd
+39024 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/mvi514mx.drv
+20000 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/mviwave.drv
+60096 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/mvmixer.drv
+26368 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/mvproaud.drv
+53760 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/pa3dmxd.drv
+114253 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/sb16.vxd
+76523 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/sb16snd.drv
+78966 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/sbawe.vxd
+31675 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/sbawe32.drv
+4176 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/sbfm.drv
+18594 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/vmvid.vxd
+24170 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/brz/vpasd.vxd
+26770 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/azt16.vxd ; original/disc/dxsetup/directx/drivers/cht/azt16.vxd ; original/disc/dxsetup/directx/drivers/eng/azt16.vxd
+41440 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/azt16c.drv
+42992 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/azt16w.drv
+227435 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/cwbaudio.drv
+14525 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/cwbmidi.vxd
+43488 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/es1488.drv
+20116 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/es1488.vxd ; original/disc/dxsetup/directx/drivers/cht/es1488.vxd ; original/disc/dxsetup/directx/drivers/eng/es1488.vxd
+55719 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/es1688.drv
+32390 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/es1688.vxd
+56999 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/es1788.drv
+32390 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/es1788.vxd
+36592 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/es488.drv
+19603 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/es488.vxd ; original/disc/dxsetup/directx/drivers/cht/es488.vxd ; original/disc/dxsetup/directx/drivers/eng/es488.vxd
+46592 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/es688.drv
+22675 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/es688.vxd ; original/disc/dxsetup/directx/drivers/cht/es688.vxd ; original/disc/dxsetup/directx/drivers/eng/es688.vxd
+20295 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/esfm.drv
+17792 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/essfm.drv
+9696 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/essmport.drv
+9895 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/f3midi.drv
+47083 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/f3wavmix.drv
+4976 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/mmmixer.dll
+7744 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/msjstick.drv
+8704 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/msmpu401.drv
+17856 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/msopl.drv
+40464 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/mssblst.drv
+21158 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/mssblst.vxd
+40491 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/mssndsys.drv
+31476 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/mssndsys.vxd
+37936 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/mvi514mx.drv
+19072 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/mviwave.drv
+59200 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/mvmixer.drv
+25984 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/mvproaud.drv
+52800 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/pa3dmxd.drv
+114245 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/sb16.vxd
+74955 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/sb16snd.drv
+78954 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/sbawe.vxd
+31339 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/sbawe32.drv
+4064 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/sbfm.drv
+18586 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/vmvid.vxd ; original/disc/dxsetup/directx/drivers/cht/vmvid.vxd ; original/disc/dxsetup/directx/drivers/eng/vmvid.vxd
+24162 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/chs/vpasd.vxd ; original/disc/dxsetup/directx/drivers/cht/vpasd.vxd ; original/disc/dxsetup/directx/drivers/eng/vpasd.vxd
+41488 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/azt16c.drv
+43040 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/azt16w.drv
+227499 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/cwbaudio.drv
+14513 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/cwbmidi.vxd ; original/disc/dxsetup/directx/drivers/cze/cwbmidi.vxd ; original/disc/dxsetup/directx/drivers/eng/cwbmidi.vxd ; original/disc/dxsetup/directx/drivers/pol/cwbmidi.vxd ; original/disc/dxsetup/directx/drivers/rus/cwbmidi.vxd
+43936 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/es1488.drv ; original/disc/dxsetup/directx/drivers/eng/es1488.drv
+55751 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/es1688.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/es1688.vxd
+57047 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/es1788.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/es1788.vxd
+36976 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/es488.drv ; original/disc/dxsetup/directx/drivers/eng/es488.drv
+47008 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/es688.drv ; original/disc/dxsetup/directx/drivers/eng/es688.drv
+20311 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/esfm.drv
+17920 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/essfm.drv ; original/disc/dxsetup/directx/drivers/eng/essfm.drv
+9728 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/essmport.drv
+9895 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/f3midi.drv
+47147 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/f3wavmix.drv
+4944 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/mmmixer.dll
+7744 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/msjstick.drv
+8704 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/msmpu401.drv
+17856 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/msopl.drv
+40448 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/mssblst.drv
+21150 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/mssblst.vxd
+40459 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/mssndsys.drv
+31476 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/mssndsys.vxd
+38000 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/mvi514mx.drv
+19120 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/mviwave.drv
+59232 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/mvmixer.drv
+25968 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/mvproaud.drv
+52832 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/pa3dmxd.drv
+114241 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/sb16.vxd
+75019 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/sb16snd.drv
+78958 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/sbawe.vxd
+31339 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/sbawe32.drv
+4112 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cht/sbfm.drv
+26774 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/azt16.vxd
+42336 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/azt16c.drv
+44016 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/azt16w.drv
+228603 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/cwbaudio.drv
+44208 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/es1488.drv
+20120 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/es1488.vxd
+56743 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/es1688.drv
+32382 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/es1688.vxd ; original/disc/dxsetup/directx/drivers/eng/es1688.vxd ; original/disc/dxsetup/directx/drivers/pol/es1688.vxd ; original/disc/dxsetup/directx/drivers/rus/es1688.vxd
+58007 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/es1788.drv
+32382 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/es1788.vxd ; original/disc/dxsetup/directx/drivers/eng/es1788.vxd ; original/disc/dxsetup/directx/drivers/pol/es1788.vxd ; original/disc/dxsetup/directx/drivers/rus/es1788.vxd
+37200 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/es488.drv
+19607 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/es488.vxd
+47312 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/es688.drv
+22679 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/es688.vxd
+20359 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/esfm.drv
+17840 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/essfm.drv
+9904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/essmport.drv
+9895 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/f3midi.drv
+48299 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/f3wavmix.drv
+5312 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/mmmixer.dll
+7776 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/msjstick.drv
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/msmpu401.drv
+17888 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/msopl.drv
+41216 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/mssblst.drv
+21154 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/mssblst.vxd ; original/disc/dxsetup/directx/drivers/eng/mssblst.vxd ; original/disc/dxsetup/directx/drivers/pol/mssblst.vxd ; original/disc/dxsetup/directx/drivers/rus/mssblst.vxd
+41227 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/mssndsys.drv
+31472 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/mssndsys.vxd ; original/disc/dxsetup/directx/drivers/eng/mssndsys.vxd ; original/disc/dxsetup/directx/drivers/pol/mssndsys.vxd ; original/disc/dxsetup/directx/drivers/rus/mssndsys.vxd
+38608 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/mvi514mx.drv
+19680 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/mviwave.drv
+59872 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/mvmixer.drv
+26224 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/mvproaud.drv
+53552 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/pa3dmxd.drv
+114237 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/sb16.vxd ; original/disc/dxsetup/directx/drivers/eng/sb16.vxd ; original/disc/dxsetup/directx/drivers/pol/sb16.vxd ; original/disc/dxsetup/directx/drivers/rus/sb16.vxd
+76059 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/sb16snd.drv
+78954 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/sbawe.vxd ; original/disc/dxsetup/directx/drivers/eng/sbawe.vxd ; original/disc/dxsetup/directx/drivers/pol/sbawe.vxd ; original/disc/dxsetup/directx/drivers/rus/sbawe.vxd
+31547 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/sbawe32.drv
+4128 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/sbfm.drv
+18590 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/vmvid.vxd
+24166 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/cze/vpasd.vxd
+26770 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/azt16.vxd
+42176 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/azt16c.drv
+43744 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/azt16w.drv
+228575 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/cwbaudio.drv
+14513 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/cwbmidi.vxd
+43984 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/es1488.drv
+20116 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/es1488.vxd
+56411 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/es1688.drv
+32382 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/es1688.vxd
+57691 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/es1788.drv
+32382 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/es1788.vxd
+36976 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/es488.drv
+19603 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/es488.vxd
+47072 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/es688.drv
+22675 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/es688.vxd
+20347 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/esfm.drv
+17840 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/essfm.drv
+9904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/essmport.drv
+9883 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/essmpu.drv
+8827 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/f3midi.drv
+47819 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/f3wavmix.drv
+5232 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/mmmixer.dll
+7760 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/msjstick.drv
+8704 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/msmpu401.drv
+17888 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/msopl.drv
+40896 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/mssblst.drv
+21146 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/mssblst.vxd
+41071 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/mssndsys.drv
+31468 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/mssndsys.vxd
+38576 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/mvi514mx.drv
+19792 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/mviwave.drv
+59536 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/mvmixer.drv
+26224 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/mvproaud.drv
+53264 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/pa3dmxd.drv
+114237 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/sb16.vxd
+75803 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/sb16snd.drv
+78954 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/sbawe.vxd
+31563 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/sbawe32.drv
+4128 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/sbfm.drv
+18586 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/vmvid.vxd
+24162 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dan/vpasd.vxd
+26774 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/azt16.vxd
+42448 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/azt16c.drv
+44080 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/azt16w.drv
+228731 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/cwbaudio.drv
+14517 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/cwbmidi.vxd
+44128 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/es1488.drv
+20120 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/es1488.vxd
+56631 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/es1688.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/es1688.vxd
+57911 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/es1788.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/es1788.vxd
+37088 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/es488.drv
+19611 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/es488.vxd
+47216 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/es688.drv
+22683 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/es688.vxd
+20391 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/esfm.drv
+17872 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/essfm.drv
+9968 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/essmport.drv
+9911 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/f3midi.drv
+48043 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/f3wavmix.drv
+5328 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/mmmixer.dll
+7792 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/msjstick.drv
+8736 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/msmpu401.drv
+17936 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/msopl.drv
+41040 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/mssblst.drv
+21154 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/mssblst.vxd
+41323 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/mssndsys.drv
+31472 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/mssndsys.vxd
+39024 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/mvi514mx.drv
+20272 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/mviwave.drv
+59744 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/mvmixer.drv
+26288 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/mvproaud.drv
+53456 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/pa3dmxd.drv
+114249 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/sb16.vxd
+75931 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/sb16snd.drv
+78966 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/sbawe.vxd
+31659 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/sbawe32.drv
+4208 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/sbfm.drv
+18594 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/vmvid.vxd
+24170 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/dut/vpasd.vxd
+27427 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/ati.vxd
+169472 PE32 0xb01b0000 atid3d.dll ATI Mach64 DirectDraw 3D HAL. ATI_D3D.dll 6 46 | original/disc/dxsetup/directx/drivers/eng/ati_d3d.dll
+10960 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/ati_dd16.dll
+335360 PE32 0xb00b0000 ATI_DD32.dll ATI Mach64 DirectDraw HAL. ATI_DD32.dll 7 46 | original/disc/dxsetup/directx/drivers/eng/ati_dd32.dll
+85440 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/ati_hal.dll
+325696 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/ati_m64.drv
+29827 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/ati_m64.vxd
+18944 PE32 0xb00d0000 ATI_VPE.dll ATI Mach64 DirectDraw VPE HAL. ATI_VPE.dll 1 5 | original/disc/dxsetup/directx/drivers/eng/ati_vpe.dll
+10752 PE32 0xb00b0000 atim32.dll DIB Engine ATI Accelerator driver. atim32.dll 1 8 | original/disc/dxsetup/directx/drivers/eng/atim32.dll
+99184 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/atim32.drv
+18432 PE32 0xb00b0000 atim64.dll DIB Engine ATI Accelerator driver. atim64.dll 1 15 | original/disc/dxsetup/directx/drivers/eng/atim64.dll
+84992 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/atim64.drv
+129584 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/atim8.drv
+42080 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/azt16c.drv
+43664 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/azt16w.drv
+13824 PE32 0xb00b0000 chipmm.dll Chips & Technology Mini display driver chipmm.dll 1 6 | original/disc/dxsetup/directx/drivers/eng/chipmm.dll
+53984 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/chipmm.drv
+24672 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/chipmm.vxd
+9216 PE32 0xb00b0000 chips.dll Chips & Technology Mini display driver chips.dll 1 8 | original/disc/dxsetup/directx/drivers/eng/chips.dll
+29280 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/chips.drv
+18591 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/chips.vxd
+23040 PE32 0xb00b0000 cirrus.dll Cirrus Logic driver cirrus.dll 1 8 | original/disc/dxsetup/directx/drivers/eng/cirrus.dll
+70704 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cirrus.drv
+18477 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cirrus.vxd
+24576 PE32 0xb00b0000 cirruslg.dll Cirrus Logic driver cirruslg.dll 1 8 | original/disc/dxsetup/directx/drivers/eng/cirruslg.dll
+199568 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cirruslg.drv
+16549 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cirruslg.vxd
+46592 PE32 0xb00b0000 cirrusmm.dll Cirrus Logic driver cirrusmm.dll 1 12 | original/disc/dxsetup/directx/drivers/eng/cirrusmm.dll
+77584 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cirrusmm.drv
+402432 PE32 0xb00b0000 cld3d.dll Cirrus Logic driver cld3d.dll 1 15 | original/disc/dxsetup/directx/drivers/eng/cld3d.dll
+3552 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cpq_bb.dll
+18576 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cspman.dll
+3600 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/ct_65550.dll
+227904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cwbaudio.drv
+101399 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cwbaudix.vxd
+21152 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cwbfm.drv
+8124 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cwbjoy.vxd
+9152 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/cwbmidi.drv
+38912 PE32 0x10000000 CWBPCPLE.dll Crystal Semiconductor Corp. CSPower CPL Extension cwbpcple.dll 2 68 | original/disc/dxsetup/directx/drivers/eng/cwbpcple.dll
+3952 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/dx_ver.dll
+56192 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/es1688.drv
+57472 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/es1788.drv
+20320 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/esfm.drv
+9904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/essmport.drv
+9776 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/essmpu.drv
+41472 PE32 0xb00b0000 et6000.dll DIB Engine based Tseng driver. et6000.dll 1 34 | original/disc/dxsetup/directx/drivers/eng/et6000.dll
+69920 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/et6000.drv
+17443 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/et6000.vxd
+87152 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/f3driver.vxd
+96851 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/f3dsound.vxd
+5945 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/f3joystk.vxd
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/f3midi.drv
+23160 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/f3vrtsb.vxd
+47504 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/f3wavmix.drv
+5728 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/findmvi.dll
+8192 PE32 0xb00b0000 framebuf.dll Windows 256 color SVGA display driver framebuf.dll 1 7 | original/disc/dxsetup/directx/drivers/eng/framebuf.dll
+22192 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/framebuf.drv
+115200 PE32 0xb00b0000 I128.dll DIB Engine based Imagine 128 driver. I128.dll 1 4 | original/disc/dxsetup/directx/drivers/eng/i128.dll
+42624 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/i128.drv
+14972 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/i128.vxd
+6064 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/isna.dll
+3520 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/iss3_765.dll
+96304 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mgallx64.dll
+125984 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mgapdx64.drv
+31798 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mgapdx64.vxd
+21532 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mgaxdd.drv
+9846 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mgaxdd.vxd
+225792 PE32 0xbaa00000 MGAXDD32.dll MGA Millennium DirectDraw 2.0 Driver mgaxdd32.dll 2 42 | original/disc/dxsetup/directx/drivers/eng/mgaxdd32.dll
+12592 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mm3dfx.drv
+6077 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mm3dfx.vxd
+4816 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mm3dfx16.dll
+220672 PE32 0xbaa00000 MM3DFX32.dll 3Dfx 3D Graphics Display Card mm3dfx32.dll 5 48 | original/disc/dxsetup/directx/drivers/eng/mm3dfx32.dll
+5152 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mmmixer.dll
+12101 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/msanalog.vxd ; original/disc/dxsetup/directx/msanalog.vxd
+7744 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/msjstick.drv
+8704 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/msmpu401.drv
+17952 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/msopl.drv
+40848 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mssblst.drv
+40816 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mssndsys.drv
+38432 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mvi514mx.drv
+19760 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mviwave.drv
+59568 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mvmixer.drv
+8898 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mvpas.vxd
+26128 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/mvproaud.drv
+15360 PE32 0xb00b0000 NEOM.dll DIB Engine based NeoMagic driver. NEOM.dll 1 21 | original/disc/dxsetup/directx/drivers/eng/neom.dll
+70128 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/neom.drv
+16119 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/neom.vxd
+14477 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/oak.vxd
+53200 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/pa3dmxd.drv
+57696 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/pmedia.drv
+45329 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/pmedia.vxd
+371200 PE32 0xb00b0000 PMedia32.dll DIB Engine based Permedia driver. pmedia32.dll 14 16 | original/disc/dxsetup/directx/drivers/eng/pmedia32.dll
+51344 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/rend.drv
+10851 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/rend.vxd
+295424 PE32 0xb00b0000 rend32.dll Rendition Verite driver rend32.dll 1 16 | original/disc/dxsetup/directx/drivers/eng/rend32.dll
+21488 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/renduc.dll
+33792 PE32 0xb00b0000 S3.dll DIB Engine based S3 driver. S3.dll 1 13 | original/disc/dxsetup/directx/drivers/eng/s3.dll
+136352 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/s3.drv
+33854 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/s3.vxd
+4560 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/s3_cp3cq.dll
+27136 PE32 0xb00b0000 S3M65.dll DIB Engine based S3 driver. S3M65.dll 1 13 | original/disc/dxsetup/directx/drivers/eng/s3m65.dll
+141952 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/s3m65.drv
+25811 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/s3m65.vxd
+74240 PE32 0xb00b0000 S3mm.dll DIB Engine based S3 driver. S3mm.dll 1 35 | original/disc/dxsetup/directx/drivers/eng/s3mm.dll
+142736 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/s3mm.drv
+326144 PE32 0xb00b0000 S3V.dll DIB Engine based S3 driver. S3V.dll 1 37 | original/disc/dxsetup/directx/drivers/eng/s3v.dll
+117296 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/s3v.drv
+75392 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/sb16snd.drv
+31456 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/sbawe32.drv
+4128 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/sbfm.drv
+52320 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/supervga.drv
+12048 PE32 0x10000  Trantor/Media Vision TMV1 SCSI Controller Driver  0 15 | original/disc/dxsetup/directx/drivers/eng/tmv1.mpd
+30400 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/trid_bio.dll
+22016 PE32 0xb00b0000 TRID_PCI.dll DIB Engine based Trident driver. TRID_PCI.dll 1 10 | original/disc/dxsetup/directx/drivers/eng/trid_pci.dll
+50096 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/trid_pci.drv
+14313 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/trid_pci.vxd
+17408 PE32 0x7e5f0000 tsd32.dll DSP Group TrueSpeech(TM) Audio Encoder & Decoder tsd32.DLL 6 5 | original/disc/dxsetup/directx/drivers/eng/tsd32.dll
+10240 PE32 0xb00b0000 tseng.dll DIB Engine based Tseng driver. tseng.dll 1 15 | original/disc/dxsetup/directx/drivers/eng/tseng.dll
+37824 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/tseng.drv
+14536 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/tseng.vxd
+52064 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/vga.drv
+14943 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/video7.vxd
+30320 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/vjoyd.vxd ; original/disc/dxsetup/directx/vjoyd.vxd
+5175 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/vwstream.vxd
+10752 PE32 0xb00b0000 wd.dll DIB Engine based WD driver. wd.dll 1 7 | original/disc/dxsetup/directx/drivers/eng/wd.dll
+25840 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/wd.drv
+18333 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/wd.vxd
+13456 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/wfm0200.acv
+5184 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/wfm0201.acv
+9056 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/wfm0202.acv
+9056 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/wfm0203.acv
+9712 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/eng/wstream.dll
+26766 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/azt16.vxd
+42336 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/azt16c.drv
+43952 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/azt16w.drv
+228923 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/cwbaudio.drv
+14509 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/cwbmidi.vxd
+44048 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/es1488.drv
+20112 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/es1488.vxd
+56475 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/es1688.drv
+32382 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/es1688.vxd
+57755 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/es1788.drv
+32382 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/es1788.vxd
+37072 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/es488.drv
+19599 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/es488.vxd
+47184 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/es688.drv
+22671 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/es688.vxd
+20343 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/esfm.drv
+17856 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/essfm.drv
+9904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/essmport.drv
+9883 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/essmpu.drv
+8827 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/f3midi.drv
+48011 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/f3wavmix.drv
+5248 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/mmmixer.dll
+7776 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/msjstick.drv
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/msmpu401.drv
+17888 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/msopl.drv
+41008 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/mssblst.drv
+21150 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/mssblst.vxd
+41131 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/mssndsys.drv
+31468 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/mssndsys.vxd
+38416 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/mvi514mx.drv
+19664 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/mviwave.drv
+59632 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/mvmixer.drv
+26224 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/mvproaud.drv
+53344 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/pa3dmxd.drv
+114237 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/sb16.vxd
+75835 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/sb16snd.drv
+78962 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/sbawe.vxd
+31611 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/sbawe32.drv
+4160 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/sbfm.drv
+18582 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/vmvid.vxd
+24158 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/fin/vpasd.vxd
+26782 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/azt16.vxd
+42768 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/azt16c.drv
+44368 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/azt16w.drv
+228507 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/cwbaudio.drv
+14521 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/cwbmidi.vxd
+44384 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/es1488.drv
+20128 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/es1488.vxd
+56871 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/es1688.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/es1688.vxd
+58103 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/es1788.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/es1788.vxd
+37328 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/es488.drv
+19615 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/es488.vxd
+47504 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/es688.drv
+22687 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/es688.vxd
+20375 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/esfm.drv
+17856 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/essfm.drv
+9952 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/essmport.drv
+9895 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/f3midi.drv
+48315 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/f3wavmix.drv
+5376 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/mmmixer.dll
+7776 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/msjstick.drv
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/msmpu401.drv
+17904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/msopl.drv
+41248 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/mssblst.drv
+21162 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/mssblst.vxd
+41499 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/mssndsys.drv
+31468 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/mssndsys.vxd
+39008 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/mvi514mx.drv
+20176 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/mviwave.drv
+60096 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/mvmixer.drv
+26320 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/mvproaud.drv
+53728 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/pa3dmxd.drv
+114249 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/sb16.vxd
+76187 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/sb16snd.drv
+78970 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/sbawe.vxd
+31691 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/sbawe32.drv
+4128 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/sbfm.drv
+18598 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/vmvid.vxd
+24174 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/frn/vpasd.vxd
+26774 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/azt16.vxd
+42432 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/azt16c.drv
+44016 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/azt16w.drv
+228667 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/cwbaudio.drv
+14513 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/cwbmidi.vxd
+44112 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/es1488.drv
+20120 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/es1488.vxd
+56503 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/es1688.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/es1688.vxd
+57767 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/es1788.drv
+32382 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/es1788.vxd
+37136 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/es488.drv
+19607 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/es488.vxd
+47200 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/es688.drv
+22679 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/es688.vxd
+20375 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/esfm.drv
+17856 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/essfm.drv
+9968 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/essmport.drv
+9895 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/f3midi.drv
+47867 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/f3wavmix.drv
+5216 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/mmmixer.dll
+7760 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/msjstick.drv
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/msmpu401.drv
+17904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/msopl.drv
+41008 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/mssblst.drv
+21150 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/mssblst.vxd
+41099 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/mssndsys.drv
+31472 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/mssndsys.vxd
+39024 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/mvi514mx.drv
+20144 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/mviwave.drv
+59856 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/mvmixer.drv
+26336 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/mvproaud.drv
+53568 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/pa3dmxd.drv
+114241 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/sb16.vxd
+75739 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/sb16snd.drv
+78958 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/sbawe.vxd
+31643 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/sbawe32.drv
+4128 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/sbfm.drv
+18590 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/vmvid.vxd
+24166 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/ger/vpasd.vxd
+26774 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/azt16.vxd
+42592 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/azt16c.drv
+44000 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/azt16w.drv
+228731 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/cwbaudio.drv
+14517 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/cwbmidi.vxd
+43936 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/es1488.drv
+20120 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/es1488.vxd
+56727 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/es1688.drv
+32382 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/es1688.vxd
+58007 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/es1788.drv
+32382 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/es1788.vxd
+36976 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/es488.drv
+19607 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/es488.vxd
+47008 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/es688.drv
+22679 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/es688.vxd
+20359 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/esfm.drv
+17872 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/essfm.drv
+9904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/essmport.drv
+9879 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/essmpu.drv
+8807 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/f3midi.drv
+48343 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/f3wavmix.drv
+5328 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/mmmixer.dll
+7776 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/msjstick.drv
+8736 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/msmpu401.drv
+17904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/msopl.drv
+40880 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/mssblst.drv
+21158 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/mssblst.vxd
+41371 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/mssndsys.drv
+31468 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/mssndsys.vxd
+38656 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/mvi514mx.drv
+20176 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/mviwave.drv
+59680 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/mvmixer.drv
+26256 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/mvproaud.drv
+53440 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/pa3dmxd.drv
+114249 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/sb16.vxd
+76135 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/sb16snd.drv
+78970 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/sbawe.vxd
+31719 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/sbawe32.drv
+4144 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/sbfm.drv
+18590 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/vmvid.vxd
+24166 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/hun/vpasd.vxd
+26778 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/azt16.vxd
+42608 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/azt16c.drv
+44240 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/azt16w.drv
+228795 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/cwbaudio.drv
+14521 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/cwbmidi.vxd
+44240 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/es1488.drv
+20124 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/es1488.vxd
+56791 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/es1688.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/es1688.vxd
+58055 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/es1788.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/es1788.vxd
+37232 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/es488.drv
+19611 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/es488.vxd
+47328 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/es688.drv
+22683 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/es688.vxd
+20391 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/esfm.drv
+17888 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/essfm.drv
+9968 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/essmport.drv
+9895 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/f3midi.drv
+48379 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/f3wavmix.drv
+5312 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/mmmixer.dll
+7760 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/msjstick.drv
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/msmpu401.drv
+17920 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/msopl.drv
+41216 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/mssblst.drv
+21158 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/mssblst.vxd
+41387 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/mssndsys.drv
+31476 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/mssndsys.vxd
+38912 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/mvi514mx.drv
+19968 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/mviwave.drv
+59888 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/mvmixer.drv
+26256 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/mvproaud.drv
+53648 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/pa3dmxd.drv
+114245 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/sb16.vxd
+76235 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/sb16snd.drv
+78962 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/sbawe.vxd
+31627 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/sbawe32.drv
+4208 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/sbfm.drv
+18594 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/vmvid.vxd
+24170 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/itn/vpasd.vxd
+26770 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/azt16.vxd
+41792 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/azt16c.drv
+43328 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/azt16w.drv
+227739 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/cwbaudio.drv
+14521 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/cwbmidi.vxd
+43648 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/es1488.drv
+20120 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/es1488.vxd
+55895 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/es1688.drv
+32390 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/es1688.vxd
+57175 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/es1788.drv
+32390 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/es1788.vxd
+36736 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/es488.drv
+19603 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/es488.vxd
+46736 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/es688.drv
+22675 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/es688.vxd
+20359 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/esfm.drv
+17840 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/essfm.drv
+9824 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/essmport.drv
+9911 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/f3midi.drv
+47179 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/f3wavmix.drv
+5120 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/mmmixer.dll
+7728 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/msjstick.drv
+8704 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/msmpu401.drv
+17888 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/msopl.drv
+40624 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/mssblst.drv
+21158 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/mssblst.vxd
+40603 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/mssndsys.drv
+31476 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/mssndsys.vxd
+38320 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/mvi514mx.drv
+19488 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/mviwave.drv
+59264 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/mvmixer.drv
+26112 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/mvproaud.drv
+53104 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/pa3dmxd.drv
+114245 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/sb16.vxd
+75131 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/sb16snd.drv
+78962 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/sbawe.vxd
+31499 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/sbawe32.drv
+4160 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/sbfm.drv
+18590 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/vmvid.vxd
+24166 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/jpn/vpasd.vxd
+26778 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/azt16.vxd
+41888 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/azt16c.drv
+43424 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/azt16w.drv
+227931 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/cwbaudio.drv
+14521 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/cwbmidi.vxd
+43760 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/es1488.drv
+20124 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/es1488.vxd
+56167 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/es1688.drv
+32390 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/es1688.vxd
+57479 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/es1788.drv
+32390 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/es1788.vxd
+36848 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/es488.drv
+19611 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/es488.vxd
+46864 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/es688.drv
+22683 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/es688.vxd
+20343 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/esfm.drv
+17824 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/essfm.drv
+9840 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/essmport.drv
+9911 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/f3midi.drv
+47659 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/f3wavmix.drv
+5120 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/mmmixer.dll
+7744 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/msjstick.drv
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/msmpu401.drv
+17872 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/msopl.drv
+40736 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/mssblst.drv
+21158 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/mssblst.vxd
+40811 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/mssndsys.drv
+31476 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/mssndsys.vxd
+38352 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/mvi514mx.drv
+19488 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/mviwave.drv
+59440 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/mvmixer.drv
+26112 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/mvproaud.drv
+53200 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/pa3dmxd.drv
+114245 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/sb16.vxd
+75467 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/sb16snd.drv
+78962 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/sbawe.vxd
+31595 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/sbawe32.drv
+4112 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/sbfm.drv
+18594 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/vmvid.vxd
+24170 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/kor/vpasd.vxd
+3856 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/accmdd16.dll
+8192 PE32 0xb00b0000 ACCMDD32.DLL DirectDraw Driver ACCMDD32.DLL 2 8 | original/disc/dxsetup/directx/drivers/nec/accmdd32.dll
+85760 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/accmxx.drv ; original/disc/dxsetup/directx/drivers/nec/accmxxab.drv
+23040 PE32 0xb00b0000 acl.dll Cirrus GD5428 Driver acl.dll 1 8 | original/disc/dxsetup/directx/drivers/nec/acl.dll
+70304 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/acl.drv
+16902 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/acl.vxd
+40960 PE32 0xb00b0000 acl5446.dll Cirrus Logic driver acl5446.dll 1 12 | original/disc/dxsetup/directx/drivers/nec/acl5446.dll
+97632 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/acl5446.drv
+16578 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/acl5446.vxd
+23040 PE32 0xb00b0000 acl7543.dll Cirrus GD7543 driver acl7543.dll 1 8 | original/disc/dxsetup/directx/drivers/nec/acl7543.dll
+69712 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/acl7543.drv
+15510 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/acl7543.vxd
+24576 PE32 0xb00b0000 acl7548.dll Cirrus GD7548 Mini Display Driver acl7548.dll 1 8 | original/disc/dxsetup/directx/drivers/nec/acl7548.dll
+76320 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/acl7548.drv
+21031 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/acl7548.vxd
+28160 PE32 0xb00b0000 acl7555.dll Cirrus GD7555 Mini Display Driver acl7555.dll 1 8 | original/disc/dxsetup/directx/drivers/nec/acl7555.dll
+80880 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/acl7555.drv
+11889 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/acl7555.vxd
+23040 PE32 0xb00b0000 aclb.dll PC-9801-96 Driver aclb.dll 1 8 | original/disc/dxsetup/directx/drivers/nec/aclb.dll
+70096 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/aclb.drv
+16912 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/aclb.vxd
+38912 PE32 0xb00b0000 aclmm.dll Cirrus GD5430/GD5440 Driver aclmm.dll 1 11 | original/disc/dxsetup/directx/drivers/nec/aclmm.dll
+75120 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/aclmm.drv
+16936 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/aclmm.vxd
+228864 PE32 0xbaa00000 amtx3d32.DLL DirectDraw Driver AMTX3D32.DLL 2 41 | original/disc/dxsetup/directx/drivers/nec/amtx3d32.dll
+74704 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/amtx95.drv
+18000 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/amtxdd.drv
+57808 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/amtxhw95.dll
+10784 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/amtxmd95.dll
+26703 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/amtxv95.vxd
+7926 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/amtxvdd.vxd
+55808 PE32 0xb00b0000 astm3d32.DLL DirectDraw Driver ASTM3D32.DLL 1 14 | original/disc/dxsetup/directx/drivers/nec/astm3d32.dll
+54512 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/astminit.dll
+91360 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/astmxx.drv
+93344 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/atls.dll
+10416 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/atlsdd.drv
+3856 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/atlsdd16.dll
+13312 PE32 0xbaa00000 ATLSDD32.DLL DirectDraw Driver ATLSDD32.DLL 2 12 | original/disc/dxsetup/directx/drivers/nec/atlsdd32.dll
+90992 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/atlsxx.drv
+38400 PE32 0xb00b0000 AXGIDD32.DLL DirectDraw Driver AXGIDD32.DLL  15 11 | original/disc/dxsetup/directx/drivers/nec/axgidd32.dll
+72784 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/axgixx.drv
+8112 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/cy9382.dll
+15600 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/cy9385.dll
+15824 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/cy9385x.dll
+3568 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/is5446.dll
+3568 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/is7548.dll
+3568 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/is7555.dll
+3600 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/is9320.dll
+3648 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/istri.dll
+9280 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/midi118.drv
+12089 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/msanalog.118
+12089 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/msanalog.new
+20416 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/mxcb118.drv
+61056 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/nec73pcm.drv
+47840 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/neccs118.drv
+48576 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/neccspcm.drv
+7776 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/necjstk.drv
+9280 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/necmidi.drv
+20864 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/necmix2.drv
+20368 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/necopl.drv
+30096 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/necopn.drv
+47840 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/necpcm.drv
+18624 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/olcb118.drv
+30960 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/oncb118.drv
+18624 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/opl118.drv
+91264 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/opl3sa.drv
+7824 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/pegcv8.drv
+9936 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/pv9685.dll
+12560 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/pv9685w.dll
+3184 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/tr968x.dll
+48640 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/tridentn.drv
+30137 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vaccxx.vxd
+30149 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vaccxxab.vxd
+25088 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vaic5446.dll
+14336 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vaiceng.drv
+31072 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vastmxx.vxd
+21936 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vatlsxx.vxd
+55641 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vaxgi.vxd
+7784 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vflatd.vxd
+35428 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vjoyd.118
+35428 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vjoyd.new
+18556 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vmidi118.vxd
+22177 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vn73pcmd.vxd
+25313 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vncs118d.vxd
+25313 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vncspcmd.vxd
+17563 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vnecmidi.vxd
+27156 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vnecmix2.vxd
+27130 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vnecmixd.vxd
+22154 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vnecopl.vxd
+25296 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vnecpcm.vxd
+16045 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vnopnd.vxd
+16506 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/volcb118.vxd
+18566 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/voncb118.vxd
+16509 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vopl118.vxd
+47744 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vopl3sa.vxd
+25808 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vpcb118.vxd
+12083 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/vtrin.vxd
+8176 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/nec/xgiinit.dll
+26774 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/azt16.vxd
+42640 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/azt16c.drv
+44320 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/azt16w.drv
+228795 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/cwbaudio.drv
+44320 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/es1488.drv
+20124 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/es1488.vxd
+56823 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/es1688.drv
+58087 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/es1788.drv
+37296 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/es488.drv
+19607 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/es488.vxd
+47440 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/es688.drv
+22679 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/es688.vxd
+20375 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/esfm.drv
+17872 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/essfm.drv
+9952 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/essmport.drv
+9895 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/essmpu.drv
+8855 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/f3midi.drv
+48251 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/f3wavmix.drv
+5328 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/mmmixer.dll
+7776 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/msjstick.drv
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/msmpu401.drv
+17904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/msopl.drv
+41248 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/mssblst.drv
+41403 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/mssndsys.drv
+39168 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/mvi514mx.drv
+19936 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/mviwave.drv
+59984 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/mvmixer.drv
+26240 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/mvproaud.drv
+53968 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/pa3dmxd.drv
+76235 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/sb16snd.drv
+31739 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/sbawe32.drv
+4160 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/sbfm.drv
+18590 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/vmvid.vxd
+24166 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/pol/vpasd.vxd
+26778 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/azt16.vxd
+42528 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/azt16c.drv
+44176 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/azt16w.drv
+228731 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/cwbaudio.drv
+44240 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/es1488.drv
+20124 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/es1488.vxd
+56823 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/es1688.drv
+58103 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/es1788.drv
+37216 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/es488.drv
+19611 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/es488.vxd
+47344 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/es688.drv
+22683 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/es688.vxd
+20359 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/esfm.drv
+17872 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/essfm.drv
+9888 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/essmport.drv
+9895 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/f3midi.drv
+48235 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/f3wavmix.drv
+5376 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/mmmixer.dll
+7760 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/msjstick.drv
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/msmpu401.drv
+17888 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/msopl.drv
+41184 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/mssblst.drv
+41307 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/mssndsys.drv
+39040 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/mvi514mx.drv
+20064 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/mviwave.drv
+59840 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/mvmixer.drv
+26368 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/mvproaud.drv
+53680 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/pa3dmxd.drv
+76011 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/sb16snd.drv
+31611 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/sbawe32.drv
+4128 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/sbfm.drv
+18594 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/vmvid.vxd
+24170 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/rus/vpasd.vxd
+26782 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/azt16.vxd
+42944 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/azt16c.drv
+44624 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/azt16w.drv
+229051 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/cwbaudio.drv
+14525 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/cwbmidi.vxd
+44544 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/es1488.drv
+20128 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/es1488.vxd
+57047 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/es1688.drv
+32390 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/es1688.vxd
+58327 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/es1788.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/es1788.vxd
+37424 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/es488.drv
+19615 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/es488.vxd
+47632 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/es688.drv
+22687 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/es688.vxd
+20391 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/esfm.drv
+17888 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/essfm.drv
+10032 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/essmport.drv
+9911 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/f3midi.drv
+48635 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/f3wavmix.drv
+5456 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/mmmixer.dll
+7776 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/msjstick.drv
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/msmpu401.drv
+17936 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/msopl.drv
+41312 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/mssblst.drv
+21158 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/mssblst.vxd
+41563 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/mssndsys.drv
+31476 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/mssndsys.vxd
+39216 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/mvi514mx.drv
+20304 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/mviwave.drv
+60112 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/mvmixer.drv
+26352 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/mvproaud.drv
+53984 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/pa3dmxd.drv
+114257 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/sb16.vxd
+76763 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/sb16snd.drv
+78974 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/sbawe.vxd
+31707 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/sbawe32.drv
+4224 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/sbfm.drv
+18598 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/vmvid.vxd
+24174 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/spa/vpasd.vxd
+26774 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/azt16.vxd
+42240 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/azt16c.drv
+43808 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/azt16w.drv
+228475 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/cwbaudio.drv
+14513 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/cwbmidi.vxd
+43968 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/es1488.drv
+20120 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/es1488.vxd
+56391 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/es1688.drv
+32386 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/es1688.vxd
+57671 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/es1788.drv
+32382 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/es1788.vxd
+37024 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/es488.drv
+19607 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/es488.vxd
+47072 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/es688.drv
+22679 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/es688.vxd
+20327 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/esfm.drv
+17872 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/essfm.drv
+9920 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/essmport.drv
+9911 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/essmpu.drv
+8839 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/f3midi.drv
+47739 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/f3wavmix.drv
+5200 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/mmmixer.dll
+7760 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/msjstick.drv
+8720 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/msmpu401.drv
+17904 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/msopl.drv
+40832 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/mssblst.drv
+21154 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/mssblst.vxd
+41083 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/mssndsys.drv
+31468 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/mssndsys.vxd
+38848 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/mvi514mx.drv
+19936 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/mviwave.drv
+59792 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/mvmixer.drv
+26304 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/mvproaud.drv
+53504 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/pa3dmxd.drv
+114245 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/sb16.vxd
+75723 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/sb16snd.drv
+78962 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/sbawe.vxd
+31675 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/sbawe32.drv
+4192 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/sbfm.drv
+18590 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/vmvid.vxd
+24166 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/drivers/swe/vpasd.vxd
+135680 PE32 0x10000000 DSETUP.dll Direct driver preloader dsetup.dll 15 99 | original/disc/dxsetup/directx/dsetup.dll ; original/disc/dxsetup/dsetup.dll
+64512 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/dsetup16.dll ; original/disc/dxsetup/dsetup16.dll
+57344 PE32 0x10000000 DSETUP32.dll DirectX Setup - 32-bit piece dsetup32.dll 5 119 | original/disc/dxsetup/directx/dsetup32.dll ; original/disc/dxsetup/dsetup32.dll
+134928 PE32 0xbeaf0000 DSOUND.dll Microsoft DirectSound dsound.dll 8 102 | original/disc/dxsetup/directx/dsound.dll
+64443 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/dsound.vxd
+1253648 PE32 0x1000000  Microsoft DirectX Diagnostic Tool dxdiag.exe 0 155 | original/disc/dxsetup/directx/dxdiag.exe
+5440 MZ ('Invalid NT Headers signature. Probably a NE file')     0 0 | original/disc/dxsetup/directx/dxmigr.dll
+96768 PE32 0x400000  Microsoft DirectX Setup dxsetup.exe 0 83 | original/disc/dxsetup/directx/dxsetup.exe
+564224 PE32 0x2bf60000 GCDEF.dll Servidor predeterminado de hoja de propiedades del controlador para juegos gcdef.dll 2 224 | original/disc/dxsetup/directx/gcdef.dll
+80384 PE32 0x2bfa0000 GCHAND.dll Gaming Controller CPL Handler gchand.dll 2 179 | original/disc/dxsetup/directx/gchand.dll
+229888 PE32 0x2bfd0000 JOY.cpl Panel de control del controlador para juegos joy.dll 2 207 | original/disc/dxsetup/directx/joy.cpl
+271632 PE32 0x78000000 MSVCRT.dll Microsoft (R) C Runtime Library MSVCRT.DLL 754 140 | original/disc/dxsetup/directx/msvcrt.dll
+12009 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/mtrr.vxd
+30720 PE32 0x400000  Microsoft(R) Register Server REGSVR32.EXE 0 49 | original/disc/dxsetup/directx/regsvr32.exe
+18602 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/vmcpd.nec
+18602 MZ ('Invalid NT Headers signature. Probably a LE file')     0 0 | original/disc/dxsetup/directx/vmcpd.x86
+303956 PE32 0x400000 STUB32.EXE Redcat Junior 1  2 70 | original/disc/setup.exe

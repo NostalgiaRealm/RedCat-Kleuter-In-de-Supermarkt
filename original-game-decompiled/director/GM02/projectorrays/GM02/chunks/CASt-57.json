@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 114,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 3222350849,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 27,
+    "scriptSrcText": "",
+    "name": "FE02_SCORE"
+  },
+  "member": {
+    "scriptType": 1
+  }
+}

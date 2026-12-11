@@ -1,0 +1,52 @@
+{
+  "totalLength": 230,
+  "totalLength2": 230,
+  "headerLength": 92,
+  "scriptNumber": 6,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 2,
+  "unk42": 0,
+  "castID": 65549,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 0,
+  "handlerVectorsOffset": 0,
+  "handlerVectorsSize": 0,
+  "propertiesCount": 0,
+  "propertiesOffset": 172,
+  "globalsCount": 0,
+  "globalsOffset": 172,
+  "handlersCount": 1,
+  "handlersOffset": 172,
+  "literalsCount": 1,
+  "literalsOffset": 214,
+  "literalsDataCount": 8,
+  "literalsDataOffset": 222,
+  "propertyNameIDs": [],
+  "globalNameIDs": [],
+  "handlers": [
+    {
+      "nameID": 304,
+      "vectorPos": 65535,
+      "compiledLen": 64,
+      "compiledOffset": 92,
+      "argumentCount": 2,
+      "argumentOffset": 156,
+      "localsCount": 2,
+      "localsOffset": 160,
+      "globalsCount": 0,
+      "globalsOffset": 172,
+      "unknown1": 18,
+      "unknown2": 2,
+      "lineCount": 8,
+      "lineOffset": 164
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "BI_"
+    }
+  ]
+}

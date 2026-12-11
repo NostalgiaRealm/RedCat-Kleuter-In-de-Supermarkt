@@ -1,0 +1,315 @@
+property pFS, pFH, pProject_Path, pProject_File, pCdromDrives_List, pDRF_INI_File, pDRF_INI_Section, pDRF_INI_Key, pDRF_INI_Code
+global gAppSettings
+
+on beginSprite me
+  [  0] pusharglist 0 ........................... <[:]>
+  [  2] pushproplist ............................ <[:]>
+  [  3] setglobal 7 ............................. set gAppSettings to [:]
+  [  5] getglobal 7 ............................. <gAppSettings>
+  [  7] pushsymb 17 ............................. <#CURSOR_LEFT>
+  [  9] pushint8 5 .............................. <5>
+  [ 11] pusharglistnoret 3 ...................... <gAppSettings, #CURSOR_LEFT, 5>
+  [ 13] extcall 16 .............................. setaProp(gAppSettings, #CURSOR_LEFT, 5)
+  [ 15] getglobal 7 ............................. <gAppSettings>
+  [ 17] pushsymb 18 ............................. <#CURSOR_TOP>
+  [ 19] pushint8 5 .............................. <5>
+  [ 21] pusharglistnoret 3 ...................... <gAppSettings, #CURSOR_TOP, 5>
+  [ 23] extcall 16 .............................. setaProp(gAppSettings, #CURSOR_TOP, 5)
+  [ 25] getglobal 7 ............................. <gAppSettings>
+  [ 27] pushsymb 19 ............................. <#CURSOR_RIGHT>
+  [ 29] pushint8 635 ............................ <635>
+  [ 32] pusharglistnoret 3 ...................... <gAppSettings, #CURSOR_RIGHT, 635>
+  [ 34] extcall 16 .............................. setaProp(gAppSettings, #CURSOR_RIGHT, 635)
+  [ 36] getglobal 7 ............................. <gAppSettings>
+  [ 38] pushsymb 20 ............................. <#CURSOR_BOTTOM>
+  [ 40] pushint8 475 ............................ <475>
+  [ 43] pusharglistnoret 3 ...................... <gAppSettings, #CURSOR_BOTTOM, 475>
+  [ 45] extcall 16 .............................. setaProp(gAppSettings, #CURSOR_BOTTOM, 475)
+  [ 47] pushcons 0 .............................. <"DREF.ini">
+  [ 49] setprop 21 .............................. set pDRF_INI_File to "DREF.ini"
+  [ 51] pushcons 8 .............................. <"DREF">
+  [ 53] setprop 22 .............................. set pDRF_INI_Section to "DREF"
+  [ 55] pushcons 16 ............................. <"REF">
+  [ 57] setprop 23 .............................. set pDRF_INI_Key to "REF"
+  [ 59] pushcons 24 ............................. <"DAVI199901">
+  [ 61] setprop 24 .............................. set pDRF_INI_Code to "DAVI199901"
+  [ 63] pushcons 32 ............................. <"DATA\\">
+  [ 65] setprop 25 .............................. set pProject_Path to "DATA\\"
+  [ 67] pushcons 40 ............................. <"START">
+  [ 69] setprop 26 .............................. set pProject_File to "START"
+  [ 71] pushsymb 11 ............................. <#FS_CHECK>
+  [ 73] setprop 27 .............................. set pFS to #FS_CHECK
+  [ 75] pushint8 24 ............................. <24>
+  [ 77] setprop 28 .............................. set pFH to 24
+  [ 79] ret
+end
+
+on exitFrame me
+  [  0] getprop 27 .............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [  9] ............................ if not pFS then / else
+  [  6] jmp [ 33]
+  [  9] getprop 28 .............................. <pFH>
+  [ 11] not ..................................... <not pFH>
+  [ 12] jmpifz [ 26] ............................ if not pFH then / else
+  [ 15] getprop 27 .............................. <pFS>
+  [ 17] getparam 0 .............................. <me>
+  [ 19] pusharglistnoret 2 ...................... <pFS, me>
+  [ 21] extcall 30 .............................. call(pFS, me)
+  [ 23] jmp [ 33]
+  [ 26] getprop 28 .............................. <pFH>
+  [ 28] pushint8 1 .............................. <1>
+  [ 30] sub ..................................... <pFH - 1>
+  [ 31] setprop 28 .............................. set pFH to pFH - 1
+  [ 33] pusharglist 0 ........................... <>
+  [ 35] thebuiltin 31 ........................... <the frame>
+  [ 37] pusharglistnoret 1 ...................... <the frame>
+  [ 39] extcall 32 .............................. go(the frame)
+  [ 41] ret
+end
+
+on FS_START me
+  [  0] pusharglistnoret 0 ...................... <>
+  [  2] extcall 33 .............................. initAppSettings()
+  [  4] pushcons 48 ............................. <"START">
+  [  6] pusharglistnoret 1 ...................... <"START">
+  [  8] extcall 32 .............................. go("START")
+  [ 10] ret
+end
+
+on FS_CHECK me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 27 .............................. set pFS to 0
+  [  3] pusharglist 0 ........................... <>
+  [  5] thebuiltin 35 ........................... <the pathName>
+  [  7] pushcons 56 ............................. <"NOCD.ini">
+  [  9] joinstr ................................. <the pathName & "NOCD.ini">
+  [ 10] pushcons 64 ............................. <"KOOP">
+  [ 12] pushcons 72 ............................. <"DIE">
+  [ 14] pusharglist 3 ........................... <the pathName & "NOCD.ini", "KOOP", "DIE">
+  [ 16] extcall 34 .............................. <ReadINI(the pathName & "NOCD.ini", "KOOP", "DIE")>
+  [ 18] pushcons 80 ............................. <"CD">
+  [ 20] eq ...................................... <ReadINI(the pathName & "NOCD.ini", "KOOP", "DIE") = "CD">
+  [ 21] jmpifz [ 48] ............................ if ReadINI(the pathName & "NOCD.ini", "KOOP", "DIE") = "CD" then / else
+  [ 24] getparam 0 .............................. <me>
+  [ 26] pusharglist 1 ........................... <me>
+  [ 28] localcall 5 ............................. <Check4MaxInstall(me)>
+  [ 30] not ..................................... <not Check4MaxInstall(me)>
+  [ 31] jmpifz [ 41] ............................ if not Check4MaxInstall(me) then / else
+  [ 34] pusharglistnoret 0 ...................... <>
+  [ 36] extcall 36 .............................. quit()
+  [ 38] jmp [ 45]
+  [ 41] pushsymb 10 ............................. <#FS_START>
+  [ 43] setprop 27 .............................. set pFS to #FS_START
+  [ 45] jmp [ 75]
+  [ 48] getparam 0 .............................. <me>
+  [ 50] pusharglist 1 ........................... <me>
+  [ 52] localcall 4 ............................. <Check4CD(me)>
+  [ 54] not ..................................... <not Check4CD(me)>
+  [ 55] jmpifz [ 65] ............................ if not Check4CD(me) then
+  [ 58] pushcons 88 ............................. <"NOCD">
+  [ 60] pusharglistnoret 1 ...................... <"NOCD">
+  [ 62] extcall 32 .............................. go("NOCD")
+  [ 64] ret ..................................... exit
+  [ 65] getparam 0 .............................. <me>
+  [ 67] pusharglistnoret 1 ...................... <me>
+  [ 69] localcall 5 ............................. Check4MaxInstall(me)
+  [ 71] pushsymb 10 ............................. <#FS_START>
+  [ 73] setprop 27 .............................. set pFS to #FS_START
+  [ 75] ret
+end
+
+on Check4CD me
+  [  0] pusharglist 0 ........................... <[]>
+  [  2] pushlist ................................ <[]>
+  [  3] setprop 37 .............................. set pCdromDrives_List to []
+  [  5] pushcons 96 ............................. <"ABCDEFGHIJKLMNOPQRSTUVWXYZ">
+  [  7] setlocal 0 .............................. set myTemp to "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+  [  9] getlocal 0 .............................. <myTemp>
+  [ 11] pusharglist 1 ........................... <myTemp>
+  [ 13] extcall 38 .............................. <length(myTemp)>
+  [ 15] setlocal 8 .............................. set myCount to length(myTemp)
+  [ 17] pushint8 1 .............................. <1>
+  [ 19] setlocal 16
+  [ 21] getlocal 16
+  [ 23] getlocal 8 .............................. <myCount>
+  [ 25] lteq
+  [ 26] jmpifz [ 78] ............................ repeat with i = 1 to myCount
+  [ 29] getlocal 16 ............................. <i>
+  [ 31] pushzero ................................ <0>
+  [ 32] pushzero ................................ <0>
+  [ 33] pushzero ................................ <0>
+  [ 34] pushzero ................................ <0>
+  [ 35] pushzero ................................ <0>
+  [ 36] pushzero ................................ <0>
+  [ 37] pushzero ................................ <0>
+  [ 38] getlocal 0 .............................. <myTemp>
+  [ 40] getchunk ................................ <char i of myTemp>
+  [ 41] pushcons 104 ............................ <":">
+  [ 43] joinstr ................................. <char i of myTemp & ":">
+  [ 44] setlocal 24 ............................. set myDrive to char i of myTemp & ":"
+  [ 46] getlocal 24 ............................. <myDrive>
+  [ 48] pusharglist 1 ........................... <myDrive>
+  [ 50] extcall 39 .............................. <GetDriveType(myDrive)>
+  [ 52] pushint8 5 .............................. <5>
+  [ 54] eq ...................................... <GetDriveType(myDrive) = 5>
+  [ 55] jmpifz [ 69] ............................ if GetDriveType(myDrive) = 5 then
+  [ 58] getprop 37 .............................. <pCdromDrives_List>
+  [ 60] getlocal 24 ............................. <myDrive>
+  [ 62] pushcons 112 ............................ <"\\rcksetup\\">
+  [ 64] joinstr ................................. <myDrive & "\\rcksetup\\">
+  [ 65] pusharglistnoret 2 ...................... <pCdromDrives_List, myDrive & "\\rcksetup\\">
+  [ 67] extcall 40 .............................. add(pCdromDrives_List, myDrive & "\\rcksetup\\")
+  [ 69] pushint8 1
+  [ 71] getlocal 16
+  [ 73] add
+  [ 74] setlocal 16
+  [ 76] endrepeat [ 21]
+  [ 78] pushzero ................................ <0>
+  [ 79] setlocal 32 ............................. set myFound to 0
+  [ 81] getprop 37 .............................. <pCdromDrives_List>
+  [ 83] peek 0
+  [ 85] pusharglist 1
+  [ 87] extcall 41
+  [ 89] pushint8 1
+  [ 91] peek 0
+  [ 93] peek 2
+  [ 95] lteq
+  [ 96] jmpifz [161] ............................ repeat with myDrive in pCdromDrives_List
+  [ 99] peek 2
+  [101] peek 1
+  [103] pusharglist 2
+  [105] extcall 42
+  [107] setlocal 24
+  [109] getparam 0 .............................. <me>
+  [111] getlocal 24 ............................. <myDrive>
+  [113] getprop 25 .............................. <pProject_Path>
+  [115] joinstr ................................. <myDrive & pProject_Path>
+  [116] getprop 21 .............................. <pDRF_INI_File>
+  [118] pusharglist 3 ........................... <me, myDrive & pProject_Path, pDRF_INI_File>
+  [120] localcall 7 ............................. <fileExist(me, myDrive & pProject_Path, pDRF_INI_File)>
+  [122] jmpifz [156] ............................ if fileExist(me, myDrive & pProject_Path, pDRF_INI_File) then
+  [125] getparam 0 .............................. <me>
+  [127] getlocal 24 ............................. <myDrive>
+  [129] pusharglist 2 ........................... <me, myDrive>
+  [131] localcall 6 ............................. <checkdrefCode(me, myDrive)>
+  [133] jmpifz [156] ............................ if checkdrefCode(me, myDrive) then
+  [136] pushint8 1 .............................. <1>
+  [138] setlocal 32 ............................. set myFound to 1
+  [140] getglobal 7 ............................. <gAppSettings>
+  [142] pushsymb 43 ............................. <#PATH_DATA>
+  [144] getlocal 24 ............................. <myDrive>
+  [146] pushcons 120 ............................ <"DATA\\">
+  [148] joinstr ................................. <myDrive & "DATA\\">
+  [149] pusharglistnoret 3 ...................... <gAppSettings, #PATH_DATA, myDrive & "DATA\\">
+  [151] extcall 16 .............................. setaProp(gAppSettings, #PATH_DATA, myDrive & "DATA\\")
+  [153] jmp [161] ............................... exit repeat
+  [156] pushint8 1
+  [158] add
+  [159] endrepeat [ 91]
+  [161] pop 3
+  [163] getlocal 32 ............................. <myFound>
+  [165] pusharglistnoret 1 ...................... <myFound>
+  [167] extcall 44 .............................. return myFound
+  [169] ret
+end
+
+on Check4MaxInstall me
+  [  0] pushzero ................................ <0>
+  [  1] setlocal 0 .............................. set myFound to 0
+  [  3] getparam 0 .............................. <me>
+  [  5] pusharglist 0 ........................... <>
+  [  7] thebuiltin 35 ........................... <the pathName>
+  [  9] getprop 25 .............................. <pProject_Path>
+  [ 11] joinstr ................................. <the pathName & pProject_Path>
+  [ 12] getprop 21 .............................. <pDRF_INI_File>
+  [ 14] pusharglist 3 ........................... <me, the pathName & pProject_Path, pDRF_INI_File>
+  [ 16] localcall 7 ............................. <fileExist(me, the pathName & pProject_Path, pDRF_INI_File)>
+  [ 18] jmpifz [ 53] ............................ if fileExist(me, the pathName & pProject_Path, pDRF_INI_File) then
+  [ 21] getparam 0 .............................. <me>
+  [ 23] pusharglist 0 ........................... <>
+  [ 25] thebuiltin 35 ........................... <the pathName>
+  [ 27] pusharglist 2 ........................... <me, the pathName>
+  [ 29] localcall 6 ............................. <checkdrefCode(me, the pathName)>
+  [ 31] jmpifz [ 53] ............................ if checkdrefCode(me, the pathName) then
+  [ 34] getglobal 7 ............................. <gAppSettings>
+  [ 36] pushsymb 43 ............................. <#PATH_DATA>
+  [ 38] pusharglist 0 ........................... <>
+  [ 40] thebuiltin 35 ........................... <the pathName>
+  [ 42] pushcons 128 ............................ <"DATA\\">
+  [ 44] joinstr ................................. <the pathName & "DATA\\">
+  [ 45] pusharglistnoret 3 ...................... <gAppSettings, #PATH_DATA, the pathName & "DATA\\">
+  [ 47] extcall 16 .............................. setaProp(gAppSettings, #PATH_DATA, the pathName & "DATA\\")
+  [ 49] pushint8 1 .............................. <1>
+  [ 51] setlocal 0 .............................. set myFound to 1
+  [ 53] getlocal 0 .............................. <myFound>
+  [ 55] pusharglistnoret 1 ...................... <myFound>
+  [ 57] extcall 44 .............................. return myFound
+  [ 59] ret
+end
+
+on checkdrefCode me, wPath
+  [  0] getparam 8 .............................. <wPath>
+  [  2] getprop 25 .............................. <pProject_Path>
+  [  4] joinstr ................................. <wPath & pProject_Path>
+  [  5] getprop 21 .............................. <pDRF_INI_File>
+  [  7] joinstr ................................. <wPath & pProject_Path & pDRF_INI_File>
+  [  8] getprop 22 .............................. <pDRF_INI_Section>
+  [ 10] getprop 23 .............................. <pDRF_INI_Key>
+  [ 12] pusharglist 3 ........................... <wPath & pProject_Path & pDRF_INI_File, pDRF_INI_Section, pDRF_INI_Key>
+  [ 14] extcall 34 .............................. <ReadINI(wPath & pProject_Path & pDRF_INI_File, pDRF_INI_Section, pDRF_INI_Key)>
+  [ 16] setlocal 0 .............................. set myCheck to ReadINI(wPath & pProject_Path & pDRF_INI_File, pDRF_INI_Section, pDRF_INI_Key)
+  [ 18] getlocal 0 .............................. <myCheck>
+  [ 20] getprop 24 .............................. <pDRF_INI_Code>
+  [ 22] eq ...................................... <myCheck = pDRF_INI_Code>
+  [ 23] jmpifz [ 35] ............................ if myCheck = pDRF_INI_Code then / else
+  [ 26] pushint8 1 .............................. <1>
+  [ 28] pusharglistnoret 1 ...................... <1>
+  [ 30] extcall 44 .............................. return 1
+  [ 32] jmp [ 40]
+  [ 35] pushzero ................................ <0>
+  [ 36] pusharglistnoret 1 ...................... <0>
+  [ 38] extcall 44 .............................. return 0
+  [ 40] ret
+end
+
+on fileExist me, wPath, wFile
+  [  0] pushint8 1 .............................. <1>
+  [  2] setlocal 0
+  [  4] getlocal 0
+  [  6] pusharglist 0 ........................... <>
+  [  8] thebuiltin 52 ........................... <the maxinteger>
+  [ 10] lteq
+  [ 11] jmpifz [ 50] ............................ repeat with i = 1 to the maxinteger
+  [ 14] getparam 8 .............................. <wPath>
+  [ 16] getlocal 0 .............................. <i>
+  [ 18] pusharglist 2 ........................... <wPath, i>
+  [ 20] extcall 53 .............................. <getNthFileNameInFolder(wPath, i)>
+  [ 22] setlocal 8 .............................. set myFileFound to getNthFileNameInFolder(wPath, i)
+  [ 24] getlocal 8 .............................. <myFileFound>
+  [ 26] pushcons 136 ............................ <EMPTY>
+  [ 28] eq ...................................... <myFileFound = EMPTY>
+  [ 29] getlocal 8 .............................. <myFileFound>
+  [ 31] getparam 16 ............................. <wFile>
+  [ 33] eq ...................................... <myFileFound = wFile>
+  [ 34] or ...................................... <(myFileFound = EMPTY) or (myFileFound = wFile)>
+  [ 35] jmpifz [ 41] ............................ if (myFileFound = EMPTY) or (myFileFound = wFile) then
+  [ 38] jmp [ 50] ............................... exit repeat
+  [ 41] pushint8 1
+  [ 43] getlocal 0
+  [ 45] add
+  [ 46] setlocal 0
+  [ 48] endrepeat [  4]
+  [ 50] getlocal 8 .............................. <myFileFound>
+  [ 52] getparam 16 ............................. <wFile>
+  [ 54] eq ...................................... <myFileFound = wFile>
+  [ 55] jmpifz [ 67] ............................ if myFileFound = wFile then / else
+  [ 58] pushint8 1 .............................. <1>
+  [ 60] pusharglistnoret 1 ...................... <1>
+  [ 62] extcall 44 .............................. return 1
+  [ 64] jmp [ 72]
+  [ 67] pushzero ................................ <0>
+  [ 68] pusharglistnoret 1 ...................... <0>
+  [ 70] extcall 44 .............................. return 0
+  [ 72] ret
+end

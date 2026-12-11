@@ -1,0 +1,68 @@
+1	
+2	
+3	Bitmap Image
+4	*.pic;*.pct;*.pict
+5	Palette
+6	
+7	Sound
+8	
+9	Video Clip
+10	*.avi;*.mov;*.mpg
+11	FLC and FLI
+12	*.flc;*.fli
+13	Text
+14	*.txt;*.rtf;*.htm;*.html
+15	PICT
+16	*.pic;*.pct;*.pict
+17	Scrapbook
+18	
+19	QuickTime
+20	*.mov;*.mpg
+21	AVI
+22	*.avi
+23	BMP
+24	*.bmp;*.dib
+25	GIF
+26	*.gif
+27	Director Cast
+28	*.cst;*.cct;*.cxt
+29	Director Movie
+30	*.dir;*.dcr;*.dxr
+31	Director Movie or Cast
+32	*.dir;*.cst
+33	Director Movie
+34	*.dir
+35	Director Cast
+36	*.cst
+37	Director Movie or Cast
+38	*.dir;*.dcr;*.dxr;*.cst;*.cct;*.cxt
+39	Director Cast
+40	*.cst;*.cct;*.cxt
+41	Director Movie
+42	*.dir;*.dcr;*.dxr
+43	Director Movie
+44	*.dir
+45	Director Cast
+46	*.cst
+47	Xtra
+48	*.x16;*.x32
+49	Movie, Cast, Xtra
+50	*.dir;*.cst;*.x16;*.x32
+51	XObject
+52	*.x32;*.x16;*.dll
+53	Help
+54	*.hlp
+55	Application
+56	*.exe
+57	Projector
+58	*.exe
+59	Resources
+60	
+61	Font Map
+62	*.txt
+63	Shockwave Movie
+64	*.dcr
+65	Shockwave Cast
+66	*.cct
+67	All Files
+68	*.*

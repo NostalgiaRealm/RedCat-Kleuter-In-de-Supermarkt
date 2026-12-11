@@ -1,0 +1,134 @@
+address,length,type,value,referenced_from_functions
+100017bd,16,string,thk_ThunkData16,100017ac
+10001958,20,string,thkBack_ThunkData16,1000196c
+1000505f,29,string,{glue to the 16-bit xobjects,
+10006004,30,string,"
+In DLLEntryPoint: DllMain
+",10001000
+10006024,13,string,xobglu32.DLL,10001000
+10006034,13,string,xobglu16.DLL,10001000
+10006044,51,string,"
+In DllEntryPoint: thk_ThunkConnect32 ret FALSE
+",10001000
+10006078,13,string,xobglu32.DLL,10001000
+10006088,13,string,xobglu16.DLL,10001000
+10006098,37,string,"
+thkBack_ThunkConnect32 ret FALSE.
+",10001000
+100060c0,50,string,"
+In DllEntryPoint: thk_ThunkConnect32 ret TRUE
+",10001000
+10006a18,40,string,"R6002
+- floating point not loaded
+",
+10006a40,42,string,"R6008
+- not enough space for arguments
+",10002ae0;10006c14
+10006a6c,44,string,"R6009
+- not enough space for environment
+",10002ae0;10006c1c
+10006a98,36,string,"
+abnormal program termination
+",
+10006abc,44,string,"R6016
+- not enough space for thread data
+",
+10006ae8,48,string,"R6017
+- unexpected multithread lock error
+",
+10006b18,36,string,"R6018
+- unexpected heap error
+",
+10006b3c,44,string,"R6019
+- unable to open console device
+",
+10006b68,52,string,"R6024
+- not enough space for _onexit/atexit table",
+10006b9c,40,string,"R6025
+- pure virtual function call
+",
+10006bc4,16,string,"DOMAIN error
+",
+10006bd4,16,string,"SING error
+",
+10006be4,16,string,"TLOSS error
+",
+10006bf8,16,string,runtime error ,
+1000818a,19,TerminatedCString,OutputDebugStringA,
+1000819e,13,TerminatedCString,KERNEL32.dll,
+100081ae,17,TerminatedCString,SMapLS_IP_EBP_12,
+100081c2,16,TerminatedCString,SMapLS_IP_EBP_8,
+100081d4,6,TerminatedCString,MapSL,
+100081dc,19,TerminatedCString,SUnMapLS_IP_EBP_12,
+100081f2,15,TerminatedCString,ThunkConnect32,
+10008204,18,TerminatedCString,SUnMapLS_IP_EBP_8,
+10008218,16,TerminatedCString,UnMapSLFixArray,
+1000822a,17,TerminatedCString,K32Thk1632Prolog,
+1000823e,17,TerminatedCString,K32Thk1632Epilog,
+10008252,9,TerminatedCString,MapSLFix,
+1000825c,13,TerminatedCString,KERNEL32.dll,
+1000826c,22,TerminatedCString,GetEnvironmentStrings,
+10008284,16,TerminatedCString,GetCommandLineA,
+10008296,11,TerminatedCString,GetVersion,
+100082a4,12,TerminatedCString,ExitProcess,
+100082b2,19,TerminatedCString,GetCurrentThreadId,
+100082c8,12,TerminatedCString,TlsSetValue,
+100082d6,9,TerminatedCString,TlsAlloc,
+100082e2,8,TerminatedCString,TlsFree,
+100082ec,12,TerminatedCString,TlsGetValue,
+100082fa,17,TerminatedCString,GetCurrentThread,
+1000830e,12,TerminatedCString,VirtualFree,
+1000831c,13,TerminatedCString,VirtualAlloc,
+1000832c,19,TerminatedCString,GetModuleFileNameA,
+10008342,7,TerminatedCString,GetACP,
+1000834c,9,TerminatedCString,GetOEMCP,
+10008358,10,TerminatedCString,GetCPInfo,
+10008364,13,TerminatedCString,GetStdHandle,
+10008374,12,TerminatedCString,GetFileType,
+10008382,16,TerminatedCString,GetStartupInfoA,
+10008394,10,TerminatedCString,WriteFile,
+100083a0,26,TerminatedCString,InitializeCriticalSection,
+100083bc,22,TerminatedCString,DeleteCriticalSection,
+100083d4,21,TerminatedCString,EnterCriticalSection,
+100083ec,21,TerminatedCString,LeaveCriticalSection,
+10008404,14,TerminatedCString,FatalAppExitA,
+10008414,25,TerminatedCString,UnhandledExceptionFilter,
+10008430,13,TerminatedCString,GetLastError,
+1000919a,13,TerminatedCString,XOBGLU32.dll,1000900c
+100091a7,16,TerminatedCString,MyLoadLibrary32,100090bc
+100091b7,17,TerminatedCString,ThunkCallFixed32,100090c0
+100091c8,19,TerminatedCString,ThunkCallGeneral32,100090c4
+100091db,19,TerminatedCString,ThunkFreeLibrary32,100090c8
+100091ee,23,TerminatedCString,ThunkFreeXMethHandle32,100090cc
+10009205,20,TerminatedCString,ThunkGetXMethData32,100090d0
+10009219,22,TerminatedCString,ThunkGetXMethHandle32,100090d4
+1000922f,24,TerminatedCString,ThunkGetXMethResource32,100090d8
+10009247,20,TerminatedCString,ThunkGetXMethSize32,100090dc
+1000925b,29,TerminatedCString,ThunkGetXObjectProcAddress32,100090e0
+10009278,20,TerminatedCString,thkBack_ThunkData32,100090e8
+1000928c,16,TerminatedCString,thk_ThunkData32,100090ec
+1000929c,23,TerminatedCString,xConvertMACToDosPath32,100090f0
+100092b3,22,TerminatedCString,xConvertStrToSymbol32,100090f4
+100092c9,22,TerminatedCString,xConvertSymbolToStr32,100090f8
+100092df,15,TerminatedCString,xFindFactory32,100090fc
+100092ee,18,TerminatedCString,xGetLingoGlobal32,10009100
+10009300,15,TerminatedCString,xSendPerform32,10009104
+1000930f,18,TerminatedCString,xSetLingoGlobal32,10009108
+10009321,11,TerminatedCString,xShowMsg32,1000910c
+1000932c,16,TerminatedCString,xfileDlg_Open32,10009110
+1000933c,18,TerminatedCString,xfileDlg_SaveAs32,10009114
+1000934e,18,TerminatedCString,xgetStageWindow32,10009118
+10009360,17,TerminatedCString,xmem_AppendPtr32,1000911c
+10009371,13,TerminatedCString,xmem_Clone32,10009120
+1000937e,12,TerminatedCString,xmem_Copy32,10009124
+1000938a,15,TerminatedCString,xmem_Dispose32,10009128
+10009399,13,TerminatedCString,xmem_Equal32,1000912c
+100093a6,15,TerminatedCString,xmem_GetSize32,10009130
+100093b5,12,TerminatedCString,xmem_Lock32,10009134
+100093c1,11,TerminatedCString,xmem_New32,10009138
+100093cc,20,TerminatedCString,xmem_ReverseBytes32,1000913c
+100093e0,15,TerminatedCString,xmem_SetSize32,10009140
+100093ef,14,TerminatedCString,xmem_Unlock32,10009144
+100093fd,15,TerminatedCString,xmem_ZeroPtr32,10009148
+1000940c,14,TerminatedCString,xstring_New32,1000914c
+1000941a,19,TerminatedCString,_xxobj_Dispose32@4,100090e4

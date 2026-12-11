@@ -1,0 +1,229 @@
+property pSprite, pMem, pLoc, pWidth, pVolume, pSlider_Min, pSlider_Max, pSlider_Range, pSlider_Step, pClickFlag, pSND_ID, pVTabel_List, pVTabel_Count
+global gAppSettings, gSND_MenuMusic
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 93 ........................... <the spriteNum of me>
+  [  4] setprop 47 .............................. set pSprite to the spriteNum of me
+  [  6] getprop 47 .............................. <pSprite>
+  [  8] pushint8 35 ............................. <35>
+  [ 10] get 6 ................................... <the memberNum of sprite pSprite>
+  [ 12] setprop 48 .............................. set pMem to the memberNum of sprite pSprite
+  [ 14] getprop 47 .............................. <pSprite>
+  [ 16] pushint8 27 ............................. <27>
+  [ 18] get 6 ................................... <the width of sprite pSprite>
+  [ 20] setprop 389 ............................. set pWidth to the width of sprite pSprite
+  [ 23] getglobal 8 ............................. <gAppSettings>
+  [ 25] pushsymb 123 ............................ <#VSCALE_MUSIC>
+  [ 27] pusharglist 2 ........................... <gAppSettings, #VSCALE_MUSIC>
+  [ 29] extcall 7 ............................... <getaProp(gAppSettings, #VSCALE_MUSIC)>
+  [ 31] setprop 390 ............................. set pVTabel_List to getaProp(gAppSettings, #VSCALE_MUSIC)
+  [ 34] getprop 390 ............................. <pVTabel_List>
+  [ 37] pusharglist 1 ........................... <pVTabel_List>
+  [ 39] extcall 73 .............................. <count(pVTabel_List)>
+  [ 41] setprop 391 ............................. set pVTabel_Count to count(pVTabel_List)
+  [ 44] getprop 47 .............................. <pSprite>
+  [ 46] pushint8 1 .............................. <1>
+  [ 48] sub ..................................... <pSprite - 1>
+  [ 49] pushint8 11 ............................. <11>
+  [ 51] get 6 ................................... <the left of sprite (pSprite - 1)>
+  [ 53] getprop 389 ............................. <pWidth>
+  [ 56] pushint8 2 .............................. <2>
+  [ 58] div ..................................... <pWidth / 2>
+  [ 59] add ..................................... <the left of sprite (pSprite - 1) + (pWidth / 2)>
+  [ 60] setprop 392 ............................. set pSlider_Min to the left of sprite (pSprite - 1) + (pWidth / 2)
+  [ 63] getprop 47 .............................. <pSprite>
+  [ 65] pushint8 1 .............................. <1>
+  [ 67] sub ..................................... <pSprite - 1>
+  [ 68] pushint8 19 ............................. <19>
+  [ 70] get 6 ................................... <the right of sprite (pSprite - 1)>
+  [ 72] getprop 389 ............................. <pWidth>
+  [ 75] pushint8 2 .............................. <2>
+  [ 77] div ..................................... <pWidth / 2>
+  [ 78] sub ..................................... <the right of sprite (pSprite - 1) - (pWidth / 2)>
+  [ 79] setprop 393 ............................. set pSlider_Max to the right of sprite (pSprite - 1) - (pWidth / 2)
+  [ 82] getprop 47 .............................. <pSprite>
+  [ 84] pushint8 1 .............................. <1>
+  [ 86] sub ..................................... <pSprite - 1>
+  [ 87] pushint8 27 ............................. <27>
+  [ 89] get 6 ................................... <the width of sprite (pSprite - 1)>
+  [ 91] getprop 389 ............................. <pWidth>
+  [ 94] sub ..................................... <the width of sprite (pSprite - 1) - pWidth>
+  [ 95] setprop 394 ............................. set pSlider_Range to the width of sprite (pSprite - 1) - pWidth
+  [ 98] getprop 394 ............................. <pSlider_Range>
+  [101] getprop 391 ............................. <pVTabel_Count>
+  [104] pushint8 1 .............................. <1>
+  [106] sub ..................................... <pVTabel_Count - 1>
+  [107] div ..................................... <pSlider_Range / (pVTabel_Count - 1)>
+  [108] setprop 395 ............................. set pSlider_Step to pSlider_Range / (pVTabel_Count - 1)
+  [111] pushzero ................................ <0>
+  [112] setprop 396 ............................. set pClickFlag to 0
+  [115] getglobal 8 ............................. <gAppSettings>
+  [117] pushsymb 32 ............................. <#VOLUME_MUSIC>
+  [119] pusharglist 2 ........................... <gAppSettings, #VOLUME_MUSIC>
+  [121] extcall 7 ............................... <getaProp(gAppSettings, #VOLUME_MUSIC)>
+  [123] setprop 397 ............................. set pVolume to getaProp(gAppSettings, #VOLUME_MUSIC)
+  [126] getprop 390 ............................. <pVTabel_List>
+  [129] getprop 397 ............................. <pVolume>
+  [132] pusharglist 2 ........................... <pVTabel_List, pVolume>
+  [134] extcall 65 .............................. <getPos(pVTabel_List, pVolume)>
+  [136] setlocal 0 .............................. set myIDX to getPos(pVTabel_List, pVolume)
+  [138] getlocal 0 .............................. <myIDX>
+  [140] not ..................................... <not myIDX>
+  [141] jmpifz [153] ............................ if not myIDX then
+  [144] getprop 391 ............................. <pVTabel_Count>
+  [147] setlocal 0 .............................. set myIDX to pVTabel_Count
+  [149] pushzero ................................ <0>
+  [150] setprop 397 ............................. set pVolume to 0
+  [153] getlocal 0 .............................. <myIDX>
+  [155] pushint8 1 .............................. <1>
+  [157] sub ..................................... <myIDX - 1>
+  [158] setlocal 0 .............................. set myIDX to myIDX - 1
+  [160] getprop 47 .............................. <pSprite>
+  [162] getprop 392 ............................. <pSlider_Min>
+  [165] getlocal 0 .............................. <myIDX>
+  [167] getprop 395 ............................. <pSlider_Step>
+  [170] mul ..................................... <myIDX * pSlider_Step>
+  [171] add ..................................... <pSlider_Min + (myIDX * pSlider_Step)>
+  [172] pushint8 13 ............................. <13>
+  [174] set 6 ................................... set the locH of sprite pSprite to pSlider_Min + (myIDX * pSlider_Step)
+  [176] pushzero ................................ <0>
+  [177] pushsymb 96 ............................. <#addChannel>
+  [179] pushsymb 377 ............................ <#BTN_SLD>
+  [182] getprop 47 .............................. <pSprite>
+  [184] pusharglistnoret 4 ...................... <0, #addChannel, #BTN_SLD, pSprite>
+  [186] extcall 49 .............................. sendSprite(0, #addChannel, #BTN_SLD, pSprite)
+  [188] ret
+end
+
+on update me
+  [  0] pusharglist 0 ........................... <>
+  [  2] thebuiltin 162 .......................... <the mouseH>
+  [  4] setlocal 0 .............................. set myMouseH to the mouseH
+  [  6] getlocal 0 .............................. <myMouseH>
+  [  8] getprop 393 ............................. <pSlider_Max>
+  [ 11] pusharglist 2 ........................... <myMouseH, pSlider_Max>
+  [ 13] extcall 164 ............................. <min(myMouseH, pSlider_Max)>
+  [ 15] getprop 392 ............................. <pSlider_Min>
+  [ 18] pusharglist 2 ........................... <min(myMouseH, pSlider_Max), pSlider_Min>
+  [ 20] extcall 165 ............................. <max(min(myMouseH, pSlider_Max), pSlider_Min)>
+  [ 22] setlocal 8 .............................. set mySlider_Pos to max(min(myMouseH, pSlider_Max), pSlider_Min)
+  [ 24] getlocal 8 .............................. <mySlider_Pos>
+  [ 26] getprop 392 ............................. <pSlider_Min>
+  [ 29] sub ..................................... <mySlider_Pos - pSlider_Min>
+  [ 30] getprop 395 ............................. <pSlider_Step>
+  [ 33] div ..................................... <(mySlider_Pos - pSlider_Min) / pSlider_Step>
+  [ 34] setlocal 16 ............................. set myIDX to (mySlider_Pos - pSlider_Min) / pSlider_Step
+  [ 36] getprop 390 ............................. <pVTabel_List>
+  [ 39] getlocal 16 ............................. <myIDX>
+  [ 41] pushint8 1 .............................. <1>
+  [ 43] add ..................................... <myIDX + 1>
+  [ 44] pusharglist 2 ........................... <pVTabel_List, myIDX + 1>
+  [ 46] extcall 66 .............................. <getAt(pVTabel_List, myIDX + 1)>
+  [ 48] setprop 397 ............................. set pVolume to getAt(pVTabel_List, myIDX + 1)
+  [ 51] getglobal 11 ............................ <gSND_MenuMusic>
+  [ 53] getprop 397 ............................. <pVolume>
+  [ 56] pusharglistnoret 2 ...................... <gSND_MenuMusic, pVolume>
+  [ 58] extcall 42 .............................. dsSetVolume(gSND_MenuMusic, pVolume)
+  [ 60] getprop 47 .............................. <pSprite>
+  [ 62] getprop 392 ............................. <pSlider_Min>
+  [ 65] getlocal 16 ............................. <myIDX>
+  [ 67] getprop 395 ............................. <pSlider_Step>
+  [ 70] mul ..................................... <myIDX * pSlider_Step>
+  [ 71] add ..................................... <pSlider_Min + (myIDX * pSlider_Step)>
+  [ 72] pushint8 13 ............................. <13>
+  [ 74] set 6 ................................... set the locH of sprite pSprite to pSlider_Min + (myIDX * pSlider_Step)
+  [ 76] ret
+end
+
+on mouseEnter me
+  [  0] pushsymb 3 .............................. <#gCursor>
+  [  2] pusharglistnoret 1 ...................... <gCursor>
+  [  4] pushvarref 45 ........................... <setState_Active>
+  [  6] objcallv4 1 ............................. setState_Active(gCursor)
+  [  8] getprop 47 .............................. <pSprite>
+  [ 10] getprop 48 .............................. <pMem>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] add ..................................... <pMem + 1>
+  [ 15] pushint8 35 ............................. <35>
+  [ 17] set 6 ................................... set the memberNum of sprite pSprite to pMem + 1
+  [ 19] ret
+end
+
+on mouseLeave me
+  [  0] getprop 396 ............................. <pClickFlag>
+  [  3] jmpifz [  7] ............................ if pClickFlag then
+  [  6] ret ..................................... exit
+  [  7] pushsymb 3 .............................. <#gCursor>
+  [  9] pusharglistnoret 1 ...................... <gCursor>
+  [ 11] pushvarref 44 ........................... <setState_Default>
+  [ 13] objcallv4 1 ............................. setState_Default(gCursor)
+  [ 15] getprop 47 .............................. <pSprite>
+  [ 17] getprop 48 .............................. <pMem>
+  [ 19] pushint8 35 ............................. <35>
+  [ 21] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 23] ret
+end
+
+on mouseUp me
+  [  0] getprop 396 ............................. <pClickFlag>
+  [  3] jmpifz [ 47] ............................ if pClickFlag then
+  [  6] getglobal 8 ............................. <gAppSettings>
+  [  8] pushsymb 32 ............................. <#VOLUME_MUSIC>
+  [ 10] getprop 397 ............................. <pVolume>
+  [ 13] pusharglistnoret 3 ...................... <gAppSettings, #VOLUME_MUSIC, pVolume>
+  [ 15] extcall 183 ............................. setaProp(gAppSettings, #VOLUME_MUSIC, pVolume)
+  [ 17] pushzero ................................ <0>
+  [ 18] setprop 396 ............................. set pClickFlag to 0
+  [ 21] pushzero ................................ <0>
+  [ 22] pushsymb 363 ............................ <#stopIdleThreading>
+  [ 25] getparam 0 .............................. <me>
+  [ 27] pusharglistnoret 3 ...................... <0, #stopIdleThreading, me>
+  [ 29] extcall 49 .............................. sendSprite(0, #stopIdleThreading, me)
+  [ 31] pushsymb 3 .............................. <#gCursor>
+  [ 33] pusharglistnoret 1 ...................... <gCursor>
+  [ 35] pushvarref 44 ........................... <setState_Default>
+  [ 37] objcallv4 1 ............................. setState_Default(gCursor)
+  [ 39] getprop 47 .............................. <pSprite>
+  [ 41] getprop 48 .............................. <pMem>
+  [ 43] pushint8 35 ............................. <35>
+  [ 45] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 47] ret
+end
+
+on mouseUpOutSide me
+  [  0] getprop 396 ............................. <pClickFlag>
+  [  3] jmpifz [ 47] ............................ if pClickFlag then
+  [  6] getglobal 8 ............................. <gAppSettings>
+  [  8] pushsymb 32 ............................. <#VOLUME_MUSIC>
+  [ 10] getprop 397 ............................. <pVolume>
+  [ 13] pusharglistnoret 3 ...................... <gAppSettings, #VOLUME_MUSIC, pVolume>
+  [ 15] extcall 183 ............................. setaProp(gAppSettings, #VOLUME_MUSIC, pVolume)
+  [ 17] pushzero ................................ <0>
+  [ 18] setprop 396 ............................. set pClickFlag to 0
+  [ 21] pushzero ................................ <0>
+  [ 22] pushsymb 363 ............................ <#stopIdleThreading>
+  [ 25] getparam 0 .............................. <me>
+  [ 27] pusharglistnoret 3 ...................... <0, #stopIdleThreading, me>
+  [ 29] extcall 49 .............................. sendSprite(0, #stopIdleThreading, me)
+  [ 31] pushsymb 3 .............................. <#gCursor>
+  [ 33] pusharglistnoret 1 ...................... <gCursor>
+  [ 35] pushvarref 44 ........................... <setState_Default>
+  [ 37] objcallv4 1 ............................. setState_Default(gCursor)
+  [ 39] getprop 47 .............................. <pSprite>
+  [ 41] getprop 48 .............................. <pMem>
+  [ 43] pushint8 35 ............................. <35>
+  [ 45] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 47] ret
+end
+
+on mouseDown me
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 396 ............................. set pClickFlag to 1
+  [  5] pushzero ................................ <0>
+  [  6] pushsymb 362 ............................ <#startIdleThreading>
+  [  9] getparam 0 .............................. <me>
+  [ 11] pusharglistnoret 3 ...................... <0, #startIdleThreading, me>
+  [ 13] extcall 49 .............................. sendSprite(0, #startIdleThreading, me)
+  [ 15] ret
+end

@@ -1,0 +1,319 @@
+address,length,type,value,referenced_from_functions
+1000ea20,6,string,IsTNT,10004c50
+1000ea28,13,string,kernel32.dll,10004c50
+1000ea3f,29,string,?IsProcessorFeaturePresent,
+1000ea5c,9,string,KERNEL32,10005060
+1000eaf0,16,string,runtime error ,
+1000eb04,16,string,"TLOSS error
+",
+1000eb14,16,string,"SING error
+",
+1000eb24,16,string,"DOMAIN error
+",
+1000eb34,40,string,"R6028
+- unable to initialize heap
+",
+1000eb5c,56,string,"R6027
+- not enough space for lowio initialization
+",
+1000eb94,56,string,"R6026
+- not enough space for stdio initialization
+",
+1000ebcc,40,string,"R6025
+- pure virtual function call
+",
+1000ebf4,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+1000ec2c,44,string,"R6019
+- unable to open console device
+",
+1000ec58,36,string,"R6018
+- unexpected heap error
+",
+1000ec7c,48,string,"R6017
+- unexpected multithread lock error
+",
+1000ecac,44,string,"R6016
+- not enough space for thread data
+",
+1000ecd8,36,string,"
+abnormal program termination
+",
+1000ecfc,44,string,"R6009
+- not enough space for environment
+",10007240;10010934
+1000ed28,44,string,"R6008
+- not enough space for arguments
+",
+1000ed54,40,string,"R6002
+- floating point not loaded
+",
+1000ed7c,37,string,Microsoft Visual C++ Runtime Library,10007240
+1000eda8,28,string,"Runtime Error!
+
+Program: ",10007240
+1000edc8,24,string,<program name unknown>,10007240
+1000ede0,19,string,GetLastActivePopup,10008ce0
+1000edf4,16,string,GetActiveWindow,10008ce0
+1000ee04,12,string,MessageBoxA,10008ce0
+1000ee10,11,string,user32.dll,10008ce0
+1000ee24,8,string,LC_TIME,10012f84
+1000ee2c,11,string,LC_NUMERIC,10012f78
+1000ee38,12,string,LC_MONETARY,10012f6c
+1000ee44,9,string,LC_CTYPE,10012f60
+1000ee50,11,string,LC_COLLATE,10012f54
+1000ee5c,8,string,LC_ALL,
+1000ee88,16,string,united-states,
+1000ee98,16,string,united-kingdom,
+1000eea8,16,string,united states,
+1000eeb8,16,string,united kingdom,
+1000eecc,8,string,turkey,
+1000eee0,12,string,switzerland,
+1000eeec,8,string,sweden,
+1000eefc,8,string,spain,
+1000ef04,12,string,south-korea,
+1000ef10,12,string,south korea,
+1000ef20,12,string,singapore,
+1000ef2c,8,string,russia,
+1000ef38,12,string,pr-china,
+1000ef44,12,string,pr china,
+1000ef50,12,string,portugal,
+1000ef5c,8,string,poland,
+1000ef70,8,string,norway,
+1000ef78,12,string,new-zealand,
+1000ef84,12,string,new zealand,
+1000ef90,12,string,netherlands,
+1000ef9c,8,string,mexico,
+1000efa8,8,string,korea,
+1000efb0,8,string,japan,
+1000efb8,8,string,italy,
+1000efc4,8,string,ireland,
+1000efcc,8,string,iceland,
+1000efd4,8,string,hungary,
+1000efdc,12,string,hong-kong,
+1000efe8,12,string,hong kong,
+1000eff4,8,string,holland,
+1000f000,8,string,greece,
+1000f008,16,string,great britain,
+1000f01c,8,string,germany,
+1000f028,8,string,france,
+1000f030,8,string,finland,
+1000f038,8,string,england,
+1000f044,8,string,denmark,
+1000f054,8,string,china,
+1000f060,8,string,canada,
+1000f06c,8,string,britain,
+1000f080,8,string,belgium,
+1000f090,8,string,austria,
+1000f098,12,string,australia,
+1000f0a8,8,string,america,
+1000f0bc,8,string,turkish,
+1000f0c8,8,string,swiss,
+1000f0d0,8,string,swedish,
+1000f0dc,16,string,spanish-modern,
+1000f0ec,16,string,spanish-mexican,
+1000f0fc,8,string,spanish,
+1000f110,8,string,russian,
+1000f124,24,string,portuguese-brazilian,
+1000f13c,12,string,portuguese,
+1000f148,8,string,polish,
+1000f154,20,string,norwegian-nynorsk,
+1000f168,20,string,norwegian-bokmal,
+1000f17c,12,string,norwegian,
+1000f198,8,string,korean,
+1000f1a8,12,string,japanese,
+1000f1b8,16,string,italian-swiss,
+1000f1c8,8,string,italian,
+1000f1d8,16,string,irish-english,
+1000f1e8,12,string,icelandic,
+1000f1f4,12,string,hungarian,
+1000f204,8,string,greek,
+1000f20c,16,string,german-swiss,
+1000f21c,16,string,german-austrian,
+1000f22c,8,string,german,
+1000f238,16,string,french-swiss,
+1000f248,16,string,french-canadian,
+1000f258,16,string,french-belgian,
+1000f268,8,string,french,
+1000f27c,8,string,finnish,
+1000f2a0,12,string,english-usa,
+1000f2ac,12,string,english-us,
+1000f2b8,12,string,english-uk,
+1000f2c4,12,string,english-nz,
+1000f2d0,12,string,english-ire,
+1000f2dc,12,string,english-can,
+1000f2e8,12,string,english-aus,
+1000f2f4,20,string,english-american,
+1000f308,8,string,english,
+1000f320,16,string,dutch-belgian,
+1000f330,8,string,dutch,
+1000f344,8,string,danish,
+1000f364,20,string,chinese-traditional,
+1000f378,20,string,chinese-singapore,
+1000f38c,20,string,chinese-simplified,
+1000f3a0,20,string,chinese-hongkong,
+1000f3b4,8,string,chinese,
+1000f3c4,12,string,canadian,
+1000f3d0,8,string,belgian,
+1000f3d8,12,string,australian,
+1000f3e4,20,string,american-english,
+1000f3f8,20,string,american english,
+1000f40c,12,string,american,
+1000f41c,8,string,H:mm:ss,10013ab0
+1000f424,20,string,"dddd, MMMM dd, yyyy",10013aac
+1000f438,7,string,M/d/yy,10013aa8
+1000f448,9,string,December,10013a9c
+1000f454,9,string,November,10013a98
+1000f460,8,string,October,10013a94
+1000f468,10,string,September,10013a90
+1000f474,7,string,August,10013a8c
+1000f48c,6,string,April,10013a7c
+1000f494,6,string,March,10013a78
+1000f49c,9,string,February,10013a74
+1000f4a8,8,string,January,10013a70
+1000f4e0,9,string,Saturday,10013a3c
+1000f4ec,7,string,Friday,10013a38
+1000f4f4,9,string,Thursday,10013a34
+1000f500,10,string,Wednesday,10013a30
+1000f50c,8,string,Tuesday,10013a2c
+1000f514,7,string,Monday,10013a28
+1000f51c,7,string,Sunday,10013a24
+1000f540,24,string,SunMonTueWedThuFriSat,
+1000f558,40,string,JanFebMarAprMayJunJulAugSepOctNovDec,
+1000f61a,16,TerminatedCString,DIRECTSOUND.x32,1000f5cc
+1000f62a,16,TerminatedCString,DllCanUnloadNow,1000f5fc
+1000f63a,16,TerminatedCString,DllGetClassForm,1000f600
+1000f64a,16,TerminatedCString,DllGetClassInfo,1000f604
+1000f65a,18,TerminatedCString,DllGetClassObject,1000f608
+1000f66c,16,TerminatedCString,DllGetInterface,1000f60c
+10010030,1672,string,"xtra DirectSound
+new object me
+--
+-- DirectSound Xtra(tm) version 1.3.
+--
+-- Programmed by Tomer Berda, Hed Arzi - Multimedia.
+-- Copyright 1996.
+--
+* dsOpen
+* dsNewSound string fileName, integer Mode
+* dsDelSound integer ID
+* dsDupSound integer ID
+* dsPlay integer ID
+* dsStop integer ID
+* dsGetSize integer ID
+* dsGetFreq integer ID
+* dsSetFreq integer ID, integer Frequency
+* dsGetVolume integer ID
+* dsSetVolume integer ID, integer Volume
+* dsGetPan integer ID
+* dsSetPan integer ID, integer Pan
+* dsGetPosition integer ID
+* dsSetPosition integer ID, integer Pos
+* dsGetLoop integer ID
+* dsSetLoop integer ID, integer loopFlag
+* dsIsPlaying integer ID
+* dsGetCaps 
+--
+* ds3DOpen
+* ds3DLGetPosition
+* ds3DLSetPosition float X, float Y, float Z
+* ds3DLGetOrientation 
+* ds3DLSetOrientation float xFront,float yFront,float zFront,float xTop,float yTop,float zTop
+* ds3DLGetVelocity 
+* ds3DLSetVelocity float X, float Y, float Z
+* ds3DLGetDopplerFactor
+* ds3DLSetDopplerFactor float DopplerFactor
+* ds3DLGetRolloffFactor
+* ds3DLSetRolloffFactor float RolloffFactor
+--
+* ds3DGetPosition integer ID
+* ds3DSetPosition integer ID,float X,float Y,float Z
+* ds3DGetOrientation integer ID
+* ds3DSetOrientation integer ID, float X, float Y, float Z
+* ds3DGetVelocity integer ID
+* ds3DSetVelocity integer ID,float X,float Y,float Z
+* ds3DGetOutsideVolume integer ID
+* ds3DSetOutsideVolume integer ID, integer Volume
+* ds3DGetAngles integer ID
+* ds3DSetAngles integer ID, integer Inside, integer Outside
+* ds3DGetMaxDistance integer ID
+* ds3DSetMaxDistance integer ID, float MaxDistance
+* ds3DGetMinDistance integer ID
+* ds3DSetMinDistance integer ID, float MinDistance
+* dsClose
+",10002090
+100106b8,17,string,safeForShockwave,10002090
+100106cc,9,string,msgTable,10002090
+100106d8,12,string,Projector,10002480
+100162a6,10,TerminatedCString,mmioClose,
+100162b2,11,TerminatedCString,mmioAscend,
+100162c0,9,TerminatedCString,mmioRead,
+100162cc,12,TerminatedCString,mmioDescend,
+100162da,10,TerminatedCString,mmioOpenA,
+100162e4,10,TerminatedCString,WINMM.dll,
+100162f0,11,TerminatedCString,GlobalFree,
+100162fe,13,TerminatedCString,GlobalUnlock,
+1001630e,13,TerminatedCString,GlobalHandle,
+1001631e,11,TerminatedCString,GlobalLock,
+1001632c,12,TerminatedCString,GlobalAlloc,
+10016338,13,TerminatedCString,KERNEL32.dll,
+10016346,11,TerminatedCString,USER32.dll,
+10016352,11,TerminatedCString,DSOUND.dll,
+10016360,10,TerminatedCString,RtlUnwind,
+1001636c,16,TerminatedCString,GetCommandLineA,
+1001637e,15,TerminatedCString,GetProcAddress,
+10016390,17,TerminatedCString,GetModuleHandleA,
+100163a4,11,TerminatedCString,GetVersion,
+100163b2,9,TerminatedCString,HeapFree,
+100163be,10,TerminatedCString,HeapAlloc,
+100163ca,19,TerminatedCString,GetCurrentThreadId,
+100163e0,12,TerminatedCString,TlsSetValue,
+100163ee,9,TerminatedCString,TlsAlloc,
+100163fa,8,TerminatedCString,TlsFree,
+10016404,13,TerminatedCString,SetLastError,
+10016414,12,TerminatedCString,TlsGetValue,
+10016422,13,TerminatedCString,GetLastError,
+10016432,26,TerminatedCString,InitializeCriticalSection,
+1001644e,22,TerminatedCString,DeleteCriticalSection,
+10016466,21,TerminatedCString,EnterCriticalSection,
+1001647e,21,TerminatedCString,LeaveCriticalSection,
+10016496,12,TerminatedCString,ExitProcess,
+100164a4,17,TerminatedCString,TerminateProcess,
+100164b8,18,TerminatedCString,GetCurrentProcess,
+100164cc,15,TerminatedCString,SetHandleCount,
+100164de,13,TerminatedCString,GetStdHandle,
+100164ee,12,TerminatedCString,GetFileType,
+100164fc,16,TerminatedCString,GetStartupInfoA,
+1001650e,19,TerminatedCString,GetModuleFileNameA,
+10016524,10,TerminatedCString,GetCPInfo,
+10016530,7,TerminatedCString,GetACP,
+1001653a,9,TerminatedCString,GetOEMCP,
+10016546,24,TerminatedCString,FreeEnvironmentStringsA,
+10016560,20,TerminatedCString,MultiByteToWideChar,
+10016576,24,TerminatedCString,FreeEnvironmentStringsW,
+10016590,22,TerminatedCString,GetEnvironmentStrings,
+100165a8,23,TerminatedCString,GetEnvironmentStringsW,
+100165c2,20,TerminatedCString,WideCharToMultiByte,
+100165d8,12,TerminatedCString,HeapDestroy,
+100165e6,11,TerminatedCString,HeapCreate,
+100165f4,12,TerminatedCString,VirtualFree,
+10016602,10,TerminatedCString,WriteFile,
+1001660e,13,TerminatedCString,VirtualAlloc,
+1001661e,21,TerminatedCString,InterlockedDecrement,
+10016636,21,TerminatedCString,InterlockedIncrement,
+1001664e,28,TerminatedCString,SetUnhandledExceptionFilter,
+1001666c,13,TerminatedCString,IsBadReadPtr,
+1001667c,14,TerminatedCString,IsBadWritePtr,
+1001668c,13,TerminatedCString,IsBadCodePtr,
+1001669c,13,TerminatedCString,LoadLibraryA,
+100166ac,15,TerminatedCString,GetStringTypeA,
+100166be,15,TerminatedCString,GetStringTypeW,
+100166d0,13,TerminatedCString,LCMapStringA,
+100166e0,13,TerminatedCString,LCMapStringW,
+100166f0,17,TerminatedCString,FlushFileBuffers,
+10016704,15,TerminatedCString,GetLocaleInfoA,
+10016716,15,TerminatedCString,GetLocaleInfoW,
+10016728,12,TerminatedCString,CloseHandle,
+10016736,13,TerminatedCString,SetStdHandle,
+10016746,15,TerminatedCString,SetFilePointer,

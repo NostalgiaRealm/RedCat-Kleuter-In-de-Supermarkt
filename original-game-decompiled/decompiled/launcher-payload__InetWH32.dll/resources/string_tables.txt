@@ -1,0 +1,18 @@
+id	lang	text
+1	1033	IEXPLORE.EXE
+2	1033	NETSCAPE.EXE
+3	1033	MOSAIC.EXE
+4	1033	Mosaic.MosaicCCI
+5	1033	Software\Microsoft\Windows\CurrentVersion\App Paths\
+6	1033	Software\Blue Sky Software\Internet Wizard
+7	1033	Internet Wizard
+8	1033	Kan actieve programma's niet checken
+9	1033	Kan NetScape niet starten met behulp van de informatie in de Registry
+10	1033	Kan Internet Explorer niet starten met behulp van de informatie in de Registry
+11	1033	Kan Mosaic niet starten met behulp van de informatie in de Registry
+12	1033	Kan de gekozen bestandsnaam niet in de Registry plaatsen
+13	1033	Kan het gekozen programma niet starten
+14	1033	Kan de DLL niet laden
+15	1033	Dit Help bestand is gemaakt met een andere versie van de Help Compiler dan de Internet Access Wizard vereist. Open de Internet Access wizard opnieuw.
+16	1033	NETSCAPE.EXE
+17	1033	Software\Classes\

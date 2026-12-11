@@ -1,0 +1,11 @@
+address,in,kind,function,function_name,next_call,index_in_table
+0x00401947,FUN_00401000,push,0x004021de,_ItemDlg@16,USER32.dll!IsWindowVisible,0
+0x00401d82,FUN_00401d70,mov,0x00401e58,_MainWndProc@16,USER32.dll!LoadIconA,0
+0x00407466,FUN_00407452,push,0x004034a9,FUN_004034a9,DdeInitializeA,0
+0x00407c59,FUN_00407b01,push,0x00402085,_SharedDlg@16,USER32.dll!DialogBoxParamA,0
+0x004088e9,FUN_004087e7,push,0x004088fa,FUN_004088fa,USER32.dll!EnumChildWindows,0
+0x0040a91a,entry,push,0x0040cfb8,FUN_0040cfb8,KERNEL32.dll!GetVersion,0
+0x0040cf0c,__local_unwind2,push,0x0040cee0,FUN_0040cee0,,0
+0x0040e324,.rdata,data,0x0040aa5a,FUN_0040aa5a,,0
+0x0040e328,.rdata,data,0x0040aa6f,FUN_0040aa6f,,1
+0x00411010,.data,data,0x0040b050,__exit,,0

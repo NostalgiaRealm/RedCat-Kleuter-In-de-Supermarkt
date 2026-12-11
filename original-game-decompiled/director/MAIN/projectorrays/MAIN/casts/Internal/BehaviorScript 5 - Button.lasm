@@ -1,0 +1,143 @@
+property pCB_Class, pCB_Method, pCB_Arg, pSprite, pMem, pLoc, pEventFlag, pEnable
+
+on new me, wSprite, wLoc, wCB_Class, wCB_Method, wCB_Arg
+  [  0] getparam 8 .............................. <wSprite>
+  [  2] setprop 63 .............................. set pSprite to wSprite
+  [  4] getprop 63 .............................. <pSprite>
+  [  6] pushint8 35 ............................. <35>
+  [  8] get 6 ................................... <the memberNum of sprite pSprite>
+  [ 10] setprop 64 .............................. set pMem to the memberNum of sprite pSprite
+  [ 12] getparam 16 ............................. <wLoc>
+  [ 14] setprop 65 .............................. set pLoc to wLoc
+  [ 16] pushzero ................................ <0>
+  [ 17] setprop 66 .............................. set pEventFlag to 0
+  [ 19] pushzero ................................ <0>
+  [ 20] setprop 67 .............................. set pEnable to 0
+  [ 22] getparam 24 ............................. <wCB_Class>
+  [ 24] setprop 68 .............................. set pCB_Class to wCB_Class
+  [ 26] getparam 32 ............................. <wCB_Method>
+  [ 28] setprop 69 .............................. set pCB_Method to wCB_Method
+  [ 30] getparam 40 ............................. <wCB_Arg>
+  [ 32] setprop 70 .............................. set pCB_Arg to wCB_Arg
+  [ 34] getparam 0 .............................. <me>
+  [ 36] pusharglistnoret 1 ...................... <me>
+  [ 38] extcall 44 .............................. return me
+  [ 40] ret
+end
+
+on display me
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 67 .............................. set pEnable to 1
+  [  4] getprop 63 .............................. <pSprite>
+  [  6] getprop 65 .............................. <pLoc>
+  [  8] pushint8 33 ............................. <33>
+  [ 10] set 6 ................................... set the loc of sprite pSprite to pLoc
+  [ 12] getprop 63 .............................. <pSprite>
+  [ 14] pushint8 1 .............................. <1>
+  [ 16] add ..................................... <pSprite + 1>
+  [ 17] getprop 65 .............................. <pLoc>
+  [ 19] pushint8 33 ............................. <33>
+  [ 21] set 6 ................................... set the loc of sprite (pSprite + 1) to pLoc
+  [ 23] ret
+end
+
+on hide me
+  [  0] getprop 63 .............................. <pSprite>
+  [  2] pushint8 2000 ........................... <2000>
+  [  5] inv ..................................... <-2000>
+  [  6] pushint8 13 ............................. <13>
+  [  8] set 6 ................................... set the locH of sprite pSprite to -2000
+  [ 10] getprop 63 .............................. <pSprite>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] add ..................................... <pSprite + 1>
+  [ 15] pushint8 2000 ........................... <2000>
+  [ 18] inv ..................................... <-2000>
+  [ 19] pushint8 13 ............................. <13>
+  [ 21] set 6 ................................... set the locH of sprite (pSprite + 1) to -2000
+  [ 23] pushzero ................................ <0>
+  [ 24] setprop 67 .............................. set pEnable to 0
+  [ 26] ret
+end
+
+on mouseDown me
+  [  0] getprop 67 .............................. <pEnable>
+  [  2] not ..................................... <not pEnable>
+  [  3] jmpifz [  7] ............................ if not pEnable then
+  [  6] ret ..................................... exit
+  [  7] getprop 63 .............................. <pSprite>
+  [  9] getprop 64 .............................. <pMem>
+  [ 11] pushint8 1 .............................. <1>
+  [ 13] add ..................................... <pMem + 1>
+  [ 14] pushint8 35 ............................. <35>
+  [ 16] set 6 ................................... set the memberNum of sprite pSprite to pMem + 1
+  [ 18] pusharglistnoret 0 ...................... <>
+  [ 20] extcall 76 .............................. updateStage()
+  [ 22] pushint8 1 .............................. <1>
+  [ 24] setprop 66 .............................. set pEventFlag to 1
+  [ 26] ret
+end
+
+on mouseUp me
+  [  0] getprop 67 .............................. <pEnable>
+  [  2] not ..................................... <not pEnable>
+  [  3] jmpifz [  7] ............................ if not pEnable then
+  [  6] ret ..................................... exit
+  [  7] getprop 63 .............................. <pSprite>
+  [  9] getprop 64 .............................. <pMem>
+  [ 11] pushint8 35 ............................. <35>
+  [ 13] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 15] pusharglistnoret 0 ...................... <>
+  [ 17] extcall 76 .............................. updateStage()
+  [ 19] pushzero ................................ <0>
+  [ 20] setprop 66 .............................. set pEventFlag to 0
+  [ 22] getprop 69 .............................. <pCB_Method>
+  [ 24] getprop 68 .............................. <pCB_Class>
+  [ 26] pusharglistnoret 2 ...................... <pCB_Method, pCB_Class>
+  [ 28] extcall 30 .............................. call(pCB_Method, pCB_Class)
+  [ 30] ret
+end
+
+on mouseEnter me
+  [  0] getprop 67 .............................. <pEnable>
+  [  2] not ..................................... <not pEnable>
+  [  3] jmpifz [  7] ............................ if not pEnable then
+  [  6] ret ..................................... exit
+  [  7] pusharglist 0 ........................... <>
+  [  9] thebuiltin 58 ........................... <the mouseDown>
+  [ 11] getprop 66 .............................. <pEventFlag>
+  [ 13] and ..................................... <the mouseDown and pEventFlag>
+  [ 14] jmpifz [ 32] ............................ if the mouseDown and pEventFlag then
+  [ 17] getprop 63 .............................. <pSprite>
+  [ 19] getprop 64 .............................. <pMem>
+  [ 21] pushint8 1 .............................. <1>
+  [ 23] add ..................................... <pMem + 1>
+  [ 24] pushint8 35 ............................. <35>
+  [ 26] set 6 ................................... set the memberNum of sprite pSprite to pMem + 1
+  [ 28] pusharglistnoret 0 ...................... <>
+  [ 30] extcall 76 .............................. updateStage()
+  [ 32] ret
+end
+
+on mouseLeave me
+  [  0] getprop 67 .............................. <pEnable>
+  [  2] not ..................................... <not pEnable>
+  [  3] jmpifz [  7] ............................ if not pEnable then
+  [  6] ret ..................................... exit
+  [  7] getprop 63 .............................. <pSprite>
+  [  9] getprop 64 .............................. <pMem>
+  [ 11] pushint8 35 ............................. <35>
+  [ 13] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 15] pusharglistnoret 0 ...................... <>
+  [ 17] extcall 76 .............................. updateStage()
+  [ 19] ret
+end
+
+on mouseUpOutSide me
+  [  0] getprop 67 .............................. <pEnable>
+  [  2] not ..................................... <not pEnable>
+  [  3] jmpifz [  7] ............................ if not pEnable then
+  [  6] ret ..................................... exit
+  [  7] pushzero ................................ <0>
+  [  8] setprop 66 .............................. set pEventFlag to 0
+  [ 10] ret
+end

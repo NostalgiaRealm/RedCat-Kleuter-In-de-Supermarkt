@@ -1,0 +1,63 @@
+Port the complete Dutch PC edition of RedCat Kleuter – In de Supermarkt to desktop and mobile browsers. Use my disc as the source of truth. First decompile the entire game into original-game-decompiled/. Then recompile the original native x86 code to WebAssembly during the build and run it live as the player interacts. Preserve all five activities and the original Dutch artwork, speech, music, sound effects, instructions, difficulty settings and timing.
+
+Project folder
+/home/rick/Documents/Rebuilds/RedCat Kleuter - In de Supermarkt (2000, PC)/
+
+Exact source archive
+/mnt/Storage/Cloud/YouTube/Games/RedCat Kleuter - In de Supermarkt (2000, PC)/RedCat Kleuter - In de Supermarkt (2000, PC) - Disc image - rcsupermarkt.7z
+
+SHA-256 fingerprints of this edition
+Source .7z        c39e24ab2bf3f860c40383b21d4b9cf695b12f9994327a57013042da189c509d
+SUPRMRKT.bin      a7a0a880c2ecb273b116f7c11fc92ded35bebf69e2192d91b10492dee0223a6b
+LOCAL/RCK1.exe    3c5025b9e0e6a54b903620eec9e3e6bb7946f57480e331b0fa3a6ef80e11118c
+
+1. Establish the exact edition
+
+Keep the archive and its SUPRMRKT.bin and SUPRMRKT.cue unchanged. This is a single MODE1/2352 track. Extract a working copy under the project and record hashes for the archive, image, cue and game files. A second disc archive sits beside the requested one. Keep all analysis, compilation and fidelity claims tied to the specified rcsupermarkt dump. Preserve the disc paths, original filename casing, and CD-versus-installed file layout. Set up a disposable Wine or equivalent reference installation if needed to observe the retail game.
+
+Trace Autorun.inf, autorun.exe and setup.exe through to RCKSETUP/LOCAL/RCK1.exe and its embedded startup movie. RCK1.exe is the 32-bit Macromedia Director projector, version 6.5r1. The disc also contains MAIN.dxr, INTRO.dxr, MENU.dxr, GM01.dxr through GM05.dxr, and XTRAS/001.x32 (DirectOS), 002.x32 (DirectSound) and 003.x32 (FileIO). Use RCKSETUP/DATA/DREF.ini and LEESMIJ.HLP alongside the code to build the feature inventory. DREF.ini identifies the five activities as Gatenkaas, Flessenpret, Kassakraken, Snoeptroep and Welke letter ontbreekt. Confirm their display names and ordering on this release.
+
+2. Decompile the whole game before starting the port
+
+Complete original-game-decompiled/ before writing the browser host or a Wasm prototype. Recover both layers of the program. For the projector, all three Xtras and any additional game-specific native modules or launchers, retain address-labelled disassembly, readable decompiler output, imports, callbacks, relocations and code/data maps. Include the projector overlay and embedded startup content. Identify the setup programs, support tools and bundled system redistributables separately and explain what every executable and extension on the disc does.
+
+For every Director movie and embedded or linked cast, recover the original Lingo bytecode, readable reconstructed handlers, names, constants, script types, cast/member IDs and bytecode offsets. Export the score (timeline), frame labels, sprite channels, palettes and media references so each handler can be located in the original file and in its scene. Try ProjectorRays on this edition and retain raw chunk/bytecode dumps wherever its reconstruction is incomplete. Use the original instructions to resolve discrepancies. Catalog every authored handler, including handlers outside the normal route through an activity. Tool reference: https://github.com/ProjectorRays/ProjectorRays
+
+Keep the complete original file tree accessible alongside the decompilation in the project. Provide a manifest, coverage report, README and LLM_GUIDE in original-game-decompiled/. Explain each directory and executable, how to find a function, handler, cue or cast member, and how to repeat the analysis. Record what was recovered, inferred or remains unresolved. Count movies, scripts and handlers against the source inventories. Label generated pseudocode and distinguish it from any actual authoring source found on the disc.
+
+3. Use David Stolk's existing work where it fits
+
+Inspect this pinned revision: https://github.com/DavidStolk/redcat-kleuter-in-de-supermarkt-port/tree/054c2325e41cba41c0b05b4397b3bad39dba0445/web
+
+- Compare web/src/import/director.js with our DXRs for cast decoding, sprite registration points, palettes, score channels and frame timing. Use web/src/import/sources.js to cross-check the startup and asset inventory. Check the original projector and Xtras independently because the upstream browser port can play without importing them.
+- Use web/src/movies/MAIN, INTRO, MENU and GM01–GM05 and web/src/runtime/ as references for script IDs, event ordering, input, sprite inks and sound playback. Map useful findings back to our own disassembly, bytecode and cast members. Upstream implements the game handlers in JavaScript. Our build must still execute the original game logic through Wasm.
+- Evaluate web/src/import/indeo4.js for the logo movie, Dxs3.avi. The decoder has an explicit LGPL-2.1-or-later notice. Record the revision, attribution, applicable terms and any changes if incorporated. At the pinned revision there is no project-wide license stated for the other code. Use its documented behavior and structures for comparison, and implement from the disc where direct code reuse is unsupported. Notices: https://github.com/DavidStolk/redcat-kleuter-in-de-supermarkt-port/blob/054c2325e41cba41c0b05b4397b3bad39dba0445/web/THIRD-PARTY-LICENSES.txt
+- Verify one known difference. Upstream fills some missing GM05 Dutch word recordings with GM02 clips. For this disc, resolve GM05 voice.cpd against the actual WAVs and observe what the retail game does on a missing cue. Preserve that behavior by default and identify any genuine media gaps in the audio inventory. Reference: https://github.com/DavidStolk/redcat-kleuter-in-de-supermarkt-port/blob/054c2325e41cba41c0b05b4397b3bad39dba0445/web/src/runtime/assets.js#L43-L49
+
+4. Build and run the recompilation
+
+Start with the recompiler documentation and tools in /home/rick/Documents/Rebuilds/A2 Racer 4/, /home/rick/Documents/Rebuilds/Maisy's Playhouse (1999)/ and /home/rick/Documents/Rebuilds/RedCat Superkarts Recomp/. Maisy's native multimedia player and plug-in callbacks are the closest architectural reference. Alex on the Farm, Barbie Paardrijclub and RedCat Spookkasteel provide further examples for browser input, skipping and display scaling. Match reused components to the actual Director interfaces in this game.
+
+Build from the identified retail hashes and emit Wasm plus native-address maps with one reproducible command. Prefer recompiling the Director projector, including its Lingo dispatch, and the game-used native extension paths, so the authored Lingo bytecode runs unchanged. Where a native path genuinely cannot be carried across, identify the exact routine or import, record the evidence and implement the smallest compatible bridge. If script translation is needed, generate it at build time from the disc bytecode with a map back to each original handler. Account separately for translated x86, original Lingo and browser services. Trace a real player action from browser input through a translated native routine and the corresponding Lingo handler to a visible change and the expected Dutch feedback.
+
+Preserve Director's event order, authored tick rate, hit testing, sound completion callbacks, random selection, difficulty and progression. Resolve original Windows paths case-insensitively while retaining their spelling in the manifest. Honor DREF.ini, each activity's voice.cpd, LOCAL/Data2 and its music tracks, and the media embedded in the movies. Match the retail game's session reset and persistence behavior.
+
+Support mouse, keyboard where the game uses it, and equivalent touch actions. Fit the authored stage to each viewport, preserve aspect ratio, and update the canvas, letterboxing and hit coordinates together on resize, rotation and fullscreen changes. Keep display scaling and touch controls legible. Make the logo, intro and noninteractive explanations skippable on desktop and touch. Preserve the original click-to-skip behavior where present. Skipping and natural completion must reach the same next interactive state once, with the old audio stopped and no input leaking through.
+
+Use the RedCat Spookkasteel display menu as a reference for Auto/native resolution, presets and 25%–200% render scale. Preserve the edges, palette and registration of the original 2D artwork. Offer selectable MSAA only where the chosen renderer has multisampled geometry and can apply the selected sample count. Keep display preferences separate from the game's original difficulty and session state.
+
+5. Focused checks
+
+Use one representative activity for runtime and performance checks. Prefer GM05 so the same session can cover playback, word selection and the known speech discrepancy. Use static coverage across all five activities to establish what is included. Continue without pausing between milestones and skip a separate final critic.
+
+Gameplay and audio. Compare the original with the port at the menu and in that activity. Exercise a correct and incorrect answer, spoken feedback and the return to the menu. Check the expected cue IDs, file paths, order and timing, including a known available line and a missing GM05 line if confirmed on this disc. Check natural completion and skipping of the same intro, then resize and verify that the same on-screen target remains clickable.
+
+Mobile performance. Sustain at least 30 FPS during warmed-up active play at 800×360 CSS pixels, DPR 2 and 8× CPU throttle, at native/auto resolution and 100% render scale. The full viewport backing buffer is 1600×720. Record actual dimensions, frame times and sample duration. Measure browser rendering separately from original Director score advancement so original animation and speech timing remain intact. Keep optimizing at those settings until the target is met without visual anomalies or gameplay regressions.
+
+Heap capacity through completion. Determine if the configured heap can finish the game on desktop and mobile. Record the Wasm initial and maximum sizes, allocator limits, live peak and remaining headroom. From all movies' inventories identify the highest-load scene or transition, including overlapping old/new casts, decoded media and state retained across activities. Measure that peak with a targeted load if it lies outside the representative activity. State what was measured and how the evidence bounds the rest of play, including the final round or the longest repeatable session the original supports.
+
+Heap growth over time. In one continuous session, repeat menu → activity → menu cycles with speech, music and replay. Measure live allocated bytes at the same idle point after each cycle and track transition peaks. Distinguish reusable Wasm capacity from retained allocations, and measure browser-side decoded audio, video frames and image caches separately. If memory keeps growing or headroom is insufficient, trace the allocations, fix their lifetime or the evidenced capacity shortfall, then repeat the same sequence. Report before-and-after values and remaining limits.
+
+6. Deliver the port
+
+Document how to rebuild, run and host the game, including how assets came from this exact disc. Follow the existing games.nostalgiarealm.com hosting procedure and use /redcatsupermarkt/ as the proposed path. Keep deployment scoped to this game, and keep the raw disc and analysis databases in the local project. At release, open the public URL in a fresh session and exercise the same activity to confirm the published Wasm, input and Dutch audio load. Report the URL, decompilation path, build command, translated native modules, upstream components actually reused, focused gameplay results, measured FPS, heap findings and remaining gaps.

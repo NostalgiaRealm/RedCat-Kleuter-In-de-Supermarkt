@@ -1,0 +1,415 @@
+global gAppSettings
+
+on initAppSettings
+  [  0] getglobal 7 ............................. <gAppSettings>
+  [  2] pushsymb 43 ............................. <#PATH_DATA>
+  [  4] pusharglist 2 ........................... <gAppSettings, #PATH_DATA>
+  [  6] extcall 83 .............................. <getaProp(gAppSettings, #PATH_DATA)>
+  [  8] setlocal 0 .............................. set myPath to getaProp(gAppSettings, #PATH_DATA)
+  [ 10] getlocal 0 .............................. <myPath>
+  [ 12] pushcons 0 .............................. <"DREF.ini">
+  [ 14] joinstr ................................. <myPath & "DREF.ini">
+  [ 15] setlocal 8 .............................. set myIniFile to myPath & "DREF.ini"
+  [ 17] getglobal 7 ............................. <gAppSettings>
+  [ 19] pushsymb 114 ............................ <#IniFile>
+  [ 21] getlocal 8 .............................. <myIniFile>
+  [ 23] pusharglistnoret 3 ...................... <gAppSettings, #IniFile, myIniFile>
+  [ 25] extcall 16 .............................. setaProp(gAppSettings, #IniFile, myIniFile)
+  [ 27] getglobal 7 ............................. <gAppSettings>
+  [ 29] pushsymb 115 ............................ <#HELP>
+  [ 31] pushint8 1 .............................. <1>
+  [ 33] pusharglistnoret 3 ...................... <gAppSettings, #HELP, 1>
+  [ 35] extcall 16 .............................. setaProp(gAppSettings, #HELP, 1)
+  [ 37] getglobal 7 ............................. <gAppSettings>
+  [ 39] pushsymb 116 ............................ <#PLAYER_LEVEL>
+  [ 41] pushint8 1 .............................. <1>
+  [ 43] pusharglistnoret 3 ...................... <gAppSettings, #PLAYER_LEVEL, 1>
+  [ 45] extcall 16 .............................. setaProp(gAppSettings, #PLAYER_LEVEL, 1)
+  [ 47] getglobal 7 ............................. <gAppSettings>
+  [ 49] pushsymb 117 ............................ <#VSCALE_MUSIC>
+  [ 51] pushint8 10000 .......................... <10000>
+  [ 54] inv ..................................... <-10000>
+  [ 55] pushint8 4800 ........................... <4800>
+  [ 58] inv ..................................... <-4800>
+  [ 59] pushint8 4000 ........................... <4000>
+  [ 62] inv ..................................... <-4000>
+  [ 63] pushint8 3100 ........................... <3100>
+  [ 66] inv ..................................... <-3100>
+  [ 67] pushint8 2700 ........................... <2700>
+  [ 70] inv ..................................... <-2700>
+  [ 71] pushint8 2400 ........................... <2400>
+  [ 74] inv ..................................... <-2400>
+  [ 75] pushint8 2200 ........................... <2200>
+  [ 78] inv ..................................... <-2200>
+  [ 79] pushint8 2050 ........................... <2050>
+  [ 82] inv ..................................... <-2050>
+  [ 83] pushint8 1750 ........................... <1750>
+  [ 86] inv ..................................... <-1750>
+  [ 87] pushint8 1450 ........................... <1450>
+  [ 90] inv ..................................... <-1450>
+  [ 91] pushint8 1250 ........................... <1250>
+  [ 94] inv ..................................... <-1250>
+  [ 95] pushint8 1050 ........................... <1050>
+  [ 98] inv ..................................... <-1050>
+  [ 99] pushint8 900 ............................ <900>
+  [102] inv ..................................... <-900>
+  [103] pusharglist 13 .......................... <[-10000, -4800, -4000, -3100, -2700, -2400, -2200, -2050, -1750, -1450, -1250, -1050, -900]>
+  [105] pushlist ................................ <[-10000, -4800, -4000, -3100, -2700, -2400, -2200, -2050, -1750, -1450, -1250, -1050, -900]>
+  [106] pusharglistnoret 3 ...................... <gAppSettings, #VSCALE_MUSIC, [-10000, -4800, -4000, -3100, -2700, -2400, -2200, -2050, -1750, -1450, -1250, -1050, -900]>
+  [108] extcall 16 .............................. setaProp(gAppSettings, #VSCALE_MUSIC, [-10000, -4800, -4000, -3100, -2700, -2400, -2200, -2050, -1750, -1450, -1250, -1050, -900])
+  [110] getglobal 7 ............................. <gAppSettings>
+  [112] pushsymb 118 ............................ <#VOLUME_MUSIC>
+  [114] pushint8 900 ............................ <900>
+  [117] inv ..................................... <-900>
+  [118] pusharglistnoret 3 ...................... <gAppSettings, #VOLUME_MUSIC, -900>
+  [120] extcall 16 .............................. setaProp(gAppSettings, #VOLUME_MUSIC, -900)
+  [122] getglobal 7 ............................. <gAppSettings>
+  [124] pushsymb 119 ............................ <#VSCALE_VOICE>
+  [126] pushint8 10000 .......................... <10000>
+  [129] inv ..................................... <-10000>
+  [130] pushint8 5000 ........................... <5000>
+  [133] inv ..................................... <-5000>
+  [134] pushint8 3500 ........................... <3500>
+  [137] inv ..................................... <-3500>
+  [138] pushint8 2450 ........................... <2450>
+  [141] inv ..................................... <-2450>
+  [142] pushint8 1800 ........................... <1800>
+  [145] inv ..................................... <-1800>
+  [146] pushint8 1300 ........................... <1300>
+  [149] inv ..................................... <-1300>
+  [150] pushint8 900 ............................ <900>
+  [153] inv ..................................... <-900>
+  [154] pushint8 750 ............................ <750>
+  [157] inv ..................................... <-750>
+  [158] pushint8 550 ............................ <550>
+  [161] inv ..................................... <-550>
+  [162] pushint8 350 ............................ <350>
+  [165] inv ..................................... <-350>
+  [166] pushint8 250 ............................ <250>
+  [169] inv ..................................... <-250>
+  [170] pushint8 150 ............................ <150>
+  [173] inv ..................................... <-150>
+  [174] pushzero ................................ <0>
+  [175] pusharglist 13 .......................... <[-10000, -5000, -3500, -2450, -1800, -1300, -900, -750, -550, -350, -250, -150, 0]>
+  [177] pushlist ................................ <[-10000, -5000, -3500, -2450, -1800, -1300, -900, -750, -550, -350, -250, -150, 0]>
+  [178] pusharglistnoret 3 ...................... <gAppSettings, #VSCALE_VOICE, [-10000, -5000, -3500, -2450, -1800, -1300, -900, -750, -550, -350, -250, -150, 0]>
+  [180] extcall 16 .............................. setaProp(gAppSettings, #VSCALE_VOICE, [-10000, -5000, -3500, -2450, -1800, -1300, -900, -750, -550, -350, -250, -150, 0])
+  [182] getglobal 7 ............................. <gAppSettings>
+  [184] pushsymb 120 ............................ <#VOLUME_VOICE>
+  [186] pushzero ................................ <0>
+  [187] pusharglistnoret 3 ...................... <gAppSettings, #VOLUME_VOICE, 0>
+  [189] extcall 16 .............................. setaProp(gAppSettings, #VOLUME_VOICE, 0)
+  [191] getglobal 7 ............................. <gAppSettings>
+  [193] pushsymb 121 ............................ <#VSCALE_SNDFX>
+  [195] pushint8 10000 .......................... <10000>
+  [198] inv ..................................... <-10000>
+  [199] pushint8 4600 ........................... <4600>
+  [202] inv ..................................... <-4600>
+  [203] pushint8 3700 ........................... <3700>
+  [206] inv ..................................... <-3700>
+  [207] pushint8 3300 ........................... <3300>
+  [210] inv ..................................... <-3300>
+  [211] pushint8 2800 ........................... <2800>
+  [214] inv ..................................... <-2800>
+  [215] pushint8 2450 ........................... <2450>
+  [218] inv ..................................... <-2450>
+  [219] pushint8 2000 ........................... <2000>
+  [222] inv ..................................... <-2000>
+  [223] pushint8 1750 ........................... <1750>
+  [226] inv ..................................... <-1750>
+  [227] pushint8 1450 ........................... <1450>
+  [230] inv ..................................... <-1450>
+  [231] pushint8 1200 ........................... <1200>
+  [234] inv ..................................... <-1200>
+  [235] pushint8 1050 ........................... <1050>
+  [238] inv ..................................... <-1050>
+  [239] pushint8 800 ............................ <800>
+  [242] inv ..................................... <-800>
+  [243] pushint8 550 ............................ <550>
+  [246] inv ..................................... <-550>
+  [247] pusharglist 13 .......................... <[-10000, -4600, -3700, -3300, -2800, -2450, -2000, -1750, -1450, -1200, -1050, -800, -550]>
+  [249] pushlist ................................ <[-10000, -4600, -3700, -3300, -2800, -2450, -2000, -1750, -1450, -1200, -1050, -800, -550]>
+  [250] pusharglistnoret 3 ...................... <gAppSettings, #VSCALE_SNDFX, [-10000, -4600, -3700, -3300, -2800, -2450, -2000, -1750, -1450, -1200, -1050, -800, -550]>
+  [252] extcall 16 .............................. setaProp(gAppSettings, #VSCALE_SNDFX, [-10000, -4600, -3700, -3300, -2800, -2450, -2000, -1750, -1450, -1200, -1050, -800, -550])
+  [254] getglobal 7 ............................. <gAppSettings>
+  [256] pushsymb 122 ............................ <#VOLUME_SNDFX>
+  [258] pushint8 550 ............................ <550>
+  [261] inv ..................................... <-550>
+  [262] pusharglistnoret 3 ...................... <gAppSettings, #VOLUME_SNDFX, -550>
+  [264] extcall 16 .............................. setaProp(gAppSettings, #VOLUME_SNDFX, -550)
+  [266] getglobal 7 ............................. <gAppSettings>
+  [268] pushsymb 123 ............................ <#BTN_FB_DELAY>
+  [270] pushint8 8 .............................. <8>
+  [272] pusharglistnoret 3 ...................... <gAppSettings, #BTN_FB_DELAY, 8>
+  [274] extcall 16 .............................. setaProp(gAppSettings, #BTN_FB_DELAY, 8)
+  [276] getglobal 7 ............................. <gAppSettings>
+  [278] pushsymb 124 ............................ <#INTRO_VOLUME_MUSIC>
+  [280] pushint8 1450 ........................... <1450>
+  [283] inv ..................................... <-1450>
+  [284] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_VOLUME_MUSIC, -1450>
+  [286] extcall 16 .............................. setaProp(gAppSettings, #INTRO_VOLUME_MUSIC, -1450)
+  [288] getglobal 7 ............................. <gAppSettings>
+  [290] pushsymb 125 ............................ <#INTRO_VOLUME_VOICE>
+  [292] pushzero ................................ <0>
+  [293] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_VOLUME_VOICE, 0>
+  [295] extcall 16 .............................. setaProp(gAppSettings, #INTRO_VOLUME_VOICE, 0)
+  [297] getglobal 7 ............................. <gAppSettings>
+  [299] pushsymb 126 ............................ <#INTRO_VOLUME_SNDFX>
+  [301] pushzero ................................ <0>
+  [302] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_VOLUME_SNDFX, 0>
+  [304] extcall 16 .............................. setaProp(gAppSettings, #INTRO_VOLUME_SNDFX, 0)
+  [306] getglobal 7 ............................. <gAppSettings>
+  [308] pushsymb 127 ............................ <#INTRO_PATH_MUSIC>
+  [310] pusharglist 0 ........................... <>
+  [312] thebuiltin 35 ........................... <the pathName>
+  [314] pushcons 8 .............................. <"DATA2\\">
+  [316] joinstr ................................. <the pathName & "DATA2\\">
+  [317] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_PATH_MUSIC, the pathName & "DATA2\\">
+  [319] extcall 16 .............................. setaProp(gAppSettings, #INTRO_PATH_MUSIC, the pathName & "DATA2\\")
+  [321] getglobal 7 ............................. <gAppSettings>
+  [323] pushsymb 128 ............................ <#INTRO_PATH_VOICE>
+  [325] pusharglist 0 ........................... <>
+  [327] thebuiltin 35 ........................... <the pathName>
+  [329] pushcons 16 ............................. <"DATA2\\">
+  [331] joinstr ................................. <the pathName & "DATA2\\">
+  [332] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_PATH_VOICE, the pathName & "DATA2\\">
+  [334] extcall 16 .............................. setaProp(gAppSettings, #INTRO_PATH_VOICE, the pathName & "DATA2\\")
+  [336] getglobal 7 ............................. <gAppSettings>
+  [338] pushsymb 129 ............................ <#INTRO_PATH_SNDFX>
+  [340] pusharglist 0 ........................... <>
+  [342] thebuiltin 35 ........................... <the pathName>
+  [344] pushcons 24 ............................. <"DATA2\\">
+  [346] joinstr ................................. <the pathName & "DATA2\\">
+  [347] pusharglistnoret 3 ...................... <gAppSettings, #INTRO_PATH_SNDFX, the pathName & "DATA2\\">
+  [349] extcall 16 .............................. setaProp(gAppSettings, #INTRO_PATH_SNDFX, the pathName & "DATA2\\")
+  [351] getglobal 7 ............................. <gAppSettings>
+  [353] pushsymb 130 ............................ <#MNU_UL>
+  [355] pushint8 1 .............................. <1>
+  [357] pusharglistnoret 3 ...................... <gAppSettings, #MNU_UL, 1>
+  [359] extcall 16 .............................. setaProp(gAppSettings, #MNU_UL, 1)
+  [361] getglobal 7 ............................. <gAppSettings>
+  [363] pushsymb 131 ............................ <#MNU_PATH_MUSIC>
+  [365] pusharglist 0 ........................... <>
+  [367] thebuiltin 35 ........................... <the pathName>
+  [369] pushcons 32 ............................. <"DATA2\\">
+  [371] joinstr ................................. <the pathName & "DATA2\\">
+  [372] pusharglistnoret 3 ...................... <gAppSettings, #MNU_PATH_MUSIC, the pathName & "DATA2\\">
+  [374] extcall 16 .............................. setaProp(gAppSettings, #MNU_PATH_MUSIC, the pathName & "DATA2\\")
+  [376] getglobal 7 ............................. <gAppSettings>
+  [378] pushsymb 132 ............................ <#MNU_PATH_VOICE>
+  [380] getlocal 0 .............................. <myPath>
+  [382] pushcons 40 ............................. <"FE_00\\AUDIO\\VOICE\\">
+  [384] joinstr ................................. <myPath & "FE_00\\AUDIO\\VOICE\\">
+  [385] pusharglistnoret 3 ...................... <gAppSettings, #MNU_PATH_VOICE, myPath & "FE_00\\AUDIO\\VOICE\\">
+  [387] extcall 16 .............................. setaProp(gAppSettings, #MNU_PATH_VOICE, myPath & "FE_00\\AUDIO\\VOICE\\")
+  [389] getglobal 7 ............................. <gAppSettings>
+  [391] pushsymb 133 ............................ <#MNU_PATH_SNDFX>
+  [393] getlocal 0 .............................. <myPath>
+  [395] pushcons 48 ............................. <"FE_00\\AUDIO\\SNDFX\\">
+  [397] joinstr ................................. <myPath & "FE_00\\AUDIO\\SNDFX\\">
+  [398] pusharglistnoret 3 ...................... <gAppSettings, #MNU_PATH_SNDFX, myPath & "FE_00\\AUDIO\\SNDFX\\">
+  [400] extcall 16 .............................. setaProp(gAppSettings, #MNU_PATH_SNDFX, myPath & "FE_00\\AUDIO\\SNDFX\\")
+  [402] getglobal 7 ............................. <gAppSettings>
+  [404] pushsymb 134 ............................ <#MNU_FILE_MUSIC>
+  [406] pushcons 56 ............................. <"MUSIC_MN.wav">
+  [408] pusharglistnoret 3 ...................... <gAppSettings, #MNU_FILE_MUSIC, "MUSIC_MN.wav">
+  [410] extcall 16 .............................. setaProp(gAppSettings, #MNU_FILE_MUSIC, "MUSIC_MN.wav")
+  [412] getglobal 7 ............................. <gAppSettings>
+  [414] pushsymb 135 ............................ <#OPT_PATH_MUSIC>
+  [416] pusharglist 0 ........................... <>
+  [418] thebuiltin 35 ........................... <the pathName>
+  [420] pushcons 64 ............................. <"DATA2\\">
+  [422] joinstr ................................. <the pathName & "DATA2\\">
+  [423] pusharglistnoret 3 ...................... <gAppSettings, #OPT_PATH_MUSIC, the pathName & "DATA2\\">
+  [425] extcall 16 .............................. setaProp(gAppSettings, #OPT_PATH_MUSIC, the pathName & "DATA2\\")
+  [427] getglobal 7 ............................. <gAppSettings>
+  [429] pushsymb 136 ............................ <#OPT_PATH_VOICE>
+  [431] getlocal 0 .............................. <myPath>
+  [433] pushcons 72 ............................. <"FE_00\\AUDIO\\VOICE\\">
+  [435] joinstr ................................. <myPath & "FE_00\\AUDIO\\VOICE\\">
+  [436] pusharglistnoret 3 ...................... <gAppSettings, #OPT_PATH_VOICE, myPath & "FE_00\\AUDIO\\VOICE\\">
+  [438] extcall 16 .............................. setaProp(gAppSettings, #OPT_PATH_VOICE, myPath & "FE_00\\AUDIO\\VOICE\\")
+  [440] getglobal 7 ............................. <gAppSettings>
+  [442] pushsymb 137 ............................ <#OPT_PATH_SNDFX>
+  [444] getlocal 0 .............................. <myPath>
+  [446] pushcons 80 ............................. <"FE_00\\AUDIO\\SNDFX\\">
+  [448] joinstr ................................. <myPath & "FE_00\\AUDIO\\SNDFX\\">
+  [449] pusharglistnoret 3 ...................... <gAppSettings, #OPT_PATH_SNDFX, myPath & "FE_00\\AUDIO\\SNDFX\\">
+  [451] extcall 16 .............................. setaProp(gAppSettings, #OPT_PATH_SNDFX, myPath & "FE_00\\AUDIO\\SNDFX\\")
+  [453] getglobal 7 ............................. <gAppSettings>
+  [455] pushsymb 138 ............................ <#OPT_FILE_MUSIC>
+  [457] pushcons 88 ............................. <"MUSIC_MN.wav">
+  [459] pusharglistnoret 3 ...................... <gAppSettings, #OPT_FILE_MUSIC, "MUSIC_MN.wav">
+  [461] extcall 16 .............................. setaProp(gAppSettings, #OPT_FILE_MUSIC, "MUSIC_MN.wav")
+  [463] getglobal 7 ............................. <gAppSettings>
+  [465] pushsymb 139 ............................ <#FE01_PATH_MUSIC>
+  [467] pusharglist 0 ........................... <>
+  [469] thebuiltin 35 ........................... <the pathName>
+  [471] pushcons 96 ............................. <"DATA2\\">
+  [473] joinstr ................................. <the pathName & "DATA2\\">
+  [474] pusharglistnoret 3 ...................... <gAppSettings, #FE01_PATH_MUSIC, the pathName & "DATA2\\">
+  [476] extcall 16 .............................. setaProp(gAppSettings, #FE01_PATH_MUSIC, the pathName & "DATA2\\")
+  [478] getglobal 7 ............................. <gAppSettings>
+  [480] pushsymb 140 ............................ <#FE01_PATH_VOICE>
+  [482] getlocal 0 .............................. <myPath>
+  [484] pushcons 104 ............................ <"FE_01\\AUDIO\\VOICEM\\">
+  [486] joinstr ................................. <myPath & "FE_01\\AUDIO\\VOICEM\\">
+  [487] pusharglistnoret 3 ...................... <gAppSettings, #FE01_PATH_VOICE, myPath & "FE_01\\AUDIO\\VOICEM\\">
+  [489] extcall 16 .............................. setaProp(gAppSettings, #FE01_PATH_VOICE, myPath & "FE_01\\AUDIO\\VOICEM\\")
+  [491] getglobal 7 ............................. <gAppSettings>
+  [493] pushsymb 141 ............................ <#FE01_PATH_SNDFX>
+  [495] getlocal 0 .............................. <myPath>
+  [497] pushcons 112 ............................ <"FE_01\\AUDIO\\SNDFX\\">
+  [499] joinstr ................................. <myPath & "FE_01\\AUDIO\\SNDFX\\">
+  [500] pusharglistnoret 3 ...................... <gAppSettings, #FE01_PATH_SNDFX, myPath & "FE_01\\AUDIO\\SNDFX\\">
+  [502] extcall 16 .............................. setaProp(gAppSettings, #FE01_PATH_SNDFX, myPath & "FE_01\\AUDIO\\SNDFX\\")
+  [504] getglobal 7 ............................. <gAppSettings>
+  [506] pushsymb 142 ............................ <#FE01_FILE_MUSIC>
+  [508] pushcons 120 ............................ <"MUSIC_G1.wav">
+  [510] pusharglistnoret 3 ...................... <gAppSettings, #FE01_FILE_MUSIC, "MUSIC_G1.wav">
+  [512] extcall 16 .............................. setaProp(gAppSettings, #FE01_FILE_MUSIC, "MUSIC_G1.wav")
+  [514] getglobal 7 ............................. <gAppSettings>
+  [516] pushsymb 143 ............................ <#FE01_FIXED_B_TYPE>
+  [518] pushzero ................................ <0>
+  [519] pusharglistnoret 3 ...................... <gAppSettings, #FE01_FIXED_B_TYPE, 0>
+  [521] extcall 16 .............................. setaProp(gAppSettings, #FE01_FIXED_B_TYPE, 0)
+  [523] getglobal 7 ............................. <gAppSettings>
+  [525] pushsymb 144 ............................ <#FE01_FIXED_PAIRPOS>
+  [527] pushzero ................................ <0>
+  [528] pusharglistnoret 3 ...................... <gAppSettings, #FE01_FIXED_PAIRPOS, 0>
+  [530] extcall 16 .............................. setaProp(gAppSettings, #FE01_FIXED_PAIRPOS, 0)
+  [532] getglobal 7 ............................. <gAppSettings>
+  [534] pushsymb 145 ............................ <#FE02_PATH_MUSIC>
+  [536] pusharglist 0 ........................... <>
+  [538] thebuiltin 35 ........................... <the pathName>
+  [540] pushcons 128 ............................ <"DATA2\\">
+  [542] joinstr ................................. <the pathName & "DATA2\\">
+  [543] pusharglistnoret 3 ...................... <gAppSettings, #FE02_PATH_MUSIC, the pathName & "DATA2\\">
+  [545] extcall 16 .............................. setaProp(gAppSettings, #FE02_PATH_MUSIC, the pathName & "DATA2\\")
+  [547] getglobal 7 ............................. <gAppSettings>
+  [549] pushsymb 146 ............................ <#FE02_PATH_VOICE>
+  [551] getlocal 0 .............................. <myPath>
+  [553] pushcons 136 ............................ <"FE_02\\AUDIO\\VOICEM\\">
+  [555] joinstr ................................. <myPath & "FE_02\\AUDIO\\VOICEM\\">
+  [556] pusharglistnoret 3 ...................... <gAppSettings, #FE02_PATH_VOICE, myPath & "FE_02\\AUDIO\\VOICEM\\">
+  [558] extcall 16 .............................. setaProp(gAppSettings, #FE02_PATH_VOICE, myPath & "FE_02\\AUDIO\\VOICEM\\")
+  [560] getglobal 7 ............................. <gAppSettings>
+  [562] pushsymb 147 ............................ <#FE02_PATH_SNDFX>
+  [564] getlocal 0 .............................. <myPath>
+  [566] pushcons 144 ............................ <"FE_02\\AUDIO\\SNDFX\\">
+  [568] joinstr ................................. <myPath & "FE_02\\AUDIO\\SNDFX\\">
+  [569] pusharglistnoret 3 ...................... <gAppSettings, #FE02_PATH_SNDFX, myPath & "FE_02\\AUDIO\\SNDFX\\">
+  [571] extcall 16 .............................. setaProp(gAppSettings, #FE02_PATH_SNDFX, myPath & "FE_02\\AUDIO\\SNDFX\\")
+  [573] getglobal 7 ............................. <gAppSettings>
+  [575] pushsymb 148 ............................ <#FE02_FILE_MUSIC>
+  [577] pushcons 152 ............................ <"MUSIC_G2.wav">
+  [579] pusharglistnoret 3 ...................... <gAppSettings, #FE02_FILE_MUSIC, "MUSIC_G2.wav">
+  [581] extcall 16 .............................. setaProp(gAppSettings, #FE02_FILE_MUSIC, "MUSIC_G2.wav")
+  [583] getglobal 7 ............................. <gAppSettings>
+  [585] pushsymb 149 ............................ <#FE02_FIXED_BC_TYPE>
+  [587] pushzero ................................ <0>
+  [588] pusharglistnoret 3 ...................... <gAppSettings, #FE02_FIXED_BC_TYPE, 0>
+  [590] extcall 16 .............................. setaProp(gAppSettings, #FE02_FIXED_BC_TYPE, 0)
+  [592] getglobal 7 ............................. <gAppSettings>
+  [594] pushsymb 150 ............................ <#FE02_FIXED_WLST>
+  [596] pushzero ................................ <0>
+  [597] pusharglistnoret 3 ...................... <gAppSettings, #FE02_FIXED_WLST, 0>
+  [599] extcall 16 .............................. setaProp(gAppSettings, #FE02_FIXED_WLST, 0)
+  [601] getglobal 7 ............................. <gAppSettings>
+  [603] pushsymb 151 ............................ <#FE03_PATH_MUSIC>
+  [605] pusharglist 0 ........................... <>
+  [607] thebuiltin 35 ........................... <the pathName>
+  [609] pushcons 160 ............................ <"DATA2\\">
+  [611] joinstr ................................. <the pathName & "DATA2\\">
+  [612] pusharglistnoret 3 ...................... <gAppSettings, #FE03_PATH_MUSIC, the pathName & "DATA2\\">
+  [614] extcall 16 .............................. setaProp(gAppSettings, #FE03_PATH_MUSIC, the pathName & "DATA2\\")
+  [616] getglobal 7 ............................. <gAppSettings>
+  [618] pushsymb 152 ............................ <#FE03_PATH_VOICE>
+  [620] getlocal 0 .............................. <myPath>
+  [622] pushcons 168 ............................ <"FE_03\\AUDIO\\VOICE\\">
+  [624] joinstr ................................. <myPath & "FE_03\\AUDIO\\VOICE\\">
+  [625] pusharglistnoret 3 ...................... <gAppSettings, #FE03_PATH_VOICE, myPath & "FE_03\\AUDIO\\VOICE\\">
+  [627] extcall 16 .............................. setaProp(gAppSettings, #FE03_PATH_VOICE, myPath & "FE_03\\AUDIO\\VOICE\\")
+  [629] getglobal 7 ............................. <gAppSettings>
+  [631] pushsymb 153 ............................ <#FE03_PATH_SNDFX>
+  [633] getlocal 0 .............................. <myPath>
+  [635] pushcons 176 ............................ <"FE_03\\AUDIO\\SNDFX\\">
+  [637] joinstr ................................. <myPath & "FE_03\\AUDIO\\SNDFX\\">
+  [638] pusharglistnoret 3 ...................... <gAppSettings, #FE03_PATH_SNDFX, myPath & "FE_03\\AUDIO\\SNDFX\\">
+  [640] extcall 16 .............................. setaProp(gAppSettings, #FE03_PATH_SNDFX, myPath & "FE_03\\AUDIO\\SNDFX\\")
+  [642] getglobal 7 ............................. <gAppSettings>
+  [644] pushsymb 154 ............................ <#FE03_FILE_MUSIC>
+  [646] pushcons 184 ............................ <"MUSIC_G3.wav">
+  [648] pusharglistnoret 3 ...................... <gAppSettings, #FE03_FILE_MUSIC, "MUSIC_G3.wav">
+  [650] extcall 16 .............................. setaProp(gAppSettings, #FE03_FILE_MUSIC, "MUSIC_G3.wav")
+  [652] getglobal 7 ............................. <gAppSettings>
+  [654] pushsymb 155 ............................ <#FE04_PATH_MUSIC>
+  [656] pusharglist 0 ........................... <>
+  [658] thebuiltin 35 ........................... <the pathName>
+  [660] pushcons 192 ............................ <"DATA2\\">
+  [662] joinstr ................................. <the pathName & "DATA2\\">
+  [663] pusharglistnoret 3 ...................... <gAppSettings, #FE04_PATH_MUSIC, the pathName & "DATA2\\">
+  [665] extcall 16 .............................. setaProp(gAppSettings, #FE04_PATH_MUSIC, the pathName & "DATA2\\")
+  [667] getglobal 7 ............................. <gAppSettings>
+  [669] pushsymb 156 ............................ <#FE04_PATH_VOICE>
+  [671] getlocal 0 .............................. <myPath>
+  [673] pushcons 200 ............................ <"FE_04\\AUDIO\\VOICEM\\">
+  [675] joinstr ................................. <myPath & "FE_04\\AUDIO\\VOICEM\\">
+  [676] pusharglistnoret 3 ...................... <gAppSettings, #FE04_PATH_VOICE, myPath & "FE_04\\AUDIO\\VOICEM\\">
+  [678] extcall 16 .............................. setaProp(gAppSettings, #FE04_PATH_VOICE, myPath & "FE_04\\AUDIO\\VOICEM\\")
+  [680] getglobal 7 ............................. <gAppSettings>
+  [682] pushsymb 157 ............................ <#FE04_PATH_SNDFX>
+  [684] getlocal 0 .............................. <myPath>
+  [686] pushcons 208 ............................ <"FE_04\\AUDIO\\SNDFX\\">
+  [688] joinstr ................................. <myPath & "FE_04\\AUDIO\\SNDFX\\">
+  [689] pusharglistnoret 3 ...................... <gAppSettings, #FE04_PATH_SNDFX, myPath & "FE_04\\AUDIO\\SNDFX\\">
+  [691] extcall 16 .............................. setaProp(gAppSettings, #FE04_PATH_SNDFX, myPath & "FE_04\\AUDIO\\SNDFX\\")
+  [693] getglobal 7 ............................. <gAppSettings>
+  [695] pushsymb 158 ............................ <#FE04_FILE_MUSIC>
+  [697] pushcons 216 ............................ <"MUSIC_G4.wav">
+  [699] pusharglistnoret 3 ...................... <gAppSettings, #FE04_FILE_MUSIC, "MUSIC_G4.wav">
+  [701] extcall 16 .............................. setaProp(gAppSettings, #FE04_FILE_MUSIC, "MUSIC_G4.wav")
+  [703] getglobal 7 ............................. <gAppSettings>
+  [705] pushsymb 159 ............................ <#FE04_FIXED_LC_TYPE>
+  [707] pushzero ................................ <0>
+  [708] pusharglistnoret 3 ...................... <gAppSettings, #FE04_FIXED_LC_TYPE, 0>
+  [710] extcall 16 .............................. setaProp(gAppSettings, #FE04_FIXED_LC_TYPE, 0)
+  [712] getglobal 7 ............................. <gAppSettings>
+  [714] pushsymb 160 ............................ <#FE05_PATH_MUSIC>
+  [716] pusharglist 0 ........................... <>
+  [718] thebuiltin 35 ........................... <the pathName>
+  [720] pushcons 224 ............................ <"DATA2\\">
+  [722] joinstr ................................. <the pathName & "DATA2\\">
+  [723] pusharglistnoret 3 ...................... <gAppSettings, #FE05_PATH_MUSIC, the pathName & "DATA2\\">
+  [725] extcall 16 .............................. setaProp(gAppSettings, #FE05_PATH_MUSIC, the pathName & "DATA2\\")
+  [727] getglobal 7 ............................. <gAppSettings>
+  [729] pushsymb 161 ............................ <#FE05_PATH_VOICE>
+  [731] getlocal 0 .............................. <myPath>
+  [733] pushcons 232 ............................ <"FE_05\\AUDIO\\VOICE\\">
+  [735] joinstr ................................. <myPath & "FE_05\\AUDIO\\VOICE\\">
+  [736] pusharglistnoret 3 ...................... <gAppSettings, #FE05_PATH_VOICE, myPath & "FE_05\\AUDIO\\VOICE\\">
+  [738] extcall 16 .............................. setaProp(gAppSettings, #FE05_PATH_VOICE, myPath & "FE_05\\AUDIO\\VOICE\\")
+  [740] getglobal 7 ............................. <gAppSettings>
+  [742] pushsymb 162 ............................ <#FE05_PATH_SNDFX>
+  [744] getlocal 0 .............................. <myPath>
+  [746] pushcons 240 ............................ <"FE_05\\AUDIO\\SNDFX\\">
+  [748] joinstr ................................. <myPath & "FE_05\\AUDIO\\SNDFX\\">
+  [749] pusharglistnoret 3 ...................... <gAppSettings, #FE05_PATH_SNDFX, myPath & "FE_05\\AUDIO\\SNDFX\\">
+  [751] extcall 16 .............................. setaProp(gAppSettings, #FE05_PATH_SNDFX, myPath & "FE_05\\AUDIO\\SNDFX\\")
+  [753] getglobal 7 ............................. <gAppSettings>
+  [755] pushsymb 163 ............................ <#FE05_FILE_MUSIC>
+  [757] pushcons 248 ............................ <"MUSIC_G5.wav">
+  [759] pusharglistnoret 3 ...................... <gAppSettings, #FE05_FILE_MUSIC, "MUSIC_G5.wav">
+  [761] extcall 16 .............................. setaProp(gAppSettings, #FE05_FILE_MUSIC, "MUSIC_G5.wav")
+  [763] getglobal 7 ............................. <gAppSettings>
+  [765] pushsymb 164 ............................ <#FE05_FIXED_BC_TYPE>
+  [767] pushzero ................................ <0>
+  [768] pusharglistnoret 3 ...................... <gAppSettings, #FE05_FIXED_BC_TYPE, 0>
+  [770] extcall 16 .............................. setaProp(gAppSettings, #FE05_FIXED_BC_TYPE, 0)
+  [772] getglobal 7 ............................. <gAppSettings>
+  [774] pushsymb 165 ............................ <#FE05_FIXED_WLST>
+  [776] pushzero ................................ <0>
+  [777] pusharglistnoret 3 ...................... <gAppSettings, #FE05_FIXED_WLST, 0>
+  [779] extcall 16 .............................. setaProp(gAppSettings, #FE05_FIXED_WLST, 0)
+  [781] ret
+end

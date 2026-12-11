@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 117,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 438053889,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 23,
+    "scriptSrcText": "",
+    "name": "OPT_RCUL_MOND"
+  },
+  "member": {
+    "scriptType": 1
+  }
+}

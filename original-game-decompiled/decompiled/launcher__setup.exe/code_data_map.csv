@@ -1,0 +1,33 @@
+section,start,end,size,kind,function
+.text,0x00401000,0x00401082,131,function,FUN_00401000
+.text,0x00401083,0x004010c3,65,function,FUN_00401083
+.text,0x004010c4,0x0040115f,156,function,FUN_004010c4
+.text,0x00401160,0x00401523,964,function,FUN_00401160
+.text,0x00401524,0x0040153c,25,function,FUN_00401524
+.text,0x0040153d,0x004017b1,629,function,FUN_0040153d
+.text,0x004017b2,0x004018b4,259,function,FUN_004017b2
+.text,0x004018b5,0x004019a8,244,function,FUN_004018b5
+.text,0x004019a9,0x00401d20,888,function,FUN_004019a9
+.text,0x00401d21,0x00401d6c,76,function,FUN_00401d21
+.text,0x00401d6d,0x00401d7d,17,function,FUN_00401d6d
+.text,0x00401d7e,0x00401e21,164,function,FUN_00401d7e
+.text,0x00401e22,0x00401ede,189,function,FUN_00401e22
+.text,0x00401edf,0x0040209f,449,function,FUN_00401edf
+.text,0x004020a0,0x004020ef,80,function,FUN_004020a0
+.text,0x004020f0,0x0040216e,127,function,FUN_004020f0
+.text,0x0040216f,0x004021ae,64,function,FUN_0040216f
+.text,0x004021af,0x0040277e,1488,function,entry
+.text,0x0040277f,0x00402781,3,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x00402782,0x00402786,5,function,entry
+.text,0x00402787,0x004027e5,95,function,FUN_00402787
+.text,0x004027e6,0x004029e0,507,function,FUN_004027e6
+.text,0x004029e1,0x00402a08,40,function,FUN_004029e1
+.text,0x00402a09,0x00402eac,1188,function,_MainWndProc@16
+.text,0x00402ead,0x00402f07,91,function,FUN_00402ead
+.text,0x00402f08,0x00402f9e,151,function,FUN_00402f08
+.text,0x00402f9f,0x00402fb3,21,function,_StubFileWrite@12
+.text,0x00402fb4,0x00403042,143,function,FUN_00402fb4
+.text,0x00403043,0x004031ff,445,non-function (tail),
+.rdata,0x00404000,0x004047ff,2048,data section,
+.data,0x00405000,0x00405463,1124,data section (writable),
+.rsrc,0x00406000,0x004067ff,2048,data section,

@@ -1,0 +1,17 @@
+{
+  "type": 11,
+  "infoLen": 111,
+  "specificDataLen": 2,
+  "info": {
+    "dataOffset": 32,
+    "unk1": 437398529,
+    "unk2": 0,
+    "flags": 0,
+    "scriptId": 18,
+    "scriptSrcText": "",
+    "name": "FC_BODY"
+  },
+  "member": {
+    "scriptType": 1
+  }
+}

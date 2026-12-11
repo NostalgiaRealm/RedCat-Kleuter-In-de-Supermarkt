@@ -1,0 +1,95 @@
+address,length,type,value,referenced_from_functions
+100026ae,12,TerminatedCString,DeleteFileA,
+100026bc,10,TerminatedCString,CopyFileA,
+100026c8,19,TerminatedCString,GetFileAttributesA,
+100026de,10,TerminatedCString,WriteFile,
+100026ea,20,TerminatedCString,MultiByteToWideChar,
+10002700,10,TerminatedCString,lstrcmpiA,
+1000270c,9,TerminatedCString,lstrlenA,
+10002718,11,TerminatedCString,GlobalFree,
+10002726,13,TerminatedCString,GlobalUnlock,
+10002736,9,TerminatedCString,lstrcpyA,
+10002742,11,TerminatedCString,GlobalLock,
+10002750,12,TerminatedCString,GlobalAlloc,
+1000275e,20,TerminatedCString,GetSystemDirectoryA,
+10002774,9,TerminatedCString,lstrcatA,
+10002780,12,TerminatedCString,CloseHandle,
+1000278e,9,TerminatedCString,ReadFile,
+1000279a,12,TerminatedCString,CreateFileA,
+100027a8,10,TerminatedCString,LocalFree,
+100027b4,15,TerminatedCString,FormatMessageA,
+100027c6,6,TerminatedCString,Sleep,
+100027ce,13,TerminatedCString,GetLastError,
+100027de,14,TerminatedCString,GetVersionExA,
+100027ee,9,TerminatedCString,lstrcmpA,
+100027f8,13,TerminatedCString,KERNEL32.dll,
+10002808,10,TerminatedCString,wsprintfA,
+10002814,12,TerminatedCString,MessageBoxA,
+10002820,11,TerminatedCString,USER32.dll,
+1000282e,12,TerminatedCString,RegCloseKey,
+1000283c,16,TerminatedCString,RegCreateKeyExA,
+1000284e,17,TerminatedCString,RegQueryValueExA,
+10002862,14,TerminatedCString,RegOpenKeyExA,
+10002872,22,TerminatedCString,UnlockServiceDatabase,
+1000288a,21,TerminatedCString,ChangeServiceConfigA,
+100028a2,13,TerminatedCString,OpenServiceA,
+100028b2,20,TerminatedCString,LockServiceDatabase,
+100028c8,19,TerminatedCString,CloseServiceHandle,
+100028de,15,TerminatedCString,CreateServiceA,
+100028f0,15,TerminatedCString,OpenSCManagerA,
+10002902,15,TerminatedCString,RegSetValueExA,
+10002912,13,TerminatedCString,ADVAPI32.dll,
+10002922,12,TerminatedCString,SHGetMalloc,
+10002930,21,TerminatedCString,SHGetPathFromIDListA,
+10002948,27,TerminatedCString,SHGetSpecialFolderLocation,
+10002964,12,TerminatedCString,SHELL32.dll,
+10002972,15,TerminatedCString,CoUninitialize,
+10002984,17,TerminatedCString,CoCreateInstance,
+10002998,13,TerminatedCString,CoInitialize,
+100029a6,10,TerminatedCString,ole32.dll,
+100029b2,15,TerminatedCString,VerQueryValueA,
+100029c4,20,TerminatedCString,GetFileVersionInfoA,
+100029da,24,TerminatedCString,GetFileVersionInfoSizeA,
+100029f2,12,TerminatedCString,VERSION.dll,
+10002a50,12,TerminatedCString,W32INST.DLL,10002a0c
+10002a5c,10,TerminatedCString,DoService,10002a38
+10002a66,8,TerminatedCString,IsAdmin,10002a3c
+10002a6e,10,TerminatedCString,ShellLink,10002a40
+10002a78,2,TerminatedCString,g,10002a44
+10003000,18,string,"Backup Copy: %s
+",1000022c;10001006
+10003014,6,string,.%03d,10001006
+1000301c,10,string,BACKUPDIR,10001006
+1000302c,21,string,%s | %d | %d | %d | ,10001006
+10003048,17,string,Link Info: %s | ,10001006
+1000305c,17,string,"Shell Link: %s
+",10001006
+10003070,7,string,HotKey,10001006
+10003078,12,string,Description,10001006
+10003084,9,string,IconPath,10001006
+10003090,10,string,IconIndex,10001006
+1000309c,11,string,WorkingDir,10001006
+100030a8,10,string,Arguments,10001006
+100030b4,11,string,ShowWindow,10001006
+100030c4,7,string,Source,10001006
+100030cc,44,string,Software\Wise Solutions\WAMUser\%s\Icons\%s,10001006
+100030f8,11,string,Start Menu,10001006;10001cbc
+10003104,65,string,Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders,10001006
+10003148,48,string,::{9db1186f-40df-11d1-aa8c-00c04fb67863}:%s::%s,10001006
+10003178,9,string,APPTITLE,10001006
+10003188,13,string,\SHELL32.DLL,10001006
+10003198,8,string,RESTART,10001977
+100031ac,19,string,"%s%s Service: %s
+",10001977
+100031c0,11,string,Could not ,10001977
+100031cc,7,string,Create,10001977
+100031d4,7,string,Update,10001977
+100031dc,16,string,Common Programs,10001cbc
+100031ec,18,string,Common Start Menu,10001cbc
+10003200,15,string,Common Desktop,10001cbc
+10003210,15,string,Common Startup,10001cbc
+10003220,9,string,Programs,10001cbc
+1000322c,8,string,Desktop,10001cbc
+10003234,8,string,StartUp,10001cbc
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

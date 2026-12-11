@@ -1,0 +1,10 @@
+region_start,region_end,bytes,parent_function,call_site,noreturn_target
+0040e398,0040e39c,5,0040dbe7,0040e393,"_longjmp"
+00441b71,00441b73,3,00441ae8,00441b6c,"_longjmp"
+004b6308,004b6310,9,004b629e,004b6302,"KERNEL32.DLL::ExitThread"
+004bc94b,004bc94d,3,004bc809,004bc946,"_longjmp"
+004bca8a,004bca8c,3,004bc809,004bca85,"_longjmp"
+00510a3b,00510a3e,4,00510a20,00510a36,"__exit"
+00513186,00513189,4,00513160,00513180,"__exit"
+00515f0c,00515f0e,3,00515e80,00515f07,"__exit"
+005183bd,005183cc,16,00518360,005183b8,"_abort"

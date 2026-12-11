@@ -1,0 +1,722 @@
+{
+  "totalLength": 6228,
+  "totalLength2": 6228,
+  "headerLength": 92,
+  "scriptNumber": 9,
+  "unk20": 2,
+  "parentNumber": -1,
+  "scriptFlags": 2,
+  "unk42": 0,
+  "castID": 65559,
+  "factoryNameID": -1,
+  "handlerVectorsCount": 0,
+  "handlerVectorsOffset": 0,
+  "handlerVectorsSize": 0,
+  "propertiesCount": 0,
+  "propertiesOffset": 3744,
+  "globalsCount": 0,
+  "globalsOffset": 3744,
+  "handlersCount": 1,
+  "handlersOffset": 3744,
+  "literalsCount": 135,
+  "literalsOffset": 3786,
+  "literalsDataCount": 1362,
+  "literalsDataOffset": 4866,
+  "propertyNameIDs": [],
+  "globalNameIDs": [],
+  "handlers": [
+    {
+      "nameID": 205,
+      "vectorPos": 65535,
+      "compiledLen": 3495,
+      "compiledOffset": 92,
+      "argumentCount": 1,
+      "argumentOffset": 3588,
+      "localsCount": 1,
+      "localsOffset": 3590,
+      "globalsCount": 0,
+      "globalsOffset": 3744,
+      "unknown1": 291,
+      "unknown2": 5,
+      "lineCount": 151,
+      "lineOffset": 3592
+    }
+  ],
+  "literals": [
+    {
+      "type": 1,
+      "offset": 0,
+      "value": "AAP"
+    },
+    {
+      "type": 1,
+      "offset": 8,
+      "value": "ARM"
+    },
+    {
+      "type": 1,
+      "offset": 16,
+      "value": "BAD"
+    },
+    {
+      "type": 1,
+      "offset": 24,
+      "value": "BAL"
+    },
+    {
+      "type": 1,
+      "offset": 32,
+      "value": "BED"
+    },
+    {
+      "type": 1,
+      "offset": 40,
+      "value": "BEEN"
+    },
+    {
+      "type": 1,
+      "offset": 50,
+      "value": "BEER"
+    },
+    {
+      "type": 1,
+      "offset": 60,
+      "value": "BEL"
+    },
+    {
+      "type": 1,
+      "offset": 68,
+      "value": "BOOM"
+    },
+    {
+      "type": 1,
+      "offset": 78,
+      "value": "BOOT"
+    },
+    {
+      "type": 1,
+      "offset": 88,
+      "value": "BUS"
+    },
+    {
+      "type": 1,
+      "offset": 96,
+      "value": "DAK"
+    },
+    {
+      "type": 1,
+      "offset": 104,
+      "value": "DEUR"
+    },
+    {
+      "type": 1,
+      "offset": 114,
+      "value": "DOOS"
+    },
+    {
+      "type": 1,
+      "offset": 124,
+      "value": "EI"
+    },
+    {
+      "type": 1,
+      "offset": 132,
+      "value": "GEIT"
+    },
+    {
+      "type": 1,
+      "offset": 142,
+      "value": "HAAR"
+    },
+    {
+      "type": 1,
+      "offset": 152,
+      "value": "HAAS"
+    },
+    {
+      "type": 1,
+      "offset": 162,
+      "value": "HEK"
+    },
+    {
+      "type": 1,
+      "offset": 170,
+      "value": "HOED"
+    },
+    {
+      "type": 1,
+      "offset": 180,
+      "value": "HUIS"
+    },
+    {
+      "type": 1,
+      "offset": 190,
+      "value": "JAS"
+    },
+    {
+      "type": 1,
+      "offset": 198,
+      "value": "KAAS"
+    },
+    {
+      "type": 1,
+      "offset": 208,
+      "value": "KAM"
+    },
+    {
+      "type": 1,
+      "offset": 216,
+      "value": "KAR"
+    },
+    {
+      "type": 1,
+      "offset": 224,
+      "value": "MAAN"
+    },
+    {
+      "type": 1,
+      "offset": 234,
+      "value": "MES"
+    },
+    {
+      "type": 1,
+      "offset": 242,
+      "value": "MIER"
+    },
+    {
+      "type": 1,
+      "offset": 252,
+      "value": "MOK"
+    },
+    {
+      "type": 1,
+      "offset": 260,
+      "value": "MOND"
+    },
+    {
+      "type": 1,
+      "offset": 270,
+      "value": "MUUR"
+    },
+    {
+      "type": 1,
+      "offset": 280,
+      "value": "OOG"
+    },
+    {
+      "type": 1,
+      "offset": 288,
+      "value": "OOR"
+    },
+    {
+      "type": 1,
+      "offset": 296,
+      "value": "PAN"
+    },
+    {
+      "type": 1,
+      "offset": 304,
+      "value": "PEN"
+    },
+    {
+      "type": 1,
+      "offset": 312,
+      "value": "PET"
+    },
+    {
+      "type": 1,
+      "offset": 320,
+      "value": "POT"
+    },
+    {
+      "type": 1,
+      "offset": 328,
+      "value": "RAAM"
+    },
+    {
+      "type": 1,
+      "offset": 338,
+      "value": "ROK"
+    },
+    {
+      "type": 1,
+      "offset": 346,
+      "value": "SOK"
+    },
+    {
+      "type": 1,
+      "offset": 354,
+      "value": "TAS"
+    },
+    {
+      "type": 1,
+      "offset": 362,
+      "value": "TEEN"
+    },
+    {
+      "type": 1,
+      "offset": 372,
+      "value": "VAAS"
+    },
+    {
+      "type": 1,
+      "offset": 382,
+      "value": "VEER"
+    },
+    {
+      "type": 1,
+      "offset": 392,
+      "value": "ZAK"
+    },
+    {
+      "type": 1,
+      "offset": 400,
+      "value": "APPEL"
+    },
+    {
+      "type": 1,
+      "offset": 410,
+      "value": "BAARD"
+    },
+    {
+      "type": 1,
+      "offset": 420,
+      "value": "BANAAN"
+    },
+    {
+      "type": 1,
+      "offset": 432,
+      "value": "BEKER"
+    },
+    {
+      "type": 1,
+      "offset": 442,
+      "value": "BOEK"
+    },
+    {
+      "type": 1,
+      "offset": 452,
+      "value": "BORD"
+    },
+    {
+      "type": 1,
+      "offset": 462,
+      "value": "BRIL"
+    },
+    {
+      "type": 1,
+      "offset": 472,
+      "value": "BROOD"
+    },
+    {
+      "type": 1,
+      "offset": 482,
+      "value": "DOEK"
+    },
+    {
+      "type": 1,
+      "offset": 492,
+      "value": "DUIM"
+    },
+    {
+      "type": 1,
+      "offset": 502,
+      "value": "EMMER"
+    },
+    {
+      "type": 1,
+      "offset": 512,
+      "value": "FLES"
+    },
+    {
+      "type": 1,
+      "offset": 522,
+      "value": "GLAS"
+    },
+    {
+      "type": 1,
+      "offset": 532,
+      "value": "HAMER"
+    },
+    {
+      "type": 1,
+      "offset": 542,
+      "value": "HAND"
+    },
+    {
+      "type": 1,
+      "offset": 552,
+      "value": "KAARS"
+    },
+    {
+      "type": 1,
+      "offset": 562,
+      "value": "KAST"
+    },
+    {
+      "type": 1,
+      "offset": 572,
+      "value": "KERS"
+    },
+    {
+      "type": 1,
+      "offset": 582,
+      "value": "KIES"
+    },
+    {
+      "type": 1,
+      "offset": 592,
+      "value": "KLOK"
+    },
+    {
+      "type": 1,
+      "offset": 602,
+      "value": "KNOOP"
+    },
+    {
+      "type": 1,
+      "offset": 612,
+      "value": "LAARS"
+    },
+    {
+      "type": 1,
+      "offset": 622,
+      "value": "LAMP"
+    },
+    {
+      "type": 1,
+      "offset": 632,
+      "value": "LEPEL"
+    },
+    {
+      "type": 1,
+      "offset": 642,
+      "value": "LIJN"
+    },
+    {
+      "type": 1,
+      "offset": 652,
+      "value": "MAND"
+    },
+    {
+      "type": 1,
+      "offset": 662,
+      "value": "NEUS"
+    },
+    {
+      "type": 1,
+      "offset": 672,
+      "value": "PINK"
+    },
+    {
+      "type": 1,
+      "offset": 682,
+      "value": "RIEM"
+    },
+    {
+      "type": 1,
+      "offset": 692,
+      "value": "RING"
+    },
+    {
+      "type": 1,
+      "offset": 702,
+      "value": "SNOR"
+    },
+    {
+      "type": 1,
+      "offset": 712,
+      "value": "STEEN"
+    },
+    {
+      "type": 1,
+      "offset": 722,
+      "value": "STER"
+    },
+    {
+      "type": 1,
+      "offset": 732,
+      "value": "STOK"
+    },
+    {
+      "type": 1,
+      "offset": 742,
+      "value": "TAART"
+    },
+    {
+      "type": 1,
+      "offset": 752,
+      "value": "TAND"
+    },
+    {
+      "type": 1,
+      "offset": 762,
+      "value": "TANG"
+    },
+    {
+      "type": 1,
+      "offset": 772,
+      "value": "TRAM"
+    },
+    {
+      "type": 1,
+      "offset": 782,
+      "value": "TRUI"
+    },
+    {
+      "type": 1,
+      "offset": 792,
+      "value": "VEST"
+    },
+    {
+      "type": 1,
+      "offset": 802,
+      "value": "VLAG"
+    },
+    {
+      "type": 1,
+      "offset": 812,
+      "value": "VOET"
+    },
+    {
+      "type": 1,
+      "offset": 822,
+      "value": "VORK"
+    },
+    {
+      "type": 1,
+      "offset": 832,
+      "value": "WOLK"
+    },
+    {
+      "type": 1,
+      "offset": 842,
+      "value": "AUTO"
+    },
+    {
+      "type": 1,
+      "offset": 852,
+      "value": "BALLON"
+    },
+    {
+      "type": 1,
+      "offset": 864,
+      "value": "BLOEM"
+    },
+    {
+      "type": 1,
+      "offset": 874,
+      "value": "BRIEF"
+    },
+    {
+      "type": 1,
+      "offset": 884,
+      "value": "BROEK"
+    },
+    {
+      "type": 1,
+      "offset": 894,
+      "value": "CIRKEL"
+    },
+    {
+      "type": 1,
+      "offset": 906,
+      "value": "DOUCHE"
+    },
+    {
+      "type": 1,
+      "offset": 918,
+      "value": "DRIEHOEK"
+    },
+    {
+      "type": 1,
+      "offset": 932,
+      "value": "DRUIF"
+    },
+    {
+      "type": 1,
+      "offset": 942,
+      "value": "DRUPPEL"
+    },
+    {
+      "type": 1,
+      "offset": 954,
+      "value": "FIETS"
+    },
+    {
+      "type": 1,
+      "offset": 964,
+      "value": "HORLOGE"
+    },
+    {
+      "type": 1,
+      "offset": 976,
+      "value": "KOFFER"
+    },
+    {
+      "type": 1,
+      "offset": 988,
+      "value": "KOPJE"
+    },
+    {
+      "type": 1,
+      "offset": 998,
+      "value": "KRANT"
+    },
+    {
+      "type": 1,
+      "offset": 1008,
+      "value": "KRUIS"
+    },
+    {
+      "type": 1,
+      "offset": 1018,
+      "value": "KWAST"
+    },
+    {
+      "type": 1,
+      "offset": 1028,
+      "value": "LUCIFER"
+    },
+    {
+      "type": 1,
+      "offset": 1040,
+      "value": "MUTS"
+    },
+    {
+      "type": 1,
+      "offset": 1050,
+      "value": "PARAPLU"
+    },
+    {
+      "type": 1,
+      "offset": 1062,
+      "value": "PLANK"
+    },
+    {
+      "type": 1,
+      "offset": 1072,
+      "value": "PLANT"
+    },
+    {
+      "type": 1,
+      "offset": 1082,
+      "value": "POTLOOD"
+    },
+    {
+      "type": 1,
+      "offset": 1094,
+      "value": "RADIO"
+    },
+    {
+      "type": 1,
+      "offset": 1104,
+      "value": "SCHAAR"
+    },
+    {
+      "type": 1,
+      "offset": 1116,
+      "value": "SCHELP"
+    },
+    {
+      "type": 1,
+      "offset": 1128,
+      "value": "SCHEP"
+    },
+    {
+      "type": 1,
+      "offset": 1138,
+      "value": "SCHIP"
+    },
+    {
+      "type": 1,
+      "offset": 1148,
+      "value": "SCHOTEL"
+    },
+    {
+      "type": 1,
+      "offset": 1160,
+      "value": "SJAAL"
+    },
+    {
+      "type": 1,
+      "offset": 1170,
+      "value": "SLEUTEL"
+    },
+    {
+      "type": 1,
+      "offset": 1182,
+      "value": "SPIJKER"
+    },
+    {
+      "type": 1,
+      "offset": 1194,
+      "value": "STOEL"
+    },
+    {
+      "type": 1,
+      "offset": 1204,
+      "value": "STREEP"
+    },
+    {
+      "type": 1,
+      "offset": 1216,
+      "value": "STRIK"
+    },
+    {
+      "type": 1,
+      "offset": 1226,
+      "value": "TAFEL"
+    },
+    {
+      "type": 1,
+      "offset": 1236,
+      "value": "TELEFOON"
+    },
+    {
+      "type": 1,
+      "offset": 1250,
+      "value": "THEEPOT"
+    },
+    {
+      "type": 1,
+      "offset": 1262,
+      "value": "TOMAAT"
+    },
+    {
+      "type": 1,
+      "offset": 1274,
+      "value": "TREIN"
+    },
+    {
+      "type": 1,
+      "offset": 1284,
+      "value": "VIERKANT"
+    },
+    {
+      "type": 1,
+      "offset": 1298,
+      "value": "VLIEGER"
+    },
+    {
+      "type": 1,
+      "offset": 1310,
+      "value": "WASKNIJPER"
+    },
+    {
+      "type": 1,
+      "offset": 1326,
+      "value": "WEKKER"
+    },
+    {
+      "type": 1,
+      "offset": 1338,
+      "value": "WORST"
+    },
+    {
+      "type": 1,
+      "offset": 1348,
+      "value": "ZONNEBRIL"
+    }
+  ]
+}

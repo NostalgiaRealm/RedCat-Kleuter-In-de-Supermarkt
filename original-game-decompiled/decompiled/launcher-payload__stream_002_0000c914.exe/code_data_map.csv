@@ -1,0 +1,516 @@
+section,start,end,size,kind,function
+.text,0x10001000,0x1000100e,15,function,FUN_10001000
+.text,0x1000100f,0x100029a7,6553,function,WiseMain
+.text,0x100029a8,0x100029e6,63,function,FUN_100029a8
+.text,0x100029e7,0x100031a8,1986,function,DisplayGraphics
+.text,0x100031a9,0x10003464,700,function,CopyDlg
+.text,0x10003465,0x1000359b,311,function,PathNameDlg
+.text,0x1000359c,0x10003794,505,function,WizardDlg
+.text,0x10003795,0x10003a9d,777,function,LanguageDlg
+.text,0x10003a9e,0x10003d64,711,function,DDECallback
+.text,0x10003d65,0x10003dc0,92,function,FUN_10003d65
+.text,0x10003dc1,0x100048b7,2807,function,FUN_10003dc1
+.text,0x100048b8,0x10004933,124,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10004934,0x10004d5e,1067,function,FUN_10004934
+.text,0x10004d5f,0x10004e2d,207,function,FUN_10004d5f
+.text,0x10004e2e,0x10004fab,382,function,FUN_10004e2e
+.text,0x10004fac,0x100051a0,501,function,FUN_10004fac
+.text,0x100051a1,0x10005220,128,function,FUN_100051a1
+.text,0x10005221,0x10005400,480,function,FUN_10005221
+.text,0x10005401,0x10005411,17,function,FUN_10005401
+.text,0x10005412,0x10005998,1415,function,FUN_10005412
+.text,0x10005999,0x100059f0,88,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100059f1,0x10005a68,120,function,FUN_100059f1
+.text,0x10005a69,0x10005d44,732,function,FUN_10005a69
+.text,0x10005d45,0x10007112,5070,function,FUN_10005d45
+.text,0x10007113,0x10007123,17,function,FUN_10007113
+.text,0x10007124,0x1000717e,91,function,FUN_10007124
+.text,0x1000717f,0x1000751e,928,function,FUN_1000717f
+.text,0x1000751f,0x100075e3,197,function,FUN_1000751f
+.text,0x100075e4,0x1000779b,440,function,FUN_100075e4
+.text,0x1000779c,0x10007a2b,656,function,FUN_1000779c
+.text,0x10007a2c,0x1000925e,6195,function,CustomDlg
+.text,0x1000925f,0x10009294,54,function,FUN_1000925f
+.text,0x10009295,0x100092b2,30,function,FUN_10009295
+.text,0x100092b3,0x100093e1,303,function,_ListboxSubclassProc@16
+.text,0x100093e2,0x100096cd,748,function,FUN_100093e2
+.text,0x100096ce,0x100096fd,48,function,FUN_100096ce
+.text,0x100096fe,0x1000a161,2660,function,FUN_100096fe
+.text,0x1000a162,0x1000a195,52,function,FUN_1000a162
+.text,0x1000a196,0x1000a1ec,87,function,FUN_1000a196
+.text,0x1000a1ed,0x1000a380,404,function,FUN_1000a1ed
+.text,0x1000a381,0x1000a39e,30,function,FUN_1000a381
+.text,0x1000a39f,0x1000a3cf,49,function,FUN_1000a39f
+.text,0x1000a3d0,0x1000a423,84,function,FUN_1000a3d0
+.text,0x1000a424,0x1000a506,227,function,FUN_1000a424
+.text,0x1000a507,0x1000a6f6,496,function,FUN_1000a507
+.text,0x1000a6f7,0x1000a88d,407,function,FUN_1000a6f7
+.text,0x1000a88e,0x1000a905,120,function,FUN_1000a88e
+.text,0x1000a906,0x1000a91b,22,function,FUN_1000a906
+.text,0x1000a91c,0x1000aa8d,370,function,FUN_1000a91c
+.text,0x1000aa8e,0x1000aaf4,103,function,FUN_1000aa8e
+.text,0x1000aaf5,0x1000abcb,215,function,FUN_1000aaf5
+.text,0x1000abcc,0x1000b1a9,1502,function,FUN_1000abcc
+.text,0x1000b1aa,0x1000b1dd,52,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1000b1de,0x1000b990,1971,function,FUN_1000b1de
+.text,0x1000b991,0x1000bf2b,1435,function,FUN_1000b991
+.text,0x1000bf2c,0x1000bf77,76,function,FUN_1000bf2c
+.text,0x1000bf78,0x1000bfe5,110,function,FUN_1000bf78
+.text,0x1000bfe6,0x1000c239,596,function,FUN_1000bfe6
+.text,0x1000c23a,0x1000c254,27,function,HandleFtp
+.text,0x1000c255,0x1000c2d5,129,function,UpdateScreen
+.text,0x1000c2d6,0x1000c327,82,function,FUN_1000c2d6
+.text,0x1000c328,0x1000c37b,84,function,FUN_1000c328
+.text,0x1000c37c,0x1000c3d0,85,function,FUN_1000c37c
+.text,0x1000c3d1,0x1000c6c4,756,function,FUN_1000c3d1
+.text,0x1000c6c5,0x1000c6d8,20,function,FUN_1000c6c5
+.text,0x1000c6d9,0x1000c6f1,25,function,FUN_1000c6d9
+.text,0x1000c6f2,0x1000c716,37,function,FUN_1000c6f2
+.text,0x1000c717,0x1000c7bd,167,function,FUN_1000c717
+.text,0x1000c7be,0x1000c7d6,25,function,FUN_1000c7be
+.text,0x1000c7d7,0x1000c873,157,function,FUN_1000c7d7
+.text,0x1000c874,0x1000c8cd,90,function,FUN_1000c874
+.text,0x1000c8ce,0x1000c91e,81,function,FUN_1000c8ce
+.text,0x1000c91f,0x1000c971,83,function,FUN_1000c91f
+.text,0x1000c972,0x1000c97f,14,function,FUN_1000c972
+.text,0x1000c980,0x1000caae,303,function,FUN_1000c980
+.text,0x1000caaf,0x1000cb37,137,function,FUN_1000caaf
+.text,0x1000cb38,0x1000cb6b,52,function,FUN_1000cb38
+.text,0x1000cb6c,0x1000cbb3,72,function,FUN_1000cb6c
+.text,0x1000cbb4,0x1000ccd6,291,function,FUN_1000cbb4
+.text,0x1000ccd7,0x1000d0a4,974,function,DiskPrompt
+.text,0x1000d0a5,0x1000d0f2,78,function,FUN_1000d0a5
+.text,0x1000d0f3,0x1000d135,67,function,FUN_1000d0f3
+.text,0x1000d136,0x1000d155,32,function,FUN_1000d136
+.text,0x1000d156,0x1000d71a,1477,function,FUN_1000d156
+.text,0x1000d71b,0x1000dcbf,1445,function,f0
+.text,0x1000dcc0,0x1000dcd5,22,function,f1
+.text,0x1000dcd6,0x1000dceb,22,function,f2
+.text,0x1000dcec,0x1000e0d7,1004,function,f3
+.text,0x1000e0d8,0x1000e1aa,211,function,FUN_1000e0d8
+.text,0x1000e1ab,0x1000e332,392,function,FUN_1000e1ab
+.text,0x1000e333,0x1000e3ee,188,function,f8
+.text,0x1000e3ef,0x1000e556,360,function,f9
+.text,0x1000e557,0x1000e7dd,647,function,f10
+.text,0x1000e7de,0x1000e821,68,function,f11
+.text,0x1000e822,0x1000ea76,597,function,f12
+.text,0x1000ea77,0x1000eadc,102,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1000eadd,0x1000eb44,104,function,FUN_1000eadd
+.text,0x1000eb45,0x1000ecda,406,function,f13
+.text,0x1000ecdb,0x1000ee5f,389,function,f15
+.text,0x1000ee60,0x1000f1fc,925,function,f16
+.text,0x1000f1fd,0x1000f21c,32,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1000f21d,0x1000f8ff,1763,function,FUN_1000f21d
+.text,0x1000f900,0x1000f9a5,166,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1000f9a6,0x1000fa43,158,function,f17
+.text,0x1000fa44,0x1000fc40,509,function,f19
+.text,0x1000fc41,0x1000fc9e,94,function,f20
+.text,0x1000fc9f,0x10010084,998,function,f21
+.text,0x10010085,0x10010151,205,function,f22
+.text,0x10010152,0x100106e6,1429,function,f23
+.text,0x100106e7,0x10010812,300,function,FUN_100106e7
+.text,0x10010813,0x10010825,19,function,f25
+.text,0x10010826,0x10010a6a,581,function,f27
+.text,0x10010a6b,0x10010a8f,37,function,f28
+.text,0x10010a90,0x10010b1e,143,function,f29
+.text,0x10010b1f,0x10010d16,504,function,f30
+.text,0x10010d17,0x100110a5,911,function,f31
+.text,0x100110a6,0x10011414,879,function,f33
+.text,0x10011415,0x100114b3,159,function,f34
+.text,0x100114b4,0x100116ac,505,function,f35
+.text,0x100116ad,0x1001175b,175,function,f36
+.text,0x1001175c,0x10011869,270,function,f38
+.text,0x1001186a,0x100118a1,56,function,FUN_1001186a
+.text,0x100118a2,0x10011ab7,534,function,FUN_100118a2
+.text,0x10011ab8,0x10011b3a,131,function,FUN_10011ab8
+.text,0x10011b3b,0x10011ce0,422,function,FUN_10011b3b
+.text,0x10011ce1,0x10011e4c,364,function,FUN_10011ce1
+.text,0x10011e4d,0x10011eaf,99,function,FUN_10011e4d
+.text,0x10011eb0,0x10011ed7,40,function,FUN_10011eb0
+.text,0x10011ed8,0x1001213d,614,function,SearchDlg
+.text,0x1001213e,0x100122f7,442,function,FUN_1001213e
+.text,0x100122f8,0x10012316,31,function,FUN_100122f8
+.text,0x10012317,0x100124c6,432,function,FUN_10012317
+.text,0x100124c7,0x100125fa,308,function,FUN_100124c7
+.text,0x100125fb,0x10012620,38,function,FUN_100125fb
+.text,0x10012621,0x10012694,116,function,FUN_10012621
+.text,0x10012695,0x1001277f,235,function,FUN_10012695
+.text,0x10012780,0x100129c3,580,function,FUN_10012780
+.text,0x100129c4,0x10012ebe,1275,function,FUN_100129c4
+.text,0x10012ebf,0x10013231,883,function,FUN_10012ebf
+.text,0x10013232,0x10013386,341,function,FUN_10013232
+.text,0x10013387,0x10013501,379,function,FUN_10013387
+.text,0x10013502,0x100135c0,191,function,FUN_10013502
+.text,0x100135c1,0x100135eb,43,function,FUN_100135c1
+.text,0x100135ec,0x100136b1,198,function,FUN_100135ec
+.text,0x100136b2,0x100136c1,16,function,FUN_100136b2
+.text,0x100136c2,0x100137d5,276,function,FUN_100136c2
+.text,0x100137d6,0x1001381b,70,function,FUN_100137d6
+.text,0x1001381c,0x1001383b,32,function,FUN_1001381c
+.text,0x1001383c,0x100138b6,123,function,FUN_1001383c
+.text,0x100138b7,0x100138da,36,function,FUN_100138b7
+.text,0x100138db,0x10013900,38,function,FileWrite
+.text,0x10013901,0x10013915,21,function,FUN_10013901
+.text,0x10013916,0x1001394c,55,function,FUN_10013916
+.text,0x1001394d,0x10013983,55,function,FUN_1001394d
+.text,0x10013984,0x10013b30,429,function,FUN_10013984
+.text,0x10013b31,0x10013b46,22,function,FUN_10013b31
+.text,0x10013b47,0x10013c56,272,function,FUN_10013b47
+.text,0x10013c57,0x10013d32,220,function,FUN_10013c57
+.text,0x10013d33,0x10013d75,67,function,FUN_10013d33
+.text,0x10013d76,0x10013e8b,278,function,FUN_10013d76
+.text,0x10013e8c,0x10014406,1403,function,MessageBoxDlg
+.text,0x10014407,0x10014464,94,function,FUN_10014407
+.text,0x10014465,0x100144a6,66,function,FUN_10014465
+.text,0x100144a7,0x100144b8,18,function,FUN_100144a7
+.text,0x100144b9,0x10014607,335,function,FUN_100144b9
+.text,0x10014608,0x100146a9,162,function,FUN_10014608
+.text,0x100146aa,0x100146da,49,function,FUN_100146aa
+.text,0x100146db,0x1001483a,352,function,FUN_100146db
+.text,0x1001483b,0x10014920,230,function,FUN_1001483b
+.text,0x10014921,0x1001493f,31,function,FUN_10014921
+.text,0x10014940,0x1001496f,48,function,FUN_10014940
+.text,0x10014970,0x10014a26,183,function,FUN_10014970
+.text,0x10014a27,0x10014ba5,383,function,FUN_10014a27
+.text,0x10014ba6,0x10014dd7,562,function,FUN_10014ba6
+.text,0x10014dd8,0x10014e53,124,function,FUN_10014dd8
+.text,0x10014e54,0x10014f79,294,function,FUN_10014e54
+.text,0x10014f7a,0x10015001,136,function,FUN_10014f7a
+.text,0x10015002,0x10015044,67,function,FUN_10015002
+.text,0x10015045,0x1001506a,38,function,FUN_10015045
+.text,0x1001506b,0x1001508e,36,function,FUN_1001506b
+.text,0x1001508f,0x1001515c,206,function,FUN_1001508f
+.text,0x1001515d,0x1001527b,287,function,FUN_1001515d
+.text,0x1001527c,0x10015375,250,function,FUN_1001527c
+.text,0x10015376,0x1001551f,426,function,FUN_10015376
+.text,0x10015520,0x10015539,26,function,FUN_10015520
+.text,0x1001553a,0x1001554e,21,function,FUN_1001553a
+.text,0x1001554f,0x10015771,547,function,FUN_1001554f
+.text,0x10015772,0x100157e7,118,function,FUN_10015772
+.text,0x100157e8,0x1001582f,72,function,FUN_100157e8
+.text,0x10015830,0x10015921,242,function,FUN_10015830
+.text,0x10015922,0x10015c20,767,function,FUN_10015922
+.text,0x10015c21,0x10015fbe,926,function,FUN_10015c21
+.text,0x10015fbf,0x100160db,285,function,FUN_10015fbf
+.text,0x100160dc,0x100160fa,31,function,FUN_100160dc
+.text,0x100160fb,0x10016115,27,function,FUN_100160fb
+.text,0x10016116,0x1001613a,37,function,FUN_10016116
+.text,0x1001613b,0x1001616d,51,function,FUN_1001613b
+.text,0x1001616e,0x1001619f,50,function,FUN_1001616e
+.text,0x100161a0,0x10016216,119,function,FUN_100161a0
+.text,0x10016217,0x10016665,1103,function,FUN_10016217
+.text,0x10016666,0x1001669d,56,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1001669e,0x1001676e,209,function,FUN_1001669e
+.text,0x1001676f,0x100167ab,61,function,FUN_1001676f
+.text,0x100167ac,0x100167c4,25,function,FUN_100167ac
+.text,0x100167c5,0x10016849,133,function,FUN_100167c5
+.text,0x1001684a,0x10016b52,777,function,FUN_1001684a
+.text,0x10016b53,0x1001703d,1259,function,FUN_10016b53
+.text,0x1001703e,0x10017071,52,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10017072,0x1001714f,222,function,FUN_10017072
+.text,0x10017150,0x100173c3,628,function,FUN_10017150
+.text,0x100173c4,0x100173df,28,function,FUN_100173c4
+.text,0x100173e0,0x1001748e,175,function,FUN_100173e0
+.text,0x1001748f,0x100174c6,56,function,FUN_1001748f
+.text,0x100174c7,0x1001777f,697,function,FUN_100174c7
+.text,0x10017780,0x1001787d,254,function,FUN_10017780
+.text,0x1001787e,0x10017950,211,function,FUN_1001787e
+.text,0x10017951,0x10017a1d,205,function,FUN_10017951
+.text,0x10017a1e,0x10017b73,342,function,FUN_10017a1e
+.text,0x10017b74,0x10017ba9,54,function,FUN_10017b74
+.text,0x10017baa,0x10017c01,88,function,FUN_10017baa
+.text,0x10017c02,0x10017ca2,161,function,_BannerDlg@16
+.text,0x10017ca3,0x10017e85,483,function,DD
+.text,0x10017e86,0x10017e8b,6,function,DdeUninitialize
+.text,0x10017e8c,0x10017e91,6,function,DdeFreeStringHandle
+.text,0x10017e92,0x10017e97,6,function,DdeNameService
+.text,0x10017e98,0x10017e9d,6,function,DdeCreateStringHandleA
+.text,0x10017e9e,0x10017ea3,6,function,DdeInitializeA
+.text,0x10017ea4,0x10017ea9,6,function,DdeGetData
+.text,0x10017eaa,0x10017eaf,6,function,DdeCreateDataHandle
+.text,0x10017eb0,0x10017eb5,6,function,DdeQueryStringA
+.text,0x10017eb6,0x10017ebb,6,function,DdeDisconnect
+.text,0x10017ebc,0x10017ec1,6,function,DdeConnect
+.text,0x10017ec2,0x10017ec7,6,function,DdeClientTransaction
+.text,0x10017ec8,0x10017ecd,6,function,GetSaveFileNameA
+.text,0x10017ece,0x10017ed3,6,function,GetOpenFileNameA
+.text,0x10017ed4,0x10017ed9,6,function,VerFindFileA
+.text,0x10017eda,0x10017edf,6,function,VerInstallFileA
+.text,0x10017ee0,0x10017ee5,6,function,VerQueryValueA
+.text,0x10017ee6,0x10017eeb,6,function,GetFileVersionInfoA
+.text,0x10017eec,0x10017ef1,6,function,GetFileVersionInfoSizeA
+.text,0x10017ef2,0x10017ef7,6,function,WNetGetConnectionA
+.text,0x10017ef8,0x10017f18,33,function,FUN_10017ef8
+.text,0x10017f19,0x10017f95,125,function,FUN_10017f19
+.text,0x10017f96,0x10017fff,106,function,FUN_10017f96
+.text,0x10018000,0x10018008,9,function,FUN_10018000
+.text,0x10018009,0x10018057,79,function,FUN_10017f96
+.text,0x10018058,0x10018060,9,function,FUN_10018058
+.text,0x10018061,0x1001807e,30,function,FUN_10017f96
+.text,0x1001807f,0x10018109,139,function,FUN_1001807f
+.text,0x1001810a,0x10018114,11,function,FUN_1001810a
+.text,0x10018115,0x10018189,117,function,FUN_10018115
+.text,0x1001818a,0x100181f8,111,function,FUN_1001818a
+.text,0x100181f9,0x100182c4,204,function,FUN_100181f9
+.text,0x100182c5,0x100182cf,11,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100182d0,0x10018327,88,function,_memset
+.text,0x10018328,0x10018339,18,function,_malloc
+.text,0x1001833a,0x10018365,44,function,__nh_malloc
+.text,0x10018366,0x100183cc,103,function,FUN_10018366
+.text,0x100183cd,0x100183d5,9,function,FUN_100183cd
+.text,0x100183d6,0x10018428,83,function,FUN_10018366
+.text,0x10018429,0x1001842b,3,function,FUN_10018429
+.text,0x1001842c,0x10018434,9,function,FUN_1001842c
+.text,0x10018435,0x10018461,45,function,FUN_10018366
+.text,0x10018462,0x10018483,34,function,_rand
+.text,0x10018484,0x1001848f,12,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018490,0x100184ea,91,function,FUN_10018490
+.text,0x100184eb,0x100184eb,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100184ec,0x100184f2,7,function,FUN_10018490
+.text,0x100184f3,0x100184ff,13,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018500,0x10018528,41,function,FUN_10018490
+.text,0x10018529,0x1001854e,38,function,FUN_10018529
+.text,0x1001854f,0x1001854f,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018550,0x10018568,25,function,caseD_3
+.text,0x10018569,0x1001856b,3,function,FUN_10018569
+.text,0x1001856c,0x1001858b,32,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1001858c,0x100185d5,74,function,caseD_3
+.text,0x100185d6,0x100185d7,2,function,FUN_100185d6
+.text,0x100185d8,0x100185e7,16,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100185e8,0x100185ee,7,function,caseD_0
+.text,0x100185ef,0x100185ef,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100185f0,0x100185fa,11,function,caseD_3
+.text,0x100185fb,0x100185fb,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100185fc,0x1001860c,17,function,caseD_3
+.text,0x1001860d,0x10018626,26,function,FUN_1001860d
+.text,0x10018627,0x10018627,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018628,0x1001864d,38,function,FUN_10018490
+.text,0x1001864e,0x10018658,11,function,FUN_1001864e
+.text,0x10018659,0x1001867a,34,function,FUN_10018659
+.text,0x1001867b,0x10018687,13,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018688,0x100186a4,29,function,FUN_10018659
+.text,0x100186a5,0x100186ce,42,function,FUN_100186a5
+.text,0x100186cf,0x100186cf,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100186d0,0x10018700,49,function,caseD_3
+.text,0x10018701,0x10018703,3,function,FUN_10018701
+.text,0x10018704,0x10018723,32,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018724,0x1001876d,74,function,caseD_3
+.text,0x1001876e,0x1001876f,2,function,FUN_1001876e
+.text,0x10018770,0x1001877f,16,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018780,0x10018786,7,function,caseD_0
+.text,0x10018787,0x10018787,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018788,0x10018794,13,function,caseD_3
+.text,0x10018795,0x100187aa,22,function,FUN_10018795
+.text,0x100187ab,0x100187ab,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100187ac,0x100187c4,25,function,caseD_3
+.text,0x100187c5,0x1001884a,134,function,FUN_100187c5
+.text,0x1001884b,0x10018871,39,function,FUN_1001884b
+.text,0x10018872,0x10018946,213,function,FUN_10018872
+.text,0x10018947,0x1001897d,55,function,FUN_10018947
+.text,0x1001897e,0x1001897f,2,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018980,0x100189ae,47,function,FUN_10018980
+.text,0x100189af,0x100189f1,67,function,FUN_100189af
+.text,0x100189f2,0x10018a64,115,function,FUN_100189f2
+.text,0x10018a65,0x10018a6f,11,function,FUN_10018a65
+.text,0x10018a70,0x10018b6d,254,function,_strncpy
+.text,0x10018b6e,0x10018b6f,2,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018b70,0x10018bca,91,function,FUN_10018b70
+.text,0x10018bcb,0x10018bcb,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018bcc,0x10018bd2,7,function,FUN_10018b70
+.text,0x10018bd3,0x10018bdf,13,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018be0,0x10018c08,41,function,FUN_10018b70
+.text,0x10018c09,0x10018c2e,38,function,FUN_10018c09
+.text,0x10018c2f,0x10018c2f,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018c30,0x10018c48,25,function,caseD_3
+.text,0x10018c49,0x10018c4b,3,function,FUN_10018c49
+.text,0x10018c4c,0x10018c6b,32,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018c6c,0x10018cb5,74,function,caseD_3
+.text,0x10018cb6,0x10018cb7,2,function,FUN_10018cb6
+.text,0x10018cb8,0x10018cc7,16,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018cc8,0x10018cce,7,function,caseD_0
+.text,0x10018ccf,0x10018ccf,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018cd0,0x10018cda,11,function,caseD_3
+.text,0x10018cdb,0x10018cdb,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018cdc,0x10018cec,17,function,caseD_3
+.text,0x10018ced,0x10018d06,26,function,FUN_10018ced
+.text,0x10018d07,0x10018d07,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018d08,0x10018d2d,38,function,FUN_10018b70
+.text,0x10018d2e,0x10018d38,11,function,FUN_10018d2e
+.text,0x10018d39,0x10018d5a,34,function,FUN_10018d39
+.text,0x10018d5b,0x10018d67,13,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018d68,0x10018d84,29,function,FUN_10018d39
+.text,0x10018d85,0x10018dae,42,function,FUN_10018d85
+.text,0x10018daf,0x10018daf,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018db0,0x10018de0,49,function,caseD_3
+.text,0x10018de1,0x10018de3,3,function,FUN_10018de1
+.text,0x10018de4,0x10018e03,32,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018e04,0x10018e4d,74,function,caseD_3
+.text,0x10018e4e,0x10018e4f,2,function,FUN_10018e4e
+.text,0x10018e50,0x10018e5f,16,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018e60,0x10018e66,7,function,caseD_0
+.text,0x10018e67,0x10018e67,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018e68,0x10018e74,13,function,caseD_3
+.text,0x10018e75,0x10018e8a,22,function,FUN_10018e75
+.text,0x10018e8b,0x10018e8b,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018e8c,0x10018ea4,25,function,caseD_3
+.text,0x10018ea5,0x10018eaf,11,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10018eb0,0x10018f2f,128,function,FUN_10018eb0
+.text,0x10018f30,0x1001900b,220,function,FUN_10018f30
+.text,0x1001900c,0x1001900f,4,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10019010,0x10019014,5,function,FUN_10018eb0
+.text,0x10019015,0x1001901f,11,function,FUN_10019015
+.text,0x10019020,0x100190db,188,function,FUN_10019020
+.text,0x100190dc,0x100190df,4,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100190e0,0x10019117,56,function,_strncmp
+.text,0x10019118,0x1001911f,8,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10019120,0x10019126,7,function,FUN_10019120
+.text,0x10019127,0x1001912f,9,function,FUN_10019127
+.text,0x10019130,0x1001920f,224,function,FUN_10019130
+.text,0x10019210,0x100192e8,217,function,FUN_10019210
+.text,0x100192e9,0x10019385,157,function,entry
+.text,0x10019386,0x100193b5,48,function,__amsg_exit
+.text,0x100193b6,0x100193b8,3,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100193b9,0x100193e1,41,function,FUN_100193b9
+.text,0x100193e2,0x1001944d,108,function,FUN_100193e2
+.text,0x1001944e,0x100194ae,97,function,FUN_1001944e
+.text,0x100194af,0x100194c3,21,function,FUN_100194af
+.text,0x100194c4,0x10019502,63,function,__mbsnbicoll
+.text,0x10019503,0x1001950f,13,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x10019510,0x1001958a,123,function,_strlen
+.text,0x1001958b,0x100195f8,110,function,FUN_1001958b
+.text,0x100195f9,0x10019625,45,function,FUN_100195f9
+.text,0x10019626,0x10019636,17,function,__exit
+.text,0x10019637,0x10019645,15,function,FUN_10019637
+.text,0x10019646,0x100196e8,163,function,FUN_10019646
+.text,0x100196e9,0x100196ea,2,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x100196eb,0x100196f3,9,function,FUN_100196eb
+.text,0x100196f4,0x100196fc,9,function,FUN_100196f4
+.text,0x100196fd,0x10019716,26,function,FUN_100196fd
+.text,0x10019717,0x10019743,45,function,FUN_10019717
+.text,0x10019744,0x1001988b,328,function,FUN_10019744
+.text,0x1001988c,0x100198e8,93,function,FUN_1001988c
+.text,0x100198e9,0x10019990,168,function,FUN_100198e9
+.text,0x10019991,0x100199d8,72,function,FUN_10019991
+.text,0x100199d9,0x10019a03,43,function,FUN_100199d9
+.text,0x10019a04,0x10019d2c,809,function,FUN_10019a04
+.text,0x10019d2d,0x1001a035,777,function,FUN_10019d2d
+.text,0x1001a036,0x1001a0e6,177,function,FUN_1001a036
+.text,0x1001a0e7,0x1001a1e1,251,function,FUN_1001a0e7
+.text,0x1001a1e2,0x1001a4d7,758,function,FUN_1001a1e2
+.text,0x1001a4d8,0x1001a61b,324,function,FUN_1001a4d8
+.text,0x1001a61c,0x1001a671,86,function,FUN_1001a61c
+.text,0x1001a672,0x1001a733,194,function,FUN_1001a672
+.text,0x1001a734,0x1001a78a,87,function,FUN_1001a734
+.text,0x1001a78b,0x1001a7cf,69,function,FUN_1001a78b
+.text,0x1001a7d0,0x1001a9d7,520,function,FUN_1001a7d0
+.text,0x1001a9d8,0x1001aafb,292,function,FUN_1001a9d8
+.text,0x1001aafc,0x1001aba4,169,function,FUN_1001aafc
+.text,0x1001aba5,0x1001aba7,3,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1001aba8,0x1001abc7,32,function,__global_unwind2
+.text,0x1001abc8,0x1001abe9,34,function,FUN_1001abc8
+.text,0x1001abea,0x1001ac51,104,function,__local_unwind2
+.text,0x1001ac52,0x1001ac74,35,function,FUN_1001ac52
+.text,0x1001ac75,0x1001ac7d,9,function,FUN_1001ac75
+.text,0x1001ac7e,0x1001ac95,24,function,FUN_1001ac7e
+.text,0x1001ac96,0x1001ac9f,10,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1001aca0,0x1001ad5c,189,function,FUN_1001aca0
+.text,0x1001ad5d,0x1001ad77,27,function,FUN_1001ad5d
+.text,0x1001ad78,0x1001ad7f,8,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1001ad80,0x1001adb3,52,function,FUN_1001ad80
+.text,0x1001adb4,0x1001aeac,249,function,FUN_1001adb4
+.text,0x1001aead,0x1001aeb0,4,function,FUN_1001aead
+.text,0x1001aeb1,0x1001aefc,76,function,FUN_1001aeb1
+.text,0x1001aefd,0x1001b00c,272,function,FUN_1001aefd
+.text,0x1001b00d,0x1001b010,4,function,FUN_1001b00d
+.text,0x1001b011,0x1001b0c0,176,function,FUN_1001b011
+.text,0x1001b0c1,0x1001b0c4,4,function,FUN_1001b0c1
+.text,0x1001b0c5,0x1001b120,92,function,FUN_1001b0c5
+.text,0x1001b121,0x1001b13b,27,function,FUN_1001b121
+.text,0x1001b13c,0x1001b18f,84,function,FUN_1001b13c
+.text,0x1001b190,0x1001b1ad,30,function,FUN_1001b190
+.text,0x1001b1ae,0x1001b1c0,19,function,FUN_1001b1ae
+.text,0x1001b1c1,0x1001b227,103,function,FUN_1001b1c1
+.text,0x1001b228,0x1001b2c7,160,function,FUN_1001b228
+.text,0x1001b2c8,0x1001b33a,115,function,FUN_1001b2c8
+.text,0x1001b33b,0x1001b343,9,function,FUN_1001b33b
+.text,0x1001b344,0x1001b34c,9,function,FUN_1001b344
+.text,0x1001b34d,0x1001b3c7,123,function,FUN_1001b34d
+.text,0x1001b3c8,0x1001b489,194,function,FUN_1001b3c8
+.text,0x1001b48a,0x1001b645,444,function,FUN_1001b48a
+.text,0x1001b646,0x1001b699,84,function,FUN_1001b646
+.text,0x1001b69a,0x1001b752,185,function,FUN_1001b69a
+.text,0x1001b753,0x1001b7eb,153,function,FUN_1001b753
+.text,0x1001b7ec,0x1001b99f,436,function,FUN_1001b7ec
+.text,0x1001b9a0,0x1001bad1,306,function,FUN_1001b9a0
+.text,0x1001bad2,0x1001bb0a,57,function,FUN_1001bad2
+.text,0x1001bb0b,0x1001bc5d,339,function,FUN_1001bb0b
+.text,0x1001bc5e,0x1001be14,439,function,FUN_1001bc5e
+.text,0x1001be15,0x1001be18,4,function,FUN_1001be15
+.text,0x1001be19,0x1001be83,107,function,FUN_1001be19
+.text,0x1001be84,0x1001be87,4,function,FUN_1001be84
+.text,0x1001be88,0x1001beda,83,function,FUN_1001be88
+.text,0x1001bedb,0x1001bf05,43,function,FUN_1001bedb
+.text,0x1001bf06,0x1001c0b2,429,function,FUN_1001bf06
+.text,0x1001c0b3,0x1001c0fc,74,function,FUN_1001c0b3
+.text,0x1001c0fd,0x1001c12f,51,function,FUN_1001c0fd
+.text,0x1001c130,0x1001c158,41,function,FUN_1001c130
+.text,0x1001c159,0x1001c2dd,389,function,FUN_1001c159
+.text,0x1001c2de,0x1001c2f9,28,function,FUN_1001c2de
+.text,0x1001c2fa,0x1001c480,391,function,FUN_1001c2fa
+.text,0x1001c481,0x1001c4d8,88,function,FUN_1001c481
+.text,0x1001c4d9,0x1001c53f,103,function,FUN_1001c4d9
+.text,0x1001c540,0x1001c556,23,function,FUN_1001c540
+.text,0x1001c557,0x1001c75b,517,function,FUN_1001c557
+.text,0x1001c75c,0x1001c75f,4,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1001c760,0x1001c7a2,67,function,_strcmp
+.text,0x1001c7a3,0x1001c7a3,1,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1001c7a4,0x1001c7a9,6,function,_strcmp
+.text,0x1001c7aa,0x1001c7e3,58,function,FUN_1001c7aa
+.text,0x1001c7e4,0x1001c7ef,12,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1001c7f0,0x1001c82d,62,function,FUN_1001c7f0
+.text,0x1001c82e,0x1001c82f,2,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1001c830,0x1001c869,58,function,FUN_1001c830
+.text,0x1001c86a,0x1001c8fd,148,function,FUN_1001c86a
+.text,0x1001c8fe,0x1001c902,5,function,FUN_1001c8fe
+.text,0x1001c903,0x1001c90b,9,function,FUN_1001c903
+.text,0x1001c90c,0x1001c986,123,function,FUN_1001c86a
+.text,0x1001c987,0x1001c98b,5,function,FUN_1001c987
+.text,0x1001c98c,0x1001c994,9,function,FUN_1001c98c
+.text,0x1001c995,0x1001c9a6,18,function,FUN_1001c86a
+.text,0x1001c9a7,0x1001c9d4,46,function,FUN_1001c9a7
+.text,0x1001c9d5,0x1001cc5b,647,function,FUN_1001c9d5
+.text,0x1001cc5c,0x1001cc7c,33,function,FUN_1001cc5c
+.text,0x1001cc7d,0x1001ce28,428,function,FUN_1001cc7d
+.text,0x1001ce29,0x1001cf68,320,function,FUN_1001ce29
+.text,0x1001cf69,0x1001cff1,137,function,FUN_1001cf69
+.text,0x1001cff2,0x1001d174,387,function,FUN_1001cff2
+.text,0x1001d175,0x1001d17c,8,function,FUN_1001d175
+.text,0x1001d17d,0x1001d185,9,function,FUN_1001d17d
+.text,0x1001d186,0x1001d2c4,319,function,FUN_1001cff2
+.text,0x1001d2c5,0x1001d2ca,6,function,FUN_1001d2c5
+.text,0x1001d2cb,0x1001d2d5,11,function,FUN_1001d2cb
+.text,0x1001d2d6,0x1001d320,75,function,FUN_1001cff2
+.text,0x1001d321,0x1001d3b7,151,function,FUN_1001d321
+.text,0x1001d3b8,0x1001d3e2,43,function,FUN_1001d3b8
+.text,0x1001d3e3,0x1001d3ef,13,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1001d3f0,0x1001d4bf,208,function,FUN_1001d3f0
+.text,0x1001d4c0,0x1001d5c0,257,function,FUN_1001d4c0
+.text,0x1001d5c1,0x1001d5cf,15,non-function (padding/data/gap; see code_gaps.csv),
+.text,0x1001d5d0,0x1001d637,104,function,FUN_1001d5d0
+.text,0x1001d638,0x1001d638,1,function,FUN_1001d638
+.text,0x1001d639,0x1001d639,1,function,FUN_1001d639
+.text,0x1001d63a,0x1001d63a,1,function,FUN_1001d63a
+.text,0x1001d63b,0x1001d63b,1,function,FUN_1001d63b
+.text,0x1001d63c,0x1001d63c,1,function,FUN_1001d63c
+.text,0x1001d63d,0x1001d63d,1,function,FUN_1001d63d
+.text,0x1001d63e,0x1001d63e,1,function,FUN_1001d63e
+.text,0x1001d63f,0x1001d63f,1,function,FUN_1001d63f
+.text,0x1001d640,0x1001d660,33,function,FUN_1001d640
+.text,0x1001d661,0x1001d6b4,84,function,FUN_1001d661
+.text,0x1001d6b5,0x1001d77f,203,function,FUN_1001d6b5
+.text,0x1001d780,0x1001d785,6,function,RtlUnwind
+.text,0x1001d786,0x1001d7ff,122,non-function (tail),
+.rdata,0x1001e000,0x100207ff,10240,data section,
+.data,0x10021000,0x10025c2b,19500,data section (writable),
+.rsrc,0x10026000,0x100271ff,4608,data section,
+.reloc,0x10028000,0x1002afff,12288,data section,

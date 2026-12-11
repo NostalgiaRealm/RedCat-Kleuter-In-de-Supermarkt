@@ -1,0 +1,130 @@
+property pFS, pFR, pFH, pSprite, pMem, pSequenceList, pSequenceCount, pSequence, pFrameCount
+
+on beginSprite me
+  [  0] getparam 0 .............................. <me>
+  [  2] getobjprop 78 ........................... <the spriteNum of me>
+  [  4] setprop 68 .............................. set pSprite to the spriteNum of me
+  [  6] pushint8 1 .............................. <1>
+  [  8] pushint8 2 .............................. <2>
+  [ 10] pushint8 2 .............................. <2>
+  [ 12] pushzero ................................ <0>
+  [ 13] pusharglist 4 ........................... <[1, 2, 2, 0]>
+  [ 15] pushlist ................................ <[1, 2, 2, 0]>
+  [ 16] pushint8 2 .............................. <2>
+  [ 18] pushint8 2 .............................. <2>
+  [ 20] pushint8 2 .............................. <2>
+  [ 22] pushint8 2 .............................. <2>
+  [ 24] pushzero ................................ <0>
+  [ 25] pusharglist 5 ........................... <[2, 2, 2, 2, 0]>
+  [ 27] pushlist ................................ <[2, 2, 2, 2, 0]>
+  [ 28] pushint8 1 .............................. <1>
+  [ 30] pushint8 2 .............................. <2>
+  [ 32] pushzero ................................ <0>
+  [ 33] pusharglist 3 ........................... <[1, 2, 0]>
+  [ 35] pushlist ................................ <[1, 2, 0]>
+  [ 36] pushint8 1 .............................. <1>
+  [ 38] pushzero ................................ <0>
+  [ 39] pusharglist 2 ........................... <[1, 0]>
+  [ 41] pushlist ................................ <[1, 0]>
+  [ 42] pusharglist 4 ........................... <[[1, 2, 2, 0], [2, 2, 2, 2, 0], [1, 2, 0], [1, 0]]>
+  [ 44] pushlist ................................ <[[1, 2, 2, 0], [2, 2, 2, 2, 0], [1, 2, 0], [1, 0]]>
+  [ 45] setprop 315 ............................. set pSequenceList to [[1, 2, 2, 0], [2, 2, 2, 2, 0], [1, 2, 0], [1, 0]]
+  [ 48] getprop 315 ............................. <pSequenceList>
+  [ 51] pusharglist 1 ........................... <pSequenceList>
+  [ 53] extcall 31 .............................. <count(pSequenceList)>
+  [ 55] setprop 316 ............................. set pSequenceCount to count(pSequenceList)
+  [ 58] ret
+end
+
+on exitFrame me
+  [  0] getprop 84 .............................. <pFS>
+  [  2] not ..................................... <not pFS>
+  [  3] jmpifz [ 10] ............................ if not pFS then / else
+  [  6] ret ..................................... exit
+  [  7] jmp [ 98]
+  [ 10] getprop 84 .............................. <pFS>
+  [ 12] pushint8 1 .............................. <1>
+  [ 14] eq ...................................... <pFS = 1>
+  [ 15] jmpifz [ 98] ............................ if pFS = 1 then
+  [ 18] getprop 193 ............................. <pFH>
+  [ 20] pushzero ................................ <0>
+  [ 21] gt ...................................... <pFH > 0>
+  [ 22] jmpifz [ 33] ............................ if pFH > 0 then
+  [ 25] getprop 193 ............................. <pFH>
+  [ 27] pushint8 1 .............................. <1>
+  [ 29] sub ..................................... <pFH - 1>
+  [ 30] setprop 193 ............................. set pFH to pFH - 1
+  [ 32] ret ..................................... exit
+  [ 33] getprop 68 .............................. <pSprite>
+  [ 35] getprop 69 .............................. <pMem>
+  [ 37] getprop 317 ............................. <pSequence>
+  [ 40] getprop 85 .............................. <pFR>
+  [ 42] pusharglist 2 ........................... <pSequence, pFR>
+  [ 44] extcall 34 .............................. <getAt(pSequence, pFR)>
+  [ 46] add ..................................... <pMem + getAt(pSequence, pFR)>
+  [ 47] pushint8 35 ............................. <35>
+  [ 49] set 6 ................................... set the memberNum of sprite pSprite to pMem + getAt(pSequence, pFR)
+  [ 51] getprop 85 .............................. <pFR>
+  [ 53] getprop 319 ............................. <pFrameCount>
+  [ 56] eq ...................................... <pFR = pFrameCount>
+  [ 57] jmpifz [ 98] ............................ if pFR = pFrameCount then
+  [ 60] pushint8 18 ............................. <18>
+  [ 62] pusharglist 1 ........................... <18>
+  [ 64] extcall 23 .............................. <random(18)>
+  [ 66] setprop 193 ............................. set pFH to random(18)
+  [ 68] pushzero ................................ <0>
+  [ 69] setprop 85 .............................. set pFR to 0
+  [ 71] getprop 315 ............................. <pSequenceList>
+  [ 74] getprop 316 ............................. <pSequenceCount>
+  [ 77] pusharglist 1 ........................... <pSequenceCount>
+  [ 79] extcall 23 .............................. <random(pSequenceCount)>
+  [ 81] pusharglist 2 ........................... <pSequenceList, random(pSequenceCount)>
+  [ 83] extcall 34 .............................. <getAt(pSequenceList, random(pSequenceCount))>
+  [ 85] setprop 317 ............................. set pSequence to getAt(pSequenceList, random(pSequenceCount))
+  [ 88] getprop 317 ............................. <pSequence>
+  [ 91] pusharglist 1 ........................... <pSequence>
+  [ 93] extcall 31 .............................. <count(pSequence)>
+  [ 95] setprop 319 ............................. set pFrameCount to count(pSequence)
+  [ 98] getprop 85 .............................. <pFR>
+  [100] pushint8 1 .............................. <1>
+  [102] add ..................................... <pFR + 1>
+  [103] setprop 85 .............................. set pFR to pFR + 1
+  [105] ret
+end
+
+on stop me
+  [  0] pushzero ................................ <0>
+  [  1] setprop 84 .............................. set pFS to 0
+  [  3] getprop 68 .............................. <pSprite>
+  [  5] getprop 69 .............................. <pMem>
+  [  7] pushint8 35 ............................. <35>
+  [  9] set 6 ................................... set the memberNum of sprite pSprite to pMem
+  [ 11] ret
+end
+
+on Start me
+  [  0] pushint8 1 .............................. <1>
+  [  2] setprop 84 .............................. set pFS to 1
+  [  4] pushint8 1 .............................. <1>
+  [  6] setprop 85 .............................. set pFR to 1
+  [  8] pushint8 18 ............................. <18>
+  [ 10] pusharglist 1 ........................... <18>
+  [ 12] extcall 23 .............................. <random(18)>
+  [ 14] setprop 193 ............................. set pFH to random(18)
+  [ 16] getprop 315 ............................. <pSequenceList>
+  [ 19] getprop 316 ............................. <pSequenceCount>
+  [ 22] pusharglist 1 ........................... <pSequenceCount>
+  [ 24] extcall 23 .............................. <random(pSequenceCount)>
+  [ 26] pusharglist 2 ........................... <pSequenceList, random(pSequenceCount)>
+  [ 28] extcall 34 .............................. <getAt(pSequenceList, random(pSequenceCount))>
+  [ 30] setprop 317 ............................. set pSequence to getAt(pSequenceList, random(pSequenceCount))
+  [ 33] getprop 317 ............................. <pSequence>
+  [ 36] pusharglist 1 ........................... <pSequence>
+  [ 38] extcall 31 .............................. <count(pSequence)>
+  [ 40] setprop 319 ............................. set pFrameCount to count(pSequence)
+  [ 43] getprop 68 .............................. <pSprite>
+  [ 45] pushint8 35 ............................. <35>
+  [ 47] get 6 ................................... <the memberNum of sprite pSprite>
+  [ 49] setprop 69 .............................. set pMem to the memberNum of sprite pSprite
+  [ 51] ret
+end
