@@ -1,0 +1,14 @@
+;=======================
+;= Redcat Junior 1
+;=======================
+
+[autorun]
+open=autorun.exe
+icon=autorun.exe,0
+
+[Application Info]
+Appname=RCK1
+AppVersion=1
+AppLanguage=NL
+Execute=setup.exe
+AppWindowName=RCK1
