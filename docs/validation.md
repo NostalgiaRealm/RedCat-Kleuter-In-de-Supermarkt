@@ -96,7 +96,42 @@ px, DPR 2, touch, `Emulation.setCPUThrottlingRate` 8, resolution "Automatisch" (
 render scale 100 %. The logo and intro are skipped by taps, the menu's spoken lines with the
 **Overslaan** button, GM05 is opened by a tap.
 
-MEASURE_RESULTS
+**Frame rate** (2026-12-11, development machine):
+
+| Scene | Sample | Display frames | FPS | Frame time p50 / p95 / max | Page draw time mean / p95 / max (draws) | Game thread busy |
+|---|---|---:|---:|---|---|---:|
+| Logo film (page redraws every frame) | 3.0 s | 181 | 60.1 | 16.66 / 16.67 / 16.67 ms | 1.70 / 6.14 / 7.52 ms (181) | 0.8 % |
+| GM05, word on screen | 20.0 s | 1,200 | 60.0 | 16.67 / 16.67 / 16.67 ms | 0.73 / 1.83 / 1.92 ms (56) | 1.7 % |
+
+- *Frame time* is the time between display frames (`requestAnimationFrame`); *page draw* is the
+  page's own work for a frame that changed (palette conversion of the 640×480 picture, scaling to
+  1600×720, the film), measured with the 8× throttle on. Rendering and score advancement are
+  measured apart: the score runs in the game thread (its share of wall time spent working is
+  *game thread busy*: 1–2 %); Director presents a picture only when the stage changes, 2.8 per
+  second in GM05 at its 12 fps tempo.
+- Requirement ≥ 30 FPS: met in this setting (60). Headless Chromium caps at 60; the worst page
+  draw (7.5 ms) leaves more than half of a 16.7 ms frame free.
+
+**Memory in the browser** (`__game.memory()`; game figures from the game thread, page figures
+from the page):
+
+| Moment | Game heap in use / top | VirtualAlloc | File-piece cache | DSOUNDX samples (buffers) | Page: decoded sound | Page: film |
+|---|---|---:|---:|---:|---:|---:|
+| Logo film playing | 0.72 / 0.74 MB | 13.4 MB | 1.6 MB | 0 | 0 | 1.32 MB decoded + 0.74 MB file |
+| Menu | 2.48 / 4.49 MB | 13.7 MB | 5.6 MB | 1.6 MB (5) | 3.1 MB | — |
+| GM05 | 4.75 / 6.83 MB | 14.1 MB | 10.5 MB | 3.4 MB (79) | 4.8 MB | — |
+| Menu idle after cycle 1…7 | 2.25 / 6.83 MB every time | 14.0–14.1 MB | 10.7 → 22.4 MB, trimmed to 10.5 MB at cycle 7 | 1.4 MB (4) every time | 2.7 MB every time | — |
+
+- Wasm memory 80 MB (fixed, `MEM_PAGES`), headroom 35 MB at GM05.
+- No leak across seven menu → GM05 → menu cycles: game heap, `VirtualAlloc`, DirectSound buffers
+  and decoded sound return to the same values at every menu idle. The file-piece cache grows by
+  the new word recordings of each round until its 24 MB budget, then drops its oldest pieces
+  (seen at cycle 7). The page's JS heap goes up and down with garbage collection (7–57 MB).
+- **Fixed**: the film player decoded all 118 frames of the logo into bitmaps before playing
+  (about 20 MB on the page for 8 seconds); it now decodes each frame when it is due and keeps one
+  (1.32 MB in all, including the sound).
+- Not available in this Chromium: `performance.measureUserAgentSpecificMemory` (whole-process
+  figures).
 
 ### Click target after a resize
 
