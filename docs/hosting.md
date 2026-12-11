@@ -53,6 +53,23 @@ ssh -t SERVER 'sudo bash ~/server-setup.sh'
 The snippet repeats the site's `Cache-Control` and `security-headers.conf` in its location, because
 nginx drops server-level `add_header` lines in a location that has its own.
 
+## Social preview (root, once)
+
+The games site injects Open Graph/Twitter tags per game from `/etc/nginx/conf.d/game-previews-map.conf`
+(server-level `sub_filter`, see `snippets/game-previews.conf`). This game's line is
+`deploy/game-previews-redcatsupermarkt.line`; its image (1200×630, the menu with RedCat; copy in
+`docs/media/social-preview.jpg`) lives in the WordPress theme at
+`/opt/nostalgiarealm-wp/theme/nostalgiarealm/assets/images/games/redcatsupermarkt.jpg`
+(owned by `rick`, copied with `scp`).
+
+```bash
+scp deploy/server-add-preview.sh deploy/game-previews-redcatsupermarkt.line SERVER:
+```
+
+```bash
+ssh -t SERVER 'sudo bash ~/server-add-preview.sh'
+```
+
 ## Every update (no root)
 
 ```bash
