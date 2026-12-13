@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1 — 2026-12-13
+
+- Page: the **Overslaan** button no longer covers the toolbar. In portrait the toolbar is a row
+  along the bottom edge and the button sat on top of it; the button now checks the toolbar's
+  position on every layout change and moves up to sit just above it whenever they would touch
+  (any orientation, window size or safe-area inset). Checked at 14 window sizes from 220×165 to
+  1180×820 and in a portrait 360×780 run during the menu's spoken explanation.
+
 ## 1.0.0 — 2026-12-11
 
 First release.

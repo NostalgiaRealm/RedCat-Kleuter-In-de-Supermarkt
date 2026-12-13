@@ -85,6 +85,7 @@ function layout() {
   $('s-info').textContent = `Canvas ${bw}×${bh} px, scene ${w}×${h} px (authored 640×480), device pixel ratio ${dpr}, render scale ${ui.scale}%.`;
   needRedraw = true;
   cursorScaleChanged();
+  placeSkip();
 }
 
 function draw() {
@@ -350,7 +351,19 @@ const skipBtn = $('b-skip');
 let talkShown = false;
 function updateSkip() {
   const talk = running && !paused && Atomics.load(ctrl, CTRL.TALK) === 1 && Atomics.load(ctrl, CTRL.SKIP) === 0;
-  if (talk !== talkShown) { talkShown = talk; skipBtn.hidden = !talk; }
+  if (talk !== talkShown) { talkShown = talk; skipBtn.hidden = !talk; if (talk) placeSkip(); }
+}
+// Bottom left of the stage, but never on the toolbar: in portrait the toolbar is a row along the
+// bottom edge (and on a narrow window the floating one can reach the left), so then the button
+// moves up to sit just above it.
+function placeSkip() {
+  if (skipBtn.hidden) return;
+  skipBtn.style.bottom = '';
+  const s = skipBtn.getBoundingClientRect(), b = bar.getBoundingClientRect(), st = stage.getBoundingClientRect();
+  const gap = 8;
+  if (s.right + gap > b.left && s.left - gap < b.right && s.bottom + gap > b.top && s.top - gap < b.bottom) {
+    skipBtn.style.bottom = Math.ceil(st.bottom - b.top + gap) + 'px';
+  }
 }
 function requestSkip() {
   if (!running || paused || Atomics.load(ctrl, CTRL.TALK) !== 1) return false;
