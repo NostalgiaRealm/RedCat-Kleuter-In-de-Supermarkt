@@ -1,5 +1,7 @@
 # RedCat Kleuter – In de Supermarkt (Davilex, 2000) in the browser
 
+**Full functional parity testing against the original has not been run.** This port is not 100% checked. Earlier checks covered parts of the game only. See [what was checked](docs/validation.md).
+
 The Dutch PC CD-ROM for children of 3 to 6: RedCat, Bulldog and Max in the supermarket with five
 activities (Gatenkaas, Flessenpret, Kassakraken, Snoeptroep, Welke letter ontbreekt). The original
 Windows program is recompiled from x86 machine code to WebAssembly and runs the original disc
