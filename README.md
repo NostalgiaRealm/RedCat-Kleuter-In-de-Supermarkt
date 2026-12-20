@@ -1,6 +1,6 @@
 # RedCat Kleuter – In de Supermarkt (Davilex, 2000) in the browser
 
-**Full functional parity testing against the original has not been run.** This port is not 100% checked. Earlier checks covered parts of the game only. See [what was checked](docs/validation.md).
+Tested: GM05 (Welke letter ontbreekt) played to its end with wrong and right answers in the Node runner; GM01–GM04 opened from the menu and left again; headless Chromium with a phone profile, locally and on the live site. Not tested: GM01–GM04 played to the end, Firefox, Safari/WebKit and real phones or tablets. See [what was checked](docs/validation.md).
 
 The Dutch PC CD-ROM for children of 3 to 6: RedCat, Bulldog and Max in the supermarket with five
 activities (Gatenkaas, Flessenpret, Kassakraken, Snoeptroep, Welke letter ontbreekt). The original
