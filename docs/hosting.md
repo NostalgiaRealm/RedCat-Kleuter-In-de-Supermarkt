@@ -79,8 +79,20 @@ Each run compares every piece the game thread kept with the release files (SHA-2
 ## Your own copy
 
 The folder `dist/` is the whole game; it runs from any HTTPS address, at the root or in a
-subdirectory (open it with the trailing `/`). The README says how to build it from the public
-source and the disc image. With nginx, `deploy/nginx-redcatsupermarkt.conf` is an example (change
+subdirectory (open it with the trailing `/`). Build it from the public repository alone (it holds
+the extracted game folder of the CD; the image is not needed):
+
+```bash
+git clone https://github.com/NostalgiaRealm/RedCat-Kleuter-In-de-Supermarkt.git
+cd RedCat-Kleuter-In-de-Supermarkt
+npm ci
+pip install capstone
+npm run recompile
+npm run build
+```
+
+Upload the content of `dist/` (131 MB). The rebuilt `rck1.wasm` is byte-identical to the
+release's (checked from a fresh clone: SHA-256 `51b04a95…`). With nginx, `deploy/nginx-redcatsupermarkt.conf` is an example (change
 the path). With a plain static host, `coi-sw.js` supplies the isolation headers. Tested from a
 separate local origin: [functional-parity.md](functional-parity.md#your-own-copy).
 

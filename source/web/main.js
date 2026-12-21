@@ -86,7 +86,9 @@ function layout() {
   sceneCss = { x: scene.x * cw / bw, y: scene.y * ch / bh, w: w * cw / bw, h: h * ch / bh };
   // the toolbar sits on the letterbox bars when there is room, else it floats small in a corner
   const side = sceneCss.x, below = ch - (sceneCss.y + sceneCss.h);
-  bar.dataset.mode = side >= 46 ? 'side' : below >= 46 ? 'bottom' : 'float';
+  // fingers need 44 px buttons (style.css, pointer: coarse): the bars are then 56 px wide or high
+  const need = matchMedia('(pointer: coarse)').matches ? 56 : 46;
+  bar.dataset.mode = side >= need ? 'side' : below >= need ? 'bottom' : 'float';
   $('res').textContent = `${bw}×${bh} · scene ${w}×${h}`;
   $('s-info').textContent = `Canvas ${bw}×${bh} px, scene ${w}×${h} px (authored 640×480), device pixel ratio ${dpr}, render scale ${ui.scale}%.`;
   needRedraw = true;

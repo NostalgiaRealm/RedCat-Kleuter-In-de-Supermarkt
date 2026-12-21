@@ -22,6 +22,15 @@ body { overflow: hidden; -webkit-user-select: none; user-select: none; -webkit-t
 #bar[data-mode="float"] { right: env(safe-area-inset-right); bottom: env(safe-area-inset-bottom); flex-direction: row; opacity: .35; transform: scale(.8); transform-origin: bottom right; transition: opacity .15s; }
 #bar[data-mode="float"]:hover, #bar[data-mode="float"]:focus-within { opacity: 1; }
 #bar[data-mode="float"] #res, #bar[data-mode="float"] #b-hover, #bar[data-mode="float"] #b-mute { display: none; }
+#bar button { flex-shrink: 0; }
+#bar #res { min-width: 0; min-height: 0; overflow: hidden; }
+/* Touch screens: 44×44 CSS px buttons (the usual minimum for a finger), never scaled down */
+@media (pointer: coarse) {
+  #bar button { width: 44px; height: 44px; font-size: 20px; }
+  #bar[data-mode="side"] { width: 56px; }
+  #bar[data-mode="bottom"] { height: 56px; }
+  #bar[data-mode="float"] { transform: none; opacity: .6; }
+}
 .overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(8, 10, 12, .82); z-index: 5; padding: 12px; }
 .overlay[hidden], .panel[hidden], #vcursor[hidden] { display: none; }
 .card { background: var(--panel); border-radius: 14px; padding: 18px 22px; max-width: min(92%, 460px); text-align: center; box-shadow: 0 8px 30px #0008; }

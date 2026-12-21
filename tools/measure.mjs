@@ -3,7 +3,9 @@
 // menu -> activity -> menu cycles. Headless Chromium through Playwright (PLAYWRIGHT_DIR, default the
 // A2 Racer 4 project's node_modules). Results go to stdout as JSON and tools/out/measure-*.png.
 //   node tools/measure.mjs [--url http://localhost:8093/] [--size 800x360] [--dpr 2] [--throttle 8]
-//        [--seconds 20] [--cycles 4] [--res auto] [--scale 100]
+//        [--seconds 20] [--cycles 4] [--res auto] [--scale 100] [--activity GM05|GM01]
+// --activity GM01 (Gatenkaas: twelve animated cheeses, the busiest scene) measures there instead of
+// GM05; the tap after the resize then turns two cheeses over (the game answers goed/fout).
 // The CPU throttle is DevTools' Emulation.setCPUThrottlingRate on the page (its main thread: the
 // presentation). The game thread is a dedicated worker; how far the throttle reaches it is
 // reported, not assumed (gamePresentsPerSecond is measured either way).
@@ -21,6 +23,9 @@ const dpr = Number(opt('dpr', 2));
 const throttle = Number(opt('throttle', 8));
 const seconds = Number(opt('seconds', 20));
 const cycles = Number(opt('cycles', 4));
+const ACT = opt('activity', 'GM05');
+const SHELF = { GM05: [175, 120], GM01: [297, 119] }[ACT];
+const TARGETS = { GM05: [[287, 100]], GM01: [[155, 190], [262, 190]] }[ACT];
 const url = new URL(opt('url', 'http://localhost:8093/'));
 url.searchParams.set('res', opt('res', 'auto'));
 url.searchParams.set('scale', opt('scale', '100'));
@@ -75,8 +80,8 @@ await sleep(4000); log(T(), 'tap: skip intro'); await tapScene(320, 240, 150);
 await waitTalk(true, 30000); log(T(), 'menu talk'); await skipTalks(5000);
 await shot('menu');
 const menuMem = await memory();
-log(T(), 'tap: GM05'); await tapScene(175, 120, 120);
-await sleep(9000); await skipTalks(3000);
+log(T(), 'tap:', ACT); await tapScene(...SHELF, 120);
+await sleep(9000); await skipTalks(ACT === 'GM01' ? 12000 : 3000);   // GM01: five explanation lines
 await sleep(4000);
 await shot('gm05');
 // frame rate in GM05
@@ -96,7 +101,7 @@ await page.setViewportSize({ width: 1180, height: 820 });
 await sleep(1500);
 await skipTalks(1500);
 const before = await page.evaluate(() => __game.memory().dsoundBuffers);
-await tapScene(287, 100, 120);
+for (const [x, y] of TARGETS) { await tapScene(x, y, 120); await sleep(600); }
 const answered = await waitTalk(true, 6000);
 const resize = { viewport: [1180, 820], scene: (await page.evaluate(() => __perf.info())).scene, tappedLetter: 'A', spokenAnswer: answered, dsoundBuffersBefore: before };
 log(T(), 'resize check', JSON.stringify(resize));
@@ -111,7 +116,7 @@ for (let k = 0; k < cycles; k++) {
   await sleep(9000);
   cycleMem.push({ cycle: k + 1, at: 'menu idle', ...(await memory()) });
   log(T(), 'cycle', k + 1, JSON.stringify(cycleMem[cycleMem.length - 1]));
-  await tapScene(175, 120, 120);
+  await tapScene(...SHELF, 120);
   await sleep(12000);
   await skipTalks(2000);
 }
@@ -120,5 +125,5 @@ await sleep(9000);
 cycleMem.push({ cycle: cycles + 1, at: 'menu idle', ...(await memory()) });
 await shot('end');
 const state = await page.evaluate(() => __game.state());
-console.log(JSON.stringify({ viewport: { w: W, h: H, dpr, throttle }, canvas: info.canvas, scene: info.scene, ui: info.ui, fps, film, resize, memory: { film: filmMem, menu: menuMem, gm05: gm05Mem, cycles: cycleMem }, state }, null, 1));
+console.log(JSON.stringify({ activity: ACT, viewport: { w: W, h: H, dpr, throttle }, canvas: info.canvas, scene: info.scene, ui: info.ui, fps, film, resize, memory: { film: filmMem, menu: menuMem, gm05: gm05Mem, cycles: cycleMem }, state }, null, 1));
 await browser.close();

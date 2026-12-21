@@ -25,15 +25,19 @@ Build: the working tree of 2026-12-21 (`node tools/build.mjs --link`), served by
 
 | Check | Platform and input | Expected | Actual | Status | Evidence |
 |---|---|---|---|---|---|
-| GM01 played through: `tools/check-play.mjs` | Chromium, mouse, 1024×768 | menu greets (00RCUL01); settings stored; pause stops clock and sound, "Verder spelen" goes on; explanation 01RCUL01–03, RCULSTOP, 01RCUL06 heard and skipped line by line; six pairs found, every result decided by the game's own line (01RCGD/01RCFT); GOVER_01 and the automatic return; GM01 again, left by the back arrow; relaunch keeps volume 70 % and smooth scaling, the game starts afresh | as expected: 6 right, 24 wrong (19 repeated on the same card) | pass | `tools/out/play/play-chromium.json` |
-| same | Firefox, mouse | same | 6 right, 21 wrong; first run's end check was a test race (fixed), rerun pending | — | `play-firefox.json` |
-| same | WebKit, mouse | same | pending | — | `play-webkit.json` |
-| same | Chromium, touch, 800×360 phone profile | same, with taps | pending | — | `play-chromium-touch.json` |
-| Smoke GM02–GM05: `tools/check-smoke.mjs` | Chromium, mouse | each opens from the shelf, speaks (0xRCUL01), takes a click that the game answers with its own result line, leaves by the back arrow | GM02 02MXGD04 (7th click), GM03 03RCFT05, GM04 04BRGD03, GM05 05BRFT03; logo and intro skipped by one click each | pass | `smoke-chromium.json`, `smoke-GM0x-chromium.png` |
-| same | Firefox / WebKit / Chromium touch | same | pending | — | |
-| Skip inputs: `tools/check-skip.mjs` | Chromium / Firefox / WebKit | E and pad 2 on logo and intro; E, held E, pad 2 and a click on an empty spot each skip one line; a shelf click during a rollover line stays the game's | pending on the final build (8/8 in Chromium on the build before the VOICEM fix) | — | |
+| GM01 played through: `tools/check-play.mjs` | Chromium, mouse, 1024×768 | menu greets (00RCUL01); settings stored; pause stops clock and sound, "Verder spelen" goes on; explanation 01RCUL01–03, RCULSTOP, 01RCUL06 heard and skipped line by line; six pairs found, every result decided by the game's own line (01RCGD/01RCFT); GOVER_01 and the automatic return; GM01 again, left by the back arrow; relaunch keeps volume 70 % and smooth scaling, the game starts afresh | as expected; 16/16 on the final build (also: a tap beside the open settings panel closes it). Earlier run: 6 right, 24 wrong (19 repeated on the same card) | pass | `tools/out/play/play-chromium.json` |
+| same | Firefox, mouse | same, plus a tap beside the open settings panel closes it | 6 right, 25 wrong (20 repeated); 16/16 (the first run's end check was a race in the test, fixed) | pass | `play-firefox.json` |
+| same | WebKit, mouse | same | 16/16 on the final build; earlier run 6 right, 20 wrong (15 repeated) | pass | `play-webkit.json` |
+| same | Chromium, touch (CDP touch events), 800×360, DPR 1, phone profile | same, with taps | 6 right, 20 wrong (15 repeated); 16/16 | pass | `play-chromium-touch.json` |
+| Smoke GM02–GM05: `tools/check-smoke.mjs` | Chromium, mouse | each opens from the shelf, speaks (0xRCUL01), takes a click that the game answers with its own result line (GD = right, FT = wrong, WC), leaves by the back arrow | GM02 02MXGD04 (7th click), GM03 03RCFT05, GM04 04BRGD03, GM05 05BRFT03; logo and intro skipped by one click each | pass | `smoke-chromium.json`, `smoke-GM0x-chromium.png` |
+| same | Firefox, mouse | same | 15/15: 02BRGD02, 03RCFT03, 04BRFT03, 05MXFT01 | pass | `smoke-firefox.json` |
+| same | WebKit, mouse | same | 15/15: 02BRFT03, 03RCFT04, 04BRGD02, 05MXFT03 | pass | `smoke-webkit.json` |
+| same | Chromium, touch, 800×360 | same, with taps (logo and intro skipped by one tap each) | 15/15: 02RCFT01, 03RCGD05, 04MXFT04, 05BRFT03 | pass | `smoke-chromium-touch.json` |
+| Skip inputs: `tools/check-skip.mjs` | Chromium / Firefox / WebKit, keyboard, simulated gamepad (`window.__pad`), mouse | E and pad 2 on logo and intro; E, held E, pad 2 and a click on an empty spot each skip one line; a shelf click during a rollover line stays the game's | 8/8 in each | pass | console output |
 | Request limits: `tools/check-rate-limit.mjs` | Chromium, local limiting proxy | see [Request limits](#request-limits) | all five runs pass | pass | `tools/out/rate-limit/*.json` |
-| GM05 to GOVER_01, Node runner | `run-headless.mjs --gm05-answer` | wrong then right answers to the end | pending rerun on 1.1.0 | — | |
+| GM05 to GOVER_01, Node runner | `run-headless.mjs --gm05-answer`, virtual time 320 s | wrong then right answers to the end | 18 words asked and answered, `GOVER_01` at 308.8 s; 287 RedCat words silent as on the disc | pass | `tools/out/shot-final.png` |
+| Android Chrome: `tools/check-android.mjs` | emulator `RedCat_Phone` (Android 15, Google APIs Play Store image, 1080×2400, DPR 2.625), Chrome 124; a real screen tap (`adb input tap`) on Play, CDP touch for the rest | touch reaches the page as touch; taps skip the logo and intro one at a time; toolbar buttons ≥ 44×44 CSS px and Overslaan clear of them in both orientations; GM05 speaks; a tapped letter tile is answered by the game before and after rotating during play; back arrow; volume kept after reload | 13/13 after the toolbar fix (first run: buttons 36×36 in portrait, squeezed to 36×26 in landscape) | pass | `tools/out/android/` |
+| Website upgrade from 1.0.1 | Chromium, persistent profiles, local staging | see [below](#website-upgrade-from-101) | 25/25 | pass | `tools/out/upgrade/report.txt` |
 
 ## Bugs found and fixed in 1.1.0
 
@@ -73,6 +77,15 @@ toolbar now has ⏸ (also P and the controller's Start button); the game thread,
 sound and the film stop until "Verder spelen". The original has no pause; this is an addition.
 Checked by `tools/check-play.mjs` (frame counter and audio state while paused).
 
+### Toolbar buttons too small for fingers (page, 1.0.0–1.0.1)
+
+On a phone the toolbar's buttons were 36×36 CSS px, and in landscape (a 308 px high page) the
+column squeezed them to 36×26. On touch screens (`pointer: coarse`) they are now 44×44 and never
+shrink; the bars beside or below the picture are 56 px. Checked by `tools/check-android.mjs` in both
+orientations. A tap on the game beside an open panel also closes it now (on a landscape phone the
+settings panel covered the ⚙ button that opens and closes it; its **Sluiten** button was only
+reachable by scrolling the panel).
+
 ### Downloads failed on hosts that limit requests (page, 1.0.0–1.0.1)
 
 A `429` or `503` reply was used as game data or stopped the game. Now every download goes through
@@ -106,11 +119,43 @@ file each (esbuild).
 
 ## Website upgrade from 1.0.1
 
-Pending.
+`tools/check-upgrade.mjs --old <copy of the live folder>` (Playwright 1.58.2 Chromium, persistent
+profiles with their HTTP disk caches). The old release is the live server's folder as served on
+2026-12-21 (rsync from the server, time stamps kept); `tools/serve.mjs` serves it with Nginx-style
+validators (ETag from mtime and size, Last-Modified, 304, If-Range) and logs every request. The
+switch is `deploy/deploy-site.sh` with `REDCAT_DEPLOY_LOCAL` (the live deploy's rsync steps).
+Staged locally on `http://localhost:8480` (a secure context like HTTPS); the live switch is part of
+the release.
+
+| Path | What was done | Result |
+|---|---|---|
+| Returning profile | 1.0.1: logo and intro skipped, menu, GM05 heard (its files partly cached), volume 70 %; browser closed; switch; same profile reopened | page names `v/1.1.0/`; volume 70 % kept; GM05 plays from the cached pieces (17 × `304`, 24 × `206`, no whole download of a disc file); GM02 (never opened) speaks 02RCUL01 |
+| Open tab | 1.0.1 left in the menu through the switch, not reloaded | GM01 (never opened) runs on the old code with sound; 23 disc requests, all `206` with exactly the asked range, none for `v/`, no error; back to the menu; reloaded: release 1.1.0, no file of the old release loaded, GM03 runs with sound |
+| Control | clean profile on 1.1.0 | GM05 with sound |
+| Switch | rsync into the staging folder | 1.0.1's `src/` and `game/` kept for open tabs; `v/1.1.0/` added; unchanged disc files keep their time stamps (checked on GM05.dxr and MAIN.dxr) |
+| Changed validators, same bytes | GM05.dxr touched (new ETag and Last-Modified), returning profile plays GM05 | the browser asks `Range: bytes=0-767619` with the old `If-None-Match`; the server answers `206`, 767,620 bytes (the whole file once); the game plays it with sound |
+
+**Fixed during the rehearsal:** the build copied the disc files with new time stamps and the
+deploy's `rsync -a` carried them to the server, so every deploy would have changed the ETag and
+Last-Modified of all 2,531 unchanged CD files (live they carried the 1.0.1 deploy time) and
+returning players' cached pieces would have been fetched again. The build now keeps the extracted
+CD's time stamps, and the deploy copies the disc folder by content without time stamps
+(`rsync -r --checksum`), so files already on the server keep theirs.
+
+Live switch: verified at release time with a returning profile and an open tab prepared on the
+live 1.0.1 (see the release notes).
 
 ## Your own copy
 
-Pending.
+A fresh `git clone` of commit `ae57b2c7` (no `node_modules`, no `public/game/`, no `dist/`), built
+only with the commands in [hosting.md](hosting.md#your-own-copy): `npm ci`, Capstone 5.0.7 from
+PyPI in a new virtual environment, `npm run recompile` (12 s), `npm run build` (131.4 MB). The
+rebuilt `rck1.wasm` has the same SHA-256 as the development build (`51b04a95…56781c0`) and `v/1.1.0/`
+is identical file for file to the staged release. Served by the clone's own `tools/serve.mjs` on
+`http://127.0.0.1:8396/`, a different origin from every other check, in a clean profile:
+`tools/check-play.mjs` 16/16 (GM01 to its end with sound, settings kept after relaunch). The copy
+needs neither the maintainer's site nor the CD image. Repeated from the public GitHub tag at release
+time (release notes).
 
 ## Differences from the original
 
@@ -134,7 +179,8 @@ Pending.
 - GM02–GM05 played to their end in a browser (opened, one question answered, left).
 - Every level of difficulty (`#PLAYER_LEVEL` 1 is the default and the one played) and the menu's
   options screen beyond loading.
-- A physical phone or tablet (Android was checked in the emulator).
+- A physical phone or tablet (Android was checked in the emulator; the iOS/iPadOS Safari engine
+  only as Playwright WebKit on Linux).
 - Controller vibration: nothing to compare. The game was published for Windows PC only (no
   console version), and the projector and its three Xtras import no joystick, DirectInput or
   force-feedback function (the 485 imported functions in `public/game/rck1.meta.json`: ADVAPI32,
