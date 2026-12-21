@@ -154,9 +154,11 @@ handler index `0x535d72` (0-based in the script's `.ls` handler list), state `0x
 - Inside the distrobox, `wine` drops the caller's environment: run Wine through
   `distrobox-host-exec env -i … WINEPREFIX=…` as `tools/check-wine.sh` does, never with a bare
   `WINEPREFIX=… wine`.
-- electron-builder looks for `wine` (for signing) during `--win` builds even with nothing to sign,
-  and in the distrobox that starts a wineserver on Rick's `~/.wine`. `deploy/package-release.sh`
-  hides Wine behind a dummy; do the same for a hand-run `npm run desktop:win`.
+- electron-builder `--win` on Linux runs the NSIS installer once under `wine` to make the
+  uninstaller, with no WINEPREFIX, and in the distrobox the `wine` wrapper then uses Rick's
+  `~/.wine`. Put `deploy/build-bin` first in PATH (its `wine` uses
+  `~/.cache/redcat-supermarkt/build-wineprefix`); `deploy/package-release.sh` does, and stops if
+  `~/.wine` changes. Don't hide Wine instead: the installer would lose its uninstaller.
 - AppImages need FUSE, which the distrobox lacks: check the content (`--appimage-extract`) with
   `tools/check-desktop.mjs`, and start the file itself on the host (`distrobox-host-exec`).
 - GitLab pushes over HTTPS sometimes stall without output: run with `--progress`, retry.
