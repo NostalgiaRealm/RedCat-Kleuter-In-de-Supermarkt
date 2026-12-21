@@ -12,7 +12,7 @@
 import { createGame } from '../host/runtime.js';
 import { RangeReader } from '../host/vfs.js';
 
-const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10 };
+const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10, FILM: 11, TAP: 12 };
 const RING = 256, REC = 6;
 let ctrl, ring, pixels, palette;
 let t0 = 0, pausedTotal = 0, skipped = 0, skipping = false, gameRef = null;
@@ -21,16 +21,41 @@ const post = (msg, transfer) => self.postMessage(msg, transfer || []);
 const log = (s) => post({ t: 'log', s });
 
 const now = () => performance.now() - t0 - pausedTotal + skipped;
-/** A spoken line (AUDIO\VOICE) is playing: what the page's skip button skips. */
-const talking = () => {
+/** The spoken lines (AUDIO\VOICE) playing now: what the page's skip inputs skip. */
+const voiceLines = () => {
   const ds = gameRef && gameRef.host.dsound;
-  if (!ds) return false;
-  for (const b of ds.buffers) if (b.playing && !b.loop && /\\VOICE\\/i.test(b.file || '') && (ds.position(b), b.playing)) return true;
-  return false;
+  const out = [];
+  if (!ds) return out;
+  for (const b of ds.buffers) if (b.playing && !b.loop && /\\VOICE\\/i.test(b.file || '') && (ds.position(b), b.playing)) out.push(b);
+  return out;
+};
+const talking = () => voiceLines().length > 0;
+// The movie the projector has open (MAIN, INTRO, MENU, GM01…): the last .DXR it opened. The logo
+// film (MAIN, MCI) and the intro (INTRO) end on a mouse press anywhere (MAIN `Video Frame`, INTRO
+// behaviour 122: `the mouseDown` in `idle`); the page's skip keys press the mouse there (CTRL.FILM).
+let movie = '';
+// A tap or click on the game during a spoken line (CTRL.TAP, main.js): the game gets it as always;
+// when it did nothing with it (the same line still plays 250 ms of game time after the release, no
+// new line started) the line is skipped. A tap that chose something (a shelf item stops RedCat's
+// line and starts another, the back arrow deletes it) is the game's alone. 1 = pressed, 2 = released.
+const TAP_MS = 250;
+let tapArm = null;
+const checkTap = () => {
+  const tap = Atomics.load(ctrl, CTRL.TAP);
+  if (!tapArm) return;
+  if (tap === 0) { tapArm = null; return; }
+  if (tap === 2 && tapArm.at === Infinity) { tapArm.at = now() + TAP_MS; tapArm.upTo = Atomics.load(ctrl, CTRL.IN_WRITE); }
+  if (now() < tapArm.at || ((Atomics.load(ctrl, CTRL.IN_READ) - tapArm.upTo) | 0) < 0) return;
+  const lines = voiceLines();
+  if (lines.length && lines.every((b) => tapArm.lines.includes(b))) Atomics.store(ctrl, CTRL.SKIP, 1);
+  tapArm = null;
+  Atomics.store(ctrl, CTRL.TAP, 0);
 };
 /** Starts or ends a skip; true while one runs (the game's waits then pass at once). */
 const skipState = () => {
   if (!gameRef) return false;
+  Atomics.store(ctrl, CTRL.FILM, gameRef.host.filmPlaying() || movie === 'INTRO' ? 1 : 0);
+  if (!skipping) checkTap();
   const want = Atomics.load(ctrl, CTRL.SKIP) !== 0;
   const talk = talking();
   Atomics.store(ctrl, CTRL.TALK, talk ? 1 : 0);
@@ -215,6 +240,8 @@ async function start(init) {
         let r = Atomics.load(ctrl, CTRL.IN_READ);
         const w = Atomics.load(ctrl, CTRL.IN_WRITE);
         if (r === w) return null;
+        // a tap during a spoken line: note the lines playing before the game sees the press
+        if (!tapArm && Atomics.load(ctrl, CTRL.TAP) === 1) tapArm = { lines: voiceLines(), at: Infinity, upTo: 0 };
         const out = [];
         while (r !== w) {
           const o = (r % RING) * REC;
@@ -268,8 +295,9 @@ async function start(init) {
     },
     beep: () => post({ t: 'beep' }),
     showHelp: (file) => post({ t: 'help', file }),
-    canPrint: () => true,
-    printPage: (s, name, n) => { const rgba = s.data.slice(); post({ t: 'print', w: s.w, h: s.h, rgba, name, n }, [rgba.buffer]); },
+    // The game has no Print command (no printFrom in its Lingo): no printer is offered.
+    canPrint: () => false,
+    printPage: () => {},
     showDialog: (spec) => post({ t: 'dialog', spec }),
     hideDialog: (hwnd) => post({ t: 'dialog', close: hwnd }),
     cursorChanged: (c, visible) => {
@@ -281,6 +309,7 @@ async function start(init) {
   };
   const game = await createGame({ wasm, meta, codeMap: new Uint8Array(codeMap), platform, files });
   gameRef = game;
+  game.host.onFileOpen = (p) => { const m = /([^\\]+)\.dxr$/i.exec(p); if (m && m[1].toUpperCase() !== movie) { movie = m[1].toUpperCase(); post({ t: 'movie', name: movie }); } };
   if (game.host.unbound.length) log('unbound imports: ' + game.host.unbound.join(' '));
   if (init.debug) { self.game = game; }
   post({ t: 'running' });

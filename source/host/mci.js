@@ -55,6 +55,9 @@ export function installMci(m, host) {
   const devices = new Map();
   let nextId = 1;
 
+  /** A film is playing (the logo film): the page's skip keys then press the mouse, the original's skip. */
+  host.filmPlaying = () => { for (const d of devices.values()) if (d.mode === MODE_PLAY) return true; return false; };
+
   const lengthMs = (d) => Math.round(d.frames * d.usPerFrame / 1000);
   /** The position now, in milliseconds from the start of the film. */
   const posMs = (d) => {

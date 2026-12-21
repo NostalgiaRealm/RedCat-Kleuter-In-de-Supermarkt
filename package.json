@@ -8,7 +8,7 @@
     "recompile": "~/.local/share/reverse-engineering/python-analysis/bin/python tools/recomp/build.py --out public/game",
     "build": "node tools/build.mjs",
     "build:link": "node tools/build.mjs --link",
-    "serve": "node tools/serve.mjs",
+    "serve": "node tools/serve.mjs --port 8093",
     "headless": "node tools/run-headless.mjs"
   }
 }

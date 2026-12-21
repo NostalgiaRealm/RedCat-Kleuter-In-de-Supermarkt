@@ -50,6 +50,8 @@ Use versioned URLs or equivalent and retain assets needed by old tabs. Preserve 
 
 [README.md](README.md) gives the edition hashes and prerequisites. [docs/request.txt](docs/request.txt) records the project requirements. [docs/validation.md](docs/validation.md) records observed behavior, mobile measurements and known limits. The coverage report and manifest in `original-game-decompiled/` index the recovered code and assets. The local `original/` directory holds preservation inputs, and `reference/` holds external projects used for comparison. Regenerate `public/game/`, `dist/`, `tools/out/` and release bundles from their sources.
 
+Reusable game-specific tools (projector extraction, Director movie reader, audio inventory, cross-references) are archived with a README, manifest and tested example in `/mnt/Storage/Cloud/YouTube/Games/RedCat Kleuter - In de Supermarkt (2000, PC)/Tools/` ([archiving rule](/home/rick/Documents/Work/Ports/preferences/archiving-tools.md)). Add any new game-specific script you write or adapt there too.
+
 ## Build, run and check a change
 
 From the project root, use Node.js 20+ and Python 3 with Capstone. Run the following for a local development build:
@@ -105,6 +107,11 @@ GM05 wrong-then-right answers to the end; prints `gm05:` lines, files opened and
 node tools/run-headless.mjs --seconds 420 --clicks "112000,175,120;152000,45,45;172000,297,119;212000,45,45" --stats 5 --quiet --trace files
 ```
 Menu ↔ activity cycles with memory stats (`--stats`). Shelf positions: GM05 175,120; GM01 297,119; GM04 440,119; GM02 234,222; GM03 416,256; back arrow 45,45.
+
+```bash
+node tools/check-skip.mjs [--browser chromium|firefox|webkit]
+```
+Skip inputs in the browser: E / pad button 2 on the logo film and intro, E, held E, pad 2 and a click on an empty spot during a line, a click on a shelf item during its rollover line staying the game's.
 
 ```bash
 node tools/measure.mjs --url http://localhost:8093/ --cycles 2 --seconds 10

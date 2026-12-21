@@ -783,6 +783,7 @@ export function installKernel32(m, host) {
     const path = full(m.cstr(pName));
     const h = openFile(path, access, disp);
     if (host.traceFiles) host.log('CreateFile ' + path + ' disp ' + disp + ' -> ' + (h === INVALID_HANDLE ? 'not found' : h));
+    if (h !== INVALID_HANDLE && host.onFileOpen) host.onFileOpen(path);
     return h;
   });
   const readAt = (f, buf, n) => {

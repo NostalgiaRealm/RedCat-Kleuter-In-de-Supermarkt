@@ -1119,12 +1119,12 @@ export function installGdi32(m, host) {
     const s = { kind: 'print', w, h, bpp: 32, stride: w * 4, data: new Uint8Array(w * h * 4).fill(255), topDown: true, colors: null, cver: 1 };
     return newDC(s, { printer: true });
   };
-  m.api(G + 'StartDocA', 2, (hdc, pDoc) => { const dc = DC(hdc); if (!dc) return -1; dc.docName = u32[(pDoc + 4) >> 2] ? m.cstr(u32[(pDoc + 4) >> 2]) : 'Maisy'; dc.pages = 0; return 1; });
+  m.api(G + 'StartDocA', 2, (hdc, pDoc) => { const dc = DC(hdc); if (!dc) return -1; dc.docName = u32[(pDoc + 4) >> 2] ? m.cstr(u32[(pDoc + 4) >> 2]) : 'RCK1'; dc.pages = 0; return 1; });
   m.api(G + 'StartPage', 1, (hdc) => { const dc = DC(hdc); if (!dc) return 0; if (dc.surface.kind === 'print') dc.surface.data.fill(255); return 1; });
   m.api(G + 'EndPage', 1, (hdc) => {
     const dc = DC(hdc);
     if (!dc) return 0;
-    if (dc.surface.kind === 'print') { dc.pages = (dc.pages || 0) + 1; host.printPage(dc.surface, dc.docName || 'Maisy', dc.pages); }
+    if (dc.surface.kind === 'print') { dc.pages = (dc.pages || 0) + 1; host.printPage(dc.surface, dc.docName || 'RCK1', dc.pages); }
     return 1;
   });
   m.api(G + 'EndDoc', 1, () => 1);

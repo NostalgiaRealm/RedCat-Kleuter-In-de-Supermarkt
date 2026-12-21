@@ -5,7 +5,7 @@
 import { createDsoundSink } from './dsound-sink.js';
 import { createVideoPlayer } from './video.js';
 
-const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10 };
+const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10, FILM: 11, TAP: 12 };
 const RING = 256, REC = 6;
 const SW = 640, SH = 480;
 const $ = (id) => document.getElementById(id);
@@ -139,9 +139,12 @@ canvas.addEventListener('pointerdown', (e) => {
   if (e.pointerType === 'touch' && ui.hover) { pushInput(1, p.x, p.y); activePointer = { id: e.pointerId, hover: true }; }
   else {
     if (activePointer) return;                         // one pressing pointer at a time
+    // during a spoken line the press may skip it when the game does nothing with it (worker.js)
+    const tap = talkShown && Atomics.load(ctrl, CTRL.TAP) === 0;
+    if (tap) Atomics.store(ctrl, CTRL.TAP, 1);
     pushInput(1, p.x, p.y);                            // position first: rollover and cursor logic see the pointer arrive
     pushInput(2, p.x, p.y, btn(e));
-    activePointer = { id: e.pointerId, button: btn(e) };
+    activePointer = { id: e.pointerId, button: btn(e), tap };
   }
   try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* not capturable */ }
 });
@@ -161,6 +164,7 @@ const release = (e, cancelled) => {
   if (!activePointer.hover) {
     if (cancelled) pushInput(6);                       // release without a click position
     else pushInput(3, p.x, p.y, activePointer.button); // also when released outside the scene: coordinates are clamped
+    if (activePointer.tap) Atomics.store(ctrl, CTRL.TAP, cancelled ? 0 : 2);
   }
   activePointer = null;
   try { canvas.releasePointerCapture(e.pointerId); } catch (err) { /* already released */ }
@@ -192,17 +196,19 @@ window.addEventListener('keydown', (e) => {
   if (e.code === 'F11' || e.code === 'F12' || (e.ctrlKey && ['KeyR', 'KeyL', 'KeyT', 'KeyW'].includes(e.code)) || e.metaKey) return;   // leave browser keys alone
   e.preventDefault();
   ensureAudio();
-  if (!e.repeat && ['Space', 'Enter', 'NumpadEnter', 'Escape'].includes(e.code) && requestSkip()) return;
+  if (skipKeysHeld.has(e.code)) return;               // held: one press skips once
+  if (!e.repeat && SKIP_KEYS.includes(e.code) && skipPress()) { skipKeysHeld.add(e.code); return; }
   pushInput(4, vkOf(e), charOf(e));
 });
 window.addEventListener('keyup', (e) => {
   if (!running || typing(e)) return;
+  if (skipKeysHeld.delete(e.code)) { skipRelease(); return; }   // the press was a skip: its release is too
   pushInput(5, vkOf(e));
 });
 
 // --- controller: a virtual pointer -----------------------------------------------------
 const vcursor = $('vcursor');
-const pad = { active: false, buttons: [], lastT: 0, fx: SW / 2, fy: SH / 2 };
+const pad = { active: false, buttons: [], skip: [], lastT: 0, fx: SW / 2, fy: SH / 2 };
 const hideVirtualCursor = () => { if (pad.active) { pad.active = false; vcursor.hidden = true; } };
 function placeVirtualCursor() {
   vcursor.hidden = false;
@@ -234,7 +240,8 @@ function pollGamepad(t) {
     if (now !== !!pad.buttons[k]) { pad.buttons[k] = now; if (now) down(); else up(); }
   };
   edge(0, () => { ensureAudio(); if (!pad.active) { pad.active = true; pad.fx = pointerPos.x; pad.fy = pointerPos.y; placeVirtualCursor(); } pushInput(1, pointerPos.x, pointerPos.y); pushInput(2, pointerPos.x, pointerPos.y, 0); }, () => pushInput(3, pointerPos.x, pointerPos.y, 0));
-  edge(1, () => pushInput(4, 0x20, 0x20), () => pushInput(5, 0x20));        // B: Space, the title's own skip key
+  // Square / Xbox X (standard button 2) skips a line or the logo film and intro; B (1) does the same.
+  for (const k of [1, 2]) edge(k, () => { ensureAudio(); pad.skip[k] = skipPress(); }, () => { if (pad.skip[k]) skipRelease(); pad.skip[k] = false; });
   edge(9, () => toggleSettings(), () => {});
 }
 
@@ -342,13 +349,31 @@ function onAudio(msg) {
   }
 }
 
-// --- skipping an explanation ------------------------------------------------------------
+// --- skipping a line or a film ----------------------------------------------------------
 // The logo film and the intro keep the original's own skip: a click or tap anywhere (MAIN
-// `Video Frame`, INTRO behaviour 122). A spoken explanation has none in the original; while one
-// plays the button "Overslaan" (or Space, Enter or Esc, which the game itself does not use) asks
-// the game thread to run its clock on until the line has ended (worker.js).
+// `Video Frame`, INTRO behaviour 122); E, Space, Enter, Esc and controller button 2 (Square, Xbox X)
+// or B press the mouse there, held as long as the key (CTRL.FILM, worker.js). A spoken line has no
+// skip in the original; while one plays the button "Overslaan", those keys and buttons ask the game
+// thread to run its clock on until the line has ended (worker.js), and a tap or click on the game
+// that the game itself does nothing with does the same (CTRL.TAP, worker.js). The game uses no keys.
+const SKIP_KEYS = ['KeyE', 'Space', 'Enter', 'NumpadEnter', 'Escape'];
+const skipKeysHeld = new Set();
+let filmPress = false;
+/** A skip key or button went down: true when it skipped (its release then belongs to it). */
+function skipPress() {
+  if (!running || paused) return false;
+  if (Atomics.load(ctrl, CTRL.FILM) === 1) {
+    if (!filmPress) { filmPress = true; pushInput(1, pointerPos.x, pointerPos.y); pushInput(2, pointerPos.x, pointerPos.y, 0); }
+    return true;
+  }
+  return requestSkip();
+}
+function skipRelease() {
+  if (filmPress && !skipKeysHeld.size && !pad.skip.some(Boolean)) { filmPress = false; pushInput(3, pointerPos.x, pointerPos.y, 0); }
+}
 const skipBtn = $('b-skip');
 let talkShown = false;
+let currentMovie = '';
 function updateSkip() {
   const talk = running && !paused && Atomics.load(ctrl, CTRL.TALK) === 1 && Atomics.load(ctrl, CTRL.SKIP) === 0;
   if (talk !== talkShown) { talkShown = talk; skipBtn.hidden = !talk; if (talk) placeSkip(); }
@@ -375,7 +400,7 @@ function requestSkip() {
 skipBtn.addEventListener('pointerdown', (e) => { e.preventDefault(); e.stopPropagation(); requestSkip(); });
 skipBtn.addEventListener('click', (e) => e.preventDefault());
 
-// --- pause, dialogs, printing, persistence -------------------------------------------------
+// --- pause, dialogs, persistence -------------------------------------------------
 function setPaused(p) {
   if (!running || paused === p) return;
   paused = p;
@@ -424,24 +449,6 @@ function showGameDialog(msg) {
   }
   $('dialog').hidden = false;
 }
-function printPage(msg) {
-  // The title printed a page (Gingerbread / Colouring "print" button): hand it to the browser's print dialog.
-  const cv = document.createElement('canvas');
-  cv.width = msg.w; cv.height = msg.h;
-  cv.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(msg.rgba.buffer, msg.rgba.byteOffset, msg.w * msg.h * 4), msg.w, msg.h), 0, 0);
-  cv.toBlob((blob) => {
-    const url = URL.createObjectURL(blob);
-    const frameEl = document.createElement('iframe');
-    frameEl.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
-    frameEl.srcdoc = `<!doctype html><title>${msg.name}</title><style>@page{margin:10mm}html,body{margin:0}img{width:100%;height:auto}</style><img src="${url}">`;
-    frameEl.onload = () => {
-      const img = frameEl.contentDocument.querySelector('img');
-      const go = () => { try { frameEl.contentWindow.focus(); frameEl.contentWindow.print(); } catch (e) { const a = document.createElement('a'); a.href = url; a.download = 'maisy-picture.png'; a.click(); } setTimeout(() => { frameEl.remove(); URL.revokeObjectURL(url); }, 60000); };
-      if (img.complete) go(); else img.onload = go;
-    };
-    document.body.appendChild(frameEl);
-  }, 'image/png');
-}
 const b64 = (bytes) => { let s = ''; for (let k = 0; k < bytes.length; k += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(k, k + 0x8000)); return btoa(s); };
 function savedFiles() {
   const out = [];
@@ -461,13 +468,13 @@ function onWorkerMessage(e) {
       applyCursor();
       break;
     case 'status': statusEl.textContent = msg.s; break;
+    case 'movie': currentMovie = msg.name; break;
     case 'log': if (params.has('log')) console.log('[game]', msg.s); gameLog.push(msg.s); if (gameLog.length > 400) gameLog.shift(); break;
     case 'running': running = true; $('start').hidden = true; canvas.focus({ preventScroll: true }); layout(); break;
     case 'settings': saveJson(LS.store, msg.entries); break;
     case 'persist': try { if (msg.data) localStorage.setItem(LS.file + msg.path, b64(msg.data)); else localStorage.removeItem(LS.file + msg.path); } catch (err) { console.warn('could not save', msg.path, err); } break;
     case 'messagebox': messageBox(msg); break;
     case 'dialog': showGameDialog(msg); break;
-    case 'print': printPage(msg); break;
     case 'help': showHelp(); break;
     case 'beep': break;
     case 'exit':
@@ -567,7 +574,7 @@ window.addEventListener('beforeunload', () => { if (worker) worker.terminate(); 
 
 // measurement hook for tools/measure.mjs: presentation-loop frame times over a window
 window.__perf = { start() { perf.samples = []; perf.draws = []; perf.frame0 = ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0; perf.idle0 = ctrl ? Atomics.load(ctrl, 30) : 0; perf.wall0 = ctrl ? Atomics.load(ctrl, 31) : 0; perf.t0 = performance.now(); perf.recording = true; }, stop() { perf.recording = false; return { frameTimes: perf.samples.slice(), drawMs: perf.draws.slice(), gamePresents: (ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0) - perf.frame0, gameThreadBusy: ctrl ? 1 - (Atomics.load(ctrl, 30) - perf.idle0) / Math.max(1, Atomics.load(ctrl, 31) - perf.wall0) : null, seconds: (performance.now() - perf.t0) / 1000 }; }, info: () => ({ canvas: [canvas.width, canvas.height], scene, dpr: window.devicePixelRatio, ui: { ...ui } }) };
-window.__game = { pushInput, requestSkip, memory: () => { if (!ctrl) return null; const r = (k) => Atomics.load(ctrl, 20 + k); return { heapInUseKB: r(0), heapTopKB: r(1), pagesKB: r(2), headroomKB: r(3), fileCacheKB: r(4), dsoundSamplesKB: r(5), dsoundBuffers: r(6), heapHighWaterKB: r(7), wasmMemoryKB: r(8), pageAudio: sink ? sink.stats() : null, pageVideo: video ? video.stats() : null }; }, log: gameLog, sinkState: () => (sink ? sink.state() : []), state: () => ({ running, paused, talk: ctrl ? Atomics.load(ctrl, CTRL.TALK) : 0, skip: ctrl ? Atomics.load(ctrl, CTRL.SKIP) : 0, frame: ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0, audio: { ...audioStats, context: actx ? actx.state : 'none', time: actx ? actx.currentTime : 0 } }) };
+window.__game = { pushInput, requestSkip, memory: () => { if (!ctrl) return null; const r = (k) => Atomics.load(ctrl, 20 + k); return { heapInUseKB: r(0), heapTopKB: r(1), pagesKB: r(2), headroomKB: r(3), fileCacheKB: r(4), dsoundSamplesKB: r(5), dsoundBuffers: r(6), heapHighWaterKB: r(7), wasmMemoryKB: r(8), pageAudio: sink ? sink.stats() : null, pageVideo: video ? video.stats() : null }; }, log: gameLog, sinkState: () => (sink ? sink.state() : []), state: () => ({ running, paused, talk: ctrl ? Atomics.load(ctrl, CTRL.TALK) : 0, film: ctrl ? Atomics.load(ctrl, CTRL.FILM) : 0, movie: currentMovie, tap: ctrl ? Atomics.load(ctrl, CTRL.TAP) : 0, skip: ctrl ? Atomics.load(ctrl, CTRL.SKIP) : 0, frame: ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0, audio: { ...audioStats, context: actx ? actx.state : 'none', time: actx ? actx.currentTime : 0 } }) };
 
 syncControls();
 layout();
