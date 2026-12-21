@@ -21,11 +21,15 @@ mkdir -p "$out"
 npm run -s recompile >/dev/null
 node tools/build.mjs
 (cd dist && zip -qrX "../$out/$name-web.zip" .)
+# electron-builder looks for Wine (for signing on Linux) even with nothing to sign; a container's
+# `wine` wrapper would then start Rick's default ~/.wine. Hide it: nothing here needs Wine.
+nowine=$(mktemp -d); printf '#!/bin/sh\nexit 127\n' > "$nowine/wine"; chmod +x "$nowine/wine"; cp "$nowine/wine" "$nowine/wine64"
+export PATH="$nowine:$PATH"
 npx electron-builder --linux --x64 --publish never
 npx electron-builder --win --x64 --publish never
 # electron-builder refuses macOS output under a path with parentheses (this checkout's): build in a
 # temporary folder, then zip with the framework's symbolic links kept (tools/zip-mac.mjs)
-mac=$(mktemp -d); trap 'rm -rf "$mac"' EXIT
+mac=$(mktemp -d); trap 'rm -rf "$mac" "$nowine"' EXIT
 npx electron-builder --mac --publish never -c.directories.output="$mac"
 node tools/zip-mac.mjs "$mac"
 cp release/"$name"-win-x64.exe release/"$name"-win-x64.zip release/"$name"-linux-x86_64.AppImage release/"$name"-linux-x64.tar.gz "$out/"

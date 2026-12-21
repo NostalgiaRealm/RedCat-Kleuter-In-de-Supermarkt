@@ -114,6 +114,23 @@ render scale 100 %. The logo and intro are skipped by taps, the menu's spoken li
 - Requirement ≥ 30 FPS: met in this setting (60). Headless Chromium caps at 60; the worst page
   draw (7.5 ms) leaves more than half of a 16.7 ms frame free.
 
+**1.1.0, GM01 (Gatenkaas, the busiest scene: twelve animated cheeses)** (2026-12-21, same profile
+and throttle, `tools/measure.mjs --activity GM01`, in a window kept free of other heavy work, host
+load 1.6–2.3):
+
+| Scene | Sample | FPS | Frame time p95 / max | Page draw mean / p95 / max (draws) | Game presents/s | Game thread busy |
+|---|---|---:|---|---|---:|---:|
+| Logo film | 3.0 s | 60.2 | 16.67 / 16.67 ms | 1.68 / 6.41 / 7.30 ms (181) | — | 0.9 % |
+| GM01 after the explanation | 20.0 s | 60.0 | 16.67 / 16.67 ms | 0.64 / 1.81 / 2.20 ms (42) | 2.1 | 1.4 % |
+| GM05 (comparison, same run conditions) | 20.0 s | 60.0 | 16.67 / 16.67 ms | p95 1.72 ms | — | — |
+
+After resizing to 1180×820 during play, two tapped cheeses were answered by the game (GM01), and a
+tapped letter (GM05). Heap headroom (Wasm memory 80 MB) is lowest in GM01: 34.4 MB free (C heap in
+use 4.5 MB, high-water 8.7 MB, 50 DirectSound buffers, 5.9 MB decoded sound on the page), against
+37.3 MB in GM05 and 42.9 MB during the film. Three menu → GM01 → menu cycles return to the same menu
+figures every time (heap in use 2.31 MB, 4 sound buffers, 2.8 MB decoded sound); only the file-piece
+cache grows (10.8 → 16.3 MB, budget 24 MB).
+
 **Memory in the browser** (`__game.memory()`; game figures from the game thread, page figures
 from the page):
 

@@ -18,8 +18,15 @@ let browser;
 for (let i = 0; i < 90 && !browser; i++) { try { browser = await chromium.connectOverCDP(`http://127.0.0.1:${port}`); } catch { await sleep(1000); } }
 if (!browser) { console.log('wine-play: no CDP connection'); process.exit(1); }
 let page;
-for (let i = 0; i < 60 && !page; i++) { page = browser.contexts().flatMap((c) => c.pages()).find((p) => p.url().startsWith('rck1://')); if (!page) await sleep(1000); }
-if (!page) { console.log('wine-play: no game page'); process.exit(1); }
+// the window can come up after the debugging port does (slow under Wine): look again, and
+// reconnect now and then so pages made after the first connection are seen
+let seen = [];
+for (let i = 0; i < 150 && !page; i++) {
+  seen = browser.contexts().flatMap((c) => c.pages()).map((p) => p.url());
+  page = browser.contexts().flatMap((c) => c.pages()).find((p) => p.url().startsWith('rck1://'));
+  if (!page) { await sleep(1000); if (i % 20 === 19) { await browser.close().catch(() => {}); browser = await chromium.connectOverCDP(`http://127.0.0.1:${port}`).catch(() => browser); } }
+}
+if (!page) { console.log('wine-play: no game page; pages seen:', JSON.stringify(seen)); process.exit(1); }
 await page.waitForFunction(() => !document.getElementById('play').disabled, null, { timeout: 120000 });
 const store = () => page.evaluate(() => ({ isolated: self.crossOriginIsolated, release: [...document.scripts].map((s) => s.getAttribute('src')).find((s) => /main\.js$/.test(s || '')), ui: localStorage.getItem('rck1.ui') }));
 if (mode === 'verify') {

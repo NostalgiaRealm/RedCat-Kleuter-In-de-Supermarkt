@@ -37,6 +37,12 @@ Build: the working tree of 2026-12-21 (`node tools/build.mjs --link`), served by
 | Request limits: `tools/check-rate-limit.mjs` | Chromium, local limiting proxy | see [Request limits](#request-limits) | all five runs pass | pass | `tools/out/rate-limit/*.json` |
 | GM05 to GOVER_01, Node runner | `run-headless.mjs --gm05-answer`, virtual time 320 s | wrong then right answers to the end | 18 words asked and answered, `GOVER_01` at 308.8 s; 287 RedCat words silent as on the disc | pass | `tools/out/shot-final.png` |
 | Android Chrome: `tools/check-android.mjs` | emulator `RedCat_Phone` (Android 15, Google APIs Play Store image, 1080×2400, DPR 2.625), Chrome 124; a real screen tap (`adb input tap`) on Play, CDP touch for the rest | touch reaches the page as touch; taps skip the logo and intro one at a time; toolbar buttons ≥ 44×44 CSS px and Overslaan clear of them in both orientations; GM05 speaks; a tapped letter tile is answered by the game before and after rotating during play; back arrow; volume kept after reload | 13/13 after the toolbar fix (first run: buttons 36×36 in portrait, squeezed to 36×26 in landscape) | pass | `tools/out/android/` |
+| Desktop, Linux tar.gz: `tools/check-desktop.mjs` | the released `-linux-x64.tar.gz` unpacked, fresh profile (Electron 44.9.2) | isolated `rck1://game/` page of v1.1.0; Play; logo and intro skipped by a click each; the menu speaks; GM05 opens and speaks with sound decoded; no request outside the app; the profile survives a relaunch | menu 00RCUL01, GM05 05RCUL01, 5.4 MB of sound decoded, no outside requests, profile kept | pass | `tools/out/desktop-tar/` |
+| Desktop, Linux AppImage | its content (`--appimage-extract`) through the same check; the AppImage file itself started on the host on its own X display | same; the AppImage opens its start screen | same as above; the AppImage started (start screen after 30 s; this container lacks FUSE, so it was started on the host) | pass | `tools/out/desktop-appimage/` |
+| Desktop, Windows installer: `tools/check-wine.sh` | Wine 11.23 Staging, fresh prefix, own Xvfb display, sound drivers off; the released `-win-x64.exe` installed silently (`/S`, per user) | installs; first window drawn without input; Play, logo and intro skipped with E, GM05 from the shelf with sound decoded; a settings change kept after closing and relaunching | installed in 20 s; GM05 reached with 5.4 MB of sound decoded; volume 70 % kept; Rick's `~/.wine` untouched | pass | `tools/out/wine/setup-*` |
+| Desktop, Windows portable zip | same, another fresh prefix | same | same; the first run's CDP attach gave up after 60 s before the window was there (test timing, now 150 s with reconnects) | pass | `tools/out/wine/zip-*` |
+| Desktop, macOS zips | built (x64, arm64, unsigned) | — | not launched: no macOS machine | not tested | |
+| Slow phone CPU, heap headroom: `tools/measure.mjs --activity GM01` | headless Chromium, 800×360, DPR 2, touch, 8× CPU throttle | ≥ 30 FPS in the busiest scene; headroom left at the heaviest point; no growth over menu cycles | 60 FPS (draw p95 1.8 ms); lowest headroom 34.4 MB of 80 MB in GM01; same menu figures after each of three cycles | pass | [validation.md](validation.md#browser-headless-chromium-phone-profile) |
 | Website upgrade from 1.0.1 | Chromium, persistent profiles, local staging | see [below](#website-upgrade-from-101) | 25/25 | pass | `tools/out/upgrade/report.txt` |
 
 ## Bugs found and fixed in 1.1.0
@@ -171,6 +177,7 @@ time (release notes).
 | Mouse cursor | the game's own cursors | the same cursors, scaled; on touch a "hover by touch" mode (☝) | none | |
 | Loading | from the CD and the installed folder | byte ranges over HTTP, cached up to 24 MB; on a busy host the game waits and says so | a first visit downloads about 14 MB before the menu | |
 | Updates | — | each release in its own `v/<version>/` folder; open tabs keep theirs | none | |
+| Symbols under Wine | — | ⏭ and the toolbar's symbols show as boxes under Wine with a fresh prefix (no font with those characters); Windows 10/11 have them in Segoe UI Symbol | Wine only | Wine's fonts |
 | Second dump | — | a 2012 MagicISO rebuild (`Redcat Kleuter supermarkt.iso`) has the same 4,034 files, byte for byte; not a different edition | none | [original-game-decompiled/README.md](../original-game-decompiled/README.md) |
 
 ## Not tested
@@ -179,6 +186,8 @@ time (release notes).
 - GM02–GM05 played to their end in a browser (opened, one question answered, left).
 - Every level of difficulty (`#PLAYER_LEVEL` 1 is the default and the one played) and the menu's
   options screen beyond loading.
+- The desktop packages on native Windows and on macOS (Windows only under Wine; the macOS zips
+  were built, not launched).
 - A physical phone or tablet (Android was checked in the emulator; the iOS/iPadOS Safari engine
   only as Playwright WebKit on Linux).
 - Controller vibration: nothing to compare. The game was published for Windows PC only (no
