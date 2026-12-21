@@ -18,6 +18,12 @@
 //   validators: GM05.dxr touched (same bytes, new ETag and Last-Modified), the returning profile
 //              plays GM05 again
 // The game keeps no progress (as the original); what must survive is rck1.ui (display and sound).
+//
+//   node tools/check-upgrade.mjs --live https://games.nostalgiarealm.com/redcatsupermarkt/
+//     the same paths across the real switch: the live site must still serve the previous release;
+//     the switch is deploy/deploy-site.sh to the live server (SSH). Requests are recorded in the
+//     browsers (page and worker); there is no validator step, and the server is not touched apart
+//     from the deploy itself.
 import { execFileSync, spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -28,17 +34,18 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const require = createRequire(path.join(process.env.PLAYWRIGHT_DIR || path.resolve(ROOT, '../A2 Racer 4/node_modules'), 'x.js'));
 const playwright = require('playwright');
 const opt = (n, d) => { const k = process.argv.indexOf('--' + n); return k < 0 ? d : process.argv[k + 1]; };
+const LIVE = opt('live', '');
 const OLD = path.resolve(opt('old', ''));
 const engine = opt('browser', 'chromium');
 const OUT = path.resolve(opt('out', path.join(ROOT, 'tools/out/upgrade')));
 const port = Number(opt('port', 8480));
-if (!fs.existsSync(path.join(OLD, 'index.html'))) { console.error('--old DIR: the previous release (as on the server) is required'); process.exit(2); }
+if (!LIVE && !fs.existsSync(path.join(OLD, 'index.html'))) { console.error('--old DIR: the previous release (as on the server) is required'); process.exit(2); }
 const VERSION = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8')).version;
 fs.rmSync(OUT, { recursive: true, force: true });
 const SITE = path.join(OUT, 'staging/redcatsupermarkt');
 fs.mkdirSync(SITE, { recursive: true });
 const LOG = path.join(OUT, 'requests.jsonl');
-const URL0 = `http://localhost:${port}/redcatsupermarkt/`;
+const URL0 = LIVE || `http://localhost:${port}/redcatsupermarkt/`;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const report = [];
 const fails = [];
@@ -46,11 +53,21 @@ const say = (...a) => { const l = a.join(' '); console.log(l); report.push(l); }
 const check = (ok, what) => { say(ok ? '  ok  ' : '  FAIL', what); if (!ok) fails.push(what); };
 
 // the old release as the server has it: regular files with the server's time stamps
-execFileSync('cp', ['-a', '--reflink=auto', OLD + '/.', SITE]);
-const server = spawn(process.execPath, [path.join(ROOT, 'tools/serve.mjs'), '--port', String(port), '--root', path.join(OUT, 'staging'), '--log', LOG], { stdio: 'ignore' });
+let server = { kill() {} };
+if (!LIVE) execFileSync('cp', ['-a', '--reflink=auto', OLD + '/.', SITE]);
+if (!LIVE) server = spawn(process.execPath, [path.join(ROOT, 'tools/serve.mjs'), '--port', String(port), '--root', path.join(OUT, 'staging'), '--log', LOG], { stdio: 'ignore' });
 await sleep(800);
 
-const reqs = () => (fs.existsSync(LOG) ? fs.readFileSync(LOG, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []);
+// live: the requests as the browsers saw them, in the server log's form
+const liveLog = [];
+const record = (ctx) => ctx.on('requestfinished', async (rq) => {
+  try {
+    const u = new URL(rq.url()); if (!u.href.startsWith(URL0)) return;
+    const rs = await rq.response(); const sz = await rq.sizes().catch(() => ({ responseBodySize: 0 }));
+    liveLog.push({ t: Date.now(), path: u.pathname, range: rq.headers().range || null, status: rs ? rs.status() : 0, bytes: sz.responseBodySize, ifRange: rq.headers()['if-range'] || null, contentRange: rs ? rs.headers()['content-range'] || null : null });
+  } catch { /* closed */ }
+});
+const reqs = () => LIVE ? liveLog : (fs.existsSync(LOG) ? fs.readFileSync(LOG, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []);
 let mark = 0;
 const phaseRequests = () => { const r = reqs(); const out = r.slice(mark); mark = r.length; return out; };
 const rel = (p) => decodeURIComponent(p.replace(/\?.*/, '').replace(/^\/redcatsupermarkt\//, ''));
@@ -64,7 +81,7 @@ const rangeErrors = (rs) => rs.filter((r) => r.status === 206).filter((r) => { c
 
 const ctxOpts = { viewport: { width: 1024, height: 768 } };
 const launchArgs = engine === 'chromium' ? { args: ['--autoplay-policy=no-user-gesture-required'] } : engine === 'firefox' ? { firefoxUserPrefs: { 'media.autoplay.default': 0 } } : {};
-const open = (name) => playwright[engine].launchPersistentContext(path.join(OUT, 'profile-' + name), { headless: true, ...launchArgs, ...ctxOpts });
+const open = async (name) => { const ctx = await playwright[engine].launchPersistentContext(path.join(OUT, 'profile-' + name), { headless: true, ...launchArgs, ...ctxOpts }); if (LIVE) record(ctx); return ctx; };
 async function page(ctx) {
   const p = ctx.pages()[0] || await ctx.newPage();
   p.on('pageerror', (e) => { say('  [pageerror]', e.message); fails.push('page error: ' + e.message); });
@@ -130,7 +147,7 @@ const back = async (p) => { await skipLines(p, 2); await click(p, 45, 45); await
 const shot = (p, n) => p.screenshot({ path: path.join(OUT, n + '.png') });
 
 // ---------------------------------------------------------------- before the switch
-say(`== ${engine}: old build on staging ${URL0}`);
+say(`== ${engine}: old build on ${LIVE ? 'the live site' : 'staging'} ${URL0}`);
 const ctxA = await open('returning');
 let pA = await page(ctxA);
 await startGame(pA);
@@ -153,16 +170,24 @@ await shot(pB, 'B1-old-menu');
 say('    open tab requests before switch:\n      ' + summarize(phaseRequests()));
 
 // ---------------------------------------------------------------- the switch
-const sample = ['disc/RCKSETUP/LOCAL/GM05.dxr', 'disc/RCKSETUP/LOCAL/MAIN.dxr'].map((f) => path.join(SITE, f));
-const mtimes0 = sample.map((f) => fs.statSync(f).mtimeMs);
-say('== switch: deploy/deploy-site.sh into the staging folder');
-const dep = execFileSync('bash', [path.join(ROOT, 'deploy/deploy-site.sh')], { encoding: 'utf8', env: { ...process.env, REDCAT_DEPLOY_LOCAL: SITE } });
+const SAMPLE = ['disc/RCKSETUP/LOCAL/GM05.dxr', 'disc/RCKSETUP/LOCAL/MAIN.dxr'];
+const validators = async () => Promise.all(SAMPLE.map(async (f) => {
+  if (!LIVE) { const st = fs.statSync(path.join(SITE, f)); return String(st.mtimeMs); }
+  const h = (await fetch(URL0 + f, { method: 'HEAD' })).headers; return h.get('etag') + ' ' + h.get('last-modified');
+}));
+const v0 = await validators();
+say(`== switch: deploy/deploy-site.sh to ${LIVE ? 'the live server' : 'the staging folder'}`);
+const dep = execFileSync('bash', [path.join(ROOT, 'deploy/deploy-site.sh')], { encoding: 'utf8', env: LIVE ? process.env : { ...process.env, REDCAT_DEPLOY_LOCAL: SITE } });
 fs.writeFileSync(path.join(OUT, 'deploy.log'), dep);
-const kept = ['src/web/main.js', 'src/web/worker.js', 'game/rck1.wasm', 'game/files.json'].filter((f) => fs.existsSync(path.join(SITE, f)));
+const OLDFILES = ['src/web/main.js', 'src/web/worker.js', 'game/rck1.wasm', 'game/files.json'];
+const there = async (f) => LIVE ? (await fetch(URL0 + f, { method: 'HEAD' })).ok : fs.existsSync(path.join(SITE, f));
+const kept = []; for (const f of OLDFILES) if (await there(f)) kept.push(f);
 say('    deployed', VERSION, '; kept for old tabs:', kept.join(', '));
 check(kept.length === 4, 'switch: the old build\'s code and module are kept for open tabs');
-check(fs.existsSync(path.join(SITE, 'v', VERSION, 'game/rck1.wasm')), `switch: v/${VERSION}/ is on the staging site`);
-check(sample.every((f, i) => fs.statSync(f).mtimeMs === mtimes0[i]), 'switch: unchanged disc files keep their time stamps (same ETag and Last-Modified)');
+check(await there(`v/${VERSION}/game/rck1.wasm`), `switch: v/${VERSION}/ is on the site`);
+const v1 = await validators();
+say('    disc validators before/after:', JSON.stringify(v0), JSON.stringify(v1));
+check(v1.every((x, i) => x === v0[i]), 'switch: unchanged disc files keep their ETag and Last-Modified');
 
 // ---------------------------------------------------------------- open tab continues on the old code
 r = await activity(pB, 297, 119, 'GM01 line (old tab)');
@@ -226,6 +251,7 @@ check(c1.release === VERSION && r.ok, `control: clean profile on release ${c1.re
 await ctxC.close();
 say('    control requests:\n      ' + summarize(phaseRequests()));
 
+if (!LIVE) {
 // ---------------------------------------------------------------- changed validators, same bytes
 const big = path.join(SITE, 'disc/RCKSETUP/LOCAL/GM05.dxr');
 const t = new Date(Date.now() - 3600e3);
@@ -245,7 +271,8 @@ for (const x of gm05) say('     ', JSON.stringify(x));
 check(gm05.every((x) => x.status === 304 || (x.status === 206 && x.range) || (x.status === 200 && x.bytes === fs.statSync(big).size)), 'validators: GM05.dxr answered with 304, an exact 206 or one whole 200 of the right size');
 check(rangeErrors(rs).length === 0, 'validators: every 206 carries exactly the asked range');
 
+}
 server.kill();
 fs.writeFileSync(path.join(OUT, 'report.txt'), report.join('\n') + '\n');
-say(fails.length ? `${fails.length} check(s) FAILED` : 'all upgrade checks passed', `(local staging, ${engine}; evidence in ${OUT})`);
+say(fails.length ? `${fails.length} check(s) FAILED` : 'all upgrade checks passed', `(${LIVE ? 'live ' + LIVE : 'local staging'}, ${engine}; evidence in ${OUT})`);
 process.exit(fails.length ? 1 : 0);
