@@ -1,6 +1,6 @@
 # RedCat Kleuter – In de Supermarkt (Davilex, 2000) in the browser
 
-**Tested (1.1.0):** Gatenkaas (GM01) played from the shelf menu to its automatic return, with mistakes, repeated mistakes, the hint, pause, a repeat and relaunch, in Chromium, Firefox, WebKit and as a touch phone; GM05 played to its end in the Node runner; GM02–GM05 opened with one question answered each; request limits, Android Chrome and the desktop packages (Linux, Windows under Wine). Not every activity, level and answer path was played through. Details: [testing record](docs/functional-parity.md).
+**Tested (1.1.0):** Gatenkaas (GM01) played from the shelf menu to its automatic return, with mistakes, repeated mistakes, the hint, pause, a repeat and relaunch, in Chromium, Firefox, WebKit and as a touch phone; GM05 played to its end in the Node runner; GM02–GM05 opened with one question answered each; the website upgrade from 1.0.1 and request limits (local staging), Android Chrome (emulator) and the desktop packages (Linux, Windows under Wine). Not every activity, level and answer path was played through. Details: [testing record](docs/functional-parity.md).
 
 The Dutch PC CD-ROM for children of 3 to 6: RedCat, Bulldog and Max in the supermarket with five
 activities (Gatenkaas, Flessenpret, Kassakraken, Snoeptroep, Welke letter ontbreekt). The original
@@ -87,7 +87,9 @@ npm run desktop:mac
 ```
 
 The Windows packages build on Linux (no Wine needed); the macOS zip is unsigned (right-click,
-Open). `npm run desktop` runs the wrapper from the checkout. Checks:
+Open). electron-builder refuses macOS output under a path with parentheses; from such a checkout
+build into another folder:
+`npm run desktop:prepare && npx electron-builder --mac --publish never -c.directories.output=/tmp/rck-mac && node tools/zip-mac.mjs /tmp/rck-mac`. `npm run desktop` runs the wrapper from the checkout. Checks:
 `node tools/check-desktop.mjs release` and `tools/check-wine.sh release tools/out/wine`.
 
 Without a browser, the Node runner plays the projector on virtual time and saves screenshots:

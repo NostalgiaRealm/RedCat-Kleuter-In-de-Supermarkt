@@ -10,7 +10,9 @@ for another:
   the built site in a browser with a phone profile; frame times, memory, touch input, resize.
 - **Live site** (`tools/site-check.mjs`, `tools/measure.mjs --url https://…`): the public address.
 
-No real phone, tablet, Firefox or Safari was used.
+Since 1.1.0 the play-throughs and smoke checks in Firefox, WebKit, Android Chrome (emulator) and the
+desktop packages are recorded in [functional-parity.md](functional-parity.md); this file keeps the
+measurements. No real phone or tablet was used.
 
 ## Build
 
@@ -178,10 +180,12 @@ lowered from 192 MB to 80 MB after these numbers.
 
 ## Not checked
 
-- A real phone or tablet, Firefox, Safari. The FPS numbers are from headless Chromium with
+- A real phone or tablet, or Safari on Apple hardware (WebKit was run through Playwright on Linux).
+  The FPS numbers are from headless Chromium with
   software rendering on a desktop CPU; DevTools' CPU throttle applies to the page's main thread,
   and whether it slows the game's worker thread was not established.
-- Hand play of GM01–GM04 to the end (they were opened and left via the back arrow only).
+- GM02–GM04 played to the end (opened with one question answered each; GM01 is played through by
+  `tools/check-play.mjs`).
 - The retail program itself on Windows (behaviour is taken from its code and from the recompiled
   code's runs).
 - The options screen of the menu (`MENU`'s options/stop dialogs) beyond loading.
