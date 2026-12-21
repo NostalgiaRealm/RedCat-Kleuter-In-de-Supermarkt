@@ -148,8 +148,27 @@ returning players' cached pieces would have been fetched again. The build now ke
 CD's time stamps, and the deploy copies the disc folder by content without time stamps
 (`rsync -r --checksum`), so files already on the server keep theirs.
 
-Live switch: verified at release time with a returning profile and an open tab prepared on the
-live 1.0.1 (see the release notes).
+### Live switch (2026-12-21, deployed 17:06 CET)
+
+`tools/check-upgrade.mjs --live https://games.nostalgiarealm.com/redcatsupermarkt/` (Chromium):
+the returning profile and the open tab were prepared on the live 1.0.1, then `deploy/deploy-site.sh`
+switched the server to 1.1.0 (its site-check: 2,552 checks passed), then the paths went on.
+
+| Path | Result |
+|---|---|
+| Returning profile | 1.0.1: GM05 with sound, volume 70 % stored; browser closed; after the switch the reopened page is 1.1.0, volume 70 % kept, GM05 (cached by 1.0.1) and GM02 (never opened, 02RCUL01 heard) run with sound; 61 disc requests, all `206`, no whole download |
+| Open tab | left in the 1.0.1 menu through the switch: GM01 (never opened) runs on the old code with sound, no failed request, no file of the new release; back to the menu; reloaded: 1.1.0, GM03 with sound, no file of the old release |
+| Control | clean profile on 1.1.0: GM05 with sound |
+| Switch | the old `src/` and `game/` kept; `v/1.1.0/` added; `GM05.dxr` and `MAIN.dxr` keep their ETag and Last-Modified (`"6b1eb3d6-bb684"`, 13 Dec 2026 15:03:50 GMT) |
+
+19 of 21 checks passed at once. The two failures were in the test: in live mode the requests are
+recorded in the browser, whose size figure for a range answer is the transfer size including the
+response headers (262,904 for a 262,144-byte piece; about 413 for a revalidated cached one), so the
+check "body no larger than the asked range" failed on every piece. Checked again, outside that
+run: every `206` carries a `Content-Range` that is exactly the asked range (12 pieces on a first
+and a cached second visit in Chromium; 30 disc files with `If-Range` from Node, body lengths
+counted: 30 exact). The live check now compares `Content-Range` with `Range`. The switch itself
+cannot be repeated for 1.1.0; the next release's run uses the fixed check.
 
 ## Your own copy
 
@@ -162,6 +181,13 @@ is identical file for file to the staged release. Served by the clone's own `too
 `tools/check-play.mjs` 16/16 (GM01 to its end with sound, settings kept after relaunch). The copy
 needs neither the maintainer's site nor the CD image. Repeated from the public GitHub tag at release
 time (release notes).
+
+**From the public tag (2026-12-21):** a fresh `git clone --branch v1.1.0` from GitHub (commit
+`cc6d609c`, the same as GitLab's `v1.1.0`), `npm ci`, Capstone 5.0.7 from PyPI, `npm run recompile`,
+`npm run build`: `dist/` identical file for file to the released web build (and so to the files
+now served live). A personal Linux desktop app built from that clone (`npx electron-builder --linux
+dir`, nothing signed, no credentials) passes `tools/check-desktop.mjs` (GM05 with sound, no network
+request, profile kept).
 
 ## Differences from the original
 

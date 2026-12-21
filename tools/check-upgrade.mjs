@@ -64,7 +64,8 @@ const record = (ctx) => ctx.on('requestfinished', async (rq) => {
   try {
     const u = new URL(rq.url()); if (!u.href.startsWith(URL0)) return;
     const rs = await rq.response(); const sz = await rq.sizes().catch(() => ({ responseBodySize: 0 }));
-    liveLog.push({ t: Date.now(), path: u.pathname, range: rq.headers().range || null, status: rs ? rs.status() : 0, bytes: sz.responseBodySize, ifRange: rq.headers()['if-range'] || null, contentRange: rs ? rs.headers()['content-range'] || null : null });
+    const h = await rq.allHeaders();
+    liveLog.push({ t: Date.now(), path: u.pathname, range: h.range || null, status: rs ? rs.status() : 0, bytes: sz.responseBodySize, ifRange: h['if-range'] || null, contentRange: rs ? rs.headers()['content-range'] || null : null });
   } catch { /* closed */ }
 });
 const reqs = () => LIVE ? liveLog : (fs.existsSync(LOG) ? fs.readFileSync(LOG, 'utf8').trim().split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []);
@@ -77,7 +78,14 @@ const summarize = (rs) => {
   return Object.entries(by).map(([k, v]) => `${k} ×${v.n} ${(v.bytes / 1048576).toFixed(2)} MB`).join('\n      ');
 };
 // every 206 must carry exactly the asked range; a 200 for a disc file is a whole download
-const rangeErrors = (rs) => rs.filter((r) => r.status === 206).filter((r) => { const m = /bytes=(\d+)-(\d+)/.exec(r.range || ''); return !m || r.bytes === 0 || r.bytes > Number(m[2]) - Number(m[1]) + 1; });
+// Staging: the server log's body bytes against the asked range. Live: the browser reports the
+// transfer size with the response headers (and only the headers for a revalidated cached piece),
+// so the answer's Content-Range is compared with the asked range instead.
+const rangeErrors = (rs) => rs.filter((r) => r.status === 206).filter((r) => {
+  const m = /bytes=(\d+)-(\d+)/.exec(r.range || ''); if (!m) return true;
+  if (LIVE) { const c = /bytes (\d+)-(\d+)\//.exec(r.contentRange || ''); return !c || c[1] !== m[1] || Number(c[2]) > Number(m[2]); }
+  return r.bytes === 0 || r.bytes > Number(m[2]) - Number(m[1]) + 1;
+});
 
 const ctxOpts = { viewport: { width: 1024, height: 768 } };
 const launchArgs = engine === 'chromium' ? { args: ['--autoplay-policy=no-user-gesture-required'] } : engine === 'firefox' ? { firefoxUserPrefs: { 'media.autoplay.default': 0 } } : {};
