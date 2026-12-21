@@ -4,8 +4,9 @@
 // See docs/recompiler.md.
 import { createDsoundSink } from './dsound-sink.js';
 import { createVideoPlayer } from './video.js';
+import { fetchOk, onServerBusy, HttpError } from './fetch-gate.js';
 
-const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10, FILM: 11, TAP: 12 };
+const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10, FILM: 11, TAP: 12, RETRY: 13, DEBUG: 14, FILMPRESS: 15 };
 const RING = 256, REC = 6;
 const SW = 640, SH = 480;
 const $ = (id) => document.getElementById(id);
@@ -15,6 +16,11 @@ const bar = $('bar');
 const statusEl = $('status');
 const params = new URLSearchParams(location.search);
 const baseUrl = new URL('.', location.href).href;
+// This release's own files (code, recompiled module, manifest) live under v/<version>/ next to the
+// page (tools/build.mjs): a new release has new addresses, so a tab left open on an old release
+// keeps reading its own release's files, never a mix. The disc files (disc/…) are the CD's own
+// bytes in every release and keep their addresses.
+const gameUrl = new URL('../../game/', import.meta.url).href;
 
 // --- settings -------------------------------------------------------------------------
 const DEFAULTS = { res: 'auto', scale: 100, smooth: 'pixel', volume: 100, mute: false, hover: false, pad: 100 };
@@ -131,6 +137,9 @@ canvas.addEventListener('pointerdown', (e) => {
   if (!running) return;
   e.preventDefault();
   canvas.focus({ preventScroll: true });
+  // A tap on the game beside an open panel closes it (on a landscape phone the settings panel
+  // covers the toolbar's ⚙); the game does not get that tap.
+  if (!$('settings').hidden || !$('help').hidden) { $('settings').hidden = true; $('help').hidden = true; return; }
   ensureAudio();
   const p = toScene(e);
   if (!p.inside) return;
@@ -193,6 +202,8 @@ const charOf = (e) => {
 const typing = (e) => e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement;
 window.addEventListener('keydown', (e) => {
   if (!running || typing(e) || !$('settings').hidden || !$('help').hidden) return;
+  if (e.code === 'KeyP' && !e.repeat) { e.preventDefault(); togglePause(); return; }
+  if (userPaused) return;                              // the overlay's button takes Enter/Space itself
   if (e.code === 'F11' || e.code === 'F12' || (e.ctrlKey && ['KeyR', 'KeyL', 'KeyT', 'KeyW'].includes(e.code)) || e.metaKey) return;   // leave browser keys alone
   e.preventDefault();
   ensureAudio();
@@ -242,7 +253,8 @@ function pollGamepad(t) {
   edge(0, () => { ensureAudio(); if (!pad.active) { pad.active = true; pad.fx = pointerPos.x; pad.fy = pointerPos.y; placeVirtualCursor(); } pushInput(1, pointerPos.x, pointerPos.y); pushInput(2, pointerPos.x, pointerPos.y, 0); }, () => pushInput(3, pointerPos.x, pointerPos.y, 0));
   // Square / Xbox X (standard button 2) skips a line or the logo film and intro; B (1) does the same.
   for (const k of [1, 2]) edge(k, () => { ensureAudio(); pad.skip[k] = skipPress(); }, () => { if (pad.skip[k]) skipRelease(); pad.skip[k] = false; });
-  edge(9, () => toggleSettings(), () => {});
+  edge(9, () => togglePause(), () => {});              // Start / menu: pause
+  edge(8, () => toggleSettings(), () => {});           // Back / Select / view: display and sound
 }
 
 // --- cursor ---------------------------------------------------------------------------
@@ -358,22 +370,30 @@ function onAudio(msg) {
 // that the game itself does nothing with does the same (CTRL.TAP, worker.js). The game uses no keys.
 const SKIP_KEYS = ['KeyE', 'Space', 'Enter', 'NumpadEnter', 'Escape'];
 const skipKeysHeld = new Set();
-let filmPress = false;
+let filmPress = false, filmPressAt = 0;
+// The films poll `the mouseDown` in idle: a press shorter than a few game frames (a quick key tap,
+// down and up in one input poll) could pass unseen, so the press lasts at least FILM_PRESS_MS.
+const FILM_PRESS_MS = 150;   // when the movie changes sooner the game thread releases it (worker.js)
 /** A skip key or button went down: true when it skipped (its release then belongs to it). */
 function skipPress() {
   if (!running || paused) return false;
   if (Atomics.load(ctrl, CTRL.FILM) === 1) {
-    if (!filmPress) { filmPress = true; pushInput(1, pointerPos.x, pointerPos.y); pushInput(2, pointerPos.x, pointerPos.y, 0); }
+    if (!filmPress) { filmPress = true; filmPressAt = performance.now(); Atomics.store(ctrl, CTRL.FILMPRESS, 1); pushInput(1, pointerPos.x, pointerPos.y); pushInput(2, pointerPos.x, pointerPos.y, 0); }
     return true;
   }
   return requestSkip();
 }
 function skipRelease() {
-  if (filmPress && !skipKeysHeld.size && !pad.skip.some(Boolean)) { filmPress = false; pushInput(3, pointerPos.x, pointerPos.y, 0); }
+  if (!filmPress || skipKeysHeld.size || pad.skip.some(Boolean)) return;
+  // the game thread may have let go already (the film ended under the press: worker.js)
+  const up = () => { if (filmPress && !skipKeysHeld.size && !pad.skip.some(Boolean)) { filmPress = false; if (Atomics.compareExchange(ctrl, CTRL.FILMPRESS, 1, 0) === 1) pushInput(3, pointerPos.x, pointerPos.y, 0); } };
+  const left = FILM_PRESS_MS - (performance.now() - filmPressAt);
+  if (left > 0) setTimeout(up, left); else up();
 }
 const skipBtn = $('b-skip');
 let talkShown = false;
 let currentMovie = '';
+const spokenLines = [];
 function updateSkip() {
   const talk = running && !paused && Atomics.load(ctrl, CTRL.TALK) === 1 && Atomics.load(ctrl, CTRL.SKIP) === 0;
   if (talk !== talkShown) { talkShown = talk; skipBtn.hidden = !talk; if (talk) placeSkip(); }
@@ -412,7 +432,17 @@ function setPaused(p) {
   $('paused').hidden = !(p && userPaused);
 }
 document.addEventListener('visibilitychange', () => { if (!userPaused) setPaused(document.hidden); });
-$('resume').addEventListener('click', () => { userPaused = false; setPaused(false); });
+$('resume').addEventListener('click', () => { userPaused = false; setPaused(false); canvas.focus({ preventScroll: true }); });
+// The player's own pause (the original has none): the game thread stops with its clock, sound and
+// film; "Verder spelen", P or the controller's Start/menu button go on.
+function togglePause() {
+  if (!running) return;
+  if (userPaused) { userPaused = false; setPaused(false); canvas.focus({ preventScroll: true }); return; }
+  userPaused = true;
+  if (paused) $('paused').hidden = false; else setPaused(true);
+  $('resume').focus({ preventScroll: true });
+}
+$('b-pause').addEventListener('click', () => togglePause());
 
 const MB_BUTTONS = [[['OK', 1]], [['OK', 1], ['Cancel', 2]], [['Abort', 3], ['Retry', 4], ['Ignore', 5]], [['Yes', 6], ['No', 7], ['Cancel', 2]], [['Yes', 6], ['No', 7]], [['Retry', 4], ['Cancel', 2]]];
 function messageBox(msg) {
@@ -468,7 +498,10 @@ function onWorkerMessage(e) {
       applyCursor();
       break;
     case 'status': statusEl.textContent = msg.s; break;
+    case 'net': showNet(msg); break;
+    case 'blocks': if (blocksWanted) { blocksWanted(msg.r); blocksWanted = null; } break;
     case 'movie': currentMovie = msg.name; break;
+    case 'line': spokenLines.push(msg.file); if (spokenLines.length > 200) spokenLines.shift(); break;
     case 'log': if (params.has('log')) console.log('[game]', msg.s); gameLog.push(msg.s); if (gameLog.length > 400) gameLog.shift(); break;
     case 'running': running = true; $('start').hidden = true; canvas.focus({ preventScroll: true }); layout(); break;
     case 'settings': saveJson(LS.store, msg.entries); break;
@@ -504,6 +537,41 @@ function onWorkerMessage(e) {
 }
 const gameLog = [];
 
+// --- a web host that refuses requests (fetch-gate.js; the game thread's downloads in worker.js) ---
+const netEl = $('net'), netText = $('net-text'), netRetry = $('net-retry');
+let netRetryFn = null;
+let blocksWanted = null;
+const fileName = (url) => decodeURIComponent(String(url || '').split('?')[0].split('/').pop() || '');
+function showNet(n) {
+  if (n.state === 'ok') { netEl.hidden = true; return; }
+  netEl.hidden = false;
+  if (n.state === 'wait') {
+    netText.textContent = `De server is even druk, het spel wacht ${Math.ceil(n.ms / 1000)} s en laadt dan verder…`;
+    netRetry.hidden = true;
+  } else {
+    netText.textContent = `${fileName(n.url)} kon niet geladen worden (${n.status ? 'HTTP ' + n.status : 'geen verbinding'}).`;
+    netRetry.hidden = false;
+  }
+}
+onServerBusy(showNet);
+netRetry.addEventListener('click', () => {
+  netRetry.hidden = true;
+  netText.textContent = 'Opnieuw proberen…';
+  if (netRetryFn) { const f = netRetryFn; netRetryFn = null; f(); return; }
+  if (ctrl) { Atomics.add(ctrl, CTRL.RETRY, 1); Atomics.notify(ctrl, CTRL.RETRY); }
+});
+/** A page download through the gate; on failure the player can retry (resolves when it worked). */
+function pageFetch(url) {
+  return new Promise((resolve, reject) => {
+    const go = () => fetchOk(url).then(resolve, (e) => {
+      if (!(e instanceof HttpError)) { reject(e); return; }
+      showNet({ state: 'failed', url: e.url, status: e.status });
+      netRetryFn = go;
+    });
+    go();
+  });
+}
+
 async function startGame() {
   $('play').disabled = true;
   ensureAudio();
@@ -513,11 +581,11 @@ async function startGame() {
   pixels = new Uint8Array(new SharedArrayBuffer(SW * SH));
   palette = new Uint32Array(new SharedArrayBuffer(256 * 4));
   lastFrame = -1;
-  const manifest = await (await fetch(baseUrl + 'game/files.json')).json();
+  const manifest = await (await pageFetch(gameUrl + 'files.json')).json();
   worker = new Worker(new URL('./worker.js', import.meta.url), { type: 'module' });
   worker.onmessage = onWorkerMessage;
   worker.onerror = (e) => { statusEl.textContent = 'Worker error: ' + (e.message || e); $('play').disabled = false; };
-  worker.postMessage({ t: 'start', ctrl: ctrl.buffer, ring: ring.buffer, pixels: pixels.buffer, palette: palette.buffer, baseUrl, manifest, settings: loadJson(LS.store, []), saved: [], debug: params.has('debug') });
+  worker.postMessage({ t: 'start', ctrl: ctrl.buffer, ring: ring.buffer, pixels: pixels.buffer, palette: palette.buffer, baseUrl, gameUrl, manifest, settings: loadJson(LS.store, []), saved: [], debug: params.has('debug') });
 }
 
 // --- toolbar and panels -----------------------------------------------------------------
@@ -529,7 +597,7 @@ function toggleSettings(force) {
 async function showHelp() {
   $('settings').hidden = true;
   if (!$('help-text').textContent) {
-    try { $('help-text').textContent = await (await fetch(baseUrl + 'game/help.txt')).text(); } catch (e) { $('help-text').textContent = 'Help text is not available.'; }
+    try { $('help-text').textContent = await (await fetchOk(gameUrl + 'help.txt')).text(); } catch (e) { $('help-text').textContent = 'De helptekst kon niet geladen worden.'; }
   }
   $('help').hidden = false;
 }
@@ -574,7 +642,11 @@ window.addEventListener('beforeunload', () => { if (worker) worker.terminate(); 
 
 // measurement hook for tools/measure.mjs: presentation-loop frame times over a window
 window.__perf = { start() { perf.samples = []; perf.draws = []; perf.frame0 = ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0; perf.idle0 = ctrl ? Atomics.load(ctrl, 30) : 0; perf.wall0 = ctrl ? Atomics.load(ctrl, 31) : 0; perf.t0 = performance.now(); perf.recording = true; }, stop() { perf.recording = false; return { frameTimes: perf.samples.slice(), drawMs: perf.draws.slice(), gamePresents: (ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0) - perf.frame0, gameThreadBusy: ctrl ? 1 - (Atomics.load(ctrl, 30) - perf.idle0) / Math.max(1, Atomics.load(ctrl, 31) - perf.wall0) : null, seconds: (performance.now() - perf.t0) / 1000 }; }, info: () => ({ canvas: [canvas.width, canvas.height], scene, dpr: window.devicePixelRatio, ui: { ...ui } }) };
-window.__game = { pushInput, requestSkip, memory: () => { if (!ctrl) return null; const r = (k) => Atomics.load(ctrl, 20 + k); return { heapInUseKB: r(0), heapTopKB: r(1), pagesKB: r(2), headroomKB: r(3), fileCacheKB: r(4), dsoundSamplesKB: r(5), dsoundBuffers: r(6), heapHighWaterKB: r(7), wasmMemoryKB: r(8), pageAudio: sink ? sink.stats() : null, pageVideo: video ? video.stats() : null }; }, log: gameLog, sinkState: () => (sink ? sink.state() : []), state: () => ({ running, paused, talk: ctrl ? Atomics.load(ctrl, CTRL.TALK) : 0, film: ctrl ? Atomics.load(ctrl, CTRL.FILM) : 0, movie: currentMovie, tap: ctrl ? Atomics.load(ctrl, CTRL.TAP) : 0, skip: ctrl ? Atomics.load(ctrl, CTRL.SKIP) : 0, frame: ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0, audio: { ...audioStats, context: actx ? actx.state : 'none', time: actx ? actx.currentTime : 0 } }) };
+window.__game = { lines: spokenLines, blocks: async () => {
+  const r = await new Promise((res) => { blocksWanted = res; Atomics.store(ctrl, CTRL.DEBUG, 1); Atomics.add(ctrl, CTRL.WAKE, 1); Atomics.notify(ctrl, CTRL.WAKE); });
+  const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
+  return { net: r.net, blocks: await Promise.all(r.blocks.map(async (b) => ({ url: b.url, start: b.start, length: b.bytes.length, sha256: hex(await crypto.subtle.digest('SHA-256', b.bytes)) }))) };
+}, pushInput, requestSkip, memory: () => { if (!ctrl) return null; const r = (k) => Atomics.load(ctrl, 20 + k); return { heapInUseKB: r(0), heapTopKB: r(1), pagesKB: r(2), headroomKB: r(3), fileCacheKB: r(4), dsoundSamplesKB: r(5), dsoundBuffers: r(6), heapHighWaterKB: r(7), wasmMemoryKB: r(8), pageAudio: sink ? sink.stats() : null, pageVideo: video ? video.stats() : null }; }, log: gameLog, sinkState: () => (sink ? sink.state() : []), state: () => ({ running, paused, talk: ctrl ? Atomics.load(ctrl, CTRL.TALK) : 0, film: ctrl ? Atomics.load(ctrl, CTRL.FILM) : 0, movie: currentMovie, tap: ctrl ? Atomics.load(ctrl, CTRL.TAP) : 0, skip: ctrl ? Atomics.load(ctrl, CTRL.SKIP) : 0, frame: ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0, audio: { ...audioStats, context: actx ? actx.state : 'none', time: actx ? actx.currentTime : 0 } }) };
 
 syncControls();
 layout();

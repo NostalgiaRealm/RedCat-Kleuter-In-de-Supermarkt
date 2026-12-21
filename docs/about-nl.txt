@@ -11,6 +11,8 @@ Bediening
 - Tijdens een gesproken uitleg verschijnt linksonder "Overslaan". Ook E, de
   spatiebalk, Enter, Esc, controllerknop X/vierkant of een tik op een plek in het
   spel waar niets gebeurt, slaan de zin over.
+- ⏸ Pauze (ook met P of de Start-knop van de controller) zet het spel, het geluid en
+  het filmpje stil; "Verder spelen" gaat door waar je was.
 - ⚙ Beeld en geluid: resolutie, renderschaal (25–200 %), scherp of vloeiend
   schalen en het volume. Deze keuzes worden in je browser bewaard; het spel zelf
   bewaart niets tussen twee sessies, net als het origineel.

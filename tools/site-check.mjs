@@ -36,7 +36,9 @@ for (const rel of own) {
 }
 
 // the disc files: sizes of all, a byte range of a few
-const man = JSON.parse(fs.readFileSync(path.join(local, 'game/files.json'), 'utf8')).files;
+const rel = own.find((r) => /^v\/[^/]+\/game\/files\.json$/.test(r));
+ok(!!rel, 'dist has v/<version>/game/files.json');
+const man = JSON.parse(fs.readFileSync(path.join(local, rel), 'utf8')).files;
 const urls = new Map(man.map((f) => [f.url, f.size]));
 let n = 0;
 const list = [...urls];
@@ -53,7 +55,8 @@ for (const u of list.filter(([u]) => /\.(dxr|avi)$/i.test(u)).slice(0, 4).map(([
   const want = fs.readFileSync(path.join(local, decodeURIComponent(u))).subarray(100, 200);
   ok(r.status === 206 && b.equals(want), `${u}: range ${r.status}, ${b.length} bytes`);
 }
-const miss = await fetch(new URL('game/nothing-here.js', base));
+ok(html.includes(rel.replace('game/files.json', 'src/web/main.js')), 'the page names this release: ' + rel.split('/game/')[0]);
+const miss = await fetch(new URL('v/nothing-here.js', base));
 ok(miss.status === 404, 'missing file answers ' + miss.status);
 console.log(`${checks} checks, ${own.length} build files, ${n} disc files: ${fails ? fails + ' FAILED' : 'all checks passed'}`);
 process.exit(fails ? 1 : 0);

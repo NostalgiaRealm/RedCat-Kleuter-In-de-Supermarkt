@@ -1,14 +1,28 @@
 {
   "name": "redcat-kleuter-supermarkt-recomp",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "private": true,
   "description": "RedCat Kleuter - In de Supermarkt (Davilex, 2000): the original Director 6.5 projector recompiled to WebAssembly",
   "type": "module",
   "scripts": {
-    "recompile": "~/.local/share/reverse-engineering/python-analysis/bin/python tools/recomp/build.py --out public/game",
+    "recompile": "${RCK1_PYTHON:-python3} tools/recomp/build.py --out public/game",
     "build": "node tools/build.mjs",
     "build:link": "node tools/build.mjs --link",
     "serve": "node tools/serve.mjs --port 8093",
-    "headless": "node tools/run-headless.mjs"
+    "headless": "node tools/run-headless.mjs",
+    "desktop": "node tools/build.mjs && electron .",
+    "desktop:prepare": "node tools/build.mjs && node tools/prepare-desktop-icons.mjs --check",
+    "desktop:linux": "npm run desktop:prepare && electron-builder --linux --x64 --publish never",
+    "desktop:win": "npm run desktop:prepare && electron-builder --win --x64 --publish never",
+    "desktop:mac": "npm run desktop:prepare && electron-builder --mac --publish never && node tools/zip-mac.mjs",
+    "recompile:local": "~/.local/share/reverse-engineering/python-analysis/bin/python tools/recomp/build.py --out public/game"
+  },
+  "main": "electron/main.mjs",
+  "author": "NostalgiaRealm",
+  "homepage": "https://games.nostalgiarealm.com/redcatsupermarkt/",
+  "devDependencies": {
+    "electron": "44.9.2",
+    "electron-builder": "26.15.3",
+    "esbuild": "0.28.2"
   }
 }

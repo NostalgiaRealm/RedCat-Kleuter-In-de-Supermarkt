@@ -4,36 +4,53 @@
 // shared frame buffer, plays the DirectSound Xtra's buffers and the MCI film, and feeds input into
 // a shared ring.
 //
-// Skipping an explanation (CTRL.SKIP, set by the page): while a spoken line from an AUDIO\VOICE
+// Skipping an explanation (CTRL.SKIP, set by the page): while a spoken line from an AUDIO\VOICE or AUDIO\VOICEM
 // folder plays, the game clock runs without waiting (every wait the game makes passes at once), no
 // new sound starts on the page and input is dropped; when no such line plays any more the clock
 // runs normally again, looping sounds (the music) carry on and the game is where the line's natural
 // end would have taken it. See docs/recompiler.md, "Skipping".
 import { createGame } from '../host/runtime.js';
 import { RangeReader } from '../host/vfs.js';
+import { syncGet, fetchOk, onServerBusy, gateCounts, HttpError } from './fetch-gate.js';
 
-const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10, FILM: 11, TAP: 12 };
+const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10, FILM: 11, TAP: 12, RETRY: 13, DEBUG: 14, FILMPRESS: 15 };
 const RING = 256, REC = 6;
 let ctrl, ring, pixels, palette;
 let t0 = 0, pausedTotal = 0, skipped = 0, skipping = false, gameRef = null;
-let baseUrl = '';
+let baseUrl = '', gameUrl = '';
 const post = (msg, transfer) => self.postMessage(msg, transfer || []);
 const log = (s) => post({ t: 'log', s });
 
 const now = () => performance.now() - t0 - pausedTotal + skipped;
-/** The spoken lines (AUDIO\VOICE) playing now: what the page's skip inputs skip. */
+/** The spoken lines playing now: what the page's skip inputs skip. Speech lives in AUDIO\VOICE (menu,
+ * GM03, GM05) or AUDIO\VOICEM (GM01, GM02, GM04: MAIN's APPSETTINGS); the intro's DATA2 is a film. */
 const voiceLines = () => {
   const ds = gameRef && gameRef.host.dsound;
   const out = [];
   if (!ds) return out;
-  for (const b of ds.buffers) if (b.playing && !b.loop && /\\VOICE\\/i.test(b.file || '') && (ds.position(b), b.playing)) out.push(b);
+  for (const b of ds.buffers) if (b.playing && !b.loop && /\\VOICEM?\\/i.test(b.file || '') && (ds.position(b), b.playing)) out.push(b);
   return out;
 };
-const talking = () => voiceLines().length > 0;
+// Each spoken line, reported once when it starts (the page keeps the names for checks: __game.lines).
+let linesSeen = new Set();
+const talking = () => {
+  const lines = voiceLines();
+  for (const b of lines) if (!linesSeen.has(b)) post({ t: 'line', file: String(b.file || '').split('\\').pop() });
+  linesSeen = new Set(lines);
+  return lines.length > 0;
+};
 // The movie the projector has open (MAIN, INTRO, MENU, GM01…): the last .DXR it opened. The logo
 // film (MAIN, MCI) and the intro (INTRO) end on a mouse press anywhere (MAIN `Video Frame`, INTRO
 // behaviour 122: `the mouseDown` in `idle`); the page's skip keys press the mouse there (CTRL.FILM).
 let movie = '';
+// A skip key held on a film presses the mouse (main.js, CTRL.FILMPRESS = 1 while that press is
+// down). When the movie changes under it, the game thread lets go of the button at once, before the
+// next movie runs: one press skips one film (else a cached INTRO would see the same press).
+// A real click or tap does the same: the logo film ends on the press (MAIN), INTRO opens a few ms
+// later from the browser's cache and would see the button still down and end too, so one click
+// skipped both (on the CD, loading INTRO took longer than a click). When the movie changes away from
+// MAIN or INTRO while the button is down, the game thread lets go of it and drops the real release.
+let releaseFilmPress = false, lastX = 0, lastY = 0, held = false, dropUp = false;
 // A tap or click on the game during a spoken line (CTRL.TAP, main.js): the game gets it as always;
 // when it did nothing with it (the same line still plays 250 ms of game time after the release, no
 // new line started) the line is skipped. A tap that chose something (a shelf item stops RedCat's
@@ -96,6 +113,7 @@ const publishStats = () => {
 };
 const waitWake = (ms) => {
   checkPause();
+  if (Atomics.load(ctrl, CTRL.DEBUG) && self.sendBlocks) { Atomics.store(ctrl, CTRL.DEBUG, 0); self.sendBlocks(); }
   publishStats();
   publishLoad();
   if (skipState()) { skipped += Math.max(1, ms); return; }
@@ -110,17 +128,41 @@ let idleMs = 0;
 const t0Load = performance.now();
 const publishLoad = () => { Atomics.store(ctrl, 30, Math.round(idleMs)); Atomics.store(ctrl, 31, Math.round(performance.now() - t0Load)); };
 
-function fetchSync(url, start, len) {
-  const x = new XMLHttpRequest();
-  x.open('GET', url, false);
-  x.responseType = 'arraybuffer';
-  if (start !== undefined) x.setRequestHeader('Range', `bytes=${start}-${start + len - 1}`);
-  x.send();
-  if (x.status !== 200 && x.status !== 206) throw new Error(`fetch ${url}: HTTP ${x.status}`);
-  let buf = new Uint8Array(x.response);
-  if (start !== undefined && x.status === 200 && buf.length > len) buf = buf.subarray(start, start + len);   // server ignored Range
-  return buf;
+// Every download of the game goes through one gate (fetch-gate.js): a host that refuses requests
+// (429/503) pauses them all, the game's clock stopped as in a pause. When the gate gives up, the
+// page asks the player to retry (CTRL.RETRY); the game waits where it is, nothing is lost.
+onServerBusy((n) => post({ t: 'net', ...n }));
+const blockFor = (ms) => {
+  const t = performance.now();
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+  pausedTotal += performance.now() - t;
+};
+const waitForRetry = (err) => {
+  post({ t: 'net', state: 'failed', url: err.url, status: err.status, message: err.message });
+  const v = Atomics.load(ctrl, CTRL.RETRY);
+  const t = performance.now();
+  while (Atomics.load(ctrl, CTRL.RETRY) === v) Atomics.wait(ctrl, CTRL.RETRY, v, 1000);
+  pausedTotal += performance.now() - t;
+  post({ t: 'net', state: 'ok' });
+};
+function fetchSync(url, start, len, size) {
+  for (;;) {
+    try { return syncGet(url, start, len, size, blockFor); } catch (e) { if (!(e instanceof HttpError)) throw e; waitForRetry(e); }
+  }
 }
+/** The same for the start-up downloads (before the game thread runs). */
+async function fetchStart(url) {
+  for (;;) {
+    try { return await fetchOk(url); } catch (e) {
+      if (!(e instanceof HttpError)) throw e;
+      post({ t: 'net', state: 'failed', url: e.url, status: e.status, message: e.message });
+      const v = Atomics.load(ctrl, CTRL.RETRY);
+      while (Atomics.load(ctrl, CTRL.RETRY) === v) await new Promise((r) => setTimeout(r, 250));
+      post({ t: 'net', state: 'ok' });
+    }
+  }
+}
+self.netCounts = gateCounts;
 
 // --- text: canvas fonts stand in for the Windows font mapper --------------------------
 const textCanvas = new OffscreenCanvas(8, 8);
@@ -170,15 +212,15 @@ async function start(init) {
   pixels = new Uint8Array(init.pixels);
   palette = new Uint32Array(init.palette);
   baseUrl = init.baseUrl;
+  gameUrl = init.gameUrl || baseUrl + 'game/';
   const manifest = init.manifest;
   const settings = new Map(init.settings || []);
   post({ t: 'status', s: 'Het originele programma laden…' });
-  const [wasmBuf, meta, codeMap] = await Promise.all([
-    fetch(baseUrl + 'game/rck1.wasm').then((r) => { if (!r.ok) throw new Error('rck1.wasm: HTTP ' + r.status); return r; }),
-    fetch(baseUrl + 'game/rck1.meta.json').then((r) => r.json()),
-    fetch(baseUrl + 'game/rck1.codemap.bin').then((r) => r.arrayBuffer()),
-  ]);
-  const wasm = await WebAssembly.compileStreaming(wasmBuf).catch(async () => WebAssembly.compile(await (await fetch(baseUrl + 'game/rck1.wasm')).arrayBuffer()));
+  // one after the other: a limited host sees three requests, not three at once
+  const wasmBytes = await (await fetchStart(gameUrl + 'rck1.wasm')).arrayBuffer();
+  const meta = await (await fetchStart(gameUrl + 'rck1.meta.json')).json();
+  const codeMap = await (await fetchStart(gameUrl + 'rck1.codemap.bin')).arrayBuffer();
+  const wasm = await WebAssembly.compile(wasmBytes);
   // The installed folder (C:) and the CD (D:), as on disc, unmodified. A file is fetched when the
   // game first reads it, in 256 KB pieces (a block cache per file), and kept while it is open.
   // One budget for all files' cached pieces (CACHE_BYTES): the oldest pieces go first. The game
@@ -201,7 +243,7 @@ async function start(init) {
   for (const f of manifest.files) {
     const url = baseUrl + f.url;
     const reader = new RangeReader(f.size, (off, len) => {
-      const data = fetchSync(url, off, len);
+      const data = fetchSync(url, off, len, f.size);
       lru.delete(reader); lru.set(reader, 1);
       cached += data.length;
       if (cached > CACHE_BYTES) trim();      // (the reader being read was just moved to the end: it goes last)
@@ -210,6 +252,16 @@ async function start(init) {
     files.push({ path: f.path, size: f.size, reader });
   }
   self.cacheStats = () => ({ cached, files: lru.size });
+  // checks (?debug, CTRL.DEBUG): copies of the cached pieces of every file, to compare with the
+  // release files (tools/check-rate-limit.mjs); answered from the game's waits (waitWake)
+  if (init.debug) self.sendBlocks = () => {
+    const out = [];
+    for (const f of manifest.files) {
+      const r = files.find((x) => x.path === f.path).reader;
+      for (const [k, b] of r.blocks) out.push({ url: f.url, start: k * r.blockSize, bytes: b.slice() });
+    }
+    post({ t: 'blocks', r: { blocks: out, net: gateCounts() } });
+  };
   let presented = 0;
   const platform = {
     log,
@@ -237,18 +289,22 @@ async function start(init) {
     input: {
       poll: () => {
         if (skipping) { Atomics.store(ctrl, CTRL.IN_READ, Atomics.load(ctrl, CTRL.IN_WRITE)); return null; }
+        const lead = releaseFilmPress ? [{ type: 'up', x: lastX, y: lastY, button: 0 }] : [];
+        if (releaseFilmPress) held = false;
+        releaseFilmPress = false;
         let r = Atomics.load(ctrl, CTRL.IN_READ);
         const w = Atomics.load(ctrl, CTRL.IN_WRITE);
-        if (r === w) return null;
+        if (r === w) return lead.length ? lead : null;
         // a tap during a spoken line: note the lines playing before the game sees the press
         if (!tapArm && Atomics.load(ctrl, CTRL.TAP) === 1) tapArm = { lines: voiceLines(), at: Infinity, upTo: 0 };
         const out = [];
         while (r !== w) {
           const o = (r % RING) * REC;
           const type = ring[o];
+          if (type === 1 || type === 2) { lastX = ring[o + 1]; lastY = ring[o + 2]; }
           if (type === 1) out.push({ type: 'move', x: ring[o + 1], y: ring[o + 2] });
-          else if (type === 2) out.push({ type: 'down', x: ring[o + 1], y: ring[o + 2], button: ring[o + 3] });
-          else if (type === 3) out.push({ type: 'up', x: ring[o + 1], y: ring[o + 2], button: ring[o + 3] });
+          else if (type === 2) { out.push({ type: 'down', x: ring[o + 1], y: ring[o + 2], button: ring[o + 3] }); if (!ring[o + 3]) { held = true; dropUp = false; } }
+          else if (type === 3) { if (!ring[o + 3] && dropUp) dropUp = false; else out.push({ type: 'up', x: ring[o + 1], y: ring[o + 2], button: ring[o + 3] }); if (!ring[o + 3]) held = false; }
           else if (type === 4) out.push({ type: 'keydown', vk: ring[o + 1], ch: ring[o + 2], scan: ring[o + 3] });
           else if (type === 5) out.push({ type: 'keyup', vk: ring[o + 1], scan: ring[o + 3] });
           else if (type === 6) out.push({ type: 'cancel' });
@@ -257,7 +313,7 @@ async function start(init) {
           r = (r + 1) | 0;
         }
         Atomics.store(ctrl, CTRL.IN_READ, r);
-        return out;
+        return lead.length ? lead.concat(out) : out;
       },
     },
     audio: {
@@ -309,7 +365,12 @@ async function start(init) {
   };
   const game = await createGame({ wasm, meta, codeMap: new Uint8Array(codeMap), platform, files });
   gameRef = game;
-  game.host.onFileOpen = (p) => { const m = /([^\\]+)\.dxr$/i.exec(p); if (m && m[1].toUpperCase() !== movie) { movie = m[1].toUpperCase(); post({ t: 'movie', name: movie }); } };
+  game.host.onFileOpen = (p) => { const m = /([^\\]+)\.dxr$/i.exec(p); if (m && m[1].toUpperCase() !== movie) {
+    const from = movie;
+    movie = m[1].toUpperCase(); post({ t: 'movie', name: movie });
+    if (Atomics.compareExchange(ctrl, CTRL.FILMPRESS, 1, 0) === 1) releaseFilmPress = true;
+    else if (held && (from === 'MAIN' || from === 'INTRO')) { releaseFilmPress = true; dropUp = true; }
+  } };
   if (game.host.unbound.length) log('unbound imports: ' + game.host.unbound.join(' '));
   if (init.debug) { self.game = game; }
   post({ t: 'running' });

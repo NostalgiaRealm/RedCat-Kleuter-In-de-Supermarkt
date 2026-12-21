@@ -13,7 +13,7 @@ Complete static decompilation of the disc dump `rcsupermarkt` (`SUPRMRKT.bin`/`.
 | `SUPRMRKT.cue` (`FILE "SUPRMRKT.bin" BINARY / TRACK 01 MODE1/2352 / INDEX 01 00:00:00`) | `4af4e7f3061f28aa91af44e2ca6e72ad2de19c4f6283c7bcbd5a36a60fb1f959` |
 | `RCKSETUP/LOCAL/RCK1.exe` | `3c5025b9e0e6a54b903620eec9e3e6bb7946f57480e331b0fa3a6ef80e11118c` |
 
-The archive and the image are kept unchanged and read-only in `../original/archive/` (with the dumper's photos `1.jpg`, `2.jpg`, `b.jpg`). A second, different dump (`… - Redcat Kleuter in de Supermarkt.7z`, an `.iso`, SHA-256 `2c5f8c55…`) lies beside it in the source folder; it was not used, and no statement here applies to it. The hashes of every disc file are in `inventory/all_files.csv`.
+The archive and the image are kept unchanged and read-only in `../original/archive/` (with the dumper's photos `1.jpg`, `2.jpg`, `b.jpg`). A second dump lies beside it in the source folder: `… - Disc image - Redcat Kleuter in de Supermarkt.7z` (SHA-256 `2c5f8c55fa2a54669d8954e03cc51f92cf279906c768ce64db82d468d6e02976`) holds `Redcat Kleuter supermarkt.iso` (232,144,896 bytes, SHA-256 `982dadabe6ff2ae819798b0913527944ec78d131b9f1e477554c0972834cbbb0`). It is not a different edition: compared on 2026-12-21, its 4,034 files match this disc's 4,034 files in path, name casing, size and SHA-256 without exception. Only the image differs: volume label `Redcat Kleuter` instead of `SUPRMRKT`, created 2012-01-21 by `MagicISO v5.2` (a rebuilt ISO), where this dump's volume is dated 2000-12-19. The port uses `rcsupermarkt`; nothing in it depends on which of the two is read. The hashes of every disc file are in `inventory/all_files.csv`.
 
 ## Folder map
 

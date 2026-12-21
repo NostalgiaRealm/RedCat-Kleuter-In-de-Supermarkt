@@ -83,8 +83,9 @@ try {
   check('a click on a shelf item during a line is the game\'s (GM05 starts, its line is not skipped)', st4.movie === 'GM05' && !w4.some((x) => x.skip === 1), JSON.stringify(w4));
   // 6. GM05: the explanation, gamepad 2
   await until((s) => s.movie === 'GM05' && s.talk === 1, 30000, 'GM05 line');
-  await sleep(500);
-  await pad(2);
+  await sleep(200);
+  await until((s) => s.talk === 1 && s.skip === 0, 20000, 'a GM05 line playing');   // not in a gap between two lines
+  await pad(2, 60);
   const w6 = await watch(1500);
   check('gamepad button 2 skips a GM05 line', w6.some((x) => x.skip === 1), JSON.stringify(w6));
   // 6b. E held (key repeat) across the next lines: one skip only, the following line plays

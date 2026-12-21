@@ -1,6 +1,6 @@
 # RedCat Kleuter – In de Supermarkt (Davilex, 2000) in the browser
 
-Tested: GM05 (Welke letter ontbreekt) played to its end with wrong and right answers in the Node runner; GM01–GM04 opened from the menu and left again; headless Chromium with a phone profile, locally and on the live site. Not tested: GM01–GM04 played to the end, Firefox, Safari/WebKit and real phones or tablets. See [what was checked](docs/validation.md).
+**Tested (1.1.0):** Gatenkaas (GM01) played from the shelf menu to its automatic return, with mistakes, repeated mistakes, the hint, pause, a repeat and relaunch, in Chromium, Firefox, WebKit and as a touch phone; GM05 played to its end in the Node runner; GM02–GM05 opened with one question answered each; request limits, Android Chrome and the desktop packages (Linux, Windows under Wine). Not every activity, level and answer path was played through. Details: [testing record](docs/functional-parity.md).
 
 The Dutch PC CD-ROM for children of 3 to 6: RedCat, Bulldog and Max in the supermarket with five
 activities (Gatenkaas, Flessenpret, Kassakraken, Snoeptroep, Welke letter ontbreekt). The original
@@ -14,8 +14,13 @@ files unmodified, in desktop and mobile browsers.
 - **Decompilation**: [`original-game-decompiled/`](original-game-decompiled/) — the native code of
   every program on the disc (Ghidra), all 168 Lingo scripts / 1,074 handlers (ProjectorRays),
   scores, casts and cue tables, with hashes and a coverage report.
-- **Checked**: what was and was not checked, with numbers: [`docs/validation.md`](docs/validation.md).
-- **Live**: <https://games.nostalgiarealm.com/redcatsupermarkt/> ([`docs/hosting.md`](docs/hosting.md)).
+- **Checked**: the testing record and every known difference from the original:
+  [`docs/functional-parity.md`](docs/functional-parity.md); earlier measurements in
+  [`docs/validation.md`](docs/validation.md).
+- **Live**: <https://games.nostalgiarealm.com/redcatsupermarkt/>; hosting your own copy:
+  [`docs/hosting.md`](docs/hosting.md).
+- **Desktop**: Windows (installer and portable zip), Linux (AppImage, tar.gz) and macOS (zip)
+  packages on the release pages; the game files are inside, nothing is downloaded.
 - **Source**: <https://github.com/NostalgiaRealm/RedCat-Kleuter-In-de-Supermarkt> and
   <https://gitlab.com/Nostalgia_Realm/RedCat-Kleuter-In-de-Supermarkt>.
 
@@ -36,7 +41,9 @@ game folder `original-game-decompiled/original/disc/RCKSETUP/` is, and is all th
 ## Requirements
 
 - Node.js 20+ (24 used)
-- Python 3 with `capstone` for the recompiler (here: `~/.local/share/reverse-engineering/python-analysis/bin/python`)
+- Python 3 with `capstone` for the recompiler (`pip install capstone`; `RCK1_PYTHON` picks the
+  interpreter, `npm run recompile:local` uses the one on the original workstation)
+- `npm ci` for the bundler (esbuild) and the desktop packages (Electron, electron-builder)
 - For the decompilation only: Ghidra 12.1.4, ProjectorRays, `7z`/`bchunk` (see the package's README)
 - For the browser measurements only: Playwright (`PLAYWRIGHT_DIR`, default `../A2 Racer 4/node_modules`)
 
@@ -56,9 +63,32 @@ npm run serve
 
 `recompile` writes `public/game/rck1.wasm`, `rck1.meta.json` and the native-address map
 `rck1.codemap.bin` (ten seconds; reproducible). `build:link` assembles `dist/` (the page, the
-host, the module, the game files manifest; `--link` symlinks the disc folder, `npm run build`
-copies its 129 MB). `serve` serves `dist/` on <http://localhost:8093/> with the two
-cross-origin-isolation headers the page needs.
+release folder `v/<version>/` with the bundled scripts, the module and the game files manifest;
+`--link` symlinks the disc folder, `npm run build` copies its 129 MB). `serve` serves `dist/` on
+<http://localhost:8093/> with the two cross-origin-isolation headers the page needs. To put
+`dist/` on your own web server: [`docs/hosting.md`](docs/hosting.md#your-own-copy).
+
+Desktop packages (from a checkout with the disc folder; output in `release/`):
+
+```bash
+npm ci
+```
+
+```bash
+npm run desktop:linux
+```
+
+```bash
+npm run desktop:win
+```
+
+```bash
+npm run desktop:mac
+```
+
+The Windows packages build on Linux (no Wine needed); the macOS zip is unsigned (right-click,
+Open). `npm run desktop` runs the wrapper from the checkout. Checks:
+`node tools/check-desktop.mjs release` and `tools/check-wine.sh release tools/out/wine`.
 
 Without a browser, the Node runner plays the projector on virtual time and saves screenshots:
 
@@ -71,11 +101,13 @@ first wrong and then right; `--trace files,ds,input` shows what is read, played 
 
 ## Playing
 
-Click or tap to play. Clicks on the logo film and the intro skip them, as on the original. While
-somebody explains something, **Overslaan ⏭** (or Space/Enter/Escape) skips that sentence. The
-buttons on the right: hover-by-touch, sound, fullscreen, settings (resolution, render scale
-25–200 %, sharp/smooth pixels, volume). The game keeps nothing between visits, as the original
-did not; only the display and sound settings are remembered.
+Click or tap to play. A click, a tap, E, Space, Enter, Esc or controller X/Square skips the logo
+film and the intro (one press skips one). While somebody explains something, **Overslaan ⏭**, the
+same keys and buttons, or a tap on a spot where the game does nothing, skip that sentence; clicks
+the game uses (shelf items, the back arrow, answers) stay the game's. The buttons at the edge:
+hover-by-touch, sound, fullscreen, pause (also P or controller Start), settings (resolution, render
+scale 25–200 %, sharp/smooth pixels, volume). The game keeps nothing between visits, as the
+original did not; only the display and sound settings are remembered.
 
 ## Known gaps
 
@@ -83,7 +115,8 @@ did not; only the display and sound settings are remembered.
   retail disc. The game is played exactly as the retail program plays it: those words are shown
   and timed as listed in the cue table, without RedCat's voice; Bulldog's and Max's words are
   complete. No recordings are taken from another activity. Details in `docs/validation.md`.
-- Not tested on a real phone or tablet, in Firefox or in Safari (`docs/validation.md`).
+- Not tested on a physical phone or tablet or on native Windows and macOS
+  ([`docs/functional-parity.md`](docs/functional-parity.md#not-tested)).
 
 ## Licences
 

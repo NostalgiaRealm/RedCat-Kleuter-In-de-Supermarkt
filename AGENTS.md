@@ -19,9 +19,10 @@ Record every difference you find between the original and the port in the parity
 Follow [the shared testing rule](/home/rick/Documents/Work/Ports/preferences/functional-parity.md) (2026-12-20). Full functional parity testing (every activity, level and answer path) is not required and not offered by default; Rick asks for deeper testing when he wants it. A change or release is done when these pass and no crash, hang, softlock or progression blocker is open:
 
 - Shared layers: the focused Node-runner and browser checks below (file reads, DirectSound, MCI film, GDI, input, `rck1.ui` settings).
-- Representative activity: GM05 (Welke letter ontbreekt) played to `GOVER_01` with wrong and right answers, then relaunch with display and sound settings kept (the game saves no progress).
-- Smoke: GM01–GM04 opened from the shelf menu, sound and input checked, left via the back arrow.
-- Configurations: Playwright Chromium, Firefox and WebKit; Android Chrome (touch targets, both orientations, resize during play, input alignment); fullscreen and resize. There are no desktop packages.
+- Representative activity: GM01 (Gatenkaas) played in the browser from the shelf menu to its automatic return with mistakes, a repeated mistake, the explanation (hint), pause, a repeat and the back arrow, then relaunch with display and sound settings kept (`tools/check-play.mjs`; the game saves no progress). GM05 (Welke letter ontbreekt) to `GOVER_01` in the Node runner.
+- Smoke: GM02–GM05 opened from the shelf menu, one question answered each, left via the back arrow (`tools/check-smoke.mjs`).
+- Configurations: Playwright Chromium, Firefox and WebKit; Android Chrome (touch targets, both orientations, resize during play, input alignment); fullscreen and resize. Desktop packages (Electron: Windows installer and portable zip, Linux AppImage and tar.gz, macOS zip): `tools/check-desktop.mjs`, and `tools/check-wine.sh` for the Windows ones (fresh prefixes on an isolated display; it refuses to run if `~/.wine` would be touched).
+- Record results and every difference from the original in [docs/functional-parity.md](docs/functional-parity.md).
 - Website releases: the upgrade and request-limit checks below. Heap headroom at the heaviest transition and the slow Android CPU check on GM01, the heaviest scene (`tools/measure.mjs`).
 
 ### Website upgrades for returning players and open tabs
@@ -62,7 +63,7 @@ npm run build:link
 npm run serve
 ```
 
-Open [localhost:8093](http://localhost:8093/). The server supplies the cross-origin isolation headers used by the game worker. `build:link` links the extracted disc files for local work. Use `npm run build` to copy those assets into a distributable `dist/`. The recompile command uses a Python path specific to the original workstation. On another machine, invoke `python3 tools/recomp/build.py --out public/game` with Capstone installed.
+Open [localhost:8093](http://localhost:8093/). The server supplies the cross-origin isolation headers used by the game worker. `build:link` links the extracted disc files for local work. Use `npm run build` to copy those assets into a distributable `dist/`. `npm run recompile` uses `python3` (or `RCK1_PYTHON`) with Capstone installed; `npm run recompile:local` uses the original workstation's analysis Python. `npm ci` installs esbuild (the build bundles `main.js` and `worker.js`; `--plain` skips that), Electron and electron-builder.
 
 For a gameplay change, use the scripted GM05 interaction in [README.md](README.md) with `tools/run-headless.mjs` to trace input, file reads and audio. For browser performance or long-session memory changes, use `tools/measure.mjs` and the scenarios in [docs/validation.md](docs/validation.md). Check both peak heap headroom and whether live allocations settle after repeated activity visits. The browser checks use Playwright. Set `PLAYWRIGHT_DIR` to its `node_modules` directory if the adjacent A2 Racer 4 installation is unavailable.
 
@@ -75,9 +76,10 @@ For a gameplay change, use the scripted GM05 interaction in [README.md](README.m
    `XTRAS/001-003.x32` plus Ghidra's function lists in
    `original-game-decompiled/decompiled/<module>/functions.csv` and writes `public/game/rck1.wasm`,
    `rck1.meta.json` (layout, imported-API thunks), `rck1.codemap.bin` (x86 address → Wasm function).
-3. **Site**: `tools/build.mjs` copies the page (`public/`), host and page scripts (`source/` →
-   `dist/src/`), the module (`dist/game/`), the disc's `RCKSETUP/` (`dist/disc/RCKSETUP/`), and
-   writes `dist/game/files.json`: every file as `D:\RCKSETUP\…` and the `LOCAL` files also as
+3. **Site**: `tools/build.mjs` copies the page (`public/`, whose script tag it points at the
+   release), bundles the page and worker scripts (`source/` → `dist/v/<version>/src/web/`), copies
+   the module and help text (`dist/v/<version>/game/`) and the disc's `RCKSETUP/`
+   (`dist/disc/RCKSETUP/`, stable URLs), and writes `dist/v/<version>/game/files.json`: every file as `D:\RCKSETUP\…` and the `LOCAL` files also as
    `C:\Program Files\Davilex\RCK1\…`, both pointing to the same URL.
 4. **Run**: `index.html` → `source/web/main.js` starts `source/web/worker.js` (game thread,
    needs cross-origin isolation). The worker instantiates `rck1.wasm` with `source/host/runtime.js`.
@@ -114,6 +116,17 @@ node tools/check-skip.mjs [--browser chromium|firefox|webkit]
 Skip inputs in the browser: E / pad button 2 on the logo film and intro, E, held E, pad 2 and a click on an empty spot during a line, a click on a shelf item during its rollover line staying the game's.
 
 ```bash
+node tools/check-play.mjs [--browser chromium|firefox|webkit] [--touch]
+node tools/check-smoke.mjs [--browser …] [--touch] [--only GM03,GM05]
+```
+GM01 played through with real clicks (the game's own result lines 01RCGD/01RCFT decide each pair), pause, settings, relaunch; GM02–GM05 opened with one question answered each. Spoken lines are listed in `__game.lines`.
+
+```bash
+node tools/check-rate-limit.mjs [--limit 12] [--retry-after 3] [--status 503] [--refuse-once]
+```
+A limiting proxy in front of `tools/serve.mjs`: the game must wait, say so, go on, and keep only correct bytes (SHA-256 against the release files). Request counts are in [docs/hosting.md](docs/hosting.md#hosts-that-limit-requests).
+
+```bash
 node tools/measure.mjs --url http://localhost:8093/ --cycles 2 --seconds 10
 ```
 Browser: phone profile, FPS, memory, resize tap (needs `npm run serve` or another server).
@@ -133,6 +146,14 @@ handler index `0x535d72` (0-based in the script's `.ls` handler list), state `0x
   timing from `voice.cpd`. Do not substitute other recordings.
 - The retail game stores nothing; only display/sound preferences live in `localStorage`
   (`rck1.ui`).
+- Speech lives in `AUDIO\VOICE\` (menu, GM03, GM05) and `AUDIO\VOICEM\` (GM01, GM02, GM04); the
+  skip inputs recognise both. The intro's voices (`DATA2\`) belong to its film.
+- The logo film and the intro end on `the mouseDown` (a held button). Movies load from the browser
+  cache in milliseconds, so the worker lets go of a held press when the movie changes away from
+  MAIN or INTRO; otherwise one click skips both.
+- Inside the distrobox, `wine` drops the caller's environment: run Wine through
+  `distrobox-host-exec env -i … WINEPREFIX=…` as `tools/check-wine.sh` does, never with a bare
+  `WINEPREFIX=… wine`.
 - GitLab pushes over HTTPS sometimes stall without output: run with `--progress`, retry.
 
 

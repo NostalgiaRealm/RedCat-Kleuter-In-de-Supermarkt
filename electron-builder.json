@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.nostalgiarealm.redcatsupermarkt.port",
+  "productName": "RedCat Kleuter - In de Supermarkt",
+  "directories": {
+    "output": "release",
+    "buildResources": "desktop"
+  },
+  "artifactName": "RedCat-Kleuter-In-de-Supermarkt-${version}-${os}-${arch}.${ext}",
+  "asar": true,
+  "npmRebuild": false,
+  "afterPack": "tools/verify-desktop-package.mjs",
+  "files": [
+    "electron/**/*",
+    "desktop/icons/icon.png",
+    "package.json",
+    "!node_modules/**"
+  ],
+  "extraResources": [
+    {
+      "from": "dist",
+      "to": "game",
+      "filter": [
+        "**/*"
+      ]
+    }
+  ],
+  "linux": {
+    "executableName": "redcatsupermarkt",
+    "target": [
+      "AppImage",
+      "tar.gz"
+    ],
+    "icon": "desktop/icons/icon.png",
+    "category": "Game",
+    "desktop": {
+      "entry": {
+        "Categories": "Game;KidsGame;Education;"
+      }
+    }
+  },
+  "win": {
+    "target": [
+      "nsis",
+      "zip"
+    ],
+    "icon": "desktop/icons/icon.png",
+    "executableName": "RedCatSupermarkt"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "perMachine": false,
+    "include": "desktop/installer.nsh"
+  },
+  "mac": {
+    "target": [
+      {
+        "target": "dir",
+        "arch": [
+          "x64",
+          "arm64"
+        ]
+      }
+    ],
+    "icon": "desktop/icons/icon.png",
+    "category": "public.app-category.kids-games",
+    "identity": null,
+    "notarize": false
+  }
+}
