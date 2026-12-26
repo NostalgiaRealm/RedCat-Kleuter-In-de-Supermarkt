@@ -179,6 +179,12 @@ and a cached second visit in Chromium; 30 disc files with `If-Range` from Node, 
 counted: 30 exact). The live check now compares `Content-Range` with `Range`. The switch itself
 cannot be repeated for 1.1.0; the next release's run uses the fixed check.
 
+### 1.1.1 (2026-12-26)
+
+Deployed with `site-check.mjs` 2,552 of 2,552, the files of 1.1.0 kept for open tabs, and a clean
+launch to the shelf menu in Chromium without errors. The returning player and the open tab were not
+watched across this switch, and the new desktop packages were not started.
+
 ## Your own copy
 
 A fresh `git clone` of commit `ae57b2c7` (no `node_modules`, no `public/game/`, no `dist/`), built
