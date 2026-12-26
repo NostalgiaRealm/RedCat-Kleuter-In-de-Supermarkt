@@ -261,3 +261,11 @@ request, profile kept).
   GDI32, KERNEL32, MSVFW32, USER32, VERSION, WINMM without `joy*`, COMDLG32, OLE32, SHELL32,
   DSOUND). The port sends no vibration either. "PC only" means no other edition is known to this
   project (the two dumps are the same Windows CD); it was not searched for exhaustively.
+
+## Downloads that end early (26 December 2026)
+
+- Symptom: A synchronous read that ended early was asked for again, but at the same address. WebKit and Firefox may answer that from their cache with the short body they kept, so every attempt could fail. Servers that limit requests cause this: Chromium joins a cached piece with a refused one and reports no error.
+- Correction: A repeated synchronous read adds `retry=...` to the address, so no browser can answer it from its cache.
+- Check: `node tools/check-short-answers.mjs [chromium|firefox|webkit]` runs the port's own download functions against a local server that cuts the first one or three answers. Passed in Playwright Chromium, Firefox and WebKit.
+- In the game: `tools/check-rate-limit.mjs --limit 12` passed with 7 data answers also cut in half (local server, Chromium).
+- Not released yet.

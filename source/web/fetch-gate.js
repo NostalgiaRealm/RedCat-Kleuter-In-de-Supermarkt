@@ -72,6 +72,12 @@ function rangeBytes(url, status, contentRange, buf, start, len, size) {
 }
 
 /**
+ * The address for asking again after a short answer: a synchronous request cannot pass the cache in every browser
+ * (WebKit and Firefox may hand back the short body they kept), another address does. Servers ignore the addition.
+ */
+const askAgain = (url) => `${url}${String(url).includes('?') ? '&' : '?'}retry=${Date.now().toString(36)}`;
+
+/**
  * A synchronous GET of a whole file (start undefined) or a range, for the game thread. Waits by
  * blocking this thread (wait(ms), Atomics.wait in a worker). size: the file's length, checked.
  */
@@ -80,7 +86,7 @@ export function syncGet(url, start, len, size, wait) {
     for (let left = resumeAt - performance.now(); left > 0; left = resumeAt - performance.now()) wait(left);
     const sentAt = performance.now();
     const x = new XMLHttpRequest();
-    x.open('GET', url, false);
+    x.open('GET', tries > 1 ? askAgain(url) : url, false);
     x.responseType = 'arraybuffer';
     if (start !== undefined) x.setRequestHeader('Range', `bytes=${start}-${start + len - 1}`);
     counts.requests++;
