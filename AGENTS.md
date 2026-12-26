@@ -122,7 +122,7 @@ node tools/check-smoke.mjs [--browser …] [--touch] [--only GM03,GM05]
 GM01 played through with real clicks (the game's own result lines 01RCGD/01RCFT decide each pair), pause, settings, relaunch; GM02–GM05 opened with one question answered each. Spoken lines are listed in `__game.lines`.
 
 ```bash
-node tools/check-rate-limit.mjs [--limit 12] [--retry-after 3] [--status 503] [--refuse-once]
+node tools/check-rate-limit.mjs [--limit 12] [--retry-after 3] [--status 503] [--short 5] [--refuse-once]
 ```
 A limiting proxy in front of `tools/serve.mjs`: the game must wait, say so, go on, and keep only correct bytes (SHA-256 against the release files). Request counts are in [docs/hosting.md](docs/hosting.md#hosts-that-limit-requests).
 

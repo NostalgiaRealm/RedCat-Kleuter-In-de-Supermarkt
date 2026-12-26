@@ -10,6 +10,8 @@
 // A response is used only when it is what was asked for: 200 for a whole file, 206 with the exact
 // Content-Range and length for a range (a full 200 to a range request is accepted when it is the
 // whole file, and the range is cut from it). Never an error page.
+// A 206 with the right Content-Range but too few bytes counts as a refusal: Chromium joins a cached piece with a
+// network piece into one answer, and when the host refuses the second piece the answer simply ends early.
 const BUSY = new Set([429, 503]);
 export const ROUNDS = 7;
 const TRIES = 12;
@@ -32,6 +34,8 @@ export function waitTime(retryAfter, attempt) {
   return Math.min(MAX_WAIT_MS, Math.max(1000 * 2 ** Math.min(attempt, 5), asked || 0));
 }
 
+/** A range answer that ended early. */
+const SHORT = Symbol('short');
 export class HttpError extends Error {
   constructor(url, status, detail) { super(`${url}: HTTP ${status}${detail ? ' (' + detail + ')' : ''}`); this.url = url; this.status = status; }
 }
@@ -54,6 +58,7 @@ function rangeBytes(url, status, contentRange, buf, start, len, size) {
   if (status === 206) {
     const m = /^bytes (\d+)-(\d+)\/(\d+|\*)$/.exec(contentRange || '');
     if (!m || Number(m[1]) !== start || Number(m[2]) !== start + len - 1 || (size !== undefined && m[3] !== '*' && Number(m[3]) !== size)) throw new HttpError(url, status, `Content-Range "${contentRange}" for ${start}+${len}`);
+    if (buf.length < len) return SHORT;
     if (buf.length !== len) throw new HttpError(url, status, `${buf.length} bytes for ${len}`);
     return buf;
   }
@@ -88,6 +93,10 @@ export function syncGet(url, start, len, size, wait) {
     const out = start === undefined
       ? (x.status === 200 && (size === undefined || buf.length === size) ? buf : (() => { throw new HttpError(url, x.status, x.status === 200 ? `${buf.length} bytes, file has ${size}` : ''); })())
       : rangeBytes(url, x.status, x.getResponseHeader('Content-Range'), buf, start, len, size);
+    if (out === SHORT) {
+      if (refused(url, x.status, null, sentAt) || tries >= TRIES) throw new HttpError(url, x.status, `${buf.length} bytes for ${len}`);
+      continue;
+    }
     good();
     return out;
   }

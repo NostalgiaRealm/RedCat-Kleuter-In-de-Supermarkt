@@ -5,8 +5,10 @@
 // to the menu, with every cached file piece byte for byte the release file. Simulated limit only:
 // never run this against the live site.
 //   node tools/check-rate-limit.mjs [--limit 12] [--window 10] [--retry-after 0] [--status 429]
-//                                   [--refuse-once] [--browser chromium] [--json out.json]
+//                                   [--short 5] [--refuse-once] [--browser chromium] [--json out.json]
 // --limit 0: no limit, only counts the requests (the cold-start and activity-change counts).
+// --short N: every Nth range answer has the right Content-Range but ends halfway, as when Chromium joins a cached
+// piece with a piece the host refuses. The game has to ask again.
 // --refuse-once: after the menu, the proxy refuses everything until the page offers "Opnieuw
 // proberen"; then it lets requests through and the test presses that button.
 import { createServer, request } from 'node:http';
@@ -24,6 +26,7 @@ const limit = Number(opt('limit', 12));
 const windowMs = Number(opt('window', 10)) * 1000;
 const retryAfter = opt('retry-after', '');
 const status = Number(opt('status', 429));
+const short = Number(opt('short', 0));
 const refuseOnce = args.includes('--refuse-once');
 const engine = opt('browser', 'chromium');
 const DIST = path.join(ROOT, opt('root', 'dist'));
@@ -33,7 +36,7 @@ const pw = require('playwright');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const times = [];
-const counts = { requests: 0, refused: 0, served: 0, bytes: 0 };
+const counts = { requests: 0, refused: 0, served: 0, bytes: 0, ranges: 0, short: 0 };
 let refuseAll = false;
 const proxy = createServer((req, res) => {
   const now = Date.now();
@@ -48,6 +51,15 @@ const proxy = createServer((req, res) => {
   times.push(now);
   counts.served++;
   req.pipe(request({ port: INNER, path: req.url, method: req.method, headers: req.headers }, (inner) => {
+    if (short && inner.statusCode === 206 && ++counts.ranges % short === 0) {
+      counts.short++;
+      const { 'content-length': length, ...headers } = inner.headers;
+      let left = Number(length) >> 1;
+      res.writeHead(206, headers);                     // chunked: ends without an error
+      inner.on('data', (c) => { if (left > 0) res.write(c.subarray(0, left)); left -= c.length; });
+      inner.on('end', () => res.end());
+      return;
+    }
     res.writeHead(inner.statusCode, inner.headers);
     inner.on('data', (c) => { counts.bytes += c.length; });
     inner.pipe(res);
@@ -129,6 +141,7 @@ try {
   }
   check('cached file pieces match the release files', r.blocks.length > 0 && wrong === 0, `${r.blocks.length} pieces, ${wrong} wrong`);
   if (limit || refuseOnce) check('requests were refused', counts.refused > 0, `${counts.refused} of ${counts.requests}`);
+  if (short) check('range answers ended early', counts.short > 0, `${counts.short} of ${counts.ranges}`);
   if (limit || refuseOnce) check('the page told the player it waits', banners.size > 0, [...banners].join(' | '));
   check('game thread: sent - refused = served', r.net.requests - r.net.refused <= counts.served, JSON.stringify(r.net));
   const running = await page.evaluate(() => __game.state().running);

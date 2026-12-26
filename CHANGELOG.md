@@ -1,5 +1,10 @@
 # Changelog
 
+## Not released yet
+
+- **Fixed:** on a host that limits requests, a file piece that arrived incomplete stopped loading at
+  once with "kon niet geladen worden (HTTP 206)". The game now waits and asks again by itself.
+
 ## 1.1.0 — 2026-12-21
 
 **Tested:** Gatenkaas (GM01) played from the shelf menu to its automatic return (mistakes, repeated

@@ -70,6 +70,7 @@ The check puts a limiting proxy in front of the local server and plays to GM05 a
 node tools/check-rate-limit.mjs --limit 12 --window 10       # 429 without Retry-After
 node tools/check-rate-limit.mjs --limit 12 --retry-after 3   # 429 with Retry-After
 node tools/check-rate-limit.mjs --limit 12 --status 503      # 503
+node tools/check-rate-limit.mjs --limit 0 --short 5          # every fifth range answer ends early
 node tools/check-rate-limit.mjs --refuse-once                # every request refused until "Opnieuw proberen"
 ```
 
