@@ -1,5 +1,11 @@
 # Changelog
 
+## Not released yet
+
+- **Fixed:** the drawing function `GetDIBits` replaced the picture size the program asks for by that of
+  the bitmap, and put a part of a picture in the wrong place in memory. No visible effect was found in
+  this game.
+
 ## 1.1.1 — 2026-12-26
 
 - **Fixed:** on a host that limits requests, a file piece that arrived incomplete stopped loading at

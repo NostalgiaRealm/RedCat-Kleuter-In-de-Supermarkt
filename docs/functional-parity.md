@@ -104,6 +104,24 @@ overlay over a menu picture while the game thread reported GM01. It did not happ
 GM01 runs in three browsers (nor in the same script repeated three times). The pause can only be
 opened by the ⏸ button, P or the controller's Start button; no cause was found. Open; watch for it.
 
+## Fixed after 1.1.1
+
+### `GetDIBits` ignored the size the program asks for (port, 1.0.0–1.1.1)
+
+- **Symptom:** none seen in this game. In Kloontje's Cé Dé-Rom the same code left a row of wrong
+  pixels above a button.
+- **Cause:** the function overwrote the caller's width and height with those of the bitmap. A band of
+  lines that does not start at the bottom was written at its place in the whole picture instead of at
+  the start of the buffer, so outside a buffer made for that band.
+- **Fix:** `source/host/gdi32.js`, taken from Kloontje's commit 36f9343b.
+- **Regression check:** `node tools/check-getdibits.mjs` passes 6 of 6; the code of 1.1.1 fails 4.
+- **In the game (2026-12-26):** the same scripted run through the menu and each of GM01–GM05 on the
+  code of 1.1.1 and the corrected code (Node runner, 185 s of virtual time each) gives 60 identical
+  pictures. The only data request in these runs is the lower 8 lines of a 16×16 bitmap, which 1.1.1 also
+  answered correctly. The program has other calls that ask for bands (`0x004cbb20`, `0x004cbcc5`); these
+  runs did not reach them. `check-play.mjs` 16/16 and `check-smoke.mjs` 15/15 in Chromium, Firefox
+  and WebKit. Not run: Android and the desktop packages.
+
 ## Request limits
 
 `tools/check-rate-limit.mjs` (Chromium, local proxy in front of `tools/serve.mjs`): Play, E skips

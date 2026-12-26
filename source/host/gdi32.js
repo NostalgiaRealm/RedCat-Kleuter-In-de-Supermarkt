@@ -1238,7 +1238,11 @@ export function installGdi32(m, host) {
     const s = bmpOf(hbm);
     if (!s) return 0;
     const dc = DC(hdc);
-    const bpp = fillBmiHeader(bmi, s);
+    // With a buffer and a depth, width and height are the caller's and stay. Row n of the DIB is then row n of the
+    // bitmap, counted from the top (from Kloontje's Cé Dé-Rom, commit 36f9343b).
+    const own = pBits && u16[(bmi + 14) >> 1] && i32[(bmi + 4) >> 2] > 0 && i32[(bmi + 8) >> 2];
+    const bpp = own ? u16[(bmi + 14) >> 1] : fillBmiHeader(bmi, s);
+    if (own) u32[(bmi + 20) >> 2] = dibStride(i32[(bmi + 4) >> 2], bpp) * Math.abs(own);
     if (bpp <= 8) {
       const hs = u32[bmi >> 2];
       const n = 1 << bpp;
@@ -1249,12 +1253,15 @@ export function installGdi32(m, host) {
       }
     }
     if (!pBits) return s.h;
-    i32[(bmi + 8) >> 2] = s.h;            // bottom-up
-    const dst = dibFromPacked(dc, bmi, pBits, 0);
-    if (s.bpp === bpp && s.bpp === 8) dst.colors = s.colors;
-    const t = tmpDC(dst, dc ? dc.palette : null);
-    // scan lines start..start+lines-1 counted from the bottom of the bitmap
-    blit(t, 0, s.h - start - lines, s.w, lines, s, 0, s.h - start - lines, 0xCC0020, null);
+    const dib = dibFromPacked(dc, bmi, pBits, 0);
+    lines = Math.min(lines, dib.h - start);
+    if (lines <= 0) return 0;
+    // the buffer holds scan lines start..start+lines-1 only
+    const band = { ...dib, h: lines, data: u8.subarray(pBits, pBits + dib.stride * lines) };
+    if (s.bpp === bpp && s.bpp === 8) band.colors = s.colors;
+    const top = Math.max(0, dib.h - start - lines);
+    if (top + lines > s.h || dib.w > s.w) band.data.fill(0);
+    blit(tmpDC(band, dc ? dc.palette : null), 0, 0, Math.min(s.w, dib.w), Math.min(lines, s.h - top), s, 0, top, 0xCC0020, null);
     return lines;
   });
   m.api(G + 'SetDIBits', 7, (hdc, hbm, start, lines, pBits, bmi, usage) => {
