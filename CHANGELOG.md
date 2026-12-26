@@ -1,9 +1,11 @@
 # Changelog
 
-## Not released yet
+## 1.1.1 — 2026-12-26
 
 - **Fixed:** on a host that limits requests, a file piece that arrived incomplete stopped loading at
   once with "kon niet geladen worden (HTTP 206)". The game now waits and asks again by itself.
+
+**Tested for this release:** loading under a request limit in Chromium. The other checks were not repeated.
 
 ## 1.1.0 — 2026-12-21
 

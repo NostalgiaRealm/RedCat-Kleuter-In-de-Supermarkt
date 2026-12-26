@@ -118,7 +118,7 @@ with the release files by SHA-256.
 | b | 12 per 10 s, 429 with Retry-After: 3 | 10 of 59 | 24.7 s | 45.8 s | 64, 0 wrong | pass |
 | c | 12 per 10 s, 503 | 16 of 66 | 28.9 s | 51.3 s | 65, 0 wrong | pass |
 | d | every request refused (429) until the player presses **Opnieuw proberen** | 7 of 56 | 5.6 s | 104 s | 64, 0 wrong | pass: "MS5D_01.wav kon niet geladen worden (HTTP 429)." with the button; the game went on where it was |
-| f | every fifth range answer ends halfway (`--limit 0 --short 5`), after 1.1.0 | 9 of 49 cut short | 8.0 s | 22.2 s | 63, 0 wrong | pass; 1.1.0 stops at the first |
+| f | every fifth range answer ends halfway (`--limit 0 --short 5`), 1.1.1 | 9 of 49 cut short | 8.0 s | 22.2 s | 63, 0 wrong | pass; 1.1.0 stops at the first |
 
 Run f covers a defect of 1.1.0: Chromium joins a cached piece of a file with a piece from the
 network into one 206. When the host refuses the second piece, the answer has the right
