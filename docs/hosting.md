@@ -9,7 +9,7 @@ The site is the folder `dist/` (built by `node tools/build.mjs`), served at
 ```text
 dist/
 ├── index.html, coi-sw.js     the page (names the release it loads) and the isolation fallback
-├── v/1.1.1/                  one folder per release, never changed after it is published
+├── v/1.1.2/                  one folder per release, never changed after it is published
 │   ├── src/web/              main.js and worker.js (each one esbuild bundle), style.css
 │   └── game/                 rck1.wasm, rck1.meta.json, rck1.codemap.bin, files.json (manifest), help.txt
 └── disc/RCKSETUP/            the game folder of the CD, unchanged (2,531 files, 129 MB)

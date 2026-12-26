@@ -1,6 +1,6 @@
 {
   "name": "redcat-kleuter-supermarkt-recomp",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "private": true,
   "description": "RedCat Kleuter - In de Supermarkt (Davilex, 2000): the original Director 6.5 projector recompiled to WebAssembly",
   "type": "module",

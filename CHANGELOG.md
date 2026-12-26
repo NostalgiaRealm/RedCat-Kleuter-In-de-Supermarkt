@@ -1,10 +1,14 @@
 # Changelog
 
-## Not released yet
+## 1.1.2 — 2026-12-26
 
 - **Fixed:** the drawing function `GetDIBits` replaced the picture size the program asks for by that of
   the bitmap, and put a part of a picture in the wrong place in memory. No visible effect was found in
   this game.
+
+**Tested for this release:** Gatenkaas played through and GM02–GM05 opened with one question answered
+each, in Chromium, Firefox and WebKit; the function by itself (`tools/check-getdibits.mjs`). Android and
+the start of the desktop packages were not repeated.
 
 ## 1.1.1 — 2026-12-26
 

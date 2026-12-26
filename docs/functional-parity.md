@@ -104,7 +104,7 @@ overlay over a menu picture while the game thread reported GM01. It did not happ
 GM01 runs in three browsers (nor in the same script repeated three times). The pause can only be
 opened by the ⏸ button, P or the controller's Start button; no cause was found. Open; watch for it.
 
-## Fixed after 1.1.1
+## Fixed in 1.1.2
 
 ### `GetDIBits` ignored the size the program asks for (port, 1.0.0–1.1.1)
 
