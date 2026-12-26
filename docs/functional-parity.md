@@ -203,6 +203,12 @@ Deployed with `site-check.mjs` 2,552 of 2,552, the files of 1.1.0 kept for open 
 launch to the shelf menu in Chromium without errors. The returning player and the open tab were not
 watched across this switch, and the new desktop packages were not started.
 
+### 1.1.2 (2026-12-26)
+
+Deployed with `site-check.mjs` 2,552 of 2,552, the files of 1.1.0 and 1.1.1 kept for open tabs, and a
+clean launch to the shelf menu in Chromium without errors. The returning player and the open tab were
+not watched across this switch, and the new desktop packages were not started.
+
 ## Your own copy
 
 A fresh `git clone` of commit `ae57b2c7` (no `node_modules`, no `public/game/`, no `dist/`), built
