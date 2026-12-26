@@ -4,7 +4,7 @@
 // See docs/recompiler.md.
 import { createDsoundSink } from './dsound-sink.js';
 import { createVideoPlayer } from './video.js';
-import { fetchOk, onServerBusy, HttpError } from './fetch-gate.js';
+import { fetchOk, bytesOf, jsonOf, onServerBusy, HttpError } from './fetch-gate.js';
 
 const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10, FILM: 11, TAP: 12, RETRY: 13, DEBUG: 14, FILMPRESS: 15 };
 const RING = 256, REC = 6;
@@ -563,9 +563,9 @@ netRetry.addEventListener('click', () => {
   if (ctrl) { Atomics.add(ctrl, CTRL.RETRY, 1); Atomics.notify(ctrl, CTRL.RETRY); }
 });
 /** A page download through the gate; on failure the player can retry (resolves when it worked). */
-function pageFetch(url) {
+function pageFetch(url, read) {
   return new Promise((resolve, reject) => {
-    const go = () => fetchOk(url).then(resolve, (e) => {
+    const go = () => fetchOk(url, read).then(resolve, (e) => {
       if (!(e instanceof HttpError)) { reject(e); return; }
       showNet({ state: 'failed', url: e.url, status: e.status });
       netRetryFn = go;
@@ -583,7 +583,7 @@ async function startGame() {
   pixels = new Uint8Array(new SharedArrayBuffer(SW * SH));
   palette = new Uint32Array(new SharedArrayBuffer(256 * 4));
   lastFrame = -1;
-  const manifest = await (await pageFetch(gameUrl + 'files.json')).json();
+  const manifest = await pageFetch(gameUrl + 'files.json', jsonOf);
   worker = new Worker(new URL('./worker.js', import.meta.url), { type: 'module' });
   worker.onmessage = onWorkerMessage;
   worker.onerror = (e) => { statusEl.textContent = 'Worker error: ' + (e.message || e); $('play').disabled = false; };
@@ -599,7 +599,7 @@ function toggleSettings(force) {
 async function showHelp() {
   $('settings').hidden = true;
   if (!$('help-text').textContent) {
-    try { $('help-text').textContent = await (await fetchOk(gameUrl + 'help.txt')).text(); } catch (e) { $('help-text').textContent = 'De helptekst kon niet geladen worden.'; }
+    try { $('help-text').textContent = new TextDecoder().decode(await fetchOk(gameUrl + 'help.txt', bytesOf())); } catch (e) { $('help-text').textContent = 'De helptekst kon niet geladen worden.'; }
   }
   $('help').hidden = false;
 }

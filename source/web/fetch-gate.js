@@ -34,7 +34,7 @@ export function waitTime(retryAfter, attempt) {
   return Math.min(MAX_WAIT_MS, Math.max(1000 * 2 ** Math.min(attempt, 5), asked || 0));
 }
 
-/** A range answer that ended early. */
+/** An answer that ended early: a reader returns it. */
 const SHORT = Symbol('short');
 export class HttpError extends Error {
   constructor(url, status, detail) { super(`${url}: HTTP ${status}${detail ? ' (' + detail + ')' : ''}`); this.url = url; this.status = status; }
@@ -64,8 +64,8 @@ function rangeBytes(url, status, contentRange, buf, start, len, size) {
   }
   if (status === 200) {
     // the host ignored Range: only the whole, right-sized file is usable
+    if (buf.length < (size ?? start + len)) return SHORT;
     if (size !== undefined && buf.length !== size) throw new HttpError(url, status, `${buf.length} bytes, file has ${size}`);
-    if (buf.length < start + len) throw new HttpError(url, status, `${buf.length} bytes, needed ${start + len}`);
     return buf.subarray(start, start + len);
   }
   throw new HttpError(url, status);
@@ -96,11 +96,11 @@ export function syncGet(url, start, len, size, wait) {
       continue;
     }
     const buf = new Uint8Array(x.response || new ArrayBuffer(0));
-    const out = start === undefined
+    const out = start === undefined && x.status === 200 && buf.length < size ? SHORT : start === undefined
       ? (x.status === 200 && (size === undefined || buf.length === size) ? buf : (() => { throw new HttpError(url, x.status, x.status === 200 ? `${buf.length} bytes, file has ${size}` : ''); })())
       : rangeBytes(url, x.status, x.getResponseHeader('Content-Range'), buf, start, len, size);
     if (out === SHORT) {
-      if (refused(url, x.status, null, sentAt) || tries >= TRIES) throw new HttpError(url, x.status, `${buf.length} bytes for ${len}`);
+      if (refused(url, x.status, null, sentAt) || tries >= TRIES) throw new HttpError(url, x.status, `${buf.length} bytes for ${len ?? size}`);
       continue;
     }
     good();
@@ -108,16 +108,46 @@ export function syncGet(url, start, len, size, wait) {
   }
 }
 
-/** fetch through the gate: only a 200 answer comes back (as the Response). */
-export async function fetchOk(url, options) {
+/**
+ * fetch through the gate: a 200 answer, as read(response) makes of its body. A body that ends early, for which read
+ * returns SHORT, waits like a refusal and is asked again past the browser's cache, which may have kept it. The browser
+ * itself reports nothing when the host announced no length.
+ */
+export async function fetchOk(url, read, options) {
   for (let tries = 1; ; tries++) {
     for (let left = resumeAt - performance.now(); left > 0; left = resumeAt - performance.now()) await new Promise((r) => setTimeout(r, left));
     const sentAt = performance.now();
     counts.requests++;
     let r;
-    try { r = await fetch(url, options); } catch (e) { if (tries >= TRIES) throw new HttpError(url, 0, 'network error'); await new Promise((res) => setTimeout(res, 1000)); continue; }
-    if (r.status === 200) { good(); return r; }
+    try { r = await fetch(url, tries > 1 ? { ...options, cache: 'reload' } : options); } catch (e) { if (tries >= TRIES) throw new HttpError(url, 0, 'network error'); await new Promise((res) => setTimeout(res, 1000)); continue; }
+    if (r.status === 200) {
+      let body = SHORT;
+      try { body = await read(r); } catch (e) { if (!(e instanceof TypeError)) throw e; }   // the connection broke
+      if (body !== SHORT) { good(); return body; }
+      if (refused(url, 200, null, sentAt) || tries >= TRIES) throw new HttpError(url, 200, 'incomplete download');
+      continue;
+    }
     if (!BUSY.has(r.status)) throw new HttpError(url, r.status);
     if (refused(url, r.status, r.headers.get('Retry-After'), sentAt) || tries >= TRIES) throw new HttpError(url, r.status);
   }
+}
+
+// --- readers for fetchOk: what a body must be to be complete ---------------------------
+/** The bytes, all that the file has (size), or that the host announced. */
+export const bytesOf = (size) => async (r) => {
+  const b = new Uint8Array(await r.arrayBuffer());
+  return b.length < (size ?? (r.headers.get('Content-Encoding') ? 0 : Number(r.headers.get('Content-Length')))) ? SHORT : b;
+};
+/** A list. One that ends early does not parse. */
+export async function jsonOf(r) {
+  const text = await r.text();
+  try { return JSON.parse(text); } catch (e) { return SHORT; }
+}
+/**
+ * The compiled program. One that ends early does not compile. Never compiled while it arrives
+ * (compileStreaming): Firefox then gives no answer at all when the program ends early.
+ */
+export async function programOf(r) {
+  const b = await r.arrayBuffer();
+  try { return await WebAssembly.compile(b); } catch (e) { if (e instanceof WebAssembly.CompileError) return SHORT; throw e; }
 }

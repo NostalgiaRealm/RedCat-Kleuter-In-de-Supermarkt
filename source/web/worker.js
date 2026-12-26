@@ -11,7 +11,7 @@
 // end would have taken it. See docs/recompiler.md, "Skipping".
 import { createGame } from '../host/runtime.js';
 import { RangeReader } from '../host/vfs.js';
-import { syncGet, fetchOk, onServerBusy, gateCounts, HttpError } from './fetch-gate.js';
+import { syncGet, fetchOk, bytesOf, jsonOf, programOf, onServerBusy, gateCounts, HttpError } from './fetch-gate.js';
 
 const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10, FILM: 11, TAP: 12, RETRY: 13, DEBUG: 14, FILMPRESS: 15 };
 const RING = 256, REC = 6;
@@ -151,9 +151,9 @@ function fetchSync(url, start, len, size) {
   }
 }
 /** The same for the start-up downloads (before the game thread runs). */
-async function fetchStart(url) {
+async function fetchStart(url, read) {
   for (;;) {
-    try { return await fetchOk(url); } catch (e) {
+    try { return await fetchOk(url, read); } catch (e) {
       if (!(e instanceof HttpError)) throw e;
       post({ t: 'net', state: 'failed', url: e.url, status: e.status, message: e.message });
       const v = Atomics.load(ctrl, CTRL.RETRY);
@@ -217,10 +217,9 @@ async function start(init) {
   const settings = new Map(init.settings || []);
   post({ t: 'status', s: 'Het originele programma laden…' });
   // one after the other: a limited host sees three requests, not three at once
-  const wasmBytes = await (await fetchStart(gameUrl + 'rck1.wasm')).arrayBuffer();
-  const meta = await (await fetchStart(gameUrl + 'rck1.meta.json')).json();
-  const codeMap = await (await fetchStart(gameUrl + 'rck1.codemap.bin')).arrayBuffer();
-  const wasm = await WebAssembly.compile(wasmBytes);
+  const wasm = await fetchStart(gameUrl + 'rck1.wasm', programOf);
+  const meta = await fetchStart(gameUrl + 'rck1.meta.json', jsonOf);
+  const codeMap = await fetchStart(gameUrl + 'rck1.codemap.bin', bytesOf(meta.codeMapBytes));
   // The installed folder (C:) and the CD (D:), as on disc, unmodified. A file is fetched when the
   // game first reads it, in 256 KB pieces (a block cache per file), and kept while it is open.
   // One budget for all files' cached pieces (CACHE_BYTES): the oldest pieces go first. The game
@@ -363,7 +362,7 @@ async function start(init) {
       if (c && c.rgba) c.sent = true;
     },
   };
-  const game = await createGame({ wasm, meta, codeMap: new Uint8Array(codeMap), platform, files });
+  const game = await createGame({ wasm, meta, codeMap, platform, files });
   gameRef = game;
   game.host.onFileOpen = (p) => { const m = /([^\\]+)\.dxr$/i.exec(p); if (m && m[1].toUpperCase() !== movie) {
     const from = movie;
