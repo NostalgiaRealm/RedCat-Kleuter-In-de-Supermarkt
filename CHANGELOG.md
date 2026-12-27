@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3 — 2026-12-27
+
+- **Fixed:** when a download ended early or the connection broke, loading could stop or ask you to try again. In Firefox it could stay on the loading screen. The game now waits and asks again by itself.
+
 ## 1.1.2 — 2026-12-26
 
 - **Fixed:** the drawing function `GetDIBits` replaced the picture size the program asks for by that of
