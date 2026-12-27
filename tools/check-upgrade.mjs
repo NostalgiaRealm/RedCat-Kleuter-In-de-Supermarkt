@@ -184,6 +184,7 @@ const validators = async () => Promise.all(SAMPLE.map(async (f) => {
   const h = (await fetch(URL0 + f, { method: 'HEAD' })).headers; return h.get('etag') + ' ' + h.get('last-modified');
 }));
 const v0 = await validators();
+const before = (await info(pB)).release;   // the previous release: its folder under v/
 say(`== switch: deploy/deploy-site.sh to ${LIVE ? 'the live server' : 'the staging folder'}`);
 const dep = execFileSync('bash', [path.join(ROOT, 'deploy/deploy-site.sh')], { encoding: 'utf8', env: LIVE ? process.env : { ...process.env, REDCAT_DEPLOY_LOCAL: SITE } });
 fs.writeFileSync(path.join(OUT, 'deploy.log'), dep);
@@ -203,11 +204,11 @@ await shot(pB, 'B2-old-tab-gm01');
 check(r.ok, `open tab: GM01 (not opened before) runs on the old code after the switch with sound (frame ${r.frame}, audio ${r.audio})`);
 await back(pB);
 const b2 = await info(pB);
-check(b2.state.running && b2.release.startsWith('old'), 'open tab: back in the menu, still the old build');
+check(b2.state.running && b2.release === before && before !== VERSION, 'open tab: back in the menu, still the old build');
 let rs = phaseRequests();
 say('    open tab requests after switch:\n      ' + summarize(rs));
 check(!rs.some((x) => x.status >= 400), 'open tab: no failed request after the switch');
-check(!rs.some((x) => /\/v\//.test(x.path)), 'open tab: the old tab loaded no file of the new release');
+check(!rs.some((x) => x.path.includes(`/v/${VERSION}/`)), 'open tab: the old tab loaded no file of the new release');
 check(rangeErrors(rs).length === 0, 'open tab: every 206 carries exactly the asked range');
 await pB.reload();
 await pB.waitForFunction(() => !document.getElementById('play').disabled, null, { timeout: 60000 });
@@ -221,7 +222,7 @@ check(r.ok, `open tab on the new release: GM03 runs with sound (frame ${r.frame}
 await ctxB.close();
 rs = phaseRequests();
 say('    requests:\n      ' + summarize(rs));
-check(!rs.some((x) => /^(src|game)\//.test(rel(x.path))), 'reloaded tab: no file of the old release loaded (no mixed versions)');
+check(!rs.some((x) => /^(src|game)\//.test(rel(x.path)) || x.path.includes(`/v/${before}/`)), 'reloaded tab: no file of the old release loaded (no mixed versions)');
 
 // ---------------------------------------------------------------- returning profile
 const ctxA2 = await open('returning');
