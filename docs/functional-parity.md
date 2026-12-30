@@ -29,7 +29,13 @@ One round on the release build (`dist/` of 1.2.0). Results and pictures are writ
 | `kit/check-android.mjs`: real taps for the page's buttons, touch events for the game, turned during play, Chrome closed and opened | emulator, Android 15, Chrome 159 | 9/9 |
 | `kit/check-speed.mjs`: GM01, 800×360 at 2 pixels | Chromium | 2.5 ms of processor time per picture (4 or less is enough). The game only draws when something changes, 7 pictures a second here, and keeps its thread busy 2% of the time. Page 2.6 MB and game 84 MB, level over four rounds |
 
-The desktop packages are built from the tag and checked after it: see `docs/releases/1.2.0.md`.
+Released packages, built from the tag:
+
+- Linux tar.gz and the content of the AppImage: `kit/check-app.mjs` 8/8 each. The AppImage file itself showed its start screen on the host.
+- Windows installer and zip, Wine 11.23, fresh prefixes: start screen visible 3 s after each of two cold starts without input, then 5/5 and after a restart 4/4 each.
+- macOS: signatures and sealed files read back on Linux. Not started.
+- A fresh clone of the GitHub tag builds the same files as the released web zip.
+- Live switch from 1.1.3 in Chromium: a returning player, an open tab and a clean profile, all pass. Both hosts have the same 12 files.
 
 No flicker comparison and no check of frames between steps: the port shows only whole pictures that the original drawing code finished, and adds none in between.
 
