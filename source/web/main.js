@@ -4,6 +4,7 @@
 // See docs/recompiler.md.
 import { createDsoundSink } from './dsound-sink.js';
 import { createVideoPlayer } from './video.js';
+import { createTouchCursor } from './touch-cursor.js';
 import { fetchOk, bytesOf, jsonOf, onServerBusy, HttpError } from './fetch-gate.js';
 
 const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, SKIP: 9, TALK: 10, FILM: 11, TAP: 12, RETRY: 13, DEBUG: 14, FILMPRESS: 15 };
@@ -23,12 +24,13 @@ const baseUrl = new URL('.', location.href).href;
 const gameUrl = new URL('../../game/', import.meta.url).href;
 
 // --- settings -------------------------------------------------------------------------
-const DEFAULTS = { res: 'auto', scale: 100, smooth: 'pixel', volume: 100, mute: false, hover: false, pad: 100 };
+const DEFAULTS = { res: 'auto', scale: 100, smooth: 'pixel', volume: 100, mute: false, touchCursor: true, touchTaught: false, pad: 100, skipButton: true, fps: false };
 // Display and sound preferences only (rck1.ui); the game itself keeps nothing between sessions.
 const LS = { ui: 'rck1.ui', store: 'rck1.store', file: 'rck1.file:' };
 const loadJson = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
 const saveJson = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage may be unavailable */ } };
 const ui = { ...DEFAULTS, ...loadJson(LS.ui, {}) };
+delete ui.hover;                                       // up to 1.1.3: "touch only points", replaced by touchCursor
 if (params.has('res')) ui.res = params.get('res');
 if (params.has('scale')) ui.scale = Math.max(25, Math.min(200, Number(params.get('scale')) || 100));
 const saveUi = () => saveJson(LS.ui, ui);
@@ -89,10 +91,11 @@ function layout() {
   // fingers need 44 px buttons (style.css, pointer: coarse): the bars are then 56 px wide or high
   const need = matchMedia('(pointer: coarse)').matches ? 56 : 46;
   bar.dataset.mode = side >= need ? 'side' : below >= need ? 'bottom' : 'float';
-  $('res').textContent = `${bw}×${bh} · scene ${w}×${h}`;
-  $('s-info').textContent = `Canvas ${bw}×${bh} px, scene ${w}×${h} px (authored 640×480), device pixel ratio ${dpr}, render scale ${ui.scale}%.`;
+  $('res').textContent = `${bw}×${bh} · spel ${w}×${h}`;
+  $('s-info').textContent = `Beeld ${bw}×${bh} px, spel ${w}×${h} px (oorspronkelijk 640×480), schermpixels per CSS-pixel ${dpr}, renderschaal ${ui.scale}%.`;
   needRedraw = true;
   cursorScaleChanged();
+  if (!vcursor.hidden) placeVirtualCursor();
   placeSkip();
 }
 
@@ -116,10 +119,11 @@ function draw() {
 
 function tick(t) {
   requestAnimationFrame(tick);
-  if (!running) return;
   pollGamepad(t);
-  draw();
+  if (!running) return;
+  if (draw()) fps.pictures++;
   updateSkip();
+  updateFps(t);
   // presentation-loop timing (the game's own cadence is independent of this)
   if (perf.lastT) { const dt = t - perf.lastT; if (perf.recording) perf.samples.push(dt); }
   perf.lastT = t;
@@ -133,7 +137,56 @@ const toScene = (e) => {
   return { x: Math.max(0, Math.min(SW - 1, x)), y: Math.max(0, Math.min(SH - 1, y)), inside: x >= 0 && y >= 0 && x < SW && y < SH };
 };
 let activePointer = null;
+let lastInput = '';                                    // 'mouse' | 'touch' | 'pad' | 'keys'
+const TOUCH_HINT = 'Schuif je vinger over het scherm om de aanwijzer te bewegen. Tik om te klikken. Slepen: vinger even stilhouden, dan schuiven.';
+const touches = new Set();
+// Three fingers at once show or hide the port's overlays, as F9; the press underneath is let go.
+function threeFingers() {
+  touches.clear();
+  if (activePointer && !activePointer.finger) { pushInput(6); Atomics.store(ctrl, CTRL.TAP, 0); }
+  fingerCancel();
+  activePointer = null;
+  toggleClean();
+}
+for (const type of ['pointerup', 'pointercancel']) window.addEventListener(type, (e) => touches.delete(e.pointerId), true);
 let pointerPos = { x: SW >> 1, y: SH >> 1 };
+// Touch with "finger moves the cursor" (the default, touch-cursor.js): the whole stage is a touchpad. Sliding
+// moves the visible cursor, a tap clicks where the cursor is, holding still and then sliding drags.
+const finger = createTouchCursor({
+  move(dx, dy) {
+    const k = SW / sceneCss.w * ui.pad / 100;
+    const x = Math.max(0, Math.min(SW - 1, finger.fx + dx * k)), y = Math.max(0, Math.min(SH - 1, finger.fy + dy * k));
+    finger.fx = x; finger.fy = y;
+    pointerPos = { x: Math.round(x), y: Math.round(y), inside: true };
+    pushInput(1, pointerPos.x, pointerPos.y);
+    placeVirtualCursor();
+    if (!ui.touchTaught) { ui.touchTaught = true; saveUi(); if (!$('note').hidden) note(TOUCH_HINT, 3000); }
+  },
+  press() {
+    // Someone who has not slid yet expects the tap to land under the finger, while the cursor may rest on a
+    // choice: explain first (the note below), click from the first slide on. Films skip at once.
+    finger.dry = !ui.touchTaught && Atomics.load(ctrl, CTRL.FILM) !== 1;
+    if (finger.dry) return;
+    finger.skip = talkShown && Atomics.load(ctrl, CTRL.TAP) === 0;   // as a mouse click during a spoken line
+    if (finger.skip) Atomics.store(ctrl, CTRL.TAP, 1);
+    pushInput(1, pointerPos.x, pointerPos.y);
+    pushInput(2, pointerPos.x, pointerPos.y, 0);
+    vcursor.classList.add('down');
+  },
+  release(cancelled) {
+    if (finger.dry) return;
+    if (cancelled) pushInput(6); else pushInput(3, pointerPos.x, pointerPos.y, 0);
+    if (finger.skip) Atomics.store(ctrl, CTRL.TAP, cancelled ? 0 : 2);
+    vcursor.classList.remove('down');
+  },
+});
+const fingerCancel = () => { if (running) finger.cancel(); };
+/** Shows the cursor for a finger, at the place where the game has it. */
+function showTouchCursor() { pad.active = false; finger.fx = pointerPos.x; finger.fy = pointerPos.y; placeVirtualCursor(); }
+// Whether the player uses a finger now: the last press anywhere on the page, before that what the browser says.
+let lastPress = '';
+window.addEventListener('pointerdown', (e) => { lastPress = e.pointerType; }, true);
+const byTouch = () => (lastPress ? lastPress === 'touch' : matchMedia('(pointer: coarse)').matches && lastInput !== 'pad');
 const btn = (e) => (e.button === 2 ? 2 : e.button === 1 ? 1 : 0);
 canvas.addEventListener('pointerdown', (e) => {
   if (!running) return;
@@ -141,28 +194,41 @@ canvas.addEventListener('pointerdown', (e) => {
   canvas.focus({ preventScroll: true });
   // A tap on the game beside an open panel closes it (on a landscape phone the settings panel
   // covers the toolbar's ⚙); the game does not get that tap.
-  if (!$('settings').hidden || !$('help').hidden) { $('settings').hidden = true; $('help').hidden = true; return; }
+  if (panelOpen()) { closePanels(); return; }
+  if (paused) return;
+  lastInput = e.pointerType;
   ensureAudio();
+  if (e.pointerType === 'touch' && ui.touchCursor) {
+    touches.add(e.pointerId);
+    if (touches.size >= 3) { threeFingers(); return; }
+    if (activePointer) return;                         // the first finger has the cursor
+    showTouchCursor();
+    if (!ui.touchTaught && Atomics.load(ctrl, CTRL.FILM) !== 1) note(TOUCH_HINT, 8000);
+    activePointer = { id: e.pointerId, finger: true };
+    finger.down(e.clientX, e.clientY, e.timeStamp);
+    try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* not capturable */ }
+    return;
+  }
   const p = toScene(e);
   if (!p.inside) return;
   hideVirtualCursor();
   pointerPos = p;
-  if (e.pointerType === 'touch' && ui.hover) { pushInput(1, p.x, p.y); activePointer = { id: e.pointerId, hover: true }; }
-  else {
-    if (activePointer) return;                         // one pressing pointer at a time
-    // during a spoken line the press may skip it when the game does nothing with it (worker.js)
-    const tap = talkShown && Atomics.load(ctrl, CTRL.TAP) === 0;
-    if (tap) Atomics.store(ctrl, CTRL.TAP, 1);
-    pushInput(1, p.x, p.y);                            // position first: rollover and cursor logic see the pointer arrive
-    pushInput(2, p.x, p.y, btn(e));
-    activePointer = { id: e.pointerId, button: btn(e), tap };
-  }
+  if (activePointer) { if (e.pointerType === 'touch') { touches.add(e.pointerId); if (touches.size >= 3) threeFingers(); } return; }   // one pressing pointer at a time
+  // during a spoken line the press may skip it when the game does nothing with it (worker.js)
+  const tap = talkShown && Atomics.load(ctrl, CTRL.TAP) === 0;
+  if (tap) Atomics.store(ctrl, CTRL.TAP, 1);
+  pushInput(1, p.x, p.y);                              // position first: rollover and cursor logic see the pointer arrive
+  pushInput(2, p.x, p.y, btn(e));
+  activePointer = { id: e.pointerId, button: btn(e), tap };
+  if (e.pointerType === 'touch') { touches.add(e.pointerId); if (touches.size >= 3) threeFingers(); }
   try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* not capturable */ }
 });
 canvas.addEventListener('pointermove', (e) => {
-  if (!running) return;
+  if (!running || paused) return;
+  if (e.pointerType === 'mouse') lastInput = 'mouse';
   if (activePointer && e.pointerId !== activePointer.id) return;
   if (e.pointerType === 'touch' && !activePointer) return;
+  if (activePointer && activePointer.finger) { finger.slide(e.clientX, e.clientY, e.timeStamp); return; }
   const p = toScene(e);
   pointerPos = p;
   if (e.pointerType === 'mouse') hideVirtualCursor();
@@ -170,9 +236,10 @@ canvas.addEventListener('pointermove', (e) => {
 });
 const release = (e, cancelled) => {
   if (!activePointer || e.pointerId !== activePointer.id) return;
-  const p = toScene(e);
-  pointerPos = p;
-  if (!activePointer.hover) {
+  if (activePointer.finger) { if (cancelled) finger.cancel(); else finger.up(e.clientX, e.clientY, e.timeStamp); }
+  else {
+    const p = toScene(e);
+    pointerPos = p;
     if (cancelled) pushInput(6);                       // release without a click position
     else pushInput(3, p.x, p.y, activePointer.button); // also when released outside the scene: coordinates are clamped
     if (activePointer.tap) Atomics.store(ctrl, CTRL.TAP, cancelled ? 0 : 2);
@@ -185,7 +252,7 @@ canvas.addEventListener('pointercancel', (e) => release(e, true));
 canvas.addEventListener('lostpointercapture', (e) => { if (activePointer && e.pointerId === activePointer.id) release(e, true); });
 canvas.addEventListener('contextmenu', (e) => e.preventDefault());
 for (const type of ['touchstart', 'touchmove', 'touchend']) stage.addEventListener(type, (e) => { if (e.target === canvas) e.preventDefault(); }, { passive: false });
-window.addEventListener('blur', () => { if (running) { pushInput(6); activePointer = null; } });
+window.addEventListener('blur', () => { if (running) { fingerCancel(); pushInput(6); activePointer = null; touches.clear(); } });
 
 const VK_BY_CODE = { Space: 0x20, Enter: 0x0D, NumpadEnter: 0x0D, Escape: 0x1B, Backspace: 0x08, Tab: 0x09, ArrowLeft: 0x25, ArrowUp: 0x26, ArrowRight: 0x27, ArrowDown: 0x28, ShiftLeft: 0x10, ShiftRight: 0x10, ControlLeft: 0x11, ControlRight: 0x11, AltLeft: 0x12, AltRight: 0x12, Home: 0x24, End: 0x23, PageUp: 0x21, PageDown: 0x22, Insert: 0x2D, Delete: 0x2E, CapsLock: 0x14 };
 const vkOf = (e) => {
@@ -203,61 +270,154 @@ const charOf = (e) => {
 };
 const typing = (e) => e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement;
 window.addEventListener('keydown', (e) => {
-  if (!running || typing(e) || !$('settings').hidden || !$('help').hidden) return;
+  if (e.code === 'F9') { e.preventDefault(); if (!e.repeat) toggleClean(); return; }
+  if (e.code === 'Escape' && panelOpen()) { e.preventDefault(); skipKeysHeld.add(e.code); closePanels(); return; }
+  if (!running || typing(e) || panelOpen()) return;
   if (e.code === 'KeyP' && !e.repeat) { e.preventDefault(); togglePause(); return; }
   if (userPaused) return;                              // the overlay's button takes Enter/Space itself
   if (e.code === 'F11' || e.code === 'F12' || (e.ctrlKey && ['KeyR', 'KeyL', 'KeyT', 'KeyW'].includes(e.code)) || e.metaKey) return;   // leave browser keys alone
   e.preventDefault();
   ensureAudio();
+  lastInput = 'keys';
   if (skipKeysHeld.has(e.code)) return;               // held: one press skips once
   if (!e.repeat && SKIP_KEYS.includes(e.code) && skipPress()) { skipKeysHeld.add(e.code); return; }
   pushInput(4, vkOf(e), charOf(e));
 });
 window.addEventListener('keyup', (e) => {
-  if (!running || typing(e)) return;
+  if (e.code === 'F9') return;
   if (skipKeysHeld.delete(e.code)) { skipRelease(); return; }   // the press was a skip: its release is too
+  if (!running || typing(e)) return;
   pushInput(5, vkOf(e));
 });
 
-// --- controller: a virtual pointer -----------------------------------------------------
+// --- controller ------------------------------------------------------------------------
+// Either stick (the D-pad slowly) moves the game's cursor, A is the mouse button, X skips, B is the
+// back arrow. While a panel or card of the page is open the D-pad and A work there. README.md lists it.
 const vcursor = $('vcursor');
-const pad = { active: false, buttons: [], skip: [], lastT: 0, fx: SW / 2, fy: SH / 2 };
-const hideVirtualCursor = () => { if (pad.active) { pad.active = false; vcursor.hidden = true; } };
+const BACK = [45, 45];                                 // BTN_BACK of GM01-GM05
+const pad = { active: false, buttons: [], skip: [], lastT: 0, fx: SW / 2, fy: SH / 2, held: false, selectAt: 0, selectUsed: false, id: null, repeatAt: 0 };
+const hideVirtualCursor = () => { pad.active = false; vcursor.hidden = true; };
 function placeVirtualCursor() {
   vcursor.hidden = false;
   vcursor.style.left = (sceneCss.x + pointerPos.x * sceneCss.w / SW) + 'px';
   vcursor.style.top = (sceneCss.y + pointerPos.y * sceneCss.h / SH) + 'px';
 }
+function padPointer(x, y) {
+  pad.active = true;
+  lastInput = 'pad';
+  pad.fx = Math.max(0, Math.min(SW - 1, x)); pad.fy = Math.max(0, Math.min(SH - 1, y));
+  const nx = Math.round(pad.fx), ny = Math.round(pad.fy);
+  if (nx !== pointerPos.x || ny !== pointerPos.y) { pointerPos = { x: nx, y: ny, inside: true }; pushInput(1, nx, ny); }
+  placeVirtualCursor();
+}
+function padClick([x, y]) {
+  if (pad.held) return;
+  padPointer(x, y);
+  pushInput(2, x, y, 0);
+  setTimeout(() => pushInput(3, x, y, 0), 120);
+}
+/** Lets go of everything the controller holds down. */
+function releasePad() {
+  if (pad.held) { pad.held = false; pushInput(3, pointerPos.x, pointerPos.y, 0); }
+  if (pad.skip.some(Boolean)) { pad.skip = []; skipRelease(); }
+}
+/** Moves the focus in an open panel or overlay card with the D-pad. */
+const focusRoot = () => ['help', 'settings', 'dialog', 'paused', 'start'].map($).find((el) => !el.hidden) || null;
+function moveFocus(root, dx, dy) {
+  const list = [...root.querySelectorAll('button, select, input, summary')].filter((el) => !el.disabled && el.offsetParent !== null);
+  if (!list.length) return;
+  const cur = document.activeElement;
+  let k = list.indexOf(cur);
+  if (k >= 0 && dx) {
+    if (cur.type === 'range') { cur.value = Number(cur.value) + dx * Number(cur.step || 1); cur.dispatchEvent(new Event('input', { bubbles: true })); return; }
+    if (cur.tagName === 'SELECT') { cur.selectedIndex = Math.max(0, Math.min(cur.options.length - 1, cur.selectedIndex + dx)); cur.dispatchEvent(new Event('change', { bubbles: true })); return; }
+  }
+  k = k < 0 ? 0 : (k + (dx + dy > 0 ? 1 : -1) + list.length) % list.length;
+  list[k].focus();
+  list[k].scrollIntoView({ block: 'nearest' });
+}
 function pollGamepad(t) {
-  const pads = navigator.getGamepads ? navigator.getGamepads() : [];
-  let gp = null;
-  for (const p of pads) if (p && p.connected) { gp = p; break; }
+  const pads = [...(navigator.getGamepads ? navigator.getGamepads() : [])].filter((p) => p && p.connected);
   const dt = Math.min(0.05, (t - (pad.lastT || t)) / 1000);
   pad.lastT = t;
-  if (!gp) return;
-  const dead = (v) => (Math.abs(v) < 0.18 ? 0 : (v - Math.sign(v) * 0.18) / 0.82);
-  let ax = dead(gp.axes[0] || 0), ay = dead(gp.axes[1] || 0);
-  const b = (k) => !!(gp.buttons[k] && gp.buttons[k].pressed);
-  if (b(14)) ax = -0.35; if (b(15)) ax = 0.35; if (b(12)) ay = -0.35; if (b(13)) ay = 0.35;
-  if (ax || ay) {
-    if (!pad.active) { pad.active = true; pad.fx = pointerPos.x; pad.fy = pointerPos.y; }
-    const speed = 420 * (ui.pad / 100);
-    pad.fx = Math.max(0, Math.min(SW - 1, pad.fx + ax * Math.abs(ax) * speed * dt));
-    pad.fy = Math.max(0, Math.min(SH - 1, pad.fy + ay * Math.abs(ay) * speed * dt));
-    const nx = Math.round(pad.fx), ny = Math.round(pad.fy);
-    if (nx !== pointerPos.x || ny !== pointerPos.y) { pointerPos = { x: nx, y: ny, inside: true }; pushInput(1, nx, ny); }
-    placeVirtualCursor();
+  if (pad.id !== null && !pads.some((p) => p.index === pad.id)) {   // unplugged: wait for the player
+    releasePad(); pad.buttons = []; pad.id = null;
+    if (lastInput === 'pad' && running && !paused) togglePause();
   }
+  // the controller in use, until a button goes down on another one
+  const gp = pads.find((p) => p.index !== pad.id && p.buttons.some((x) => x.pressed)) || pads.find((p) => p.index === pad.id) || pads[0];
+  if (!gp) return;
+  if (gp.index !== pad.id) {
+    releasePad(); pad.buttons = []; pad.id = gp.index;
+    if (gp.mapping !== 'standard') note('Je browser kent de indeling van deze controller niet. De knoppen kunnen anders zitten.', 8000);
+  }
+  if (document.hidden || !document.hasFocus()) { releasePad(); return; }
+  const dead = (v) => (Math.abs(v) < 0.18 ? 0 : (v - Math.sign(v) * 0.18) / 0.82);
+  const pick = (a, b) => (Math.abs(a) >= Math.abs(b) ? a : b);
+  let ax = pick(dead(gp.axes[0] || 0), dead(gp.axes[2] || 0)), ay = pick(dead(gp.axes[1] || 0), dead(gp.axes[3] || 0));
+  const b = (k) => !!(gp.buttons[k] && gp.buttons[k].pressed);
   const edge = (k, down, up) => {
-    const now = b(k);
-    if (now !== !!pad.buttons[k]) { pad.buttons[k] = now; if (now) down(); else up(); }
+    const on = b(k);
+    if (on !== !!pad.buttons[k]) { pad.buttons[k] = on; if (on) { ensureAudio(); lastInput = 'pad'; down(); } else if (up) up(); }
   };
-  edge(0, () => { ensureAudio(); if (!pad.active) { pad.active = true; pad.fx = pointerPos.x; pad.fy = pointerPos.y; placeVirtualCursor(); } pushInput(1, pointerPos.x, pointerPos.y); pushInput(2, pointerPos.x, pointerPos.y, 0); }, () => pushInput(3, pointerPos.x, pointerPos.y, 0));
-  // Square / Xbox X (standard button 2) skips a line or the logo film and intro; B (1) does the same.
-  for (const k of [1, 2]) edge(k, () => { ensureAudio(); pad.skip[k] = skipPress(); }, () => { if (pad.skip[k]) skipRelease(); pad.skip[k] = false; });
-  edge(9, () => togglePause(), () => {});              // Start / menu: pause
-  edge(8, () => toggleSettings(), () => {});           // Back / Select / view: display and sound
+  const root = focusRoot(), free = running && !paused && !root;
+  if (free) {
+    if (b(14)) ax = -0.35; if (b(15)) ax = 0.35; if (b(12)) ay = -0.35; if (b(13)) ay = 0.35;
+    if (ax || ay) {
+      const speed = 420 * (ui.pad / 100);
+      if (!pad.active) { pad.fx = pointerPos.x; pad.fy = pointerPos.y; }
+      padPointer(pad.fx + ax * Math.abs(ax) * speed * dt, pad.fy + ay * Math.abs(ay) * speed * dt);
+    }
+  }
+  for (const [k, dx, dy] of [[12, 0, -1], [13, 0, 1], [14, -1, 0], [15, 1, 0]]) {
+    edge(k, () => { if (root) moveFocus(root, dx, dy); pad.repeatAt = t + 400; });
+    if (pad.buttons[k] && root && t > pad.repeatAt) { moveFocus(root, dx, dy); pad.repeatAt = t + 110; }
+  }
+  edge(0, () => {
+    if (root) {
+      const el = document.activeElement;
+      if (el && root.contains(el)) el.click(); else if (root.id === 'start') $('play').click(); else moveFocus(root, 0, 1);
+      return;
+    }
+    if (!free) return;
+    padPointer(pointerPos.x, pointerPos.y);
+    pad.held = true;
+    pushInput(1, pointerPos.x, pointerPos.y);
+    pushInput(2, pointerPos.x, pointerPos.y, 0);
+  }, () => { if (pad.held) { pad.held = false; pushInput(3, pointerPos.x, pointerPos.y, 0); } });
+  const skip = (k) => { pad.skip[k] = skipPress(); }, unskip = (k) => { if (pad.skip[k]) { pad.skip[k] = false; skipRelease(); } };
+  edge(1, () => { if (panelOpen()) closePanels(); else if (userPaused) togglePause(); else if (free && /^GM0/.test(currentMovie)) padClick(BACK); else if (free) skip(1); }, () => unskip(1));
+  edge(2, () => { if (free) skip(2); }, () => unskip(2));   // Square / Xbox X
+  edge(9, () => { if (panelOpen()) closePanels(); else if (running) togglePause(); else if (!$('play').disabled) $('play').click(); });
+  // Select / View: held for a second it hides or shows every overlay (F9); pressed shortly the settings
+  edge(8, () => { pad.selectAt = t; pad.selectUsed = false; }, () => { if (!pad.selectUsed && !clean) toggleSettings(); });
+  if (pad.buttons[8] && !pad.selectUsed && t - pad.selectAt > 900) { pad.selectUsed = true; toggleClean(); }
 }
+
+// --- overlays of the port ---------------------------------------------------------------
+let clean = false;                                     // F9: every element with class "port" is hidden
+const app = $('app');
+function toggleClean() {
+  clean = !clean;
+  app.classList.toggle('clean', clean);
+  if (clean && document.activeElement && document.activeElement.closest('.port')) document.activeElement.blur();
+  if (clean) { $('settings').hidden = true; $('help').hidden = true; }
+  // the player's pause has no visible button to end it while everything is hidden
+  if (clean && userPaused) togglePause();
+  if (running && !focusRoot()) canvas.focus({ preventScroll: true });
+}
+const panelOpen = () => !$('settings').hidden || !$('help').hidden;
+function closePanels() { $('settings').hidden = true; $('help').hidden = true; if (running && !paused) canvas.focus({ preventScroll: true }); }
+const fps = { pictures: 0, frames: 0, at: 0 };
+function updateFps(t) {
+  fps.frames++;
+  if (t - fps.at < 1000) return;
+  $('fps').hidden = !ui.fps;
+  $('fps').textContent = `${Math.round(fps.frames * 1000 / (t - fps.at))} fps · ${Math.round(fps.pictures * 1000 / (t - fps.at))} spelbeelden/s`;
+  fps.frames = fps.pictures = 0; fps.at = t;
+}
+let noteTimer = 0;
+function note(text, ms = 5000) { $('note').textContent = text; $('note').hidden = false; clearTimeout(noteTimer); noteTimer = setTimeout(() => { $('note').hidden = true; }, ms); }
 
 // --- cursor ---------------------------------------------------------------------------
 const cursorImages = new Map();
@@ -276,19 +436,22 @@ function cursorUrl(c, scale) {
   tmp.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(base.rgba), base.w, base.h), 0, 0);
   g.imageSmoothingEnabled = false;
   g.drawImage(tmp, 0, 0, cv.width, cv.height);
-  const out = { url: cv.toDataURL('image/png'), hx: base.hx * scale, hy: base.hy * scale };
+  const out = { url: cv.toDataURL('image/png'), hx: base.hx * scale, hy: base.hy * scale, w: cv.width, h: cv.height };
   cursorImages.set(key, out);
   return out;
 }
 function applyCursor() {
   const c = currentCursor;
-  if (c.none) { canvas.style.cursor = 'none'; vcursor.classList.add('plain'); return; }
+  vcursor.classList.toggle('none', !!c.none);          // the original hides it too
+  if (c.none) { canvas.style.cursor = 'none'; return; }
   if (c.css) { canvas.style.cursor = c.css; vcursor.classList.add('plain'); return; }
   const img = cursorUrl(c, cursorScale);
   if (!img) { canvas.style.cursor = 'default'; return; }
   canvas.style.cursor = `url(${img.url}) ${img.hx} ${img.hy}, default`;
   vcursor.classList.remove('plain');
   vcursor.style.setProperty('--cursor-img', `url(${img.url})`);
+  // the drawn cursor points with the same pixel as the mouse cursor
+  for (const [k, v] of [['w', img.w], ['h', img.h], ['x', -img.hx], ['y', -img.hy]]) vcursor.style.setProperty('--cursor-' + k, v + 'px');
 }
 function cursorScaleChanged() {
   // browsers refuse cursor images above 128 px: scale with the scene, but stay inside that
@@ -398,7 +561,9 @@ let currentMovie = '';
 const spokenLines = [];
 function updateSkip() {
   const talk = running && !paused && Atomics.load(ctrl, CTRL.TALK) === 1 && Atomics.load(ctrl, CTRL.SKIP) === 0;
-  if (talk !== talkShown) { talkShown = talk; skipBtn.hidden = !talk; if (talk) placeSkip(); }
+  talkShown = talk;
+  const on = talk && ui.skipButton;
+  if (skipBtn.hidden === on) { skipBtn.hidden = !on; if (on) placeSkip(); }
 }
 // Bottom left of the stage, but never on the toolbar: in portrait the toolbar is a row along the
 // bottom edge (and on a narrow window the floating one can reach the left), so then the button
@@ -426,7 +591,7 @@ skipBtn.addEventListener('click', (e) => e.preventDefault());
 function setPaused(p) {
   if (!running || paused === p) return;
   paused = p;
-  if (p) { pushInput(6); activePointer = null; }
+  if (p) { fingerCancel(); pushInput(6); activePointer = null; touches.clear(); releasePad(); }
   Atomics.store(ctrl, CTRL.PAUSED, p ? 1 : 0);
   Atomics.notify(ctrl, CTRL.PAUSED);
   if (actx) { if (p) actx.suspend(); else actx.resume(); }
@@ -440,6 +605,7 @@ $('resume').addEventListener('click', () => { userPaused = false; setPaused(fals
 function togglePause() {
   if (!running) return;
   if (userPaused) { userPaused = false; setPaused(false); canvas.focus({ preventScroll: true }); return; }
+  if (clean) toggleClean();                            // its card has to be visible
   userPaused = true;
   if (paused) $('paused').hidden = false; else setPaused(true);
   $('resume').focus({ preventScroll: true });
@@ -505,7 +671,7 @@ function onWorkerMessage(e) {
     case 'movie': currentMovie = msg.name; break;
     case 'line': spokenLines.push(msg.file); if (spokenLines.length > 200) spokenLines.shift(); break;
     case 'log': if (params.has('log')) console.log('[game]', msg.s); gameLog.push(msg.s); if (gameLog.length > 400) gameLog.shift(); break;
-    case 'running': running = true; $('start').hidden = true; canvas.focus({ preventScroll: true }); layout(); break;
+    case 'running': running = true; $('start').hidden = true; canvas.focus({ preventScroll: true }); layout(); if (ui.touchCursor && byTouch()) showTouchCursor(); break;
     case 'settings': saveJson(LS.store, msg.entries); break;
     case 'persist': try { if (msg.data) localStorage.setItem(LS.file + msg.path, b64(msg.data)); else localStorage.removeItem(LS.file + msg.path); } catch (err) { console.warn('could not save', msg.path, err); } break;
     case 'messagebox': messageBox(msg); break;
@@ -514,6 +680,7 @@ function onWorkerMessage(e) {
     case 'beep': break;
     case 'exit':
       running = false;
+      skipBtn.hidden = vcursor.hidden = true;
       $('start').hidden = false;
       $('play').disabled = false;
       $('play').textContent = 'Opnieuw spelen';
@@ -524,6 +691,7 @@ function onWorkerMessage(e) {
       break;
     case 'crash':
       running = false;
+      skipBtn.hidden = vcursor.hidden = true;
       console.error('[game] crash', msg.message, msg.stack);
       $('start').hidden = false;
       $('play').disabled = false;
@@ -545,6 +713,7 @@ let netRetryFn = null;
 let blocksWanted = null;
 const fileName = (url) => decodeURIComponent(String(url || '').split('?')[0].split('/').pop() || '');
 function showNet(n) {
+  netEl.classList.toggle('port', n.state !== 'failed');   // F9 leaves the button to go on
   if (n.state === 'ok') { netEl.hidden = true; return; }
   netEl.hidden = false;
   if (n.state === 'wait') {
@@ -586,15 +755,17 @@ async function startGame() {
   const manifest = await pageFetch(gameUrl + 'files.json', jsonOf);
   worker = new Worker(new URL('./worker.js', import.meta.url), { type: 'module' });
   worker.onmessage = onWorkerMessage;
-  worker.onerror = (e) => { statusEl.textContent = 'Worker error: ' + (e.message || e); $('play').disabled = false; };
+  worker.onerror = (e) => { statusEl.textContent = 'Fout in het spel: ' + (e.message || e); $('play').disabled = false; };
   worker.postMessage({ t: 'start', ctrl: ctrl.buffer, ring: ring.buffer, pixels: pixels.buffer, palette: palette.buffer, baseUrl, gameUrl, manifest, settings: loadJson(LS.store, []), saved: [], debug: params.has('debug') });
 }
 
 // --- toolbar and panels -----------------------------------------------------------------
 function toggleSettings(force) {
   const el = $('settings');
-  el.hidden = force === undefined ? !el.hidden : !force;
-  if (!el.hidden) $('help').hidden = true;
+  const open = force === undefined ? el.hidden : force;
+  if (!open) { closePanels(); return; }
+  $('help').hidden = true;
+  el.hidden = false;
 }
 async function showHelp() {
   $('settings').hidden = true;
@@ -606,26 +777,27 @@ async function showHelp() {
 function syncControls() {
   $('s-res').value = ui.res; $('s-scale').value = ui.scale; $('o-scale').textContent = ui.scale + '%';
   $('s-smooth').value = ui.smooth; $('s-vol').value = ui.volume; $('o-vol').textContent = ui.volume + '%';
-  $('s-hover').checked = ui.hover; $('s-pad').value = ui.pad; $('o-pad').textContent = ui.pad + '%';
-  $('b-hover').setAttribute('aria-pressed', String(ui.hover));
+  $('s-touch').checked = ui.touchCursor; $('s-skip').checked = ui.skipButton; $('s-fps').checked = ui.fps; $('s-pad').value = ui.pad; $('o-pad').textContent = ui.pad + '%';
   applyVolume();
 }
 $('s-res').addEventListener('change', (e) => { ui.res = e.target.value; saveUi(); layout(); });
 $('s-scale').addEventListener('input', (e) => { ui.scale = Number(e.target.value); $('o-scale').textContent = ui.scale + '%'; saveUi(); layout(); });
 $('s-smooth').addEventListener('change', (e) => { ui.smooth = e.target.value; saveUi(); needRedraw = true; });
 $('s-vol').addEventListener('input', (e) => { ui.volume = Number(e.target.value); $('o-vol').textContent = ui.volume + '%'; ui.mute = false; saveUi(); applyVolume(); });
-$('s-hover').addEventListener('change', (e) => { ui.hover = e.target.checked; saveUi(); syncControls(); });
+$('s-touch').addEventListener('change', (e) => { ui.touchCursor = e.target.checked; saveUi(); if (!running) return; if (!ui.touchCursor) hideVirtualCursor(); else if (byTouch()) showTouchCursor(); });
+$('s-skip').addEventListener('change', (e) => { ui.skipButton = e.target.checked; saveUi(); });
+$('s-fps').addEventListener('change', (e) => { ui.fps = e.target.checked; saveUi(); });
+$('s-hide').addEventListener('click', toggleClean);
 $('s-pad').addEventListener('input', (e) => { ui.pad = Number(e.target.value); $('o-pad').textContent = ui.pad + '%'; saveUi(); });
-$('s-close').addEventListener('click', () => toggleSettings(false));
+$('s-close').addEventListener('click', closePanels);
 $('s-help').addEventListener('click', showHelp);
-$('help-close').addEventListener('click', () => { $('help').hidden = true; });
+$('help-close').addEventListener('click', closePanels);
 $('s-reset').addEventListener('click', () => {
   try { for (const key of Object.keys(localStorage)) if (key.startsWith(LS.file) || key === LS.store) localStorage.removeItem(key); } catch (e) { /* no storage */ }
-  $('s-reset').textContent = 'Erased (takes effect at next start)';
+  $('s-reset').textContent = 'Gewist (geldt vanaf de volgende start)';
 });
 $('b-settings').addEventListener('click', () => toggleSettings());
 $('b-mute').addEventListener('click', () => { ui.mute = !ui.mute; saveUi(); ensureAudio(); applyVolume(); });
-$('b-hover').addEventListener('click', () => { ui.hover = !ui.hover; saveUi(); syncControls(); });
 $('b-full').addEventListener('click', () => {
   const el = document.documentElement;
   if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
@@ -644,7 +816,7 @@ window.addEventListener('beforeunload', () => { if (worker) worker.terminate(); 
 
 // measurement hook for tools/measure.mjs: presentation-loop frame times over a window
 window.__perf = { start() { perf.samples = []; perf.draws = []; perf.frame0 = ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0; perf.idle0 = ctrl ? Atomics.load(ctrl, 30) : 0; perf.wall0 = ctrl ? Atomics.load(ctrl, 31) : 0; perf.t0 = performance.now(); perf.recording = true; }, stop() { perf.recording = false; return { frameTimes: perf.samples.slice(), drawMs: perf.draws.slice(), gamePresents: (ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0) - perf.frame0, gameThreadBusy: ctrl ? 1 - (Atomics.load(ctrl, 30) - perf.idle0) / Math.max(1, Atomics.load(ctrl, 31) - perf.wall0) : null, seconds: (performance.now() - perf.t0) / 1000 }; }, info: () => ({ canvas: [canvas.width, canvas.height], scene, dpr: window.devicePixelRatio, ui: { ...ui } }) };
-window.__game = { lines: spokenLines, blocks: async () => {
+window.__game = { lines: spokenLines, pointer: () => [pointerPos.x, pointerPos.y], blocks: async () => {
   const r = await new Promise((res) => { blocksWanted = res; Atomics.store(ctrl, CTRL.DEBUG, 1); Atomics.add(ctrl, CTRL.WAKE, 1); Atomics.notify(ctrl, CTRL.WAKE); });
   const hex = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, '0')).join('');
   return { net: r.net, blocks: await Promise.all(r.blocks.map(async (b) => ({ url: b.url, start: b.start, length: b.bytes.length, sha256: hex(await crypto.subtle.digest('SHA-256', b.bytes)) }))) };
@@ -661,12 +833,12 @@ requestAnimationFrame(tick);
 (async () => {
   if (isolated) { $('play').disabled = false; $('play').textContent = 'Spelen'; return; }
   if (!window.isSecureContext || !('serviceWorker' in navigator)) {
-    $('play').textContent = 'Cannot start';
-    statusEl.textContent = 'This page needs HTTPS (or localhost) and a browser with SharedArrayBuffer.';
+    $('play').textContent = 'Starten lukt niet';
+    statusEl.textContent = 'Deze pagina heeft HTTPS (of localhost) en een recente browser nodig.';
     return;
   }
   try {
-    statusEl.textContent = 'Preparing…';
+    statusEl.textContent = 'Voorbereiden…';
     const reg = await navigator.serviceWorker.register(baseUrl + 'coi-sw.js', { scope: baseUrl });
     await navigator.serviceWorker.ready;
     if (!sessionStorage.getItem('rck1.coi-reload')) {
@@ -675,11 +847,11 @@ requestAnimationFrame(tick);
       navigator.serviceWorker.addEventListener('controllerchange', () => location.reload());
       setTimeout(() => location.reload(), 1500);
     } else {
-      $('play').textContent = 'Cannot start';
-      statusEl.textContent = 'Could not enable cross-origin isolation in this browser.';
+      $('play').textContent = 'Starten lukt niet';
+      statusEl.textContent = 'Deze browser kan het spel niet starten (cross-origin isolation ontbreekt).';
     }
   } catch (e) {
-    $('play').textContent = 'Cannot start';
-    statusEl.textContent = 'Service worker failed: ' + e.message;
+    $('play').textContent = 'Starten lukt niet';
+    statusEl.textContent = 'De service worker werkt niet: ' + e.message;
   }
 })();

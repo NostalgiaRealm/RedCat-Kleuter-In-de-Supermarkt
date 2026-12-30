@@ -1,5 +1,7 @@
 # Validation
 
+Historical record of 1.0.x. `tools/measure.mjs` was replaced by `tools/kit/check-speed.mjs` in 1.2.0 and is in the git history.
+
 What was checked, how, and what was not. Four kinds of check are kept apart and none stands in
 for another:
 

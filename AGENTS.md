@@ -21,9 +21,10 @@ Follow [the shared testing rule](/home/rick/Documents/Work/Ports/preferences/fun
 - Shared layers: the focused Node-runner and browser checks below (file reads, DirectSound, MCI film, GDI, input, `rck1.ui` settings).
 - Representative activity: GM01 (Gatenkaas) played in the browser from the shelf menu to its automatic return with mistakes, a repeated mistake, the explanation (hint), pause, a repeat and the back arrow, then relaunch with display and sound settings kept (`tools/check-play.mjs`; the game saves no progress). GM05 (Welke letter ontbreekt) to `GOVER_01` in the Node runner.
 - Smoke: GM02–GM05 opened from the shelf menu, one question answered each, left via the back arrow (`tools/check-smoke.mjs`).
-- Configurations: Playwright Chromium, Firefox and WebKit; Android Chrome (touch targets, both orientations, resize during play, input alignment); fullscreen and resize. Desktop packages (Electron: Windows installer and portable zip, Linux AppImage and tar.gz, macOS zip): `tools/check-desktop.mjs`, and `tools/check-wine.sh` for the Windows ones (fresh prefixes on an isolated display; it refuses to run if `~/.wine` would be touched).
+- Configurations: Playwright Chromium, Firefox and WebKit; Android Chrome (both orientations, turned during play); the finger as pointer, controller and hidden buttons (`tools/check-touch.mjs`, `tools/check-controls.mjs`). Desktop packages (Electron: Windows installer and portable zip, Linux AppImage and tar.gz, macOS zips built and signed ad hoc on Linux, never started): `tools/kit/check-app.mjs` and `tools/kit/check-wine.sh`.
+- Chromium only while building; one full round on the release build; after a fix only the affected checks. No 8× slowed processor: `tools/kit/check-speed.mjs` on a quiet computer, 4 ms per picture or less.
 - Record results and every difference from the original in [docs/functional-parity.md](docs/functional-parity.md).
-- Website releases: the upgrade and request-limit checks below. Heap headroom at the heaviest transition and the slow Android CPU check on GM01, the heaviest scene (`tools/measure.mjs`).
+- Website releases: the upgrade and request-limit checks below.
 
 ### Website upgrades for returning players and open tabs
 
@@ -46,10 +47,10 @@ Use versioned URLs or equivalent and retain assets needed by old tabs. Preserve 
 | An activity, difficulty rule or Dutch voice cue | Start with [the decompilation guide](original-game-decompiled/LLM_GUIDE.md). It maps movies, cast members, handlers, cue tables and native addresses. Compare the reconstructed Lingo with its bytecode and the original files in `original-game-decompiled/original/disc/RCKSETUP/` before changing the host. |
 | Native execution or a bad translated instruction | [tools/recomp/build.py](tools/recomp/build.py) reads the original modules and Ghidra function lists. `lift.py`, `recompile.py` and `wasmgen.py` in that directory implement translation. [docs/recompiler.md](docs/recompiler.md) describes the memory layout, native-address map and host replacements. |
 | A Windows API, file lookup, drawing or sound bug | [source/host/runtime.js](source/host/runtime.js) wires the Wasm to the Windows services. `machine.js` manages machine state, `vfs.js` resolves original game files, `gdi32.js` handles drawing, `dsound.js` handles DirectSound, and `mci.js` handles video commands. |
-| Browser input, screen scaling, sound output or skipping | [source/web/main.js](source/web/main.js) presents the 640×480 stage and sends input to [worker.js](source/web/worker.js), which runs the projector. `dsound-sink.js` and `video.js` play the resulting sound and movies. Edit the page structure in `public/index.html` and the styling in `source/web/style.css`. |
+| Browser input, screen scaling, sound output or skipping | [source/web/touch-cursor.js](source/web/touch-cursor.js) turns a finger into the pointer. [source/web/main.js](source/web/main.js) presents the 640×480 stage and sends input to [worker.js](source/web/worker.js), which runs the projector. `dsound-sink.js` and `video.js` play the resulting sound and movies. Edit the page structure in `public/index.html` and the styling in `source/web/style.css`. |
 | Build, release or hosting | [package.json](package.json) defines the commands below. [tools/build.mjs](tools/build.mjs) assembles the site. [docs/hosting.md](docs/hosting.md) explains the scripts in `deploy/` and the site's `/redcatsupermarkt/` path. |
 
-[README.md](README.md) gives the edition hashes and prerequisites. [docs/request.txt](docs/request.txt) records the project requirements. [docs/validation.md](docs/validation.md) records observed behavior, mobile measurements and known limits. The coverage report and manifest in `original-game-decompiled/` index the recovered code and assets. The local `original/` directory holds preservation inputs, and `reference/` holds external projects used for comparison. Regenerate `public/game/`, `dist/`, `tools/out/` and release bundles from their sources.
+[README.md](README.md) gives the edition hashes and prerequisites. [docs/request.txt](docs/request.txt) records the project requirements. [docs/hidden-content.md](docs/hidden-content.md) lists unused content, [docs/table-limits.md](docs/table-limits.md) the selectable values. [docs/validation.md](docs/validation.md) records observed behavior, mobile measurements and known limits. The coverage report and manifest in `original-game-decompiled/` index the recovered code and assets. The local `original/` directory holds preservation inputs, and `reference/` holds external projects used for comparison. Regenerate `public/game/`, `dist/`, `tools/out/` and release bundles from their sources.
 
 Reusable game-specific tools (projector extraction, Director movie reader, audio inventory, cross-references) are archived with a README, manifest and tested example in `/mnt/Storage/Cloud/YouTube/Games/RedCat Kleuter - In de Supermarkt (2000, PC)/Tools/` ([archiving rule](/home/rick/Documents/Work/Ports/preferences/archiving-tools.md)). Add any new game-specific script you write or adapt there too.
 
@@ -65,7 +66,7 @@ npm run serve
 
 Open [localhost:8093](http://localhost:8093/). The server supplies the cross-origin isolation headers used by the game worker. `build:link` links the extracted disc files for local work. Use `npm run build` to copy those assets into a distributable `dist/`. `npm run recompile` uses `python3` (or `RCK1_PYTHON`) with Capstone installed; `npm run recompile:local` uses the original workstation's analysis Python. `npm ci` installs esbuild (the build bundles `main.js` and `worker.js`; `--plain` skips that), Electron and electron-builder.
 
-For a gameplay change, use the scripted GM05 interaction in [README.md](README.md) with `tools/run-headless.mjs` to trace input, file reads and audio. For browser performance or long-session memory changes, use `tools/measure.mjs` and the scenarios in [docs/validation.md](docs/validation.md). Check both peak heap headroom and whether live allocations settle after repeated activity visits. The browser checks use Playwright. Set `PLAYWRIGHT_DIR` to its `node_modules` directory if the adjacent A2 Racer 4 installation is unavailable.
+For a gameplay change, use the scripted GM05 interaction in [README.md](README.md) with `tools/run-headless.mjs` to trace input, file reads and audio. For browser performance or long-session memory changes, use `tools/kit/check-speed.mjs`. The browser checks use Playwright. Set `PLAYWRIGHT_DIR` to its `node_modules` directory if the adjacent A2 Racer 4 installation is unavailable.
 
 ## How an original file reaches the browser
 
@@ -132,9 +133,26 @@ node tools/check-rate-limit.mjs [--limit 12] [--retry-after 3] [--status 503] [-
 A limiting proxy in front of `tools/serve.mjs`: the game must wait, say so, go on, and keep only correct bytes (SHA-256 against the release files). Request counts are in [docs/hosting.md](docs/hosting.md#hosts-that-limit-requests).
 
 ```bash
-node tools/measure.mjs --url http://localhost:8093/ --cycles 2 --seconds 10
+node tools/check-touch.mjs [--browser …] [--portrait]
+node tools/check-controls.mjs pad|overlay [--browser …]
 ```
-Browser: phone profile, FPS, memory, resize tap (needs `npm run serve` or another server).
+The finger as pointer, and a simulated controller with every way to skip and hide buttons. They serve `dist/` themselves.
+
+**Silence:** start every check, app or emulator through `/home/rick/Documents/Work/Ports/references/quiet-audio/quiet-audio` (`Q` below). Player builds keep their sound.
+
+**Port kit** (`tools/kit/`, a copy: improvements go back with `port-kit diff`; how this game is played is in `tools/game.mjs`, its steps in `tools/lib/play.mjs`). Set `PLAYWRIGHT_DIR` as above. Results go to `work/kit/`.
+
+```bash
+Q node tools/kit/check-browsers.mjs [--engines chromium] [--phone]
+Q node tools/kit/check-limit.mjs --jobs 5
+Q node tools/kit/check-speed.mjs
+Q xvfb-run -a node tools/kit/check-app.mjs --exe release/linux-unpacked/redcatsupermarkt
+Q tools/kit/check-wine.sh SETUP.exe PORTABLE.zip NEW_FOLDER
+Q node tools/kit/check-android.mjs --serial emulator-5590
+```
+Android: Rick's shared emulator `RedCat_Phone` lives in `/home/rick/Documents/PortingStuff/AndroidEmulators/`. Start it read-only on port 5590 (command in the kit's README) and stop it afterwards; leave other emulators alone.
+
+What the next port can use is in [docs/reuse.md](docs/reuse.md); keep it current.
 
 Debugging the Lingo VM needs a traced build: `python tools/recomp/build.py --out <dir> --trace "<addresses>"`,
 then `run-headless.mjs --game <dir>` with `--lingo-errors`, `--lingo-calls a,b`, `--watch-fn addr`
@@ -157,7 +175,7 @@ handler index `0x535d72` (0-based in the script's `.ls` handler list), state `0x
   cache in milliseconds, so the worker lets go of a held press when the movie changes away from
   MAIN or INTRO; otherwise one click skips both.
 - Inside the distrobox, `wine` drops the caller's environment: run Wine through
-  `distrobox-host-exec env -i … WINEPREFIX=…` as `tools/check-wine.sh` does, never with a bare
+  `distrobox-host-exec env -i … WINEPREFIX=…` as `tools/kit/check-wine.sh` does, never with a bare
   `WINEPREFIX=… wine`.
 - electron-builder `--win` on Linux runs the NSIS installer once under `wine` to make the
   uninstaller, with no WINEPREFIX, and in the distrobox the `wine` wrapper then uses Rick's
@@ -165,7 +183,7 @@ handler index `0x535d72` (0-based in the script's `.ls` handler list), state `0x
   `~/.cache/redcat-supermarkt/build-wineprefix`); `deploy/package-release.sh` does, and stops if
   `~/.wine` changes. Don't hide Wine instead: the installer would lose its uninstaller.
 - AppImages need FUSE, which the distrobox lacks: check the content (`--appimage-extract`) with
-  `tools/check-desktop.mjs`, and start the file itself on the host (`distrobox-host-exec`).
+  `tools/kit/check-app.mjs`, and start the file itself on the host (`distrobox-host-exec`).
 - GitLab pushes over HTTPS sometimes stall without output: run with `--progress`, retry.
 
 

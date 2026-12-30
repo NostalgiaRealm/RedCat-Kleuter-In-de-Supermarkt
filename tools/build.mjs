@@ -37,6 +37,8 @@ const page = fs.readFileSync(path.join(ROOT, 'public/index.html'), 'utf8').repla
 if (!page.includes(`"${REL}src/web/main.js"`)) { console.error('public/index.html: no src/web/main.js to point at ' + REL); process.exit(1); }
 fs.writeFileSync(path.join(DIST, 'index.html'), page);
 cp(path.join(ROOT, 'public/coi-sw.js'), path.join(DIST, 'coi-sw.js'));
+// The LGPL asks for its text with every published copy of the Indeo 4 decoder: site, web zip, desktop packages.
+cp(path.join(ROOT, 'source/web/third_party/THIRD-PARTY-LICENSES.upstream.txt'), path.join(DIST, 'LICENSE.indeo4.txt'));
 for (const f of ['rck1.wasm', 'rck1.meta.json', 'rck1.codemap.bin']) cp(path.join(ROOT, 'public/game', f), path.join(OUT, 'game', f));
 // The page and the game thread are one script each: a web host with a request limit sees two
 // requests for the code, not two dozen modules (which the page cannot retry: they load before its

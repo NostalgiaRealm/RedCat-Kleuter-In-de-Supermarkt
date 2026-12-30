@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.0 — 2026-12-30
+
+- **New:** on a touch screen your finger moves RedCat's hand: slide to move, tap to click, hold still and slide to drag. On by default. Turn it off under ⚙ to tap things directly, as before. It replaces the ☝ button.
+- **New:** the whole game works with a controller, also the start screen, the settings and the pause. Both sticks move the hand, A clicks and drags, X skips, B goes back to the menu, Start pauses, Select opens the settings. Unplugging the controller lets go of a held button and pauses.
+- **New:** F9, a tap with three fingers or holding Select hides all buttons of the port, and brings them back.
+- **New:** settings to hide the Overslaan button and to show the frame rate, and an overview of the controls.
+- **Changed:** the macOS apps are signed ad hoc, so Apple silicon can start them after you allow them in System Settings.
+- **Fixed:** the licence text of the Indeo film decoder was missing from the website and the packages. A few messages were in English.
+
 ## 1.1.3 — 2026-12-27
 
 - **Fixed:** when a download ended early or the connection broke, loading could stop or ask you to try again. In Firefox it could stay on the loading screen. The game now waits and asks again by itself.

@@ -6,9 +6,14 @@ body { overflow: hidden; -webkit-user-select: none; user-select: none; -webkit-t
 #stage { position: absolute; inset: 0; overflow: hidden; background: #000; }
 #screen { position: absolute; left: 0; top: 0; display: block; touch-action: none; outline: none; background: #000; }
 #vcursor { position: absolute; width: 0; height: 0; pointer-events: none; z-index: 3; }
-#vcursor::after { content: ""; position: absolute; left: -2px; top: -2px; width: 22px; height: 22px;
-  background: no-repeat 0 0 / contain var(--cursor-img, none); filter: drop-shadow(0 0 2px #000); }
-#vcursor.plain::after { width: 0; height: 0; border-left: 14px solid #fff; border-bottom: 14px solid transparent; filter: drop-shadow(0 0 2px #000); background: none; left: 0; top: 0; }
+#vcursor::after { content: ""; position: absolute; left: var(--cursor-x, 0); top: var(--cursor-y, 0); width: var(--cursor-w, 32px); height: var(--cursor-h, 32px);
+  background: no-repeat 0 0 / 100% 100% var(--cursor-img, none); filter: drop-shadow(0 0 2px #000); }
+/* the game draws its own hand and hides the mouse cursor: only the ring stays */
+#vcursor.none::after { visibility: hidden; }
+/* a ring while the finger holds the mouse button */
+#vcursor::before { content: ""; position: absolute; left: -17px; top: -17px; width: 30px; height: 30px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 3px #000, inset 0 0 3px #000; opacity: 0; }
+#vcursor.down::before { opacity: 1; }
+#vcursor.plain::after { left: -1px; top: -1px; width: 18px; height: 27px; background: no-repeat 0 0 / 100% 100% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 18'%3E%3Cpath d='M.7.7v14l3.2-3 2.2 5.2 2.3-1-2.2-5.1h4.5z' fill='%23fff' stroke='%23000'/%3E%3C/svg%3E"); }
 #bar { position: absolute; z-index: 4; display: flex; gap: 6px; align-items: center; padding: 6px; }
 #bar button { width: 36px; height: 36px; border: 0; border-radius: 8px; background: var(--panel); color: var(--ink); font-size: 18px; line-height: 1; cursor: pointer; }
 #bar button[aria-pressed="true"] { background: var(--accent); color: #000; }
@@ -21,7 +26,7 @@ body { overflow: hidden; -webkit-user-select: none; user-select: none; -webkit-t
 /* bottom right: the title keeps its own buttons in the top corners */
 #bar[data-mode="float"] { right: env(safe-area-inset-right); bottom: env(safe-area-inset-bottom); flex-direction: row; opacity: .35; transform: scale(.8); transform-origin: bottom right; transition: opacity .15s; }
 #bar[data-mode="float"]:hover, #bar[data-mode="float"]:focus-within { opacity: 1; }
-#bar[data-mode="float"] #res, #bar[data-mode="float"] #b-hover, #bar[data-mode="float"] #b-mute { display: none; }
+#bar[data-mode="float"] #res, #bar[data-mode="float"] #b-mute { display: none; }
 #bar button { flex-shrink: 0; }
 #bar #res { min-width: 0; min-height: 0; overflow: hidden; }
 /* Touch screens: 44×44 CSS px buttons (the usual minimum for a finger), never scaled down */
@@ -63,3 +68,15 @@ button.primary:disabled { opacity: .5; cursor: default; }
 #net { position: absolute; left: 50%; top: max(10px, env(safe-area-inset-top)); transform: translateX(-50%); z-index: 30; max-width: calc(100% - 24px);
   background: rgba(16, 20, 24, 0.92); color: #fff; border-radius: 10px; padding: 8px 14px; font: 15px/1.35 system-ui, sans-serif; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
 #net button { margin-left: 8px; font: inherit; padding: 4px 10px; border-radius: 8px; border: 0; background: #e8b400; color: #111; cursor: pointer; }
+#net button { min-height: 32px; }
+#note { width: max-content; position: absolute; left: 50%; top: max(10px, env(safe-area-inset-top)); transform: translateX(-50%); z-index: 29; max-width: calc(100% - 24px); pointer-events: none;
+  background: rgba(16, 20, 24, .92); color: #fff; border-radius: 10px; padding: 8px 14px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,.4); }
+[hidden] { display: none !important; }
+#fps { position: absolute; left: max(8px, env(safe-area-inset-left)); top: max(8px, env(safe-area-inset-top)); z-index: 4; font: 12px ui-monospace, monospace; background: rgba(0, 0, 0, .6); color: #cfe; padding: 2px 6px; border-radius: 5px; pointer-events: none; }
+
+/* every element the port adds has the class "port": F9 hides them all */
+#app.clean .port { display: none !important; }
+.panel summary { cursor: pointer; padding: 8px 0; font-size: 14px; }
+.panel pre { white-space: pre-wrap; font: 13px/1.5 system-ui, sans-serif; margin: 0 0 8px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+#screen:focus-visible { outline: none; }

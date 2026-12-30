@@ -11,6 +11,28 @@ Reference: the Dutch retail CD `rcsupermarkt` (`SUPRMRKT.bin`, SHA-256 `a7a0a880
 not run on Windows for this record: original behaviour is taken from the decompiled Lingo and the
 native code (`original-game-decompiled/`), and from what the recompiled code does with them.
 
+## Results, 1.2.0 (2026-12-30)
+
+One round on the release build (`dist/` of 1.2.0). Results and pictures are written to `work/kit/` and `tools/out/`, which are not in the repository.
+
+| Check | Where | Result |
+|---|---|---|
+| `check-play.mjs`: GM01 from the shelf to its automatic return, mistakes, pause, repeat, relaunch | Chromium, Firefox, WebKit; Chromium with a finger sliding the hand | 16/16 each |
+| `check-smoke.mjs`: GM02–GM05 opened, one question answered, left | the same four | 15/15 each |
+| `check-skip.mjs` | Chromium, Firefox, WebKit | 8/8 each |
+| `check-touch.mjs`: slide, tap, drag of the music slider, nothing stays pressed, three fingers, direct tapping when turned off, old settings of 1.1.3, Overslaan clear of the toolbar | Chromium with real touch events, also 390×760 upright; Firefox and WebKit with pointer events made in the page, without the three-finger tap | 12/12, 12/12, 11/11, 11/11 |
+| `check-controls.mjs pad` and `overlay`: launch to relaunch by controller, unplugged while dragging; F9, held Select and "Toon knop Overslaan" in every combination with each way to skip | Chromium, Firefox, WebKit; a simulated controller | 11/11 and 21/21 each |
+| `kit/check-browsers.mjs`, also `--phone` | Chromium, Firefox, WebKit | 7/7 each |
+| `kit/check-limit.mjs`: 8 requests per 4 s, 429 with and without `Retry-After`, 503, data answers cut in half | Chromium | all pass; 64 requests and 20.1 MB without a limit |
+| `check-short-answers.mjs` | three browsers | pass |
+| `check-upgrade.mjs` from the live 1.1.3, local copy | Chromium, Firefox | all pass |
+| `kit/check-android.mjs`: real taps for the page's buttons, touch events for the game, turned during play, Chrome closed and opened | emulator, Android 15, Chrome 159 | 9/9 |
+| `kit/check-speed.mjs`: GM01, 800×360 at 2 pixels | Chromium | 2.5 ms of processor time per picture (4 or less is enough). The game only draws when something changes, 7 pictures a second here, and keeps its thread busy 2% of the time. Page 2.6 MB and game 84 MB, level over four rounds |
+
+The desktop packages are built from the tag and checked after it: see `docs/releases/1.2.0.md`.
+
+No flicker comparison and no check of frames between steps: the port shows only whole pictures that the original drawing code finished, and adds none in between.
+
 **Tested for 1.1.0:** GM01 Gatenkaas played from the shelf menu to its automatic return (all six
 pairs with real clicks, mistakes and repeated mistakes, RedCat's explanation as the hint, the
 page's pause, a repeat left by the back arrow, relaunch with settings kept) in Chromium, Firefox,
@@ -239,7 +261,10 @@ request, profile kept).
 | Display and sound | 640×480 window or full screen, system volume | aspect-fit scaling, resolution presets, render scale 25–200 %, sharp or smooth pixels, volume, mute; kept in `localStorage` (`rck1.ui`) | the only thing kept between visits | browser presentation |
 | Saving | nothing kept between sessions | the same; only the page's settings are kept | none | |
 | Printing | the projector has no Print command in this game | no printer is offered | none | |
-| Mouse cursor | the game's own cursors | the same cursors, scaled; on touch a "hover by touch" mode (☝) | none | |
+| Mouse cursor | the game's own hand and cursors | the same. With touch the finger slides the hand and a tap clicks at the hand (default since 1.2.0), or a tap lands under the finger (setting) | touch players learn one gesture; a hint explains it at the first touch | the things in the game react to pointing, and a finger hides them |
+| Controller | none: the program imports no joystick function | sticks, D-pad and buttons drive the mouse ([README](../README.md#playing)); no vibration | addition | |
+| Buttons of the port | none | hidden and shown with F9, three fingers or held Select; the Overslaan button can be turned off | addition | |
+| Unused content | leftover scripts and 23 sounds | not offered | none | [hidden-content.md](hidden-content.md) |
 | Loading | from the CD and the installed folder | byte ranges over HTTP, cached up to 24 MB; on a busy host the game waits and says so | a first visit downloads about 14 MB before the menu | |
 | Updates | — | each release in its own `v/<version>/` folder; open tabs keep theirs | none | |
 | Symbols under Wine | — | ⏭ and the toolbar's symbols show as boxes under Wine with a fresh prefix (no font with those characters); Windows 10/11 have them in Segoe UI Symbol | Wine only | Wine's fonts |

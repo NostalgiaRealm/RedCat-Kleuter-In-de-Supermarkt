@@ -9,7 +9,8 @@ The site is the folder `dist/` (built by `node tools/build.mjs`), served at
 ```text
 dist/
 ├── index.html, coi-sw.js     the page (names the release it loads) and the isolation fallback
-├── v/1.1.3/                  one folder per release, never changed after it is published
+├── LICENSE.indeo4.txt        licence of the Indeo 4 film decoder (LGPL 2.1); keep it with every copy
+├── v/1.2.0/                  one folder per release, never changed after it is published
 │   ├── src/web/              main.js and worker.js (each one esbuild bundle), style.css
 │   └── game/                 rck1.wasm, rck1.meta.json, rck1.codemap.bin, files.json (manifest), help.txt
 └── disc/RCKSETUP/            the game folder of the CD, unchanged (2,531 files, 129 MB)
@@ -153,7 +154,7 @@ be sent.
 A fresh-browser check of the public address, with the same activity as the local checks:
 
 ```bash
-node tools/measure.mjs --url https://games.nostalgiarealm.com/redcatsupermarkt/ --cycles 1 --seconds 10
+node tools/kit/check-browsers.mjs --engines chromium --url https://games.nostalgiarealm.com/redcatsupermarkt/
 ```
 
 ## Going back

@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
+import { touchpad } from './lib/touch.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -55,15 +56,11 @@ const at = async (x, y) => {
   const i = await page.evaluate(() => window.__perf.info());
   return { x: box.x + (i.scene.x + (x + 0.5) * i.scene.w / 640) * box.width / i.canvas[0], y: box.y + (i.scene.y + (y + 0.5) * i.scene.h / 480) * box.height / i.canvas[1] };
 };
+const pad = touchpad(page, (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type: { start: 'touchStart', move: 'touchMove', end: 'touchEnd' }[type], touchPoints: type === 'end' ? [] : [{ x, y }] }));
 const click = async (x, y) => {
+  if (cdp) { await pad.click(x, y); return; }            // the finger slides the cursor there, a tap clicks
   const p = await at(x, y);
-  if (cdp) {
-    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: p.x, y: p.y }] });
-    await sleep(90);
-    await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
-  } else {
-    await page.mouse.move(p.x, p.y, { steps: 3 }); await sleep(120); await page.mouse.down(); await sleep(90); await page.mouse.up();
-  }
+  await page.mouse.move(p.x, p.y, { steps: 3 }); await sleep(120); await page.mouse.down(); await sleep(90); await page.mouse.up();
 };
 const tag = `${engine}${touch ? '-touch' : ''}`;
 

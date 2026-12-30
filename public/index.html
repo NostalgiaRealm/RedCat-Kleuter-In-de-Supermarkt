@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="theme-color" content="#101418">
 <title>RedCat Kleuter – In de Supermarkt (2000)</title>
+<link rel="icon" href="data:,">
+<link rel="license" href="LICENSE.indeo4.txt">
 <link rel="stylesheet" href="src/web/style.css">
 </head>
 <body>
@@ -12,8 +14,10 @@
   <div id="stage">
     <canvas id="screen" width="640" height="480" tabindex="0" aria-label="RedCat Kleuter – In de Supermarkt"></canvas>
     <div id="vcursor" hidden></div>
-    <button id="b-skip" class="skip" hidden title="Uitleg overslaan (E, spatie, Enter, Esc of controllerknop X)">Overslaan ⏭</button>
-    <div id="net" class="net" role="status" hidden><span id="net-text"></span> <button id="net-retry" hidden>Opnieuw proberen</button></div>
+    <button id="b-skip" class="skip port" hidden title="Uitleg overslaan (E, spatie, Enter, Esc of controllerknop X)">Overslaan ⏭</button>
+    <div id="fps" class="port" hidden></div>
+    <div id="note" class="port" role="status" hidden></div>
+    <div id="net" class="port" role="status" hidden><span id="net-text"></span> <button id="net-retry" hidden>Opnieuw proberen</button></div>
     <div id="start" class="overlay">
       <div class="card">
         <h1>RedCat Kleuter – In de Supermarkt</h1>
@@ -29,17 +33,16 @@
         <div id="dlg-buttons" class="row"></div>
       </div>
     </div>
-    <div id="paused" class="overlay" hidden><div class="card"><h2>Gepauzeerd</h2><button id="resume" class="primary">Verder spelen</button></div></div>
+    <div id="paused" class="overlay port" hidden><div class="card"><h2>Gepauzeerd</h2><button id="resume" class="primary">Verder spelen</button></div></div>
   </div>
-  <div id="bar" role="toolbar" aria-label="Bediening">
-    <button id="b-hover" title="Aanraken: aanwijzen zonder te klikken" aria-pressed="false">☝</button>
+  <div id="bar" class="port" role="toolbar" aria-label="Bediening">
     <button id="b-mute" title="Geluid aan/uit" aria-pressed="false">🔊</button>
     <button id="b-full" title="Volledig scherm">⛶</button>
     <button id="b-pause" title="Pauze (P)">⏸</button>
     <button id="b-settings" title="Beeld en geluid">⚙</button>
     <span id="res" title="Werkelijke beeldgrootte"></span>
   </div>
-  <div id="settings" class="panel" hidden>
+  <div id="settings" class="panel port" hidden>
     <h2>Beeld en geluid</h2>
     <label>Resolutie
       <select id="s-res">
@@ -62,10 +65,25 @@
     <label>Volume <output id="o-vol"></output>
       <input id="s-vol" type="range" min="0" max="100" step="5" value="100">
     </label>
-    <label class="check"><input id="s-hover" type="checkbox"> Aanraken wijst aan zonder te klikken</label>
-    <label>Snelheid controller-aanwijzer <output id="o-pad"></output>
+    <label class="check"><input id="s-touch" type="checkbox"> Aanraken: je vinger beweegt de muisaanwijzer</label>
+    <label class="check"><input id="s-skip" type="checkbox"> Toon knop Overslaan</label>
+    <label class="check"><input id="s-fps" type="checkbox"> Toon beeldsnelheid</label>
+    <label>Snelheid aanwijzer (aanraken en controller) <output id="o-pad"></output>
       <input id="s-pad" type="range" min="20" max="200" step="10" value="100">
     </label>
+    <div class="row"><button id="s-hide">Verberg alle knoppen (F9)</button></div>
+    <p class="hint">Terughalen: F9, tik met drie vingers tegelijk, of houd Select/View op de controller ingedrukt.</p>
+    <details><summary>Besturing</summary><pre>Muis: aanwijzen, klikken en slepen.
+Aanraken: schuiven beweegt de aanwijzer, tikken klikt. Even stilhouden en dan schuiven: slepen. Staat dit uit, dan tik je direct op de voorwerpen.
+E, spatie, Enter of Esc: overslaan. P: pauze. F9: alle knoppen verbergen.
+
+Controller
+Sticks: aanwijzer (D-pad: langzaam)
+A / kruisje: klikken en slepen (vasthouden)
+B / rondje: terug naar het menu
+X / vierkant: overslaan
+Start: pauze
+Select / View: instellingen; vasthouden: alle knoppen verbergen of tonen</pre></details>
     <p class="hint" id="s-info"></p>
     <p class="hint">Deze instellingen gaan alleen over het beeld en geluid van deze pagina; het spel zelf bewaart niets, net als op de cd-rom.</p>
     <div class="row">
@@ -74,7 +92,7 @@
       <button id="s-close" class="primary">Sluiten</button>
     </div>
   </div>
-  <div id="help" class="panel" hidden>
+  <div id="help" class="panel port" hidden>
     <h2>Over deze versie</h2>
     <pre id="help-text"></pre>
     <div class="row"><button id="help-close" class="primary">Sluiten</button></div>

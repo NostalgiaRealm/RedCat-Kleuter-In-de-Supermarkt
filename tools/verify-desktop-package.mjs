@@ -30,6 +30,7 @@ export async function verifyDesktopPackage(resources) {
   assert.deepEqual(names, want, 'packaged game must contain exactly the built files');
   const data = names.filter((n) => n.startsWith('disc/'));
   assert.ok(data.some((n) => /^disc\/RCKSETUP\/LOCAL\/MAIN\.DXR$/i.test(n)), 'the packaged game has no disc/RCKSETUP/LOCAL/MAIN.DXR');
+  assert.ok(names.includes('LICENSE.indeo4.txt'), 'the licence of the Indeo 4 decoder is missing');
   for (const n of data) assert.ok(lstatSync(path.join(dest, n)).isFile(), `${n} must be a regular file`);
   const tree = createHash('sha256');
   for (const n of names) {

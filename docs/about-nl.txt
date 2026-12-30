@@ -5,7 +5,13 @@ Director 6.5-projector), omgezet naar WebAssembly. De spellen, tekeningen, stemm
 muziek en geluiden komen ongewijzigd van de cd.
 
 Bediening
-- Muis, aanraakscherm of controller: aanwijzen en klikken zoals op de pc.
+- Muis: aanwijzen, klikken en slepen zoals op de pc.
+- Aanraakscherm: schuif je vinger over het scherm om de aanwijzer (de hand van RedCat)
+  te bewegen en tik om te klikken. Slepen: vinger even stilhouden, dan schuiven. Bij ⚙
+  kun je dit uitzetten, dan tik je direct op de voorwerpen.
+- Controller: sticks bewegen de aanwijzer (D-pad: langzaam), A/kruisje klikt en sleept,
+  X/vierkant slaat over, B/rondje gaat terug naar het menu, Start is pauze en
+  Select/View opent de instellingen.
 - Het logofilmpje en het introfilmpje sla je over met een klik of tik, net als
   op de cd-rom, of met E, de spatiebalk, Enter, Esc of controllerknop X/vierkant.
 - Tijdens een gesproken uitleg verschijnt linksonder "Overslaan". Ook E, de
@@ -13,6 +19,8 @@ Bediening
   spel waar niets gebeurt, slaan de zin over.
 - ⏸ Pauze (ook met P of de Start-knop van de controller) zet het spel, het geluid en
   het filmpje stil; "Verder spelen" gaat door waar je was.
+- F9, een tik met drie vingers tegelijk of Select/View lang indrukken verbergt alle
+  knoppen van deze versie en haalt ze weer terug.
 - ⚙ Beeld en geluid: resolutie, renderschaal (25–200 %), scherp of vloeiend
   schalen en het volume. Deze keuzes worden in je browser bewaard; het spel zelf
   bewaart niets tussen twee sessies, net als het origineel.

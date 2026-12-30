@@ -32,3 +32,6 @@ original-game-decompiled/extracted/setup.exe__wise/
 public/game/
 tools/recomp/out/
 release/
+
+# Results and tools of the port kit (tools/kit/)
+work/

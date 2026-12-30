@@ -1,6 +1,6 @@
 {
   "name": "redcat-kleuter-supermarkt-recomp",
-  "version": "1.1.3",
+  "version": "1.2.0",
   "private": true,
   "description": "RedCat Kleuter - In de Supermarkt (Davilex, 2000): the original Director 6.5 projector recompiled to WebAssembly",
   "type": "module",
@@ -14,7 +14,7 @@
     "desktop:prepare": "node tools/build.mjs && node tools/prepare-desktop-icons.mjs --check",
     "desktop:linux": "npm run desktop:prepare && electron-builder --linux --x64 --publish never",
     "desktop:win": "npm run desktop:prepare && electron-builder --win --x64 --publish never",
-    "desktop:mac": "npm run desktop:prepare && electron-builder --mac --publish never && node tools/zip-mac.mjs",
+    "desktop:mac": "npm run desktop:prepare && node tools/kit/dist-mac.mjs --name RedCat-Kleuter-In-de-Supermarkt-$npm_package_version --out \"${RCK1_MAC_OUT:-release/mac}\"",
     "recompile:local": "~/.local/share/reverse-engineering/python-analysis/bin/python tools/recomp/build.py --out public/game"
   },
   "main": "electron/main.mjs",

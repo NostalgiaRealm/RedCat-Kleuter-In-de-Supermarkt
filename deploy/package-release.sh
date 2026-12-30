@@ -4,7 +4,7 @@
 #   RedCat-Kleuter-In-de-Supermarkt-<v>-web.zip            the site (dist/, disc folder copied)
 #   RedCat-Kleuter-In-de-Supermarkt-<v>-win-x64.exe / .zip  Windows installer and portable zip
 #   RedCat-Kleuter-In-de-Supermarkt-<v>-linux-x86_64.AppImage, -linux-x64.tar.gz
-#   RedCat-Kleuter-In-de-Supermarkt-<v>-mac-x64.zip / -mac-arm64.zip   unsigned
+#   RedCat-Kleuter-In-de-Supermarkt-<v>-mac-x64.zip / -mac-arm64.zip   signed ad hoc, not notarized
 #   RedCat-Kleuter-In-de-Supermarkt-<v>-source.tar.gz                    the repository at the tag
 #   RedCat-Kleuter-In-de-Supermarkt-<v>-original-game-decompiled.tar.gz  the decompilation package
 #   CHANGELOG-<v>.md, BUILD-INFO-<v>.json, SHA256SUMS.txt
@@ -30,10 +30,9 @@ wine0=$(wine_mtime)
 npx electron-builder --linux --x64 --publish never
 npx electron-builder --win --x64 --publish never
 # electron-builder refuses macOS output under a path with parentheses (this checkout's): build in a
-# temporary folder, then zip with the framework's symbolic links kept (tools/zip-mac.mjs)
+# temporary folder. The kit signs the apps ad hoc on Linux and reads the signatures back.
 mac=$(mktemp -d); trap 'rm -rf "$mac"' EXIT
-npx electron-builder --mac --publish never -c.directories.output="$mac"
-node tools/zip-mac.mjs "$mac"
+node tools/kit/dist-mac.mjs --out "$mac" --name "$name"
 [ "$(wine_mtime)" = "$wine0" ] || { echo "~/.wine changed during the Windows build" >&2; exit 1; }
 cp release/"$name"-win-x64.exe release/"$name"-win-x64.zip release/"$name"-linux-x86_64.AppImage release/"$name"-linux-x64.tar.gz "$out/"
 cp "$mac"/"$name"-mac-*.zip "$out/"
@@ -41,6 +40,6 @@ git archive --format=tar.gz --prefix="$name/" -o "$out/$name-source.tar.gz" "$ta
 git archive --format=tar.gz --prefix="$name-original-game-decompiled/" -o "$out/$name-original-game-decompiled.tar.gz" "$tag" -- original-game-decompiled
 cp CHANGELOG.md "$out/CHANGELOG-$v.md"
 w="dist/v/$v/game/rck1.wasm"
-node -e "const fs=require('fs'),c=require('crypto');const h=(p)=>c.createHash('sha256').update(fs.readFileSync(p)).digest('hex');console.log(JSON.stringify({version:'$v',tag:'$tag',commit:'$(git rev-parse HEAD)',built:new Date().toISOString(),node:process.version,electron:require('electron/package.json').version,wasm:{file:'v/$v/game/rck1.wasm',sha256:h('$w'),bytes:fs.statSync('$w').size},rck1exe:h('original-game-decompiled/original/disc/RCKSETUP/LOCAL/RCK1.exe'),signed:false},null,1))" > "$out/BUILD-INFO-$v.json"
+node -e "const fs=require('fs'),c=require('crypto');const h=(p)=>c.createHash('sha256').update(fs.readFileSync(p)).digest('hex');console.log(JSON.stringify({version:'$v',tag:'$tag',commit:'$(git rev-parse HEAD)',built:new Date().toISOString(),node:process.version,electron:require('electron/package.json').version,wasm:{file:'v/$v/game/rck1.wasm',sha256:h('$w'),bytes:fs.statSync('$w').size},rck1exe:h('original-game-decompiled/original/disc/RCKSETUP/LOCAL/RCK1.exe'),signed:'macOS ad hoc only'},null,1))" > "$out/BUILD-INFO-$v.json"
 (cd "$out" && sha256sum -- *.zip *.exe *.AppImage *.tar.gz *.md *.json > SHA256SUMS.txt)
 ls -la "$out"; cat "$out/SHA256SUMS.txt"

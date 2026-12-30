@@ -1,6 +1,6 @@
 # RedCat Kleuter – In de Supermarkt (Davilex, 2000) in the browser
 
-**Tested (1.1.0):** Gatenkaas (GM01) played from the shelf menu to its automatic return, with mistakes, repeated mistakes, the hint, pause, a repeat and relaunch, in Chromium, Firefox, WebKit and as a touch phone; GM05 played to its end in the Node runner; GM02–GM05 opened with one question answered each; the website upgrade from 1.0.1 and request limits (local staging), Android Chrome (emulator) and the desktop packages (Linux, Windows under Wine). Not every activity, level and answer path was played through. 1.1.1 changes loading under a request limit, checked in Chromium. 1.1.2 corrects a drawing function; the play-through of GM01 and the opening of GM02–GM05 were repeated in the three browsers, Android and the desktop packages were not. Details: [testing record](docs/functional-parity.md).
+**Tested (1.2.0):** Gatenkaas (GM01) played through in Chromium, Firefox, WebKit and with touch; GM02–GM05 opened with one question answered each in the same four; the finger and controller controls, skipping and hidden buttons in the three browsers; hosts that refuse or cut downloads (Chromium); the update from 1.1.3 (Chromium, Firefox); Android 15 with Chrome 159 (emulator). The desktop packages: see the release text. The controller was simulated. Not every activity, level and answer path was played through. Not tested: a real phone, controller, Mac or Windows computer. Details: [testing record](docs/functional-parity.md).
 
 The Dutch PC CD-ROM for children of 3 to 6: RedCat, Bulldog and Max in the supermarket with five
 activities (Gatenkaas, Flessenpret, Kassakraken, Snoeptroep, Welke letter ontbreekt). The original
@@ -86,11 +86,11 @@ npm run desktop:win
 npm run desktop:mac
 ```
 
-The Windows packages build on Linux (no Wine needed); the macOS zip is unsigned (right-click,
-Open). electron-builder refuses macOS output under a path with parentheses; from such a checkout
-build into another folder:
-`npm run desktop:prepare && npx electron-builder --mac --publish never -c.directories.output=/tmp/rck-mac && node tools/zip-mac.mjs /tmp/rck-mac`. `npm run desktop` runs the wrapper from the checkout. Checks:
-`node tools/check-desktop.mjs release` and `tools/check-wine.sh release tools/out/wine`.
+The Windows packages build on Linux (no Wine needed). The macOS apps also build on Linux: they are
+signed ad hoc, not notarized (macOS asks for permission in System Settings › Privacy & Security at
+the first start). electron-builder refuses macOS output under a path with parentheses; from such a
+checkout name another folder: `RCK1_MAC_OUT=/tmp/rck-mac npm run desktop:mac`. `npm run desktop`
+runs the wrapper from the checkout. Checks: [`AGENTS.md`](AGENTS.md#focused-checks-and-debugging).
 
 Without a browser, the Node runner plays the projector on virtual time and saves screenshots:
 
@@ -103,13 +103,23 @@ first wrong and then right; `--trace files,ds,input` shows what is read, played 
 
 ## Playing
 
-Click or tap to play. A click, a tap, E, Space, Enter, Esc or controller X/Square skips the logo
-film and the intro (one press skips one). While somebody explains something, **Overslaan ⏭**, the
-same keys and buttons, or a tap on a spot where the game does nothing, skip that sentence; clicks
-the game uses (shelf items, the back arrow, answers) stay the game's. The buttons at the edge:
-hover-by-touch, sound, fullscreen, pause (also P or controller Start), settings (resolution, render
-scale 25–200 %, sharp/smooth pixels, volume). The game keeps nothing between visits, as the
-original did not; only the display and sound settings are remembered.
+| | Mouse and keyboard | Touch | Controller |
+|---|---|---|---|
+| Move the pointer (RedCat's hand) | mouse | slide a finger anywhere | either stick, D-pad slowly |
+| Click | left button | tap | A / Cross |
+| Drag (the volume sliders in the options) | hold and move | hold still, then slide | hold A and move |
+| Skip a spoken line, the logo film or the intro | E, Space, Enter, Esc, or a click where the game does nothing | **Overslaan ⏭**, or such a tap | X / Square |
+| Back to the menu | red arrow | red arrow | B / Circle |
+| Pause | ⏸ or P | ⏸ | Start |
+| Settings | ⚙ | ⚙ | Select / View |
+| Hide or show all buttons of the port | F9 | three fingers at once | hold Select / View |
+
+One press skips one line. Clicks the game uses (shelf items, the back arrow, answers) stay the
+game's. In panels the D-pad and A work the controls. With **Aanraken: je vinger beweegt de
+muisaanwijzer** off, a tap lands directly under the finger. Unplugging the controller pauses the
+game. The settings also hold the resolution, render scale 25–200 %, sharp or smooth pixels, volume,
+pointer speed, **Toon knop Overslaan** and the frame rate. The game keeps nothing between visits, as
+the original did not; only these settings are remembered.
 
 ## Known gaps
 
@@ -124,6 +134,6 @@ original did not; only the display and sound settings are remembered.
 
 The game, its name, characters, pictures, speech and music belong to their rights holders. The
 port's own code is by NostalgiaRealm. `source/web/third_party/indeo4.js` (the Indeo 4 film
-decoder) is LGPL-2.1-or-later, from David Stolk's port at revision `054c2325`
+decoder) is LGPL-2.1-or-later (its text goes with every build as `LICENSE.indeo4.txt`), from David Stolk's port at revision `054c2325`
 ([`source/web/third_party/README.md`](source/web/third_party/README.md)); no other code of that
 port is used.
